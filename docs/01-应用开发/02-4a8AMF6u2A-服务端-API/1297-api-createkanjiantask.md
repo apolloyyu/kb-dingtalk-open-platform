@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "视听智能服务 > DingTalk BV > 看鉴任务 > 创建看鉴任务"
 doc_id: "doc_427cd99caccb4836"
-updated_at: "2026-11-17 17:35:15"
+updated_at: "2026-12-01 14:05:49"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-createkanjiantask
 > Path: 应用开发 / 服务端 API / 视听智能服务 > DingTalk BV > 看鉴任务 > 创建看鉴任务
-> Updated: 2026-11-17 17:35:15
+> Updated: 2026-12-01 14:05:49
 
 # 创建看鉴任务
 
@@ -38,7 +38,7 @@ updated_at: "2026-11-17 17:35:15"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | description | String | 是 | 任务描述，作为任务指令。 |
-| executorUserIds | Array of String | 是 | 执行者。 |
+| executorUserIds | Array of String | 是 | 执行人 userId 列表。  **[!NOTE]**  至少 1 个本企业员工，空白值和重复值会被忽略，操作人不会自动加入。 |
 | subTasks | Array | 否 | 子任务列表。 |
 | instruction | String | 否 | 子任务说明。 |
 | name | String | 否 | 子任务名称。 |
@@ -46,7 +46,16 @@ updated_at: "2026-11-17 17:35:15"
 | name | String | 是 | 任务名称。 |
 | operatorUserId | String | 是 | 操作人 userId，作为任务创建人。 |
 | reportContent | String | 否 | 报告要求文本。 |
-| adminUserIds | Array of String | 是 | 管理员userId。 |
+| adminUserIds | Array of String | 是 | 任务管理员 userId 列表。  **[!NOTE]**  不含创建人，创建人始终是管理员，空白值和重复值会被忽略。 |
+| reportFields | Array | 否 | 结构化字段。 |
+| id | String | 否 | 字段标识，字母数字下划线，任务内唯一。 |
+| label | String | 否 | 要求名称，默认最多 10 字。 |
+| requirement | String | 否 | 口径说明，默认最多 1000 字。 |
+| type | String | 否 | 字段类型：   - **number**：数字 - **single\_select**：单选 - **multi\_select**：多选 - **string**：文本 |
+| listVisible | Boolean | 否 | 列表是否透出：   - true：列表透出 - false（默认）：列表不透出 |
+| options | Array | 否 | 选项，默认最多 10 项。 |
+| name | String | 否 | 选项名，字段内唯一，默认最多 10 字。 |
+| description | String | 否 | 选项说明，默认最多 200 字。 |
 
 ### **请求示例**
 
@@ -69,7 +78,18 @@ Content-Type:application/json
   "name" : "daily-check",
   "operatorUserId" : "user0001",
   "reportContent" : "summarize issues",
-  "adminUserIds" : [ "user0001" ]
+  "adminUserIds" : [ "user0001" ],
+  "reportFields" : [ {
+    "id" : "f2",
+    "label" : "迎宾情况",
+    "requirement" : "是否对每位进店顾客打招呼",
+    "type" : "single_select",
+    "listVisible" : false,
+    "options" : [ {
+      "name" : "已迎宾",
+      "description" : "每位顾客进店都有打招呼"
+    } ]
+  } ]
 }
 ```
 
@@ -101,6 +121,18 @@ public class Sample {
         com.aliyun.dingtalkdvi_1_0.Client client = Sample.createClient();
         com.aliyun.dingtalkdvi_1_0.models.CreateKanjianTaskHeaders createKanjianTaskHeaders = new com.aliyun.dingtalkdvi_1_0.models.CreateKanjianTaskHeaders();
         createKanjianTaskHeaders.xAcsDingtalkAccessToken = "<your access token>";
+        com.aliyun.dingtalkdvi_1_0.models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFieldsOptions reportFields0Options0 = new com.aliyun.dingtalkdvi_1_0.models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFieldsOptions()
+                .setName("已迎宾")
+                .setDescription("每位顾客进店都有打招呼");
+        com.aliyun.dingtalkdvi_1_0.models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFields reportFields0 = new com.aliyun.dingtalkdvi_1_0.models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFields()
+                .setId("f2")
+                .setLabel("迎宾情况")
+                .setRequirement("是否对每位进店顾客打招呼")
+                .setType("single_select")
+                .setListVisible(false)
+                .setOptions(java.util.Arrays.asList(
+                    reportFields0Options0
+                ));
         com.aliyun.dingtalkdvi_1_0.models.CreateKanjianTaskRequest.CreateKanjianTaskRequestSubTasks subTasks0 = new com.aliyun.dingtalkdvi_1_0.models.CreateKanjianTaskRequest.CreateKanjianTaskRequestSubTasks()
                 .setInstruction("is the shelf tidy")
                 .setName("shelf-check")
@@ -118,6 +150,9 @@ public class Sample {
                 .setReportContent("summarize issues")
                 .setAdminUserIds(java.util.Arrays.asList(
                     "user0001"
+                ))
+                .setReportFields(java.util.Arrays.asList(
+                    reportFields0
                 ));
         try {
             client.createKanjianTaskWithOptions(createKanjianTaskRequest, createKanjianTaskHeaders, new com.aliyun.teautil.models.RuntimeOptions());
@@ -177,6 +212,20 @@ class Sample:
         client = Sample.create_client()
         create_kanjian_task_headers = dingtalkdvi__1__0_models.CreateKanjianTaskHeaders()
         create_kanjian_task_headers.x_acs_dingtalk_access_token = '<your access token>'
+        report_fields_0options_0 = dingtalkdvi__1__0_models.CreateKanjianTaskRequestReportFieldsOptions(
+            name='已迎宾',
+            description='每位顾客进店都有打招呼'
+        )
+        report_fields_0 = dingtalkdvi__1__0_models.CreateKanjianTaskRequestReportFields(
+            id='f2',
+            label='迎宾情况',
+            requirement='是否对每位进店顾客打招呼',
+            type='single_select',
+            list_visible=False,
+            options=[
+                report_fields_0options_0
+            ]
+        )
         sub_tasks_0 = dingtalkdvi__1__0_models.CreateKanjianTaskRequestSubTasks(
             instruction='is the shelf tidy',
             name='shelf-check',
@@ -195,6 +244,9 @@ class Sample:
             report_content='summarize issues',
             admin_user_ids=[
                 'user0001'
+            ],
+            report_fields=[
+                report_fields_0
             ]
         )
         try:
@@ -211,6 +263,20 @@ class Sample:
         client = Sample.create_client()
         create_kanjian_task_headers = dingtalkdvi__1__0_models.CreateKanjianTaskHeaders()
         create_kanjian_task_headers.x_acs_dingtalk_access_token = '<your access token>'
+        report_fields_0options_0 = dingtalkdvi__1__0_models.CreateKanjianTaskRequestReportFieldsOptions(
+            name='已迎宾',
+            description='每位顾客进店都有打招呼'
+        )
+        report_fields_0 = dingtalkdvi__1__0_models.CreateKanjianTaskRequestReportFields(
+            id='f2',
+            label='迎宾情况',
+            requirement='是否对每位进店顾客打招呼',
+            type='single_select',
+            list_visible=False,
+            options=[
+                report_fields_0options_0
+            ]
+        )
         sub_tasks_0 = dingtalkdvi__1__0_models.CreateKanjianTaskRequestSubTasks(
             instruction='is the shelf tidy',
             name='shelf-check',
@@ -229,6 +295,9 @@ class Sample:
             report_content='summarize issues',
             admin_user_ids=[
                 'user0001'
+            ],
+            report_fields=[
+                report_fields_0
             ]
         )
         try:
@@ -257,6 +326,8 @@ use AlibabaCloud\Tea\Utils\Utils;
 
 use Darabonba\OpenApi\Models\Config;
 use AlibabaCloud\SDK\Dingtalk\Vdvi_1_0\Models\CreateKanjianTaskHeaders;
+use AlibabaCloud\SDK\Dingtalk\Vdvi_1_0\Models\CreateKanjianTaskRequest\reportFields\options;
+use AlibabaCloud\SDK\Dingtalk\Vdvi_1_0\Models\CreateKanjianTaskRequest\reportFields;
 use AlibabaCloud\SDK\Dingtalk\Vdvi_1_0\Models\CreateKanjianTaskRequest\subTasks;
 use AlibabaCloud\SDK\Dingtalk\Vdvi_1_0\Models\CreateKanjianTaskRequest;
 use AlibabaCloud\Tea\Utils\Utils\RuntimeOptions;
@@ -282,6 +353,20 @@ class Sample {
         $client = self::createClient();
         $createKanjianTaskHeaders = new CreateKanjianTaskHeaders([]);
         $createKanjianTaskHeaders->xAcsDingtalkAccessToken = "<your access token>";
+        $reportFields0Options0 = new options([
+            "name" => "已迎宾",
+            "description" => "每位顾客进店都有打招呼"
+        ]);
+        $reportFields0 = new reportFields([
+            "id" => "f2",
+            "label" => "迎宾情况",
+            "requirement" => "是否对每位进店顾客打招呼",
+            "type" => "single_select",
+            "listVisible" => false,
+            "options" => [
+                $reportFields0Options0
+            ]
+        ]);
         $subTasks0 = new subTasks([
             "instruction" => "is the shelf tidy",
             "name" => "shelf-check",
@@ -300,6 +385,9 @@ class Sample {
             "reportContent" => "summarize issues",
             "adminUserIds" => [
                 "user0001"
+            ],
+            "reportFields" => [
+                $reportFields0
             ]
         ]);
         try {
@@ -362,6 +450,18 @@ func _main (args []*string) (_err error) {
 
   createKanjianTaskHeaders := &dingtalkdvi_1_0.CreateKanjianTaskHeaders{}
   createKanjianTaskHeaders.XAcsDingtalkAccessToken = tea.String("<your access token>")
+  reportFields0Options0 := &dingtalkdvi_1_0.CreateKanjianTaskRequestReportFieldsOptions{
+    Name: tea.String("已迎宾"),
+    Description: tea.String("每位顾客进店都有打招呼"),
+  }
+  reportFields0 := &dingtalkdvi_1_0.CreateKanjianTaskRequestReportFields{
+    Id: tea.String("f2"),
+    Label: tea.String("迎宾情况"),
+    Requirement: tea.String("是否对每位进店顾客打招呼"),
+    Type: tea.String("single_select"),
+    ListVisible: tea.Bool(false),
+    Options: []*dingtalkdvi_1_0.CreateKanjianTaskRequestReportFieldsOptions{reportFields0Options0},
+  }
   subTasks0 := &dingtalkdvi_1_0.CreateKanjianTaskRequestSubTasks{
     Instruction: tea.String("is the shelf tidy"),
     Name: tea.String("shelf-check"),
@@ -375,6 +475,7 @@ func _main (args []*string) (_err error) {
     OperatorUserId: tea.String("user0001"),
     ReportContent: tea.String("summarize issues"),
     AdminUserIds: []*string{tea.String("user0001")},
+    ReportFields: []*dingtalkdvi_1_0.CreateKanjianTaskRequestReportFields{reportFields0},
   }
   tryErr := func()(_e error) {
     defer func() {
@@ -441,6 +542,20 @@ class Client {
     let client = Client.createClient();
     let createKanjianTaskHeaders = new dingtalkdvi_1_0.CreateKanjianTaskHeaders({ });
     createKanjianTaskHeaders.xAcsDingtalkAccessToken = '<your access token>';
+    let reportFields0Options0 = new dingtalkdvi_1_0.CreateKanjianTaskRequestReportFieldsOptions({
+      name: '已迎宾',
+      description: '每位顾客进店都有打招呼',
+    });
+    let reportFields0 = new dingtalkdvi_1_0.CreateKanjianTaskRequestReportFields({
+      id: 'f2',
+      label: '迎宾情况',
+      requirement: '是否对每位进店顾客打招呼',
+      type: 'single_select',
+      listVisible: false,
+      options: [
+        reportFields0Options0
+      ],
+    });
     let subTasks0 = new dingtalkdvi_1_0.CreateKanjianTaskRequestSubTasks({
       instruction: 'is the shelf tidy',
       name: 'shelf-check',
@@ -459,6 +574,9 @@ class Client {
       reportContent: 'summarize issues',
       adminUserIds: [
         'user0001'
+      ],
+      reportFields: [
+        reportFields0
       ],
     });
     try {
@@ -519,6 +637,23 @@ namespace AlibabaCloud.SDK.Sample
             AlibabaCloud.SDK.Dingtalkdvi_1_0.Client client = CreateClient();
             AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskHeaders createKanjianTaskHeaders = new AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskHeaders();
             createKanjianTaskHeaders.XAcsDingtalkAccessToken = "<your access token>";
+            AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFields.CreateKanjianTaskRequestReportFieldsOptions reportFields0Options0 = new AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFields.CreateKanjianTaskRequestReportFieldsOptions
+            {
+                Name = "已迎宾",
+                Description = "每位顾客进店都有打招呼",
+            };
+            AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFields reportFields0 = new AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFields
+            {
+                Id = "f2",
+                Label = "迎宾情况",
+                Requirement = "是否对每位进店顾客打招呼",
+                Type = "single_select",
+                ListVisible = false,
+                Options = new List<AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFields.CreateKanjianTaskRequestReportFieldsOptions>
+                {
+                    reportFields0Options0
+                },
+            };
             AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskRequest.CreateKanjianTaskRequestSubTasks subTasks0 = new AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskRequest.CreateKanjianTaskRequestSubTasks
             {
                 Instruction = "is the shelf tidy",
@@ -542,6 +677,10 @@ namespace AlibabaCloud.SDK.Sample
                 AdminUserIds = new List<string>
                 {
                     "user0001"
+                },
+                ReportFields = new List<AlibabaCloud.SDK.Dingtalkdvi_1_0.Models.CreateKanjianTaskRequest.CreateKanjianTaskRequestReportFields>
+                {
+                    reportFields0
                 },
             };
             try

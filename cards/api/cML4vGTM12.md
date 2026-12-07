@@ -32,4 +32,4 @@ permissions: not_stated
 - 需要获取的花名册字段field_code值列表，多个字段之间使用逗号分隔，一次最多支持传100个值。 **[!NOTE]** - 该参数不传时，获取全部字段信息。 - 查询字段越少，RT越低，建议按需查询。 - 企业内部应用： - 查看花名册自定义字段业务code中field_code字段。 - 调用获取花名册元数据接口获取field_code参数值。 - 第三方企业应用，调用查询花名册中有权限的字段列表接口获取field_code参数值。
 
 source_url: https://open.dingtalk.com/document/development/intelligent-personnel-obtain-employee-roster-information
-updated_at: 2026-08-25 09:39:08
+updated_at: 2026-11-30 16:21:35

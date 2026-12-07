@@ -29,4 +29,4 @@ permissions: qyapi_appstore_internal
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/obtain-the-address-of-the-product-sku-details-page
-updated_at: 2026-06-08 09:43:52
+updated_at: 2026-11-27 18:14:20

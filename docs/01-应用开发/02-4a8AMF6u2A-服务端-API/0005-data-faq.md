@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "API 调用指南 > 申请 API 权限 > 常见问题"
 doc_id: "iov7RChVeD"
-updated_at: "2026-08-07 14:50:54"
+updated_at: "2026-11-27 18:11:55"
 ---
 
 > Source: https://open.dingtalk.com/document/development/data-faq
 > Path: 应用开发 / 服务端 API / API 调用指南 > 申请 API 权限 > 常见问题
-> Updated: 2026-08-07 14:50:54
+> Updated: 2026-11-27 18:11:55
 
 # 常见问题
 
@@ -30,7 +30,7 @@ updated_at: "2026-08-07 14:50:54"
 
 登录[钉钉开发者后台](https://open-dev.dingtalk.com/)，单击**更多** > **基本信息** > [开发信息（旧版）](https://open-dev.dingtalk.com/fe/old#/corpAuthInfo)，开发者可以找到并记录企业标识（CorpId）和企业密钥（CorpSecret）。使用这两项信息，开发者能够生成专用的调用凭证，该凭证用于访问 OpenAPI 接口，这一过程称为企业授权调用。
 
-> 这是早期开放平台的历史遗留产品，如果需要，建议采用企业内部应用的方式调用 OpenAPI。详情参考[获取企业内部应用访问凭证](https://open.dingtalk.com/document/orgapp/obtain-the-access_token-of-an-internal-app)。
+> 这是早期开放平台的历史遗留产品，如果需要，建议采用企业内部应用的方式调用 OpenAPI。详情参考[获取企业内部应用访问凭证](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 ## **如何停止企业授权调用**
 

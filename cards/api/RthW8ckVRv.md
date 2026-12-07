@@ -10,7 +10,7 @@ app_types: 企业内部应用, 第三方企业应用
 permissions: Contact.CooperateCorp.Write
 
 ## Request headers
-- x-acs-dingtalk-access-token (String, required): 调用该接口的访问凭证，通过以下获取： - 企业内部应用，调用获取企业内部应用的accessToken接口获取。 - 第三方企业应用，调用获取企业accessToken(应用商店应用)接口获取。
+- x-acs-dingtalk-access-token (String, required): 调用该接口的访问凭证，通过以下获取： - 企业内部应用，调用获取企业内部应用的accessToken接口获取。 - 第三方企业应用，调用获取第三方应用授权企业的accessToken接口获取。
 
 ## Path params
 - none
@@ -28,4 +28,4 @@ permissions: Contact.CooperateCorp.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/batch-through-the-application-of-partner-organizations-to-join-contact
-updated_at: 2026-05-26 09:01:02
+updated_at: 2026-11-27 18:12:04

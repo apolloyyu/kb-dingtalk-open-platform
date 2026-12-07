@@ -39,9 +39,9 @@ updated_at: "2026-06-03 09:09:33"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| deviceTypeId | String | 否 | 设备型号。  **[!NOTE]**  该参数需线下提供，请通过[技术支持-在线答疑](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)咨询。 |
+| deviceTypeId | String | 否 | 设备型号。  **[!NOTE]**  该参数需线下提供，请通过[技术支持-在线答疑](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)咨询。 |
 | pageNumber | Integer | 否 | 当前页码，从1开始。 |
-| groupId | String | 否 | 分组标识。  **[!NOTE]**  该参数需线下提供，请通过[技术支持-在线答疑](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)咨询。 |
+| groupId | String | 否 | 分组标识。  **[!NOTE]**  该参数需线下提供，请通过[技术支持-在线答疑](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)咨询。 |
 | pageSize | Integer | 否 | 每页大小，最大值50。 |
 | deviceCode | String | 否 | 设备编号，可调用[查询已经注册的设备信息](#)接口获取。 |
 | deviceCategory | Integer | 否 | 设备分类。   - 0：设备 - 1：助手 |

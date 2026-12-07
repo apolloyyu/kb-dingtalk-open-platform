@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "历史文档（不推荐） > 钉钉云 > 常见问题 > 接入常见问题"
 doc_id: "JCedJH4BP7"
-updated_at: "2026-08-27 12:31:29"
+updated_at: "2026-11-27 18:14:53"
 ---
 
 > Source: https://open.dingtalk.com/document/development/access-common-problems
 > Path: 应用开发 / 服务端 API / 历史文档（不推荐） > 钉钉云 > 常见问题 > 接入常见问题
-> Updated: 2026-08-27 12:31:29
+> Updated: 2026-11-27 18:14:53
 
 # 接入常见问题
 
@@ -60,10 +60,10 @@ updated_at: "2026-08-27 12:31:29"
 
   - RAM权限已禁止开放，防止授权开通外网访问
   - VPC操作权限已禁止开放，防止授权开通外网访问
-  - RDS释放权限为防止ISV误操作，为保证数据安全，请查看[技术支持](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)获取服务
-  - 由于第3点中的原因，解决方案释放也需要，请查看[技术支持](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)获取服务
+  - RDS释放权限为防止ISV误操作，为保证数据安全，请查看[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)获取服务
+  - 由于第3点中的原因，解决方案释放也需要，请查看[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)获取服务
   - RDS公网地址禁止开放（迁移期间可临时开放便于DTS迁移，原因见“哪些数据要在钉钉云内”）
-  - DTS禁止开通（迁移期间报备后可临时开放，请查看[技术支持](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)进行报备）
+  - DTS禁止开通（迁移期间报备后可临时开放，请查看[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)进行报备）
 
 ## 钉钉云部署问题
 
@@ -124,7 +124,7 @@ updated_at: "2026-08-27 12:31:29"
 
   因此钉钉云需要产生交易并付款后，才可以申请合同和发票。
 
-  针对需要先提供发票和合同的开发者，建议和本公司财务沟通，走公司借款流程购买，之后再申请发票合同进行报销。大客户特殊折扣可选用钉钉云无迁移方案，具体请提交[技术支持](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)咨询。
+  针对需要先提供发票和合同的开发者，建议和本公司财务沟通，走公司借款流程购买，之后再申请发票合同进行报销。大客户特殊折扣可选用钉钉云无迁移方案，具体请提交[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)咨询。
 - **如果钉钉云中现有支付方式无法满足需求，如何充值**
 
   钉钉云线下汇款用这个账号，需要您走对公打款流程，打款成功后提交汇款底单认领款项到您的钉钉云账号。提交方式：登录钉钉云(阿里云)[管理控制台](https://home.console.aliyun.com/)，右上角工单-[提交工单](https://selfservice.console.aliyun.com/ticket/createIndex)反馈。
@@ -137,7 +137,7 @@ updated_at: "2026-08-27 12:31:29"
 
 **（1）付款** 钉钉云**不收取费用,**基础设施,云产品由阿里云直接提供,在管理控制台直接操作即可,方式流程和阿里云一致详见“[充值/退款等财务问题](1719-financial-problems-such-as-recharge-refund.md)”
 
-**（2）合同申请** 同阿里云流程，直接在“管理控制台”右上角“费用中心”、[“合同管理”](https://expense.console.aliyun.com/#/contract/apply/selectOrder)申请，文档见“[查询和管理合同](https://open.dingtalk.com/document/contract-1/contract-management)”
+**（2）合同申请** 同阿里云流程，直接在“管理控制台”右上角“费用中心”、[“合同管理”](https://expense.console.aliyun.com/#/contract/apply/selectOrder)申请，文档见“[查询和管理合同](https://help.aliyun.com/zh/user-center/contract-management)”
 
 **（3）发票申请** 同样在[费用中心](https://expense.console.aliyun.com/#/account/home)中申请发票,发票信息为钉钉开发者后台高级认证时提供公司信息，文档见“[充值/退款等财务问题](1719-financial-problems-such-as-recharge-refund.md)”
 

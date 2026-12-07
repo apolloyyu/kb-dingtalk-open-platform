@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "API 调用指南 > 全局错误码"
 doc_id: "hwHUXIAmJL"
-updated_at: "2026-05-06 10:20:52"
+updated_at: "2026-11-27 18:11:57"
 ---
 
 > Source: https://open.dingtalk.com/document/development/server-api-error-codes-1
 > Path: 应用开发 / 服务端 API / API 调用指南 > 全局错误码
-> Updated: 2026-05-06 10:20:52
+> Updated: 2026-11-27 18:11:57
 
 # 全局错误码
 
@@ -1881,7 +1881,7 @@ updated_at: "2026-05-06 10:20:52"
 | 500 | createDeptFail | CREATE\_DEPT\_FAIL | 创建部门失败 |
 | 500 | createRobotException | 机器人创建异常 | 机器人创建异常 |
 | 500 | createRobotFail | 机器人创建失败 | 机器人创建失败 |
-| 500 | crop.not.install | 企业未安装钉钉物联应用，请联系我们(<https://open.dingtalk.com/document/orgapp-server/dingtalk-iot-overview>) | 企业未安装钉钉物联应用；未安装钉钉物联应用 |
+| 500 | crop.not.install | 企业未安装钉钉物联应用 | 企业未安装钉钉物联应用；未安装钉钉物联应用 |
 | 500 | dashboard.quota.notEnough | 自定义仪表盘额度不足 | 自定义仪表盘额度不足 |
 | 500 | dataItem.quota.notEnough | 调用数据项次数额度不足 | 调用数据项次数额度不足 |
 | 500 | dataModified.form.formAlreadyModified | 实例数据已修改, 请刷新当前页面:%s | 实例数据已经修改 |
@@ -2248,14 +2248,14 @@ updated_at: "2026-05-06 10:20:52"
 | 40068 | 不合法的偏移量 | 不合法的偏移量。偏移量必须大于0。 |  |
 | 40069 | 不合法的分页大小 | 不合法的分页大小。分页大小不合法，具体参考每个接口的参数定义。 |  |
 | 40070 | 不合法的排序参数 | 不合法的排序参数。具体参考获取部门成员接口里面对order字段的定义。 |  |
-| 40073 | 不存在的openid | 不存在的openid。openid不能为空。可通过[根据sns临时授权码获取用户信息](https://open.dingtalk.com/document/orgapp/obtain-the-user-information-based-on-the-sns-temporary-authorization)接口获取。 |  |
+| 40073 | 不存在的openid | 不存在的openid。openid不能为空。可通过[根据sns临时授权码获取用户信息](1464-obtain-the-user-information-based-on-the-sns-temporary-authorization.md)接口获取。 |  |
 | 40077 | 不存在的预授权码 | 不存在的预授权码。无。 |  |
-| 40078 | 不存在的临时授权码 | 不存在的临时授权码。临时授权码不能为空，且只能被使用一次，可参见以下接口： \* 小程序：[免登授权码](https://open.dingtalk.com/document/orgapp/mini-program-free-login) \* H5微应用：[免登流程](https://open.dingtalk.com/document/orgapp/logon-free-process) |  |
+| 40078 | 不存在的临时授权码 | 不存在的临时授权码。临时授权码不能为空，且只能被使用一次，可参见以下接口：   - 小程序：[免登授权码](../03-Ogu5SlPY4t-客户端-JSAPI/0479-mini-program-free-login.md) - H5微应用：[免登流程](../03-Ogu5SlPY4t-客户端-JSAPI/0715-logon-free-process.md) |  |
 | 40079 | 不存在的授权信息 | 不存在的授权信息。检查下企业是否授权，授权方法参考[应用授权](0040-overview-of-application-licensing.md)。 |  |
 | 40080 | 不合法的suitesecret | 不合法的suitesecret。无。 |  |
 | 40082 | 不合法的suitetoken | 不合法的suitetoken。检查下token。 |  |
 | 40083 | 不合法的suiteid | 不合法的suiteid。suiteKey字段不合法。 |  |
-| 40084 | 不合法的永久授权码 | 不合法的永久授权码。检查下永久授权码是否正确。可通过[获取授权企业的永久授权码](https://open.dingtalk.com/document/isvapp/obtain-a-permanent-authorization-code)接口获取。 |  |
+| 40084 | 不合法的永久授权码 | 不合法的永久授权码。检查下永久授权码是否正确。可通过[获取授权企业的永久授权码](1880-obtain-a-permanent-authorization-code.md)接口获取。 |  |
 | 40085 | 不存在的suiteticket | 不存在的suiteticket。检查下suiteticket是否正确，确保是由回调接口正确来接收suiteticket。 |  |
 | 40086 | 不合法的第三方应用appid | 不合法的第三方应用appid。appid字段不能为空。 |  |
 | 40087 | 创建永久授权码失败 | 创建永久授权码失败。稍后再重试下，确保参数都传对。 |  |
@@ -2275,7 +2275,7 @@ updated_at: "2026-05-06 10:20:52"
 | 41004 | 缺少secret参数 | 检查下secret参数是否为空。检查下secret参数是否为空。 |  |
 | 41005 | 缺少多媒体文件数据 | 缺少多媒体文件数据。无。 |  |
 | 41006 | 缺少media\_id参数 | 缺少media\_id参数。检查下media\_id参数是否为空。可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |  |
-| 41007 | 无效的ssocode | 无效的ssocode。sso的永久授权code无效，检查下是否为空，可参见[获取微应用后台免登的access\_token](https://open.dingtalk.com/document/orgapp/obtain-the-ssotoken-for-micro-application-background-logon-free)。 |  |
+| 41007 | 无效的ssocode | 无效的ssocode。sso的永久授权code无效，检查下是否为空，可参见[获取微应用后台免登的access\_token](1461-obtain-the-ssotoken-for-micro-application-background-logon-free.md)。 |  |
 | 41008 | 缺少oauth | 缺少oauth。无。 |  |
 | 41009 | 缺少UserID | 缺少UserID。检查下UserID是否为空。 |  |
 | 41010 | 缺少url | 缺少url。检查下url是否为空。 |  |
@@ -2288,8 +2288,8 @@ updated_at: "2026-05-06 10:20:52"
 | 41022 | 缺少suitetoken | 缺少suitetoken。检查suitetoken参数是否为空。 |  |
 | 41023 | 缺少suiteticket | 缺少suiteticket。检查suiteticket参数是否为空。 |  |
 | 41024 | 缺少suitesecret | 缺少suitesecret。检查suitesecret参数是否为空。 |  |
-| 41025 | 缺少permanent\_code | 缺少permanent\_code。检查permanent\_code永久授权码参数是否为空。可通过[获取授权企业的永久授权码](https://open.dingtalk.com/document/isvapp/obtain-a-permanent-authorization-code)接口获取。 |  |
-| 41026 | 缺少tmp\_auth\_code | 缺少tmp\_auth\_code。检查tmp\_auth\_code临时授权码参数是否为空。可参见[企业授权开通应用事件](https://open.dingtalk.com/document/isvapp/enterprise-authorized-application-activation-event-1)。 **说明** 临时授权码只能使用一次。 |  |
+| 41025 | 缺少permanent\_code | 缺少permanent\_code。检查permanent\_code永久授权码参数是否为空。可通过[获取授权企业的永久授权码](1880-obtain-a-permanent-authorization-code.md)接口获取。 |  |
+| 41026 | 缺少tmp\_auth\_code | 缺少tmp\_auth\_code。检查tmp\_auth\_code临时授权码参数是否为空。可参见[企业授权开通应用事件](../04-LFcRvVD08N-事件订阅/0254-enterprise-authorization-to-open-application-event-history.md)。 **说明** 临时授权码只能使用一次。 |  |
 | 41027 | 需要授权企业的corpid参数 | 需要授权企业的corpid参数。检查corpid参数是否为空。corpid参数可在[开发者后台](https://open-dev.dingtalk.com/#/index)首页获取。 |  |
 | 41028 | 禁止给全员发送消息 | 禁止给全员发送消息。检查是否有全员发送消息的权限，ISV没有该权限。 |  |
 | 41029 | 超过消息接收者人数上限，企业接入为5000，ISV接入为1000 | 超过消息接收者人数上限。发送OA消息人数超上限。 \* **企业消息人数上限**：5000 \* **ISV消息人数上限**：1000 |  |
@@ -2502,7 +2502,7 @@ updated_at: "2026-05-06 10:20:52"
 | 900002 | 加密时间戳参数非法 | 加密时间戳参数非法。加密时间戳不能为空。 |  |
 | 900003 | 加密随机字符串参数非法 | 加密随机字符串参数非法。加密随机字符串不能为空。 |  |
 | 900004 | 不合法的aeskey | 不合法的aeskey。检查aeskey是否符合规格，长度固定为43个字符，从a-z, A-Z, 0-9共62个字符中选取，是AESKey的Base64编码。解码后即为32字节长的AESKey。 |  |
-| 900005 | 签名不匹配 | 签名不匹配。检查签名计算的参数是否正确。 \* 个人免登：[个人免登场景的签名计算方法](1440-signature-personal-registration.md) \* 第三方企业：[第三方访问接口的签名计算方法](1441-the-signature-calculation-method-of-the-third-party-access-interface.md) |  |
+| 900005 | 签名不匹配 | 签名不匹配。检查签名计算的参数是否正确。  个人免登：[个人免登场景的签名计算方法](1440-signature-personal-registration.md) \* 第三方企业：[第三方访问接口的签名计算方法](1441-the-signature-calculation-method-of-the-third-party-access-interface.md) |  |
 | 900006 | 计算签名错误 | 计算签名错误。检查签名计算的参数是否正确。 \* 个人免登：[个人免登场景的签名计算方法](1440-signature-personal-registration.md) \* 第三方企业：[第三方访问接口的签名计算方法](1441-the-signature-calculation-method-of-the-third-party-access-interface.md) |  |
 | 900007 | 计算加密文字错误 | 计算加密文字错误。检查是否安装JRE补丁或者对应的JRE版本是否正常。 |  |
 | 900008 | 计算解密文字错误 | 计算解密文字错误。检查是否安装JRE补丁或者对应的JRE版本是否正常。 |  |

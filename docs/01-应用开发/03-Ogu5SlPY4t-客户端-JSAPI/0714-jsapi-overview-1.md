@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "客户端 JSAPI"
 breadcrumb: "历史文档（不推荐） > H5微应用 > JSAPI总览"
 doc_id: "CYiXZzNLb5"
-updated_at: "2026-09-02 18:13:52"
+updated_at: "2026-11-30 16:21:54"
 ---
 
 > Source: https://open.dingtalk.com/document/development/jsapi-overview-1
 > Path: 应用开发 / 客户端 JSAPI / 历史文档（不推荐） > H5微应用 > JSAPI总览
-> Updated: 2026-09-02 18:13:52
+> Updated: 2026-11-30 16:21:54
 
 # JSAPI总览
 
@@ -99,7 +99,7 @@ updated_at: "2026-09-02 18:13:52"
 | [biz.cspace.previewDentryImages](0788-batch-preview-of-nail-plate-pictures.md) | 批量预览钉盘图片 | 不需要 | - **Android** - **iOS** | |
 | [biz.cspace.chooseSpaceDir](0786-select-a-pin-plate-directory-h5.md) | 选取钉盘目录 | 需要 |
 | **图片** | [biz.util.chooseImage](0790-select-picture.md) | 拍照或者选择本地照片 | 需要 |
-| biz.util.compressImage | [压缩图片](https://open.dingtalk.com/document/orgapp/compress-images) | 不需要 |
+| [biz.util.compressImage](0791-compress-images.md) | 压缩图片 | 不需要 |
 | [biz.util.previewImage](0791-compress-images.md) | 压缩图片 | 不需要 | - **Android** - **iOS** - **PC** | |
 | **地图** | [device.geolocation.get](0798-obtain-current-geographic-location-information-single-positioning.md) | 获取当前地理位置信息（单次定位） | 需要 | - **Android** - **iOS** | |
 | [device.geolocation.start](0799-continuous-retrieval-of-current-geographic-information-continuous-location.md) | 连续获取当前地理位置信息（持续定位） | 需要 |
@@ -147,13 +147,13 @@ updated_at: "2026-09-02 18:13:52"
 | [biz.util.invokeWorkbench](0839-open-new-tab.md) | PC端打开新弹窗页面 | 需要 |
 | [biz.tabwindow.isTab](0840-determines-whether-it-is-a-pop-up-window.md) | 判断是否为弹窗窗口 | 不需要 |
 | **打开应用** | [biz.navigation.navigateToPage](0841-jump-to-h5-micro-application.md) | 跳转H5微应用 | 不需要 | - **Android** - **iOS** | |
-| [biz.navigation.navigateBackPage](0842-return-to-previous-application.md) | [返回上一个应用](https://open.dingtalk.com/document/orgapp/return-to-previous-application) | 不需要 |
-| **数据加解密** | [biz.util.encrypt](0843-data-encryption.md) | [数据加密](https://open.dingtalk.com/document/orgapp/data-encryption) | 需要 |
-| [biz.util.decrypt](0844-data-decryption.md) | [数据解密](https://open.dingtalk.com/document/orgapp/data-decryption) | 需要 |
-| **视频会议** | [biz.conference.videoConfCall](0845-initiate-video-conference.md) | [发起视频会议](https://open.dingtalk.com/document/orgapp/initiate-video-conference) | 需要 | - **Android** - **iOS** - **PC** | |
-| **办公电话** | [biz.conference.getCloudCallInfo](0848-check-whether-the-enterprise-has-an-office-phone-number.md) | [查询企业是否已开办公电话](https://open.dingtalk.com/document/orgapp/check-whether-the-enterprise-has-an-office-phone-number) | 需要 |
-| [biz.conference.createCloudCall](0847-direct-dialing.md) | [发起办公电话呼叫](https://open.dingtalk.com/document/orgapp/direct-dialing) | 需要 |
-| [biz.conference.getCloudCallList](0846-query-the-number-list.md) | [查询话单列表](https://open.dingtalk.com/document/orgapp/query-the-number-list) | 需要 |
-| **在线课堂** | [biz.live.startClassRoom](0849-online-classroom-initiation.md) | [发起在线课堂](https://open.dingtalk.com/document/orgapp/online-classroom-initiation) | 需要 | - **PC** | |
+| [biz.navigation.navigateBackPage](0842-return-to-previous-application.md) | 返回上一个应用 | 不需要 |
+| **数据加解密** | [biz.util.encrypt](0843-data-encryption.md) | 数据加密 | 需要 |
+| [biz.util.decrypt](0844-data-decryption.md) | 数据解密 | 需要 |
+| **视频会议** | [biz.conference.videoConfCall](0845-initiate-video-conference.md) | 发起视频会议 | 需要 | - **Android** - **iOS** - **PC** | |
+| **办公电话** | [biz.conference.getCloudCallInfo](0848-check-whether-the-enterprise-has-an-office-phone-number.md) | 查询企业是否已开办公电话 | 需要 |
+| [biz.conference.createCloudCall](0847-direct-dialing.md) | 发起办公电话呼叫 | 需要 |
+| [biz.conference.getCloudCallList](0846-query-the-number-list.md) | 查询话单列表 | 需要 |
+| **在线课堂** | [biz.live.startClassRoom](0849-online-classroom-initiation.md) | 发起在线课堂 | 需要 | - **PC** | |
 | **专属钉钉** | [biz.realm.getUserExclusiveInfo](0851-retrieve-user-information-info.md) | 获取钉钉客户端是否为专属钉钉 | 不需要 | - **Android** - **iOS** - **PC** | |
 | [biz.ATMBle.exclusiveLiveCheck](0850-id-verification.md) | 实现实人人脸对比 | 需要 | - **Android** - **iOS** | |

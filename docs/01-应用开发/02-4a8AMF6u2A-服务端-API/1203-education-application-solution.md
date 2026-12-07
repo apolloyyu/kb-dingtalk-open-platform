@@ -26,7 +26,7 @@ updated_at: "2026-07-20 09:21:43"
 
 开发教育应用前，确保应用服务商满足以下要求：
 
-1. 已完成应用服务商入驻，详情请参考[合作全流程指引](../07-TjCzIgfQs3-平台服务/0027-isv-cooperation-guide.md)。
+1. 已完成应用服务商入驻，详情请参考[合作全流程指引](../07-TjCzIgfQs3-平台服务/0011-isv-cooperation-guide.md)。
 2. 应用需要符合目前钉钉教育类目运营需求，招商规划。
 3. 服务商入驻需要是教育行业垂直分类领域排名TOP5，需要在教育行业内有一定的市场份额和行业知名度。
 4. 应用需要有明确的目标服务人群，分类清晰。
@@ -163,7 +163,7 @@ updated_at: "2026-07-20 09:21:43"
 2. 企业创建并配置应用。
 
    在开始开发前，需要先创建并配置钉钉应用。钉钉支持创建小程序和H5微应用，推荐使用小程序。详情请参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
-3. 企业授权定制服务商，完整配置请参考[产品方案商定制服务合作流程](../07-TjCzIgfQs3-平台服务/0017-cooperation-process-of-customized-services-from-product-solution-providers.md)。
+3. 企业授权定制服务商，完整配置请参考[产品方案商定制服务合作流程](../07-TjCzIgfQs3-平台服务/0001-cooperation-process-of-customized-services-from-product-solution-providers.md)。
 
    1. 选择要授权开发的定制服务商。
 

@@ -32,4 +32,4 @@ permissions: Workflow.Instance.Write
 - 抄送人userId列表，最大值30。
 
 source_url: https://open.dingtalk.com/document/development/update-instance-status
-updated_at: 2026-06-03 10:12:39
+updated_at: 2026-11-27 18:12:46

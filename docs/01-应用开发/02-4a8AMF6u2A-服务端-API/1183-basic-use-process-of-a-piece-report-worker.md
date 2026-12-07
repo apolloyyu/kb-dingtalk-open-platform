@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 制造业 > 使用教程 > 计件报工基本使用流程"
 doc_id: "5XA1zinyHL"
-updated_at: "2026-07-20 09:21:38"
+updated_at: "2026-11-30 16:21:33"
 ---
 
 > Source: https://open.dingtalk.com/document/development/basic-use-process-of-a-piece-report-worker
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 制造业 > 使用教程 > 计件报工基本使用流程
-> Updated: 2026-07-20 09:21:38
+> Updated: 2026-11-30 16:21:33
 
 # 计件报工基本使用流程
 
@@ -88,7 +88,7 @@ updated_at: "2026-07-20 09:21:38"
 
   > **[!NOTE]**
   >
-  > - 通过[计件报工](https://open.dingtalk.com/document/orgapp/riqing-monthly-settlement-piece-rate-reporting-interface)接口操作的报工记录仅用于工资核算，需要从**计件算薪-工资核算**中拉取接口报工记录并完成核算，最后可以从计件工资内查看接口报工记录对应的工资信息。![iShot2022-03-01 13](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8940154871/p409936.png)
+  > - 通过[计件报工](1184-riqing-monthly-settlement-piece-rate-reporting-interface.md)接口操作的报工记录仅用于工资核算，需要从**计件算薪-工资核算**中拉取接口报工记录并完成核算，最后可以从计件工资内查看接口报工记录对应的工资信息。![iShot2022-03-01 13](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8940154871/p409936.png)
   > - 通过工单二维码手动扫码操作报工，会显示到**计件报工-报工记录**内。
   >
   >   ![iShot2022-03-01 13](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8940154871/p409937.png)

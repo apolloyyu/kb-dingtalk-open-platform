@@ -35,17 +35,17 @@ updated_at: "2026-08-19 09:15:33"
 
 ![05dee2a000e78f0008e13931442be0a4](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5390310571/p973536.png)
 
-以上流程图描述了产品方案商从入驻、应用开发、应用商品创建、到商品上架的整体流程，对于最基础的接入只需再完成[交易信息推送接入](0031-application-market-open-capability-access.md)即可。整体详细流程请参考[应用上架流程](0028-become-an-application-service-provider.md)。
+以上流程图描述了产品方案商从入驻、应用开发、应用商品创建、到商品上架的整体流程，对于最基础的接入只需再完成[交易信息推送接入](0015-application-market-open-capability-access.md)即可。整体详细流程请参考[应用上架流程](0012-become-an-application-service-provider.md)。
 
 > **[!NOTE]**
 >
-> 如果你还需要其他的扩展性功能可以根据自身业务需求参考[（可选）应用市场开放能力接入](0031-application-market-open-capability-access.md)自助接入。
+> 如果你还需要其他的扩展性功能可以根据自身业务需求参考[（可选）应用市场开放能力接入](0015-application-market-open-capability-access.md)自助接入。
 
 ### 合作模式二：定制服务
 
 成为钉钉产品方案商之后，你可以通过钉钉开放平台的数据接口及资源，面向钉钉用户提供个性化、项目化开发或集成。例如：定制工作台、定制系统集成等技术开发服务。
 
-- [授权服务商开发企业内部应用](0019-step-1-apply-to-become-a-dingtalk-customization-service-provider-1.md)
+- [授权服务商开发企业内部应用](0003-step-1-apply-to-become-a-dingtalk-customization-service-provider-1.md)
 
 ## 入驻成为服务商常用资料
 

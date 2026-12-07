@@ -37,9 +37,9 @@ updated_at: "2025-12-18 20:39:21"
 
    > **[!NOTE]**
    >
-   > 如果没有进行钉钉组织认证和服务商认证，会提示先进行认证。您可以按照开发者后台提示流程进行认证，也可以参考[合作全流程指引](0027-isv-cooperation-guide.md)。
+   > 如果没有进行钉钉组织认证和服务商认证，会提示先进行认证。您可以按照开发者后台提示流程进行认证，也可以参考[合作全流程指引](0011-isv-cooperation-guide.md)。
 4. 在产品审核页面，依次进行安全扫描、产品审核等。![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8842462061/p165987.png "image.png")
 
    1. 单击安全扫描下的**点击进入**，对提交应用进行安全扫描，并将展示安全扫描报告。![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8842462061/p165988.png "image.png")
-   2. 查看产品审核标准，可以查看第三方个人应用的产品设计规范，见[产品设计规范](0015-product-design-specification.md)。
+   2. 查看产品审核标准，可以查看第三方个人应用的产品设计规范，见[产品设计规范](0042-product-design-specification.md)。
    3. 单击提交审核下的**点此进入**，提交审核。![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8842462061/p165989.png "image.png")

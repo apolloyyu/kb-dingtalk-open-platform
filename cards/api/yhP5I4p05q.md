@@ -28,4 +28,4 @@ permissions: Wiki.Workspace.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/get-my-documents
-updated_at: 2026-06-02 17:37:12
+updated_at: 2026-11-27 18:14:13

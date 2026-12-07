@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "日程 > 日程 > 删除日程"
 doc_id: "nFrliSK0U4"
-updated_at: "2026-06-02 09:24:58"
+updated_at: "2026-11-27 18:12:12"
 ---
 
 > Source: https://open.dingtalk.com/document/development/delete-event
 > Path: 应用开发 / 服务端 API / 日程 > 日程 > 删除日程
-> Updated: 2026-06-02 09:24:58
+> Updated: 2026-11-27 18:12:12
 
 # 删除日程
 
@@ -25,9 +25,7 @@ updated_at: "2026-06-02 09:24:58"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/calendar/users/{userId}/calendars/{calendarId}/events/{eventId} |
 | HTTP Method | DELETE |
@@ -47,23 +45,23 @@ updated_at: "2026-06-02 09:24:58"
 | --- | --- | --- | --- |
 | userId | String | 是 | 期望删除的日程所属的用户uninoId。   - 企业内部应用和第三方企业应用，调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。 - 第三方个人应用，调用[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取unionId参数值。 |
 | calendarId | String | 是 | 日程所属的日历ID，统一为primary，表示用户的主日历。 |
-| eventId | String | 是 | 日程ID，可调用[创建日程](https://open.dingtalk.com/document/development/create-event)接口或[查询日程列表](0258-query-an-event-list.md)接口获取id参数值。 |
+| eventId | String | 是 | 日程ID，可调用[查询日程列表](0258-query-an-event-list.md)接口获取id参数值。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| pushNotification | Boolean | 否 | 是否弹窗提醒：   - true：是 - false：否 |
+| pushNotification | Boolean | 否 | 是否弹窗提醒：   - **true**：是 - **false**：否 |
 
 ### 请求示例
 
 HTTP
 
 ```
-DELETE /v1.0/calendar/users/iiiP35sJadba8aBSgjrwPRKgiEiF/calendars/primary/events/cnNTbW1YbU9sL2p6aFJZdEgvdlQrQT09?pushNotification=true HTTP/1.1
+DELETE /v1.0/calendar/users/iiiP35sJadba8aBSgjrwPRKgiEiF/calendars/primary/events/cnNTbW1YxxxxQrQT09?pushNotification=true HTTP/1.1
 Host:api.dingtalk.com
 x-client-token:******
-x-acs-dingtalk-access-token:dd43888e26953deead8cba556389b064
+x-acs-dingtalk-access-token:dd4388xxxxb064
 Content-Type:application/json
 ```
 

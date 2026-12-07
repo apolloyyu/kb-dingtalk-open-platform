@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "平台公告与计费 > 平台公告 > 关于新增OA审批高级版专享OpenAPI和解决方案的说明"
 doc_id: "RdSbT6pygH"
-updated_at: "2026-07-22 16:25:02"
+updated_at: "2026-11-27 18:14:44"
 ---
 
 > Source: https://open.dingtalk.com/document/development/description-of-new-oa-approval-premium-exclusive-openapi-and-solutions
 > Path: 应用开发 / 服务端 API / 平台公告与计费 > 平台公告 > 关于新增OA审批高级版专享OpenAPI和解决方案的说明
-> Updated: 2026-07-22 16:25:02
+> Updated: 2026-11-27 18:14:44
 
 # 关于新增OA审批高级版专享OpenAPI和解决方案的说明
 
@@ -26,7 +26,7 @@ updated_at: "2026-07-22 16:25:02"
 
 ### **专享解决方案****列表**
 
-钉钉 OA 审批提供四种企业流程接入方案，满足企业各类业务管理和对接诉求。具体参考：[OA审批流程中心开放方案](https://open.dingtalk.com/document/orgapp/dingtalk-oa-approval-process-center-opening-scheme)
+钉钉 OA 审批提供四种企业流程接入方案，满足企业各类业务管理和对接诉求。具体参考：[集成方案](0477-workflow-overview.md#663ca33b335ay)
 
 ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8531807271/p851962.png)
 

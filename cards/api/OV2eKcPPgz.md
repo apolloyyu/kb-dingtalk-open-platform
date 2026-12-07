@@ -30,4 +30,4 @@ permissions: Calendar.Event.Read
 - 最大参与人数，默认值100，最大值500。
 
 source_url: https://open.dingtalk.com/document/development/query-details-about-an-event
-updated_at: 2026-06-02 09:25:00
+updated_at: 2026-11-27 18:12:13

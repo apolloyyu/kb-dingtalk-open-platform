@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "历史文档（不推荐） > 协同办公 > 日志 > 获取日志统计数据"
 doc_id: "oG0dIG1XWk"
-updated_at: "2026-08-25 09:38:08"
+updated_at: "2026-11-27 15:18:10"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-log-statistics
 > Path: 应用开发 / 服务端 API / 历史文档（不推荐） > 协同办公 > 日志 > 获取日志统计数据
-> Updated: 2026-08-25 09:38:08
+> Updated: 2026-11-27 15:18:10
 
 # 获取日志统计数据
 
@@ -20,7 +20,7 @@ updated_at: "2026-08-25 09:38:08"
 
 > **[!IMPORTANT]**
 >
-> 为统一数据资产管理体验，钉钉数据资产平台已整合原分散的数据服务。本接口及另外 60 个[数据资产类OpenAPI](https://open.dingtalk.com/document/dataservice/data-asset-interface-adjustment-description) 已停止新权限申请，本文档同步迁入「历史文档」目录。
+> 为统一数据资产管理体验，钉钉数据资产平台已整合原分散的数据服务。本接口及另外 60 个[数据资产类OpenAPI](../../07-数据资产/01-fIz0pQ6X4y-平台介绍/0006-data-asset-interface-adjustment-description-1.md) 已停止新权限申请，本文档同步迁入「历史文档」目录。
 >
 > 本接口仅保持现有功能，不再新增支持其他能力，说明如下：
 >

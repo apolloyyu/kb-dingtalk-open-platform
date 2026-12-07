@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "音视频 > 智能会议室 > 会议室 > 查询会议室列表"
 doc_id: "nghi2XFjyj"
-updated_at: "2026-06-03 10:12:08"
+updated_at: "2026-11-27 18:12:22"
 ---
 
 > Source: https://open.dingtalk.com/document/development/check-the-meeting-room-list
 > Path: 应用开发 / 服务端 API / 音视频 > 智能会议室 > 会议室 > 查询会议室列表
-> Updated: 2026-06-03 10:12:08
+> Updated: 2026-11-27 18:12:22
 
 # 查询会议室列表
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-03 10:12:08"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/rooms/meetingRoomLists |
 | HTTP Method | GET |

@@ -10,7 +10,7 @@ app_types: 第三方企业应用
 permissions: Rooms.DeviceTemplate.Write
 
 ## Request headers
-- x-acs-dingtalk-access-token (String, required): 接口调用凭证，调用获取用户token接口获取。 **[!NOTE]** 获取用户token的请求中，使用的入参`code`参数，在通过构造链接获取的过程中，scope范围必须为用户id和组织id，即`scope=openid corpid`。
+- x-acs-dingtalk-access-token (String, required): 接口调用凭证，调用获取用户token接口获取。 获取用户token的请求中，使用的入参`code`参数，在通过构造链接获取的过程中，scope范围必须为用户id和组织id，即`scope=openid corpid`。
 
 ## Path params
 - none
@@ -31,4 +31,4 @@ permissions: Rooms.DeviceTemplate.Write
 - 图片mediaId，可调用上传媒体文件接口获取出参`media_id`参数，最多可上传9张图片，单个图片大小不超过5M。
 
 source_url: https://open.dingtalk.com/document/development/api-updatedevicecustomtemplate
-updated_at: 2026-06-02 13:18:22
+updated_at: 2026-11-27 18:12:33

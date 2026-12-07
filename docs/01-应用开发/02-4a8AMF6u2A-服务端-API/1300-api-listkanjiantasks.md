@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "视听智能服务 > DingTalk BV > 看鉴任务 > 分页查询看鉴任务列表"
 doc_id: "doc_2e1b897b49194eb5"
-updated_at: "2026-11-17 17:35:18"
+updated_at: "2026-12-01 14:05:51"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-listkanjiantasks
 > Path: 应用开发 / 服务端 API / 视听智能服务 > DingTalk BV > 看鉴任务 > 分页查询看鉴任务列表
-> Updated: 2026-11-17 17:35:18
+> Updated: 2026-12-01 14:05:51
 
 # 分页查询看鉴任务列表
 
@@ -449,22 +449,31 @@ namespace AlibabaCloud.SDK.Sample
 | result | Object | 业务结果。 |
 | hasMore | Boolean | 是否还有下一页。 |
 | items | Array | 主任务列表。 |
-| adminUserIds | Array of String | 任务管理员。 |
+| adminUserIds | Array of String | 任务管理员 userId 列表。 |
 | creatorUserId | String | 创建人 userId。 |
 | description | String | 任务描述。 |
 | gmtCreation | Long | 创建时间，毫秒时间戳。 |
 | gmtModification | Long | 修改时间，毫秒时间戳。 |
 | name | String | 子任务名称。 |
 | status | String | 任务状态：   - **RUNNING**：运行中 - **END**：结束 - **CANCELED**：取消 |
-| subTasks | Array | 子任务列表，与 `task.get` 的 `items` 同型。 |
+| subTasks | Array | 子任务列表，与 `task.get` 的 `items`同型。 |
 | instruction | String | 子任务说明。 |
 | name | String | 子任务名称。 |
 | options | Array of String | 选项值。 |
 | taskId | String | 子任务 ID，与 `record.pageAnalysis` 的识别项 name 对应。 |
 | type | String | 题型：   - **judge**：判断 - **choice**：选择 - **fill**：填空 |
 | taskId | String | 主任务 ID。 |
-| executorUserIds | Array of String | 任务执行者。 |
+| executorUserIds | Array of String | 任务执行者userId 列表。 |
 | reportContent | String | 看鉴总结需求。 |
+| reportFields | Array | 结构化字段。 |
+| id | String | 字段标识，字母数字下划线，任务内唯一。 |
+| label | String | 要求名称，默认最多 10 字。 |
+| requirement | String | 口径说明，默认最多 1000 字。 |
+| type | String | 字段类型   - **number**：数字 - **single\_select**：单选 - **multi\_select**：多选 - **string**：文本 |
+| listVisible | Boolean | 列表是否透出：   - **true**：列表透出 - **false**（默认）：列表不透出 |
+| options | Array | 选项，默认最多 10 项。 |
+| name | String | 选项名，字段内唯一，默认最多 10 字。 |
+| description | String | 选项说明，默认最多 200 字。 |
 | nextCursor | String | 下一页游标，没有下一页时为空。 |
 
 ### **响应体示例**
@@ -493,7 +502,18 @@ Content-Type:application/json
       } ],
       "taskId" : "task0001",
       "executorUserIds" : [ "staff0002" ],
-      "reportContent" : "summarize issues"
+      "reportContent" : "summarize issues",
+      "reportFields" : [ {
+        "id" : "f2",
+        "label" : "迎宾情况",
+        "requirement" : "是否对每位进店顾客打招呼",
+        "type" : "single_select",
+        "listVisible" : false,
+        "options" : [ {
+          "name" : "已迎宾",
+          "description" : "每位顾客进店都有打招呼"
+        } ]
+      } ]
     } ],
     "nextCursor" : "aWQ6MTAw"
   }

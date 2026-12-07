@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取发起签署任务的地址"
 doc_id: "2XcoVETuRo"
-updated_at: "2026-06-04 19:11:12"
+updated_at: "2026-11-27 18:14:22"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-the-address-used-to-initiate-a-signed-task
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取发起签署任务的地址
-> Updated: 2026-06-04 19:11:12
+> Updated: 2026-11-27 18:14:22
 
 # 获取发起签署任务的地址
 
@@ -33,9 +33,7 @@ updated_at: "2026-06-04 19:11:12"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/esign/processes/startUrls |
 | HTTP Method | POST |
@@ -47,7 +45,7 @@ updated_at: "2026-06-04 19:11:12"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | serviceGroup | String | 否 | 预留参数，此版本无需此参数。 |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](https://open.dingtalk.com/document/orgapp/obtain-the-access_token-of-an-internal-app)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](https://open.dingtalk.com/document/isvapp/obtain-the-access_token-of-the-authorized-enterprise)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 

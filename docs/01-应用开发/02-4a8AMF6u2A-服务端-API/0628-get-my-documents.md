@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 知识库 > 知识库管理 > 获取我的文档知识库信息"
 doc_id: "yhP5I4p05q"
-updated_at: "2026-06-02 17:37:12"
+updated_at: "2026-11-27 18:14:13"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-my-documents
 > Path: 应用开发 / 服务端 API / 文档/文件 > 知识库 > 知识库管理 > 获取我的文档知识库信息
-> Updated: 2026-06-02 17:37:12
+> Updated: 2026-11-27 18:14:13
 
 # 获取我的文档知识库信息
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 17:37:12"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/wiki/mineWorkspaces |
 | HTTP Method | GET |
@@ -46,7 +44,7 @@ updated_at: "2026-06-02 17:37:12"
 HTTP
 
 ```
-GET /v2.0/wiki/mineWorkspaces?operatorId=tXguN309iPhE4roSKPlLURAiEiE HTTP/1.1
+GET /v2.0/wiki/mineWorkspaces?operatorId=tXguN3xxxxAiEiE HTTP/1.1
 Host:api.dingtalk.com
 x-acs-dingtalk-access-token:access_token
 Content-Type:application/json
@@ -429,7 +427,7 @@ namespace AlibabaCloud.SDK.Sample
 | workspace | Object | 知识库 |
 | workspaceId | String | 知识库id(spaceUuid)。 |
 | corpId | String | 知识库归属企业的corpId。 |
-| teamId | String | 知识库归属知识小组的id。  **[!NOTE]**    不归属任何知识小组的时候, 返回空。 |
+| teamId | String | 知识库归属知识小组的id。      不归属任何知识小组的时候, 返回空。 |
 | rootNodeId | String | 根节点id(根节点dentryUuid)。 |
 | name | String | 知识库名称。 |
 | type | String | 知识库类型，枚举值:   - **TEAM**：知识库 - **PERSONAL**：我的文档 |
@@ -453,10 +451,10 @@ Content-Type:application/json
 
 {
   "workspace" : {
-    "workspaceId" : "9r09jSO3WARyxd8A",
+    "workspaceId" : "9r09jxxxxd8A",
     "corpId" : "ding16b241fd05********288",
-    "teamId" : "lHiicjNFM2iSFYSdz2iPuI8ZwiEiE",
-    "rootNodeId" : "MNDoBb60VLBPraakI1Ywxyyn8lemrZQ3",
+    "teamId" : "lHiicjNFxxxxwiEiE",
+    "rootNodeId" : "MNDoBxxxxwxyyn8lemrZQ3",
     "name" : "workspace_name",
     "type" : "TEAM",
     "description" : "workspace_description",

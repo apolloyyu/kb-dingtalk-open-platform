@@ -28,4 +28,4 @@ permissions: Contact.CooperateCorp.Write
 - 调用本接口，解除“测试演示组织”、“体验组织”上下游组织关联，效果同下图产品功能解除上下游组织关联。解除关联关系前”测试演示组织“只有1个关联组织，解除关联后，解除后”体验组织“不在”测试演示组织“的关联组织列表中，关联组织列表为空。
 
 source_url: https://open.dingtalk.com/document/development/disassociate-upstream-and-downstream-organizations
-updated_at: 2026-06-02 09:24:47
+updated_at: 2026-11-30 14:43:10

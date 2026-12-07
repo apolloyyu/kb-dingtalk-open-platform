@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "视听智能服务 > DingTalk BV > 看鉴任务 > 查询看鉴主任务详情及子任务列表"
 doc_id: "doc_07c44f17965d47bb"
-updated_at: "2026-11-17 17:35:19"
+updated_at: "2026-12-01 14:05:52"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-getkanjiantask
 > Path: 应用开发 / 服务端 API / 视听智能服务 > DingTalk BV > 看鉴任务 > 查询看鉴主任务详情及子任务列表
-> Updated: 2026-11-17 17:35:19
+> Updated: 2026-12-01 14:05:52
 
 # 查询看鉴主任务详情及子任务列表
 
@@ -453,8 +453,17 @@ namespace AlibabaCloud.SDK.Sample
 | reportContent | String | 报告要求文本。 |
 | status | String | 任务状态：   - **RUNNING**：运行中 - **END**：结束 - **CANCELED**：取消 |
 | taskId | String | 主任务 ID。 |
-| adminUserIds | Array of String | 任务管理员。 |
-| executorUserIds | Array of String | 任务执行者。 |
+| adminUserIds | Array of String | 任务管理员列表，查不到 userId 的成员不返回。 |
+| executorUserIds | Array of String | 任务执行者列表，查不到 userId 的成员不返回。 |
+| reportFields | Array | 结构化字段。 |
+| id | String | 字段标识，只允许字母、数字、下划线，同一任务内唯一。 |
+| label | String | 要求名称，默认最多 10 字，展示时使用。 |
+| requirement | String | 口径说明，默认最多 1000 字，告诉模型这个字段怎么填。 |
+| type | String | 字段类型   - **number**：数字 - **single\_select**：单选 - **multi\_select**：多选 - **string**：文本 |
+| listVisible | Boolean | 记录列表是否透出该字段的结果：   - **true**：列表透出 - **false**（默认）：列表不透出 |
+| options | Array | 选项,默认最多 10 项,number、string 不传。 |
+| name | String | 选项名，默认最多 10 字，同一字段内唯一。 |
+| description | String | 选项说明，默认最多 200 字。 |
 
 ### **响应体示例**
 
@@ -480,7 +489,18 @@ Content-Type:application/json
     "status" : "RUNNING",
     "taskId" : "task0001",
     "adminUserIds" : [ "admin0001" ],
-    "executorUserIds" : [ "staff0002" ]
+    "executorUserIds" : [ "staff0002" ],
+    "reportFields" : [ {
+      "id" : "f2",
+      "label" : "迎宾情况",
+      "requirement" : "是否对每位进店顾客打招呼",
+      "type" : "single_select",
+      "listVisible" : false,
+      "options" : [ {
+        "name" : "已迎宾",
+        "description" : "每位顾客进店都有打招呼"
+      } ]
+    } ]
   }
 }
 ```

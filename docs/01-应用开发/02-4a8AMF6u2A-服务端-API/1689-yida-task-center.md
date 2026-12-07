@@ -7,18 +7,18 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "历史文档（不推荐） > 宜搭 > 旧版宜搭API参考 > 任务中心"
 doc_id: "bxHsfWLOc5"
-updated_at: "2026-08-27 12:32:08"
+updated_at: "2026-11-30 16:21:37"
 ---
 
 > Source: https://open.dingtalk.com/document/development/yida-task-center
 > Path: 应用开发 / 服务端 API / 历史文档（不推荐） > 宜搭 > 旧版宜搭API参考 > 任务中心
-> Updated: 2026-08-27 12:32:08
+> Updated: 2026-11-30 16:21:37
 
 # 任务中心
 
 > **[!IMPORTANT]**
 >
-> 此旧版宜搭API接口文档已于**2021年10月15日**迁移到**历史文档（不推荐）**目录，已经接入的用户可继续使用，正在准备接入宜搭的用户请查看[宜搭应用开发](https://open.dingtalk.com/document/orgapp/overview-yida)。
+> 此旧版宜搭API接口文档已于**2021年10月15日**迁移到**历史文档（不推荐）**目录，已经接入的用户可继续使用，正在准备接入宜搭的用户请查看[宜搭应用开发](0308-overview-yida.md)。
 
 ## 已提交任务
 

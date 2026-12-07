@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "开发指南"
 breadcrumb: "接入移动客户端 > 接入钉钉登录 > 接入流程"
 doc_id: "lnoBJHORqu"
-updated_at: "2026-07-02 10:31:49"
+updated_at: "2026-12-01 14:04:10"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/mini-app-procedures-for-authorized-logon-to-ios-applications
 > Path: 应用开发 / 开发指南 / 接入移动客户端 > 接入钉钉登录 > 接入流程
-> Updated: 2026-07-02 10:31:49
+> Updated: 2026-12-01 14:04:10
 
 # 接入流程
 
@@ -26,12 +26,12 @@ updated_at: "2026-07-02 10:31:49"
 | 开发者 | 钉钉科技有限公司 |
 | 功能介绍 | 帮助用户使用钉钉账号快速登录 |
 | 包名 | com.laiwang.ADTOpenAuthSDK |
-| MD5值 | e2877e6792257c085cd7561bea4d2ed0 |
-| 最新版本 | 0.0.1.16 |
-| 下载地址 | [点击下载](https://files.alicdn.com/tpsservice/b1441c40818f069c0d10a3bbd36fdcd0.zip?spm=ding_open_doc.document.0.0.518e4a97BXQxUc&file=b1441c40818f069c0d10a3bbd36fdcd0.zip) | Demo参考[ADTOpenAuthDemo .zip](https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20250103/jbjajn/ADTOpenAuthDemo+.zip) |
-| 使用说明 | - 安装客户端版本 7.1.16 及以上。 - ADTOpenAuthSDK 部署系统版本为 iOS 12.0 及以上。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0002-open-platform-developer-service-agreement.md)》。 |
-| 更新日期 | 2023-12-22 |
-| 个人信息处理规则 | 规则：   - [iOS登录SDK合规指南](0109-mini-app-ios-login-sdk-developer-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md) |
+| MD5值 | 3dbe33f93d393af2b929f6326db1b2a7 |
+| 最新版本 | 0.0.1.32 |
+| 下载地址 | [点击下载](https://mtl.alibaba-inc.com/oss/mtl4-dev/mtl4/jobs/13833844/artifacts/workspace/build/xcframework/ADTOpenAuthSDK.library.zip) | Demo参考[ADTOpenAuthDemo .zip](https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20250103/jbjajn/ADTOpenAuthDemo+.zip) |
+| 使用说明 | - 安装客户端版本 7.1.16 及以上。 - ADTOpenAuthSDK 部署系统版本为 iOS 12.0 及以上。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0029-open-platform-developer-service-agreement.md)》。 |
+| 更新日期 | 2026-11-02 |
+| 个人信息处理规则 | 规则：   - [iOS登录SDK合规指南](0109-mini-app-ios-login-sdk-developer-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md) |
 
 ### **Android**
 
@@ -44,9 +44,9 @@ updated_at: "2026-07-02 10:31:49"
 | MD5值 | 0a854f08a461f8a8ebec8aff6f8ddc00 |
 | 最新版本 | 1.5.0.10 |
 | 下载地址 | [点击下载](https://repo1.maven.org/maven2/com/alibaba/android/ddopenauth/1.5.0.10/ddopenauth-1.5.0.10.aar) | Demo参考 [钉钉OAuthSDKDemo.zip](https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20250408/wlsvef/%E9%92%89%E9%92%89OAuthSDKDemo.zip) |
-| 使用说明 | 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0002-open-platform-developer-service-agreement.md)》。 |
+| 使用说明 | 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0029-open-platform-developer-service-agreement.md)》。 |
 | 更新日期 | 2023-10-08 |
-| 个人信息处理规则 | 规则：   - [Android登录SDK合规指南](0110-mini-app-android-login-sdk-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md) |
+| 个人信息处理规则 | 规则：   - [Android登录SDK合规指南](0110-mini-app-android-login-sdk-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md) |
 
 ### HarmonyOS
 
@@ -59,9 +59,9 @@ updated_at: "2026-07-02 10:31:49"
 | MD5值 | 979828b6caaf2618815d1ed23e6e5b8e |
 | 最新版本 | 1.1.0 |
 | 下载地址 | [点击下载](https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20251124/lkaoit/openauth.har) | Demo参考 [OpenAuthDemo.zip](https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20250911/kvhldz/OpenAuthDemo.zip) |
-| 使用说明 | - 安装钉钉客户端 8.0.6 及以上的版本。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0002-open-platform-developer-service-agreement.md)》。 |
+| 使用说明 | - 安装钉钉客户端 8.0.6 及以上的版本。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0029-open-platform-developer-service-agreement.md)》。 |
 | 更新日期 | 2025-10-24 |
-| 个人信息处理规则 | 规则：   - [鸿蒙登录SDK合规指南](0111-hongmeng-sdk-compliance.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md) |
+| 个人信息处理规则 | 规则：   - [鸿蒙登录SDK合规指南](0111-hongmeng-sdk-compliance.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md) |
 
 ## **登录接入流程图**
 
@@ -98,7 +98,11 @@ updated_at: "2026-07-02 10:31:49"
 
 ### **步骤二：搭建开发环境**
 
-- 将已下载的文件解压，在对应 target 的 Build Phases 中点加号把 xcframework 导入到工程中
+- 将已下载的文件解压，在对应 target 的 Build Phases 中点加号把 xcframework 导入到工程中。使用包含新增能力的新版 SDK 的静态 Framework / XCFramework 时，还需将 `ADTOpenAuthSDKResources.bundle` 加入业务 App target 的 **Build Phases > Copy Bundle Resources**，用于授权失败提示的多语言显示。
+
+  > **[!NOTE]**
+  >
+  > 资源缺失或语言不支持时使用中文兜底。
 
   ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/2159592871/p748680.png)
 
@@ -214,7 +218,11 @@ updated_at: "2026-07-02 10:31:49"
 
 - 发起登录鉴权
 
-  - 在需要登录的业务场景调用`sendReq:onViewController:`方法发起登录鉴权，如果在 LSApplicationQueriesSchemes 条目中添加了钉钉跳转白名单，会优先尝试跳转钉钉进行鉴权，否则吊起应用内 H5 页面进行鉴权。请求中的参数 redirectUrl需要与开放平台配置的重定向 URL 保持一致。
+  - 在需要登录的业务场景调用sendReq:onViewController方法发起登录鉴权，如果在 LSApplicationQueriesSchemes 条目中添加了钉钉跳转白名单，会优先尝试跳转钉钉进行鉴权，否则吊起应用内 H5 页面进行鉴权。请求中的参数 redirectUrl需要与开放平台配置的重定向 URL 保持一致。
+
+    > **[!NOTE]**
+    >
+    > `targetAppUniversalLink` 和 `forbidWebAuth` 适用于包含这些属性的新版 iOS SDK；Universal Link 授权还要求目标钉钉客户端支持对应授权入口。未配置 `targetAppUniversalLink` 时，仍沿用下述原有 URL Scheme / H5 授权流程。
 
     ```
     - (void)tryAuthLogin {
@@ -224,9 +232,14 @@ updated_at: "2026-07-02 10:31:49"
         req.responseType = @"code";
         req.scope = @"openid corpid";
         req.prompt = @"consent";
+        // 可选：指定目标钉钉的 Universal Link，不设置时沿用原有方式
+        // req.targetAppUniversalLink = @"https://applink.dingtalk.com";
+        // 可选：禁止唤起失败后转入 H5 授权，默认 NO
+        // req.forbidWebAuth = YES;
         // 建议添加一个随机数，作用见下面文档
         //req.state = @"defaultState";
         
+        // 此 viewController 同时用于展示唤起失败提示，传 nil 时无法展示提示。
         //当H5授权时，会使用此viewController做present一个网页；如果传nil，会导致无法打开授权H5网页.
         BOOL result = [ADTOpenAuthAPI sendReq:req onViewController:self];
         if (result) {
@@ -245,10 +258,12 @@ updated_at: "2026-07-02 10:31:49"
     | appId | 是 | 钉钉开放平台应用标识，即第一步中获取的AppKey。 |
     | redirectUri | 是 | 创建应用时填写的回调域名，仅用于校验域名是否一致，不会跳转。  **[!NOTE]**  需要与创建应用时填写的回调域名保持一致。 |
     | responseType | 是 | 当前只支持固定值code，授权通过后返回authCode。 |
-    | scope | 是 | 应用授权作用域。授权页面显示的授权信息以应用注册时配置的为准  当前只支持两种输入：  - "openid"：授权后可获得用户openid。 - "openid corpid"：授权后可获得用户openid和登录过程中用户选择的组织corpId。 |
+    | scope | 是 | 应用授权作用域。授权页面显示的授权信息以应用注册时配置的为准  当前只支持两种输入：  - **openid**：授权后可获得用户openid。 - **openid corpid**：授权后可获得用户openid和登录过程中用户选择的组织corpId。 |
     | nonce | 否 | 字段值任意填写，授权登录后原样返回。 |
     | state | 否 | 用于保持请求和回调的状态，授权请求后原样带回给第三方。  **[!NOTE]**  该参数可用于防止csrf攻击（跨站请求伪造攻击），建议第三方带上该参数，可设置为简单的随机数加session进行校验。 |
     | prompt | 否 | 固定值为consent，会进入授权确认页。 |
+    | targetAppUniversalLink | 否 | 目标钉钉客户端的 Universal Link 基础地址。标准钉使用 `https://applink.dingtalk.com`；专属钉使用对应客户端已配置的 Universal Link。未设置时沿用原有 URL Scheme。 |
+    | forbidWebAuth | 否 | 是否禁止唤起失败后的 H5 授权兜底。默认 `NO`，失败后尝试 H5 授权；设为 `YES` 时不进入 H5 授权。 |
 - 获取 accessToken，accessToken 是登录用户的访问凭证。
 
   - 根据 authCode 调用接口获取 accessToken，由业务方服务端接入，可参考[接入文档](../02-4a8AMF6u2A-服务端-API/0031-obtain-user-token.md)。

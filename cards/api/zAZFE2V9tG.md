@@ -16,7 +16,7 @@ permissions: VideoConference.Conference.Read
 - none
 
 ## Query params
-- operatorUnionId (String, required): 操作查询的人员unionId，可调用查询用户详情接口获取获取。
+- operatorUnionId (String, required): 操作人的unionId，可调用查询用户详情接口获取。
 - optional: deviceId(String), deviceUnionId(String)
 
 ## Body
@@ -29,4 +29,4 @@ permissions: VideoConference.Conference.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/querying-video-conference-device-information
-updated_at: 2026-06-02 13:04:58
+updated_at: 2026-11-27 18:12:27

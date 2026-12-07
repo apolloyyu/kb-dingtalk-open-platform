@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "音视频 > 智能会议室 > 会议室 > 更新会议室信息"
 doc_id: "C6fNaiDIR5"
-updated_at: "2026-06-03 10:12:07"
+updated_at: "2026-11-27 18:12:20"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-meeting-room-information
 > Path: 应用开发 / 服务端 API / 音视频 > 智能会议室 > 会议室 > 更新会议室信息
-> Updated: 2026-06-03 10:12:07
+> Updated: 2026-11-27 18:12:20
 
 # 更新会议室信息
 
@@ -24,9 +24,7 @@ updated_at: "2026-06-03 10:12:07"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/rooms/meetingRooms |
 | HTTP Method | PUT |
@@ -57,7 +55,7 @@ updated_at: "2026-06-03 10:12:07"
 | groupId | Long | 否 | 会议室所属分组ID，可调用[查询会议室分组列表](0452-query-meeting-rooms-groups.md)接口获取。 |
 | reservationAuthority | Object | 否 | roomStatus部分权限时，设置的会议室预定权限。 |
 | authorizedMembers | Array | 否 | 有权限的成员列表。 |
-| memberId | String | 否 | 成员的id，memberType设置   - **人员**：成员unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取 - **部门**：部门id，dept\_id，可调用[获取部门列表](https://open.dingtalk.com/document/development/obtain-the-department-list-v2)接口获取dept\_id参数值。 |
+| memberId | String | 否 | 成员的id，memberType设置   - **人员**：成员unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取 - **部门**：部门id，dept\_id，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 | memberType | String | 否 | 成员的类型，类型：   - **人员**：user - **部门**：dept |
 | memberName | String | 否 | 成员的名称：   - **人员**：人员昵称 - **部门**：部门名称 |
 | enableCycleReservation | Boolean | 否 | 会议室是否支持循环周期预定:   - **true**：是 - **false**：否 |

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 表格 > 单元格区域 > 更新单元格区域"
 doc_id: "3nr9isYFnd"
-updated_at: "2026-06-04 19:09:15"
+updated_at: "2026-11-27 18:13:35"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-cell-properties
 > Path: 应用开发 / 服务端 API / 文档/文件 > 表格 > 单元格区域 > 更新单元格区域
-> Updated: 2026-06-04 19:09:15
+> Updated: 2026-11-27 18:13:35
 
 # 更新单元格区域
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-04 19:09:15"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/doc/workbooks/{workbookId}/sheets/{sheetId}/ranges/{rangeAddress} |
 | HTTP Method | PUT |
@@ -39,7 +37,7 @@ updated_at: "2026-06-04 19:09:15"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| workbookId | String | 是 | 表格文件 ID ，[知识库 API](https://open.dingtalk.com/document/development/knowledge-base-overview) 返回的`nodeId(dentryUuid)`即是表格`workbookId`，可通过调用[获取节点](https://open.dingtalk.com/document/development/get-node)和[创建知识库文档](0632-create-team-space-document.md)接口获取。 |
+| workbookId | String | 是 | 表格文件 ID ，[知识库 API](0554-dingtalk-document-overview.md#e2f4a445d6sef) 返回的`nodeId(dentryUuid)`即是表格`workbookId`，可通过调用[获取节点](0635-get-knowledge-base-acquisition-node.md)接口获取。 |
 | sheetId | String | 是 | 工作表ID或名称。   - 企业内部应用，可调用[获取所有工作表](0596-obtain-all-worksheets.md)接口获取id或name参数值。 - 第三方企业应用，可调用[创建工作表](0592-create-a-worksheet.md)接口获取id和name。 |
 | rangeAddress | String | 是 | Range地址。 |
 
@@ -47,7 +45,7 @@ updated_at: "2026-06-04 19:09:15"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。      若操作人无权限，接口会报错 `The operator has no permission`。 |
+| operatorId | String | 是 | 操作人的unionId，调用[查询用户详情](0055-query-user-details.md)接口获取。  若操作人无权限，接口会报错 `The operator has no permission`。 |
 
 ### 请求体
 

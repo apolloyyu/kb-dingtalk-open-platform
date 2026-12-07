@@ -20,8 +20,8 @@ updated_at: "2026-06-30 09:01:02"
 
 ## 使用说明
 
-1. 确保组织已经完成[入驻成产品方案商](../07-TjCzIgfQs3-平台服务/0028-become-an-application-service-provider.md)。
-2. 确保组织下，有已完成上架的第三方企业应用。上架流程请参考[合作全流程指引](../07-TjCzIgfQs3-平台服务/0027-isv-cooperation-guide.md)。
+1. 确保组织已经完成[入驻成产品方案商](../07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)。
+2. 确保组织下，有已完成上架的第三方企业应用。上架流程请参考[合作全流程指引](../07-TjCzIgfQs3-平台服务/0011-isv-cooperation-guide.md)。
 3. 第三方企业机器人功能正在灰度，预计7月份全量后可接入使用，敬请期待。
 
 ## 步骤一：创建第三方企业机器人

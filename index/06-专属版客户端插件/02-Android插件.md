@@ -2,7 +2,7 @@
 
 > 16 篇 · 。上级：[总索引](../INDEX.md)
 
-- [开发 Android 插件](../../docs/06-专属版客户端插件/02-sakFIe9HDV-Android-插件/0001-process-overview.md) · 2026-08-12
+- [开发 Android 插件](../../docs/06-专属版客户端插件/02-sakFIe9HDV-Android-插件/0001-process-overview.md) · 2026-11-27
 - [初始化插件（MainBundle）](../../docs/06-专属版客户端插件/02-sakFIe9HDV-Android-插件/0002-initialize-plug-in.md) · Android 插件 · 2026-08-12
 - [配置插件依赖项](../../docs/06-专属版客户端插件/02-sakFIe9HDV-Android-插件/0003-client-specific-configuration-plugin-dependencies.md) · Android 插件 · 2026-08-12
 - [开发自定义JSAPI](../../docs/06-专属版客户端插件/02-sakFIe9HDV-Android-插件/0004-define-extension-jsapi.md) · Android 插件 · 2026-08-12

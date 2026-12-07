@@ -32,4 +32,4 @@ permissions: VideoConference.Conference.Write
 - 会议室可容纳人数，目前无最大值限制。
 
 source_url: https://open.dingtalk.com/document/development/create-a-meeting-room
-updated_at: 2026-06-03 10:12:05
+updated_at: 2026-11-27 18:12:17

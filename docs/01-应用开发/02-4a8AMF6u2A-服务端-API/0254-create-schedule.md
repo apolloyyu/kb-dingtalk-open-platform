@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "日程 > 日程 > 创建日程"
 doc_id: "RXmKYv9nS7"
-updated_at: "2026-06-02 09:24:57"
+updated_at: "2026-11-27 18:12:11"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-schedule
 > Path: 应用开发 / 服务端 API / 日程 > 日程 > 创建日程
-> Updated: 2026-06-02 09:24:57
+> Updated: 2026-11-27 18:12:11
 
 # 创建日程
 
@@ -25,9 +25,7 @@ updated_at: "2026-06-02 09:24:57"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/calendar/users/{userId}/calendars/{calendarId}/events |
 | HTTP Method | POST |
@@ -39,7 +37,7 @@ updated_at: "2026-06-02 09:24:57"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | x-client-token | String | 否 | 幂等校验。    - 相同的`x-client-token`表示同一次请求。 - 过期失效，1天。 |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取企业accessToken(应用商店应用)](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 - 第三方个人应用，调用[获取用户token](0031-obtain-user-token.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 - 第三方个人应用，调用[获取用户token](0031-obtain-user-token.md)接口获取。 |
 
 ### 路径参数
 

@@ -34,4 +34,4 @@ permissions: Esign.Common.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/obtain-the-address-used-to-initiate-a-signed-task
-updated_at: 2026-06-04 19:11:12
+updated_at: 2026-11-27 18:14:22

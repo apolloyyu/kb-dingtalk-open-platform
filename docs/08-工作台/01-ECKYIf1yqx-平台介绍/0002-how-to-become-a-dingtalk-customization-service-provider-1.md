@@ -76,7 +76,7 @@ updated_at: "2026-08-18 09:11:59"
 
 ## **通过产品方案商开通**
 
-详情请参考[自定义工作台开发流程](../../01-应用开发/07-TjCzIgfQs3-平台服务/0019-step-1-apply-to-become-a-dingtalk-customization-service-provider-1.md)。
+详情请参考[自定义工作台开发流程](../../01-应用开发/07-TjCzIgfQs3-平台服务/0003-step-1-apply-to-become-a-dingtalk-customization-service-provider-1.md)。
 
 ## **自定义工作台后台管理**
 

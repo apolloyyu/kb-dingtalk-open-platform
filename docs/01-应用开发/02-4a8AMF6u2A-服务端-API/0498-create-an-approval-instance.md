@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 官方 OA 审批 > 审批实例 > 发起审批实例"
 doc_id: "2R6nkzxvGs"
-updated_at: "2026-06-03 10:12:25"
+updated_at: "2026-11-27 18:12:36"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-an-approval-instance
 > Path: 应用开发 / 服务端 API / OA 审批 > 官方 OA 审批 > 审批实例 > 发起审批实例
-> Updated: 2026-06-03 10:12:25
+> Updated: 2026-11-27 18:12:36
 
 # 发起审批实例
 
@@ -98,7 +98,7 @@ updated_at: "2026-06-03 10:12:25"
 | originatorUserId | String | 是 | 审批发起人的userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
 | processCode | String | 是 | 审批流的唯一码。process\_code在审批模板编辑页面的URL中获取。 |
 | deptId | Long | 否 | 审批发起人所在的部门ID。     - 若approvers已传值时（即直接指定审批人列表），则deptId不需填写。 - 若approvers未传值时（即不直接指定审批人列表），则deptId需必填，可通过[查询用户详情](0055-query-user-details.md)接口获取返回的部门ID，若为根部门ID需填-1。 |
-| microappAgentId | Long | 否 | 应用标识AgentId，详情参见[基础概念](https://open.dingtalk.com/document/development/development-basic-concepts)。 |
+| microappAgentId | Long | 否 | 应用标识AgentId，详情参见[AgentId](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#ef841f7f37kba)。 |
 | approvers | Array | 否 | 不使用审批流模板时，直接指定的审批人列表，最大列表长度：20。    指定审批单的执行流程，会覆盖审批单在OA后台设置的默认流程。 |
 | actionType | String | 否 | 审批类型，取值：   - **AND**：会签 - **OR**：或签 - **NONE**：单人审批 |
 | userIds | Array of String | 否 | 审批人 userId。 例如：["user001","user002"]。 |

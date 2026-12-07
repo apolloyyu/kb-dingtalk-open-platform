@@ -7,12 +7,12 @@ group: "连接平台"
 tab: "连接器中心"
 breadcrumb: "官方连接器 > 使用教程 > AI能力 > 翻译文本内容"
 doc_id: "VynGBGZ6x7"
-updated_at: "2026-05-19 19:46:10"
+updated_at: "2026-11-30 14:42:35"
 ---
 
 > Source: https://open.dingtalk.com/document/connection/translate-text-content
 > Path: 连接平台 / 连接器中心 / 官方连接器 > 使用教程 > AI能力 > 翻译文本内容
-> Updated: 2026-05-19 19:46:10
+> Updated: 2026-11-30 14:42:35
 
 # 翻译文本内容
 
@@ -98,7 +98,7 @@ updated_at: "2026-05-19 19:46:10"
          ![文本消息选择.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1728550071/p714489.png)
       4. 配置参数：
 
-         - accessToken：选择**输入值**，本示例填写：[机器人Webhook的access\_token值](https://open.dingtalk.com/document/orgapp/faq-robot#ba79fa80c4c0g)。
+         - accessToken：选择**输入值**，本示例填写：[机器人Webhook的access\_token值](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md#9a81a0140cuz4)。
          - 文本消息：选择**引入值 > 执行动作 >** **出参.OneConsole返回结果.翻译结果字符串**。
 
            ![AI中机器人设置.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1728550071/p714495.png)

@@ -7,12 +7,12 @@ group: "数据资产"
 tab: "平台介绍"
 breadcrumb: "平台计费 > 数据资产接口调整说明"
 doc_id: "PZRkVA5P5Y"
-updated_at: "2025-09-23 19:20:35"
+updated_at: "2026-11-27 18:12:38"
 ---
 
 > Source: https://open.dingtalk.com/document/dataopen/data-asset-interface-adjustment-description-1
 > Path: 数据资产 / 平台介绍 / 平台计费 > 数据资产接口调整说明
-> Updated: 2025-09-23 19:20:35
+> Updated: 2026-11-27 18:12:38
 
 # 数据资产接口调整说明
 
@@ -59,7 +59,7 @@ updated_at: "2025-09-23 19:20:35"
 | [获取企业某天的视频会议统计数据](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1761-video-conferencing-statistics-query-v2-for-key-accounts.md) | 调用本接口获取企业在某一天的视频会议统计数据 | 旧版服务端 |
 | [获取企业某天的所有部门视频会议统计数据](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1762-video-conferencing-statistics-list-for-key-accounts-and-departments.md) | 调用本接口查询企业在某天各部门视频会议统计列表 | 旧版服务端 |
 | [获取企业视频会议明细列表](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1763-video-conference-details-for-key-accounts.md) | 调用本接口获取企业视频会议明细列表 | 旧版服务端 |
-| [获取视频会议详情](https://open.dingtalk.com/document/development/get-video-meeting-details-1) | 调用本接口获取视频会议详情，包含参会人员列表和各个参会人员的参会时长 | 新版服务端 |
+| [获取视频会议详情](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1764-get-details-of-the-video-conference.md) | 调用本接口获取视频会议详情，包含参会人员列表和各个参会人员的参会时长 | 新版服务端 |
 | [获取企业某天的所有部门电话会议统计列表](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1765-major-customer-department-dimension-teleconference-statistics.md) | 调用本接口查询企业在某天各部门电话会议汇总统计列表 | 旧版服务端 |
 | [获取企业电话会议明细列表](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1766-major-account-conference-call-details-list.md) | 调用本接口查询企业在某天发起的电话会议列表及详情 | 旧版服务端 |
 | [获取企业某天的电话会议数据](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1767-major-customer-teleconference-statistics-interface.md) | 调用本接口获取企业某天的电话会议数据 | 旧版服务端 |
@@ -75,7 +75,7 @@ updated_at: "2025-09-23 19:20:35"
 | [获得组织维度日程相关信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1777-queries-the-number-of-people-who-have-created-an-event.md) | 调用本接口获得组织维度日程相关信息 | 新版服务端 |
 | [获得企业创建日志相关信息（部门维度）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1778-obtains-information-about-a-created-enterprise-log-from-the-department.md) | 调用本接口按部门维度获取企业创建日志相关信息 | 新版服务端 |
 | [获得企业创建日志相关信息（组织维度）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1779-obtains-information-about-a-created-enterprise-log-from-the-organization.md) | 获取企业组织维度创建日志相关数据 | 新版服务端 |
-| [获得用户创建文档数和创建文档人数（部门维度）](https://open.dingtalk.com/document/development/queries-the-number-dingtalk-documents-created-per-day-in-a) | 调用本接口按部门维度获取用户创建文档数和创建文档人数 | 新版服务端 |
+| [获得用户创建文档数和创建文档人数（部门维度）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1780-obtain-departmental-dimensions-documents-created-people-creating.md) | 调用本接口按部门维度获取用户创建文档数和创建文档人数 | 新版服务端 |
 | [获取用户创建文档数和创建文档人数（组织维度）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1781-queries-the-number-dingtalk-documents-created-per-day-in-an.md) | 调用本接口按组织维度获取用户创建文档数和创建文档人数 | 新版服务端 |
 | [获取发布智能填表数量和使用智能填表人数（部门维度）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1782-obtains-the-number-of-tables-published-by-the-enterprise-from.md) | 调用本接口按部门维度获取发布智能填表数量和使用智能填表人数 | 新版服务端 |
 | [获取企业发布智能填表数（组织维度）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1783-queries-the-number-of-tables-published-in-an-organization.md) | 调用本接口按组织维度获取企业发布智能填表数 | 新版服务端 |

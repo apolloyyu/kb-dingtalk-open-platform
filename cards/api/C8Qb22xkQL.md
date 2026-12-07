@@ -32,4 +32,4 @@ permissions: qyapi_aflow
 - - 本接口只能查询一年内的待办任务数据。
 
 source_url: https://open.dingtalk.com/document/development/query-oa-approval-tasks-integrated-through-process-center
-updated_at: 2026-06-03 10:12:40
+updated_at: 2026-11-27 18:12:50

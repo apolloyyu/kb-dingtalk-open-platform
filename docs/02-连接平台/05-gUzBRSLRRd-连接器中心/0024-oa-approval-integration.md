@@ -7,12 +7,12 @@ group: "连接平台"
 tab: "连接器中心"
 breadcrumb: "官方连接器 > 使用教程 > OA审批 > 操作手册 > OA审批场景接入子流程"
 doc_id: "ZO4W74CNCL"
-updated_at: "2026-01-22 21:27:45"
+updated_at: "2026-11-27 18:12:28"
 ---
 
 > Source: https://open.dingtalk.com/document/connection/oa-approval-integration
 > Path: 连接平台 / 连接器中心 / 官方连接器 > 使用教程 > OA审批 > 操作手册 > OA审批场景接入子流程
-> Updated: 2026-01-22 21:27:45
+> Updated: 2026-11-27 18:12:28
 
 # OA审批场景接入子流程
 
@@ -35,7 +35,7 @@ updated_at: "2026-01-22 21:27:45"
 
 在开始本教程前，确保你已经完成了以下准备工作：
 
-- 已经完成了钉钉开发者的注册与激活并拥有了子管理员和开发者权限。若尚未完成，请参考[成为钉钉开发者](https://open.dingtalk.com/document/dingstart/dingtalk-developer)。
+- 已经完成了钉钉开发者的注册与激活并拥有了子管理员和开发者权限。若尚未完成，请参考[获取开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
 - 已开通钉钉专业版（OA审批中使用连接器必备）。若尚未完成，请参考[钉钉专业版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fdd-pro-composite-order%2Fpc%2Findex.html%3Fpopup_wnd%3Dtrue%26dd_tab%3Dtrue%26width%3D900%26height%3D600%26title%3D%25E9%2592%2589%25E9%2592%2589%25E6%2595%25B0%25E5%25AD%2597%25E8%25B5%2584%25E4%25BA%25A7%26articleCode%3DDT_GOODS_dingtalkmemberplus%26channel%3Dopenpf_web_devdoc%26corpId%3D${corpId}%26accessoryProduct%3DpaasWithConnector%26tabKey%3DDT_GOODS_dingtalkmemberplus&popup_wnd=true&height=600&width=900)。
 - 创建一个企业H5微应用并获取应用的AgentId，如何创建可参考[创建企业内部应用](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0860-create-an-h5-application-for-your-enterprise.md)。
 

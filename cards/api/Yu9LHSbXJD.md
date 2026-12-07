@@ -28,4 +28,4 @@ permissions: Contact.CooperateCorp.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/apply-for-batch-addition-through-upstream-and-downstream-organizations
-updated_at: 2026-06-01 16:31:54
+updated_at: 2026-11-30 14:43:11

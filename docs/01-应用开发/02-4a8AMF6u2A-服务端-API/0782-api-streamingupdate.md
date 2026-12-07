@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 互动卡片 > 基础卡片 > AI卡片流式更新"
 doc_id: "qEwYdVxzG4"
-updated_at: "2026-06-04 14:08:38"
+updated_at: "2026-11-30 17:41:29"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-streamingupdate
 > Path: 应用开发 / 服务端 API / 即时通信 > 互动卡片 > 基础卡片 > AI卡片流式更新
-> Updated: 2026-06-04 14:08:38
+> Updated: 2026-11-30 17:41:29
 
 # AI卡片流式更新
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-04 14:08:38"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/card/streaming |
 | HTTP Method | PUT |
@@ -42,10 +40,10 @@ updated_at: "2026-06-04 14:08:38"
 | outTrackId | String | 是 | 外部卡片实例Id，与[创建卡片](0777-interface-for-creating-a-card-instance.md)/[创建并投放卡片](0780-create-and-deliver-cards.md)中的 outTrackId 保持一致。也可在对应模板的**卡片实例管理**中获取：  image |
 | guid | String | 是 | 请求调用的唯一标志，系统内部用于幂等判断。 |
 | key | String | 是 | 需要进行流式更新的变量。 |
-| content | String | 是 | 此更新的流式内容。  **[!NOTE]**   - 由于 markdown 需要服务端进行格式转换，必须要保证是全量的内容及markdown 语法的完整性。 - 内容 size 单次不要超过 1 K，总大小建议不要超过 3 K。 |
-| isFull | Boolean | 否 | 是否全量：   - **true**：全量 - **false**：非全量（默认）   **[!NOTE]**   - 如果是true，则内部以覆盖的方式进行更新，如果是 false，则内部以增量的方式进行更新。 - 如果流式变量绑定的是 markdown，该参数必须设置为 true，否则会报错。 |
-| isFinalize | Boolean | 否 | 是否是最后一帧：   - **true**：最后一帧 - **false**：不是最后一帧（默认）   **[!NOTE]**  如果设置为 true，AI卡片将从「输入中」状态切换为「完成」状态。卡片状态信息请参考文档[AI 卡片模板](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0002-ai-card-template.md)。 |
-| isError | Boolean | 否 | 是否出错：   - **true**：出错 - **false**：没有出错（默认）   **[!NOTE]**  如果设置为 true，AI卡片将从「输入中」状态切换为「出错」状态，卡片状态信息请参考文档[AI 卡片模板](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0002-ai-card-template.md)。 |
+| content | String | 是 | 此更新的流式内容。     - 由于 markdown 需要服务端进行格式转换，必须要保证是全量的内容及markdown 语法的完整性。 - 内容 size 单次不要超过 1 K，总大小建议不要超过 3 K。 |
+| isFull | Boolean | 否 | 是否全量：   - **true**：全量 - **false**：非全量（默认）      - 如果是true，则内部以覆盖的方式进行更新，如果是 false，则内部以增量的方式进行更新。 - 如果流式变量绑定的是 markdown，该参数必须设置为 true，否则会报错。 |
+| isFinalize | Boolean | 否 | 是否是最后一帧：   - **true**：最后一帧 - **false**：不是最后一帧（默认）     如果设置为 true，AI卡片将从「输入中」状态切换为「完成」状态。卡片状态信息请参考[AI 卡片模板](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0002-ai-card-template.md)。 |
+| isError | Boolean | 否 | 是否出错：   - **true**：出错 - **false**：没有出错（默认）     如果设置为 true，AI卡片将从「输入中」状态切换为「出错」状态，卡片状态信息请参考[AI 卡片模板](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0002-ai-card-template.md)。 |
 
 ### 请求示例
 
@@ -54,12 +52,12 @@ HTTP
 ```
 PUT /v1.0/card/streaming HTTP/1.1
 Host:api.dingtalk.com
-x-acs-dingtalk-access-token:a7e06cc6114c3ddc8e0ab7d7cbdc34a4
+x-acs-dingtalk-access-token:a7e06cc61xxxxbdc34a4
 Content-Type:application/json
 
 {
   "outTrackId" : "your-out-track-id",
-  "guid" : "0F714542-0AFC-2B0E-CF14-E2D39F5BFFE8",
+  "guid" : "0F71454xxxx9F5BFFE8",
   "key" : "your-ai-param",
   "content" : "test",
   "isFull" : false,

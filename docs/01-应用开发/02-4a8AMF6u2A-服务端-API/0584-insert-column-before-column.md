@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 表格 > 行列 > 指定列左侧插入若干列"
 doc_id: "udX907NsFi"
-updated_at: "2026-06-04 19:09:11"
+updated_at: "2026-11-27 18:13:26"
 ---
 
 > Source: https://open.dingtalk.com/document/development/insert-column-before-column
 > Path: 应用开发 / 服务端 API / 文档/文件 > 表格 > 行列 > 指定列左侧插入若干列
-> Updated: 2026-06-04 19:09:11
+> Updated: 2026-11-27 18:13:26
 
 # 指定列左侧插入若干列
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-04 19:09:11"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/doc/workbooks/{workbookId}/sheets/{sheetId}/insertColumnsBefore |
 | HTTP Method | POST |
@@ -39,7 +37,7 @@ updated_at: "2026-06-04 19:09:11"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| workbookId | String | 是 | 表格文件 ID ，[知识库 API](https://open.dingtalk.com/document/development/knowledge-base-overview)返回的`nodeId(dentryUuid)`即是表格`workbookId`，可通过调用[获取节点](https://open.dingtalk.com/document/development/get-node)和[创建知识库文档](0632-create-team-space-document.md)接口获取。 |
+| workbookId | String | 是 | 表格文件 ID ，[知识库 API](0554-dingtalk-document-overview.md#e2f4a445d6sef) 返回的`nodeId(dentryUuid)`即是表格`workbookId`，可通过调用[获取节点](0635-get-knowledge-base-acquisition-node.md)接口获取。 |
 | sheetId | String | 是 | 工作表的ID或标题。   - 企业内部应用，可调用[获取所有工作表](0596-obtain-all-worksheets.md)接口获取id或者传工作表的标题。 - 第三方企业应用，建议传递工作表的标题。   工作表的标题查看步骤如下图。 |
 
 ### 查询参数

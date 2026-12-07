@@ -111,7 +111,7 @@ updated_at: "2026-08-19 09:15:28"
 | 安全评估内容 | 说明 |
 | --- | --- |
 | 安全准入评估 | 在应用上架前，应用填写安全准入评估的内容项，其中基础要求项为核心满足的安全要求，计分要求项为可选的满足项要求，根据准入评估的填报内容，钉钉平台侧计算应用安全得分。满足基础要求项的安全要求即通过安全审核，可上架。 |
-| S1、S2和S3不同层级的准入评估安全检测项，请参见[准入评估检查项](https://open.dingtalk.com/document/services/entry-assessment-check-items)。  准入评估的填写内容请参见[安全准入评估指南](https://open.dingtalk.com/document/services/security-access-evaluation-guide)。 |
+| S1、S2和S3不同层级的准入评估安全检测项，请参见[准入评估检查项](0058-entry-assessment-check-items.md)。  准入评估的填写内容请参见[安全准入评估指南](0056-security-access-evaluation-guide.md)。 |
 
 #### **5.2 安全年度评估**
 
@@ -119,7 +119,7 @@ updated_at: "2026-08-19 09:15:28"
 | --- | --- |
 | 安全年度评估 | 钉钉在准入评估的安全要求项基础上，阶段评估将增加服务商在应用安全运营上的评估。阶段评估将对应用的安全分进行重新计算，安全分满足上架安全要求的应用将限期整改，未按期完成整改的应用将按照运营规范下架整改。 |
 | 阶段评估的安全运营域的安全要求项默认满足，不满足情况下扣除安全要求项的得分。在年度的阶段评估中，根据服务商在年度内安全运营域的响应和处理情况，可获得安全分的加分。 |
-| 安全年度评估的要求项，请参见[年度评估检查项](https://open.dingtalk.com/document/services/annual-assessment-inspection)。 |
+| 安全年度评估的要求项，请参见[年度评估检查项](0059-annual-assessment-inspection.md)。 |
 
 ### **第六章 安全分计算**
 

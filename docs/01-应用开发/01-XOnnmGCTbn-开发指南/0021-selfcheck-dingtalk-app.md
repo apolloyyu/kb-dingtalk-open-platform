@@ -47,8 +47,8 @@ updated_at: "2026-06-30 09:00:26"
    | 是否已设置有效推送类型 | 需要在应用的开发信息中完成推送设置。若使用SyncHTTP推送，回调URL地址需要使用[配置并更新安全域名](0013-configure-update-secure-domain-name.md)。 |
    | 是否已完成监控中心接入 | 需要在监控中心中完成接入，并且产生监控数据。 |
    | 服务端是否已部署在阿里云 | 选择正确的部署方式。 |
-4. 功能自检完成后，单击**下一步**进入安全审核环节。请参考[安全准入评估](../07-TjCzIgfQs3-平台服务/0030-submit-your-product-to-the-shelves.md#undefined)，完成所需材料填写并提交审核。
-5. 提交后进入稳定性监控阶段，如下图所示，具体要求参考[稳定性认证标准](../07-TjCzIgfQs3-平台服务/0030-submit-your-product-to-the-shelves.md#undefined)。
+4. 功能自检完成后，单击**下一步**进入安全审核环节。请参考[安全准入评估](../07-TjCzIgfQs3-平台服务/0014-submit-your-product-to-the-shelves.md#undefined)，完成所需材料填写并提交审核。
+5. 提交后进入稳定性监控阶段，如下图所示，具体要求参考[稳定性认证标准](../07-TjCzIgfQs3-平台服务/0014-submit-your-product-to-the-shelves.md#undefined)。
 
    ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1198221961/p700376.png)
 
@@ -63,7 +63,7 @@ updated_at: "2026-06-30 09:00:26"
 6. 稳定性监控完成后，单击**自检完成，**并**提交上架。**
 
    ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1198221961/p700389.png)
-7. 应用提交上架后，需继续完善商品信息。请参考[步骤三：提交应用商品上架](../07-TjCzIgfQs3-平台服务/0030-submit-your-product-to-the-shelves.md)，完成应用名称、图标、描述、分类等信息的填写，以便进入审核队列。
+7. 应用提交上架后，需继续完善商品信息。请参考[步骤三：提交应用商品上架](../07-TjCzIgfQs3-平台服务/0014-submit-your-product-to-the-shelves.md)，完成应用名称、图标、描述、分类等信息的填写，以便进入审核队列。
 
    > **[!NOTE]**
    >

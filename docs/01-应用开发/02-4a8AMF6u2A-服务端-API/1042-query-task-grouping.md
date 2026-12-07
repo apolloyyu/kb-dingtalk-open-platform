@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "项目管理 > 任务 > 项目任务 > 查询任务分组"
 doc_id: "hLaA3cmg8i"
-updated_at: "2026-10-19 09:12:07"
+updated_at: "2026-11-30 14:43:20"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-task-grouping
 > Path: 应用开发 / 服务端 API / 项目管理 > 任务 > 项目任务 > 查询任务分组
-> Updated: 2026-10-19 09:12:07
+> Updated: 2026-11-30 14:43:20
 
 # 查询任务分组
 
@@ -38,7 +38,7 @@ updated_at: "2026-10-19 09:12:07"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | userId | String | 是 | 操作者userId。 |
-| projectId | String | 是 | 项目ID，可通过调用[查询项目](https://open.dingtalk.com/document/isvapp/query-enterprise-all-projects)接口，获取返回参数`projectId`字段。 |
+| projectId | String | 是 | 项目ID，可通过调用[查询项目](1024-query-enterprise-all-projects.md)接口，获取返回参数`projectId`字段。 |
 
 ### 查询参数
 

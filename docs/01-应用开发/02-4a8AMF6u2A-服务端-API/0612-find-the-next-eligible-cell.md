@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 表格 > 单元格区域 > 查找工作表中的单元格"
 doc_id: "fgJfZ6cq0d"
-updated_at: "2026-06-03 16:43:35"
+updated_at: "2026-11-27 18:13:36"
 ---
 
 > Source: https://open.dingtalk.com/document/development/find-the-next-eligible-cell
 > Path: 应用开发 / 服务端 API / 文档/文件 > 表格 > 单元格区域 > 查找工作表中的单元格
-> Updated: 2026-06-03 16:43:35
+> Updated: 2026-11-27 18:13:36
 
 # 查找工作表中的单元格
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-03 16:43:35"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/doc/workbooks/{workbookId}/sheets/{sheetId}/ranges/{rangeAddress}/findNext |
 | HTTP Method | POST |
@@ -33,13 +31,13 @@ updated_at: "2026-06-03 16:43:35"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，可调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 路径参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| workbookId | String | 是 | 表格文件 ID，传递`nodeId`（dentryUuid）即表格`workbookId`，可通过调用[获取节点](0635-get-knowledge-base-acquisition-node.md)和[创建知识库文档](0632-create-team-space-document.md)接口获取。 |
+| workbookId | String | 是 | 表格文件 ID，传递`nodeId`（dentryUuid）即表格`workbookId`，可通过调用[获取节点](0635-get-knowledge-base-acquisition-node.md)接口获取。 |
 | sheetId | String | 是 | 工作表的ID或标题，可调用[获取所有工作表](0596-obtain-all-worksheets.md)接口获取id或者传工作表的标题。  image |
 | rangeAddress | String | 是 | 开始查找的起始位置，从该区域左上角的单元格开始（但并不包括该单元格）。 |
 
@@ -47,7 +45,7 @@ updated_at: "2026-06-03 16:43:35"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作人unionId。 |
+| operatorId | String | 是 | 操作人unionId，调用[查询用户详情](0055-query-user-details.md)接口获取。 |
 
 ### 请求体
 

@@ -17,7 +17,7 @@ permissions: not_stated
 - none
 
 ## Query params
-- access_token (String, required): 调用服务端API的应用凭证。 - 企业内部应用可通过获取企业内部应用的access_token接口获取 - 第三方企业应用可通获取第三方应用授权企业的access_token
+- access_token (String, required): 调用服务端API的应用凭证。 - 企业内部应用，通过获取企业内部应用的access_token接口获取。 - 第三方企业应用，通过服务商获取第三方应用授权企业的access_token接口获取。
 
 ## Body
 - process_code (String, required): 审批流的唯一码。 process_code在审批模板编辑页面的URL中获取。
@@ -40,4 +40,4 @@ permissions: not_stated
 - 表单每一栏的值。 - 单行输入框内的值，使用建议不超过1000个字符。 - 多行输入框内的值，使用建议不超过8000个字符。
 
 source_url: https://open.dingtalk.com/document/development/oa-approval-initiates-approval-instances
-updated_at: 2025-12-05 19:25:32
+updated_at: 2026-11-27 18:14:47

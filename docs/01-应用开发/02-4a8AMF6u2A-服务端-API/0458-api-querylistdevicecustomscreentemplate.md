@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "音视频 > 智能会议室 > 自定义屏幕模板 > 查询自定义屏幕模板列表"
 doc_id: "shEdk9nDa7"
-updated_at: "2026-06-02 13:18:24"
+updated_at: "2026-11-27 18:12:35"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-querylistdevicecustomscreentemplate
 > Path: 应用开发 / 服务端 API / 音视频 > 智能会议室 > 自定义屏幕模板 > 查询自定义屏幕模板列表
-> Updated: 2026-06-02 13:18:24
+> Updated: 2026-11-27 18:12:35
 
 # 查询自定义屏幕模板列表
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 13:18:24"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/rooms/devices/screens/templateLists |
 | HTTP Method | GET |
@@ -33,7 +31,7 @@ updated_at: "2026-06-02 13:18:24"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 接口调用凭证，调用[获取用户token](0031-obtain-user-token.md)接口获取。  **[!NOTE]**    获取用户token的请求中，使用的入参`code`参数，在通过构造链接获取的过程中，scope范围必须为用户id和组织id，即`scope=openid corpid`。 |
+| x-acs-dingtalk-access-token | String | 是 | 接口调用凭证，调用[获取用户token](0031-obtain-user-token.md)接口获取。      获取用户token的请求中，使用的入参`code`参数，在通过构造链接获取的过程中，scope范围必须为用户id和组织id，即`scope=openid corpid`。 |
 
 ### 请求示例
 

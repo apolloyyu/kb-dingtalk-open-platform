@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 自有 OA 审批 > 审批实例 > 更新实例状态"
 doc_id: "DejXpndOhg"
-updated_at: "2026-06-03 10:12:39"
+updated_at: "2026-11-27 18:12:46"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-instance-status
 > Path: 应用开发 / 服务端 API / OA 审批 > 自有 OA 审批 > 审批实例 > 更新实例状态
-> Updated: 2026-06-03 10:12:39
+> Updated: 2026-11-27 18:12:46
 
 # 更新实例状态
 
@@ -46,9 +46,7 @@ updated_at: "2026-06-03 10:12:39"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/processCentres/instances |
 | HTTP Method | PUT |

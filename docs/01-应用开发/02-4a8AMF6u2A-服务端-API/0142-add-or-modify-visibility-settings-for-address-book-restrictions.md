@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 通讯录可见性管理 > 新增或修改限制查看通讯录设置"
 doc_id: "hwPJ9ZDhQG"
-updated_at: "2026-06-02 09:24:45"
+updated_at: "2026-11-30 14:43:09"
 ---
 
 > Source: https://open.dingtalk.com/document/development/add-or-modify-visibility-settings-for-address-book-restrictions
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 通讯录可见性管理 > 新增或修改限制查看通讯录设置
-> Updated: 2026-06-02 09:24:45
+> Updated: 2026-11-30 14:43:09
 
 # 新增或修改限制查看通讯录设置
 
@@ -53,11 +53,11 @@ updated_at: "2026-06-02 09:24:45"
 | name | String | 否 | 设置名称。 |
 | description | String | 否 | 设置描述。 |
 | subjectUserIds | Array of String | 否 | 需要限制查看通讯录的用户userId列表，可调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取userId。      subjectUserIds、subjectDeptIds、subjectTagIds三个参数内元素个数之和不能超过50。 |
-| subjectDeptIds | Array of Long | 否 | 需要限制查看通讯录的部门ID列表，可调用[获取部门列表](https://open.dingtalk.com/document/development/obtain-the-department-list-v2)接口获取dept\_id。      subjectUserIds、subjectDeptIds、subjectTagIds三个参数内元素个数之和不能超过50。 |
+| subjectDeptIds | Array of Long | 否 | 需要限制查看通讯录的部门ID列表，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id。      subjectUserIds、subjectDeptIds、subjectTagIds三个参数内元素个数之和不能超过50。 |
 | subjectTagIds | Array of Long | 否 | 需要限制查看通讯录的角色ID，通过调用[获取角色列表](0088-obtains-a-list-of-enterprise-roles.md)接口获取。      subjectUserIds、subjectDeptIds、subjectTagIds三个参数内元素个数之和不能超过50。 |
 | type | String | 是 | 限制类型，有以下取值：   - **onlySelf**：只能查看自己，不能看自己之外的其他部门和人。 - **onlySelfDeptAndChild**：只能看到自己所在的部门及子部门，不能看到其他部门和人。 - **excludeNode**：默认值，只能看到白名单列表中的部门和人。       当该参数值为excludeNode时，设置的白名单才生效。 |
 | excludeUserIds | Array of String | 否 | 白名单用户userId，可调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取userId。       - excludeUserIds、excludeDeptIds、excludeTagIds三个参数内元素个数之和不能超过50。 - 当type参数值为excludeNode时，设置的白名单才生效。 |
-| excludeDeptIds | Array of Long | 否 | 白名单部门ID，通过调用[获取部门列表](https://open.dingtalk.com/document/development/obtain-the-department-list-v2)接口获取。       - excludeUserIds、excludeDeptIds、excludeTagIds三个参数内元素之和不能超过50。 - 当type参数值为excludeNode时，设置的白名单才生效。 |
+| excludeDeptIds | Array of Long | 否 | 白名单部门ID，通过调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。       - excludeUserIds、excludeDeptIds、excludeTagIds三个参数内元素之和不能超过50。 - 当type参数值为excludeNode时，设置的白名单才生效。 |
 | excludeTagIds | Array of Long | 否 | 白名单角色ID，通过调用[获取角色列表](0088-obtains-a-list-of-enterprise-roles.md)接口获取。       - excludeUserIds、excludeDeptIds、excludeTagIds三个参数内元素个数之和不能超过50。 - 当type参数值为excludeNode时，设置的白名单才生效。 |
 | active | Boolean | 否 | 本次设置是否生效。   - true：生效 - false：不生效 |
 | restrictInUserProfile | Boolean | 否 | 是否同时限制查看个人资料页。   - true：是 - false：否       如果限制查看，在钉钉客户端点击不在可看见范围内的员工头像，不会展示当前组织的资料信息。 |

@@ -7,18 +7,22 @@ group: "互动卡片"
 tab: "JSON 构建卡片（AI）"
 breadcrumb: "JSON 构建卡片"
 doc_id: "rlaRPgt1hX"
-updated_at: "2026-10-29 12:02:14"
+updated_at: "2026-12-04 09:40:28"
 ---
 
 > Source: https://open.dingtalk.com/document/development/json-build-card
 > Path: 互动卡片 / JSON 构建卡片（AI） / JSON 构建卡片
-> Updated: 2026-10-29 12:02:14
+> Updated: 2026-12-04 09:40:28
 
 # JSON 构建卡片
 
 ## 概述
 
 使用 JSON 消息直接描述卡片的组件树与数据模型，由钉钉客户端直接渲染。**不需要在卡片平台预先搭建、发布卡片模板**，卡片结构可以在运行时才确定。业务代码可以直接生成 JSON，不要求使用 Agent 或 Skill；也可以由 Agent 借助 Skill 生成。支持 iOS、Android、HarmonyOS、Windows、macOS 和 Web 六端渲染与交互。
+
+> **[!NOTE]**
+>
+> iOS、Android、HarmonyOS、Windows、macOS 和 Web 六端所需的**最低版本为8.5.10**。
 
 钉钉 AI 卡片基于 A2UI 协议，并提供钉钉扩展能力。协议版本、消息格式与 Catalog 说明详见[协议版本与 Catalog](0002-message-structure-and-lifecycle.md#459797e8562di)。
 

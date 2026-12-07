@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "平台公告与计费 > 资源与计费 > API调用量配额 > 不纳入调用量限制的接口清单"
 doc_id: "GnKegSScKl"
-updated_at: "2026-07-22 16:24:53"
+updated_at: "2026-11-27 18:14:33"
 ---
 
 > Source: https://open.dingtalk.com/document/development/basic-interfaces-such-as-log-off-and-address-book
 > Path: 应用开发 / 服务端 API / 平台公告与计费 > 资源与计费 > API调用量配额 > 不纳入调用量限制的接口清单
-> Updated: 2026-07-22 16:24:53
+> Updated: 2026-11-27 18:14:33
 
 # 不纳入调用量限制的接口清单
 
@@ -269,19 +269,17 @@ updated_at: "2026-07-22 16:24:53"
 
 | **API** | **接口说明** |
 | --- | --- |
-| [客户资料](1133-add-or-edit-customer-profile.md) | 新增或编辑客户资料。 |
-| [客户公共池](1134-add-or-edit-customer-public-pools.md) | 新增或编辑客户公共池。 |
-| [联系人](1135-add-or-edit-contacts.md) | 新增或编辑联系人。 |
-| [合同订单](1136-add-or-edit-contract-orders.md) | 新增或编辑合同订单。 |
-| [发货单](1137-add-or-edit-invoices.md) | 新增或编辑发货单。 |
-| [销售换货单](1138-add-or-edit-a-sales-order.md) | 新增或编辑销售换货单。 |
-| [销售机会](https://open.dingtalk.com/document/development/add-or-edit-opportunities) | 新增或编辑销售机会。 |
-| [报价记录](https://open.dingtalk.com/document/development/add-or-edit-quotation-records) | 新增或编辑报价记录。 |
-| [采购单](1139-edit-purchase-order.md) | 新增或编辑采购单。 |
-| [生产单](1140-add-or-edit-a-production-order.md) | 新增或编辑生产单。 |
-| [产品信息](1141-add-or-edit-product-information.md) | 新增或编辑产品信息。 |
-| [入库单](1142-add-or-edit-a-shipment-record.md) | 新增或编辑入库单。 |
-| [出库单](1143-add-or-edit-an-issue-ticket.md) | 新增或编辑出库单。 |
+| [新增或更新客户资料](1133-add-or-edit-customer-profile.md) | 新增或编辑客户资料。 |
+| [新增或更新客户公共池](1134-add-or-edit-customer-public-pools.md) | 新增或编辑客户公共池。 |
+| [新增或更新联系人](1135-add-or-edit-contacts.md) | 新增或编辑联系人。 |
+| [新增或更新合同订单](1136-add-or-edit-contract-orders.md) | 新增或编辑合同订单。 |
+| [新增或更新发货单](1137-add-or-edit-invoices.md) | 新增或编辑发货单。 |
+| [新增或更新销售换货单](1138-add-or-edit-a-sales-order.md) | 新增或编辑销售换货单。 |
+| [新增或更新采购单](1139-edit-purchase-order.md) | 新增或编辑采购单。 |
+| [新增或更新生产单](1140-add-or-edit-a-production-order.md) | 新增或编辑生产单。 |
+| [新增或更新产品信息](1141-add-or-edit-product-information.md) | 新增或编辑产品信息。 |
+| [新增或更新入库单](1142-add-or-edit-a-shipment-record.md) | 新增或编辑入库单。 |
+| [新增或更新出库单](1143-add-or-edit-an-issue-ticket.md) | 新增或编辑出库单。 |
 | [获取数据列表](1145-obtain-the-data-list.md) | 获取各种单据的列表数据。 |
 | [获取数据详情](1144-queries-data-details.md) | 获取各种单据的详情数据。 |
 

@@ -7,22 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 知识库 > 知识库管理 > 获取知识库"
 doc_id: "vJoDFTplgD"
-updated_at: "2026-06-02 17:37:09"
+updated_at: "2026-11-27 18:14:06"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-the-knowledge-base
 > Path: 应用开发 / 服务端 API / 文档/文件 > 知识库 > 知识库管理 > 获取知识库
-> Updated: 2026-06-02 17:37:09
+> Updated: 2026-11-27 18:14:06
 
 # 获取知识库
 
-用于获取知识库。调用时通过 GET 请求。
+调用本接口，用于获取知识库。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/wiki/workspaces/{workspaceId} |
 | HTTP Method | GET |
@@ -33,19 +31,19 @@ updated_at: "2026-06-02 17:37:09"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可调用[获取企业内部应用的accessToken](https://open.dingtalk.com/document/orgapp/obtain-the-access_token-of-an-internal-app)接口获取。 - 第三方企业应用可调用[获取第三方应用授权企业的accessToken](https://open.dingtalk.com/document/isvapp/obtain-the-access_token-of-the-authorized-enterprise)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| workspaceId | String | 是 | 知识库id：   - 企业内部应用，可通过调用[获取知识库列表](https://open.dingtalk.com/document/orgapp/get-knowledge-base-list)接口，获取返回参数`workspaceId`字段。 - 第三方企业应用，可通过调用[获取知识库列表](https://open.dingtalk.com/document/isvapp/get-knowledge-base-list)接口，获取返回参数`workspaceId`字段。 |
+| workspaceId | String | 是 | 知识库id，可通过调用[获取知识库列表](0625-get-knowledge-base-list.md)接口，获取返回参数`workspaceId`字段。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| withPermissionRole | Boolean | 否 | 是否获取权限信息：   - true：获取 - false：不获取   **[!NOTE]**    默认值false。 |
+| withPermissionRole | Boolean | 否 | 是否获取权限信息：   - true：获取 - false：不获取       默认值false。 |
 | operatorId | String | 是 | 操作人unionId。 |
 
 ### 请求示例
@@ -443,7 +441,7 @@ namespace AlibabaCloud.SDK.Sample
 | workspace | Object | 知识库。 |
 | workspaceId | String | 知识库id(spaceUuid)。 |
 | corpId | String | 知识库归属企业的corpId。 |
-| teamId | String | 知识库归属知识小组的id。  **[!NOTE]**    不归属任何知识小组的时候, 返回空。 |
+| teamId | String | 知识库归属知识小组的id。      不归属任何知识小组的时候, 返回空。 |
 | rootNodeId | String | 根节点id(根节点dentryUuid)。 |
 | name | String | 知识库名称。 |
 | type | String | 知识库类型，枚举值:   - **TEAM**：知识库 - **PERSONAL**：我的文档 |
@@ -467,10 +465,10 @@ Content-Type:application/json
 
 {
   "workspace" : {
-    "workspaceId" : "MJ0pDSKMV9dO20E4",
+    "workspaceId" : "MJ0xxxxdO20E4",
     "corpId" : "ding16b241fd05********288",
-    "teamId" : "lHiicjNFM2iSFYSdz2iPuI8ZwiEiE",
-    "rootNodeId" : "ydxXB52LJqqK7xxNTXyo390kJqjMp697",
+    "teamId" : "lHiicjNFxxxxPuI8ZwiEiE",
+    "rootNodeId" : "ydxXB52LJqxxxxkJqjMp697",
     "name" : "workspace_name",
     "type" : "TEAM",
     "description" : "workspace_description",

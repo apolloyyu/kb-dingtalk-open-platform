@@ -1,0 +1,318 @@
+# 快照对账 2026-12-07
+
+- 旧：3690 篇（本库 meta/documents.jsonl）
+- 新：3712 篇（/home/yuweilun.ywl/Documents/工作/开放平台/wiki/dingtalk-open-platform-docs-20261207-0701）
+- 新增 22 / 更新 237 / 移动 44 / 删除 0
+
+## 新增
+- [保证金制度](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0044-deposit-requirement.md) · 应用开发/平台服务 · 2025-09-23
+- [常用功能导航](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0045-navigation-of-common-functions.md) · 应用开发/平台服务 · 2026-11-27
+- [产品设计规范](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0046-gyazy3.md) · 应用开发/平台服务 · 2026-11-27
+- [商家运营服务规范](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0047-operation-service-standard.md) · 应用开发/平台服务 · 2026-11-27
+- [应用故障定级标准](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0048-malfunction-rating.md) · 应用开发/平台服务 · 2025-09-23
+- [工作台组件稳定性规范](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0049-inventory-management-console-component-stability-specifications.md) · 应用开发/平台服务 · 2026-11-27
+- [API接口调用规范](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0050-api-requirement.md) · 应用开发/平台服务 · 2026-11-27
+- [稳定性规范](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0051-stability-standards.md) · 应用开发/平台服务 · 2026-11-27
+- [稳定性认证标准](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0052-stabilistandards.md) · 应用开发/平台服务 · 2025-09-23
+- [前端啄木鸟监控接入指南](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0053-monitor.md) · 应用开发/平台服务 · 2025-12-18
+- [PTS服务使用指南](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0054-stress-test.md) · 应用开发/平台服务 · 2026-11-27
+- [安全测试报告指南](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0055-security-certification.md) · 应用开发/平台服务 · 2025-09-23
+- [安全准入评估指南](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0056-security-access-evaluation-guide.md) · 应用开发/平台服务 · 2026-11-27
+- [第三方企业应用安全评分标准](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0057-dingtalk-isv-application-security-score.md) · 应用开发/平台服务 · 2026-11-27
+- [准入评估检查项](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0058-entry-assessment-check-items.md) · 应用开发/平台服务 · 2025-09-23
+- [年度评估检查项](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0059-annual-assessment-inspection.md) · 应用开发/平台服务 · 2025-09-23
+- [第三方企业应用安全性认证](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0060-third-party-enterprise-application-security-certification.md) · 应用开发/平台服务 · 2026-11-27
+- [常见漏洞修复指南](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0061-common-vulnerability-fix-guide.md) · 应用开发/平台服务 · 2025-09-23
+- [安全评估及自查checklist](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0062-security-assessment-and-self-check-checklist.md) · 应用开发/平台服务 · 2025-09-23
+- [安全责任共担及安全承诺](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0063-shared-security-responsibilities-and-security-commitment-agreement.md) · 应用开发/平台服务 · 2025-09-23
+- [安全违规行为及处罚机制](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0064-security-violations-and-penalty-mechanisms.md) · 应用开发/平台服务 · 2026-11-27
+- [钉钉合作伙伴应用安全规范指南](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0065-dingtalk-partner-application-security-specification-guide.md) · 应用开发/平台服务 · 2025-09-23
+
+## 内容更新
+- [互动卡片](docs/01-应用开发/01-XOnnmGCTbn-开发指南/0057-group-chat-coolapp-interactive-card.md) · 2026-11-25 → 2026-11-30
+- [自定义机器人安全设置](docs/01-应用开发/01-XOnnmGCTbn-开发指南/0084-customize-robot-security-settings.md) · 2026-07-22 → 2026-12-04
+- [接入流程](docs/01-应用开发/01-XOnnmGCTbn-开发指南/0108-mini-app-procedures-for-authorized-logon-to-ios-applications.md) · 2026-07-02 → 2026-12-01
+- [应用使用敏感权限](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-use-sensitive-permissions.md) · 2026-08-07 → 2026-11-27
+- [常见问题](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0005-data-faq.md) · 2026-08-07 → 2026-11-27
+- [全局错误码](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0013-server-api-error-codes-1.md) · 2026-05-06 → 2026-11-27
+- [概述](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0015-sso-overview.md) · 2026-10-29 → 2026-11-27
+- [获取部门列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0081-user-management-acquires-the-list-departments.md) · 2026-05-27 → 2026-12-04
+- [企业账号概述](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0102-dedicated-account-overview.md) · 2025-09-10 → 2026-11-30
+- [更新企业账号用户信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0106-update-dedicated-accounts-information.md) · 2026-09-10 → 2026-11-30
+- [异步转译通讯录ID](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0135-asynchronous-address-book-file-content-translation.md) · 2026-07-02 → 2026-11-30
+- [新增或更新通讯录隐藏设置](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0141-update-address-book-hide-settings.md) · 2026-06-02 → 2026-11-27
+- [新增或修改限制查看通讯录设置](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0142-add-or-modify-visibility-settings-for-address-book-restrictions.md) · 2026-06-02 → 2026-11-30
+- [解除关联组织](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0147-disassociate-upstream-and-downstream-organizations.md) · 2026-06-02 → 2026-11-30
+- [批量通过伙伴组织的加入申请](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0149-apply-for-batch-addition-through-upstream-and-downstream-organizations.md) · 2026-06-01 → 2026-11-30
+- [设置伙伴组织在上下游组织内的可见范围](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0151-set-the-visible-range-of-the-branch-in-the-group-1.md) · 2026-06-01 → 2026-11-30
+- [批量通过伙伴组织的加入申请](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0158-batch-through-the-application-of-partner-organizations-to-join-contact.md) · 2026-05-26 → 2026-11-27
+- [获取上下级组织分支授权的数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0159-data-authorized-by-a-branch-of-an-associated-organization.md) · 2026-06-02 → 2026-11-27
+- [设置分支组织在主干组织内的可见范围](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0160-sets-the-visible-range-of-branch-organizations-within-the-group.md) · 2026-05-26 → 2026-11-27
+- [考勤日报生成：按天统计与多维度数据分析](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0169-obtain-the-employee-attendance-report-information.md) · 2026-09-23 → 2026-11-27
+- [更新假期规则](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0238-update-holiday-rules.md) · 2026-06-02 → 2026-11-30
+- [创建日程](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0254-create-schedule.md) · 2026-06-02 → 2026-11-27
+- [删除日程](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0255-delete-event.md) · 2026-06-02 → 2026-11-27
+- [查询单个日程详情](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0257-query-details-about-an-event.md) · 2026-06-02 → 2026-11-27
+- [查询日程列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0258-query-an-event-list.md) · 2026-06-02 → 2026-11-27
+- [通过高级查询条件获取表单实例数据（不包括子表单组件数据）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0342-obtain-form-instance-data-using-advanced-query-conditions-excluding-subform.md) · 2026-06-03 → 2026-11-27
+- [创建会议室](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0438-create-a-meeting-room.md) · 2026-06-03 → 2026-11-27
+- [删除会议室](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0439-delete-a-meeting-room.md) · 2026-06-03 → 2026-11-27
+- [更新会议室信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0440-update-meeting-room-information.md) · 2026-06-03 → 2026-11-27
+- [查询会议室列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0441-check-the-meeting-room-list.md) · 2026-06-03 → 2026-11-27
+- [查询会议室详情](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0442-check-meeting-room-details.md) · 2026-06-03 → 2026-11-27
+- [创建会议室预定黑名单](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0443-api-createbookingblacklist.md) · 2026-06-02 → 2026-11-27
+- [删除会议室预定黑名单](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0444-api-deletebookingblacklist.md) · 2026-06-02 → 2026-11-27
+- [查询视频会议设备信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0445-querying-video-conference-device-information.md) · 2026-06-02 → 2026-11-27
+- [查询视频会议设备属性信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0446-querying-video-conference-device-attribute-information.md) · 2026-06-02 → 2026-11-27
+- [发送Rooms中控API信令](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0447-api-sendcentralcontrol.md) · 2026-06-01 → 2026-11-27
+- [创建自定义屏幕模板](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0454-api-createdevicecustomtemplate.md) · 2026-06-02 → 2026-11-27
+- [删除自定义屏幕模板](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0455-api-deletedevicecustomtemplate.md) · 2026-06-02 → 2026-11-27
+- [更新自定义屏幕模板](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0456-api-updatedevicecustomtemplate.md) · 2026-06-02 → 2026-11-27
+- [查询自定义屏幕信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0457-api-querydevicecustomtemplate.md) · 2026-06-02 → 2026-11-27
+- [查询自定义屏幕模板列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0458-api-querylistdevicecustomscreentemplate.md) · 2026-06-02 → 2026-11-27
+- [发起审批实例](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0498-create-an-approval-instance.md) · 2026-06-03 → 2026-11-27
+- [授权预览审批附件](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0504-official-authorized-preview-approval-attachment.md) · 2026-06-03 → 2026-11-27
+- [创建或更新审批模板](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0511-create-orupdate-the-approval-template-new.md) · 2026-06-03 → 2026-11-27
+- [获取模板code](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0512-obtain-the-template-code.md) · 2026-06-02 → 2026-11-27
+- [删除模板](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0513-self-owned-approval-deletion-template.md) · 2026-06-03 → 2026-11-27
+- [创建实例](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0514-create-a-ticket-approval-instance.md) · 2026-06-03 → 2026-11-27
+- [更新实例状态](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0515-update-instance-status.md) · 2026-06-03 → 2026-11-27
+- [批量更新实例状态](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0516-self-owned-batch-update-of-instance-status.md) · 2026-06-03 → 2026-11-27
+- [创建流程中心待处理任务](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0517-create-pending-tasks-in-process-center.md) · 2026-06-02 → 2026-11-27
+- [查询通过流程中心集成的OA审批任务](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0518-query-oa-approval-tasks-integrated-through-process-center.md) · 2026-06-03 → 2026-11-27
+- [更新流程中心任务状态](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0519-update-process-center-task-status.md) · 2026-06-02 → 2026-11-27
+- [批量取消流程中心待处理任务](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0520-cancel-multiple-oa-approval-tasks.md) · 2026-06-02 → 2026-11-27
+- [清理OA审批数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0521-clear-oa-approval-data.md) · 2026-06-03 → 2026-11-27
+- [批量获取表单模板schema（包含表单和流程配置信息）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0522-api-premiumqueryschemaandprocessbycodelist.md) · 2026-06-03 → 2026-11-30
+- [归档审批实例](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0523-api-archiveprocessinstance.md) · 2026-06-03 → 2026-11-30
+- [保存流程中心外部集成审批实例](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0544-api-premiumexternalintegrationprocessinstance.md) · 2026-06-03 → 2026-11-27
+- [创建或更新数据表单模板](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0546-api-premiumsaveform.md) · 2026-06-03 → 2026-11-30
+- [删除行](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0575-delete-row.md) · 2026-06-04 → 2026-11-27
+- [删除列](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0576-delete-column.md) · 2026-06-04 → 2026-11-27
+- [设置自动行高](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0577-set-row-height-automatically.md) · 2026-06-04 → 2026-11-27
+- [批量设置列宽](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0578-api-setcolumnswidth.md) · 2026-06-02 → 2026-11-27
+- [批量设置行高](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0579-api-setrowsheight.md) · 2026-06-02 → 2026-11-27
+- [工作表中追加行](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0580-append-line.md) · 2026-06-04 → 2026-11-27
+- [设置行隐藏或显示](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0581-set-row-visibility.md) · 2026-06-04 → 2026-11-27
+- [设置列隐藏或显示](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0582-set-column-visibility.md) · 2026-06-04 → 2026-11-27
+- [指定行上方插入若干行](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0583-insert-rows-before-rows.md) · 2026-06-04 → 2026-11-27
+- [指定列左侧插入若干列](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0584-insert-column-before-column.md) · 2026-06-04 → 2026-11-27
+- [创建筛选](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0585-api-createfilter.md) · 2026-06-04 → 2026-11-27
+- [更新筛选](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0586-api-updatefilter.md) · 2026-06-04 → 2026-11-27
+- [删除筛选](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0587-api-deletefilter.md) · 2026-06-04 → 2026-11-27
+- [获取筛选](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0588-api-getfilter.md) · 2026-06-08 → 2026-11-27
+- [筛选排序](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0589-api-sortfilter.md) · 2026-06-04 → 2026-11-27
+- [设置筛选条件](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0590-api-setfiltercriteria.md) · 2026-06-04 → 2026-11-27
+- [删除筛选条件](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0591-api-clearfiltercriteria.md) · 2026-06-04 → 2026-11-27
+- [创建工作表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0592-create-a-worksheet.md) · 2026-06-04 → 2026-11-27
+- [更新工作表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0593-update-worksheet.md) · 2026-06-04 → 2026-11-27
+- [删除工作表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0594-delete-classic-workbooks.md) · 2026-06-04 → 2026-11-27
+- [获取工作表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0595-obtain-worksheet-properties.md) · 2026-06-04 → 2026-11-27
+- [获取所有工作表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0596-obtain-all-worksheets.md) · 2026-06-04 → 2026-11-27
+- [创建条件格式规则](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0597-create-conditional-formatting-rules.md) · 2026-06-04 → 2026-11-27
+- [创建筛选视图](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0598-api-createfilterview.md) · 2026-06-04 → 2026-11-27
+- [更新筛选视图](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0599-api-updatefilterview.md) · 2026-06-04 → 2026-11-27
+- [删除筛选视图](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0600-api-deletefilterview.md) · 2026-06-04 → 2026-11-27
+- [获取筛选视图列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0601-api-getfilterviews.md) · 2026-06-04 → 2026-11-27
+- [设置筛选视图条件](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0602-api-setfilterviewcriteria.md) · 2026-06-04 → 2026-11-27
+- [删除筛选视图条件](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0603-api-clearfilterviewcriteria.md) · 2026-06-04 → 2026-11-27
+- [创建浮动图片](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0604-api-createfloatimage.md) · 2026-06-02 → 2026-11-27
+- [更新浮动图片](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0605-api-updatefloatimage.md) · 2026-06-02 → 2026-11-27
+- [删除浮动图片](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0606-api-deletefloatimage.md) · 2026-06-02 → 2026-11-27
+- [合并单元格](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0607-merge-cells.md) · 2026-06-04 → 2026-11-27
+- [插入下拉列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0608-insert-drop-down-list.md) · 2026-06-04 → 2026-11-27
+- [删除下拉列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0609-delete-drop-down-list.md) · 2026-06-04 → 2026-11-27
+- [获取单元格区域](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0610-get-cell-properties.md) · 2026-06-04 → 2026-11-27
+- [更新单元格区域](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0611-update-cell-properties.md) · 2026-06-04 → 2026-11-27
+- [查找工作表中的单元格](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0612-find-the-next-eligible-cell.md) · 2026-06-03 → 2026-11-27
+- [查找所有符合条件的单元格](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0613-find-all-matching-cells.md) · 2026-06-04 → 2026-11-27
+- [清除单元格区域内数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0614-clear-cell-data.md) · 2026-06-04 → 2026-11-27
+- [清除单元格区域内所有内容](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0615-clear-all.md) · 2026-06-08 → 2026-11-27
+- [新建知识库](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0622-new-knowledge-base.md) · 2026-06-02 → 2026-11-27
+- [获取知识库](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0623-obtain-the-knowledge-base.md) · 2026-06-02 → 2026-11-27
+- [置顶知识库](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0624-api-pinspace.md) · 2026-06-02 → 2026-11-27
+- [获取知识库列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0625-get-knowledge-base-list.md) · 2026-06-10 → 2026-11-27
+- [批量获取知识库](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0626-batch-acquisition-of-knowledge-base.md) · 2026-06-02 → 2026-11-27
+- [知识库转交所有者](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0627-api-handoveryworkspace.md) · 2026-06-03 → 2026-11-27
+- [获取我的文档知识库信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0628-get-my-documents.md) · 2026-06-02 → 2026-11-27
+- [消息发送与接收类型](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0696-robot-message-type.md) · 2026-05-15 → 2026-11-27
+- [机器人发送群聊消息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0713-the-robot-sends-a-group-message.md) · 2026-07-14 → 2026-11-30
+- [发送群助手消息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0758-group-template-robot-message.md) · 2026-07-14 → 2026-11-30
+- [AI卡片流式更新](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0782-api-streamingupdate.md) · 2026-06-04 → 2026-11-30
+- [常见问题](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md) · 2026-08-04 → 2026-12-04
+- [专属小红点推送](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0848-push-a-red-dot-to-the-micro-application.md) · 2026-06-04 → 2026-11-30
+- [更新企业内部应用](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0861-update-internal-h5-applications.md) · 2026-07-14 → 2026-11-30
+- [获取内购商品SKU页面地址](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0883-obtain-the-address-of-the-product-sku-details-page.md) · 2026-06-08 → 2026-11-27
+- [更新员工花名册信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0940-intelligent-personnel-update-employee-file-information.md) · 2026-05-29 → 2026-11-30
+- [查询任务分组](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1042-query-task-grouping.md) · 2026-10-19 → 2026-11-30
+- [创建签署流程](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1162-use-the-api-to-initiate-a-signature-process.md) · 2026-06-04 → 2026-11-27
+- [获取签署人签署地址](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1163-get-signatory-address.md) · 2026-06-04 → 2026-11-27
+- [获取流程的签署详情](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1164-get-the-details-of-process-signing.md) · 2026-06-04 → 2026-11-27
+- [获取发起签署任务的地址](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1165-obtain-the-address-used-to-initiate-a-signed-task.md) · 2026-06-04 → 2026-11-27
+- [获取流程任务用印审批列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1166-obtains-the-print-approval-list-for-process-tasks.md) · 2026-06-04 → 2026-11-27
+- [获取流程详细信息及操作记录](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1167-obtains-the-task-details.md) · 2026-06-04 → 2026-11-27
+- [获取流程任务的所有合同列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1168-get-a-list-of-all-contracts-for-the-process-task.md) · 2026-06-03 → 2026-11-27
+- [计件报工基本使用流程](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1183-basic-use-process-of-a-piece-report-worker.md) · 2026-07-20 → 2026-11-30
+- [查询看鉴记录详情](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1292-api-getkanjianrecord.md) · 2026-11-17 → 2026-12-01
+- [创建看鉴任务](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1297-api-createkanjiantask.md) · 2026-11-17 → 2026-12-01
+- [更新看鉴主任务](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1299-api-updatekanjiantask.md) · 2026-11-17 → 2026-12-01
+- [分页查询看鉴任务列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1300-api-listkanjiantasks.md) · 2026-11-17 → 2026-12-01
+- [查询看鉴主任务详情及子任务列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1301-api-getkanjiantask.md) · 2026-11-17 → 2026-12-01
+- [钉工牌通知消息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1316-dingtalk-badge-notification-message.md) · 2026-06-04 → 2026-11-27
+- [解码钉工牌电子码](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1320-decoding-dingtalk-payment-code.md) · 2026-06-04 → 2026-11-30
+- [根据unionId获取客户信息流程](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1353-retrieves-customer-information-based-on-the-union-id.md) · 2026-07-21 → 2026-11-27
+- [不纳入调用量限制的接口清单](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1444-basic-interfaces-such-as-log-off-and-address-book.md) · 2026-07-22 → 2026-11-27
+- [关于新增OA审批高级版专享OpenAPI和解决方案的说明](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1452-description-of-new-oa-approval-premium-exclusive-openapi-and-solutions.md) · 2026-07-22 → 2026-11-27
+- [查询直播的观看数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1504-queries-the-playback-data-of-a-live-stream.md) · 2026-08-25 → 2026-11-27
+- [发起审批实例](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1529-oa-approval-initiates-approval-instances.md) · 2025-12-05 → 2026-11-27
+- [获取日志统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1560-query-log-statistics.md) · 2026-08-25 → 2026-11-27
+- [文件上传流程](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1581-example-of-the-file-upload-sdk.md) · 2026-08-25 → 2026-11-27
+- [创建企业内部应用H5微应用](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1618-create-an-h5-microapplication.md) · 2026-08-25 → 2026-11-27
+- [获取员工花名册字段信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1622-intelligent-personnel-obtain-employee-roster-information.md) · 2026-08-25 → 2026-11-30
+- [任务中心](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1689-yida-task-center.md) · 2026-08-27 → 2026-11-30
+- [钉钉云迁移聚石塔](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1714-migrate-data-from-dingtalk-to-alibaba-cloud-1.md) · 2026-08-27 → 2026-11-27
+- [接入常见问题](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1717-access-common-problems.md) · 2026-08-27 → 2026-11-27
+- [充值/退款等财务问题](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1719-financial-problems-such-as-recharge-refund.md) · 2026-08-27 → 2026-11-27
+- [批量获取钉钉运动数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1755-queries-the-number-of-dingtalk-movement-steps-of-multiple-users.md) · 2026-08-27 → 2026-11-27
+- [获取个人或部门钉钉运动数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1756-queries-individual-or-department-dingtalk-exercise-steps.md) · 2026-08-27 → 2026-11-27
+- [获取视频直播明细列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1757-queries-the-details-list-of-apsaravideo-live.md) · 2026-08-27 → 2026-11-27
+- [获取视频直播观看人员列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1758-query-users-of-apsaravideo-live.md) · 2026-08-27 → 2026-11-27
+- [获取企业视频直播统计列表（部门维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1759-live-broadcast-summary-statistics-of-key-account-departments.md) · 2026-08-27 → 2026-11-27
+- [获取企业视频直播统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1760-query-live-streaming-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业某天的视频会议统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1761-video-conferencing-statistics-query-v2-for-key-accounts.md) · 2026-08-27 → 2026-11-27
+- [获取企业某天的所有部门视频会议统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1762-video-conferencing-statistics-list-for-key-accounts-and-departments.md) · 2026-08-27 → 2026-11-27
+- [获取企业视频会议明细列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1763-video-conference-details-for-key-accounts.md) · 2026-08-27 → 2026-11-27
+- [获取视频会议详情](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1764-get-details-of-the-video-conference.md) · 2026-08-27 → 2026-11-27
+- [获取企业某天的所有部门电话会议统计列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1765-major-customer-department-dimension-teleconference-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业电话会议明细列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1766-major-account-conference-call-details-list.md) · 2026-08-27 → 2026-11-27
+- [获取企业某天的电话会议数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1767-major-customer-teleconference-statistics-interface.md) · 2026-08-27 → 2026-11-27
+- [获取企业各类群组创建情况](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1768-api-for-obtaining-the-creation-status-of-various-groups.md) · 2026-08-27 → 2026-11-27
+- [获取企业聊天数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1769-chat-data-statistics-query-for-key-accounts.md) · 2026-08-27 → 2026-11-27
+- [获取企业部门聊天数据（部门维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1770-dingtalk-chat-information-in-key-accounts.md) · 2026-08-27 → 2026-11-27
+- [获取企业应用访问情况](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1771-queries-the-daily-usage-summary-of-microapplications-in-an-enterprise.md) · 2026-08-27 → 2026-11-27
+- [统计企业活跃用户](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1772-query-for-dau-statistics.md) · 2026-08-27 → 2026-11-27
+- [企业活跃用户统计列表（部门维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1773-query-the-statistics-of-active-users-in-a-department-of.md) · 2026-08-27 → 2026-11-27
+- [查询企业通讯录未激活用户列表](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1774-queries-the-list-of-inactive-accounts-in-the-key-account.md) · 2026-08-27 → 2026-11-27
+- [获取企业DING使用数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1775-enterprise-ding-quantity-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业DING使用数据（部门维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1776-query-the-departmental-transmission-status-of-key-clients.md) · 2026-08-27 → 2026-11-27
+- [获得组织维度日程相关信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1777-queries-the-number-of-people-who-have-created-an-event.md) · 2026-08-27 → 2026-11-27
+- [获得企业创建日志相关信息（部门维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1778-obtains-information-about-a-created-enterprise-log-from-the-department.md) · 2026-08-27 → 2026-11-27
+- [获得企业创建日志相关信息（组织维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1779-obtains-information-about-a-created-enterprise-log-from-the-organization.md) · 2026-08-27 → 2026-11-27
+- [获得用户创建文档数和创建文档人数（部门维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1780-obtain-departmental-dimensions-documents-created-people-creating.md) · 2026-08-27 → 2026-11-27
+- [获取用户创建文档数和创建文档人数（组织维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1781-queries-the-number-dingtalk-documents-created-per-day-in-an.md) · 2026-08-27 → 2026-11-27
+- [获取发布智能填表数量和使用智能填表人数（部门维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1782-obtains-the-number-of-tables-published-by-the-enterprise-from.md) · 2026-08-27 → 2026-11-27
+- [获取企业发布智能填表数（组织维度）](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1783-queries-the-number-of-tables-published-in-an-organization.md) · 2026-08-27 → 2026-11-27
+- [获取互动服务窗相关数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1784-queries-the-data-about-the-interactive-service-window.md) · 2026-08-27 → 2026-11-27
+- [获取年报数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1785-obtain-annual-report-data.md) · 2026-08-27 → 2026-11-27
+- [获取用户月活跃数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1786-retrieves-the-user-s-monthly-active-data.md) · 2026-08-27 → 2026-11-27
+- [获取未活跃用户登录明细](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1787-obtains-the-logon-details-of-inactive-users.md) · 2026-08-27 → 2026-11-27
+- [获取用户版本分布情况](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1788-queries-the-distribution-of-user-versions.md) · 2026-08-27 → 2026-11-27
+- [获取企业待办统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1789-obtains-the-to-do-statistics-of-an-enterprise.md) · 2026-08-27 → 2026-11-27
+- [获取企业日程统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1790-queries-enterprise-schedule-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业钉盘统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1791-obtains-the-statistics-on-enterprise-dingtalk-trays.md) · 2026-08-27 → 2026-11-27
+- [获取数字区县组织信息](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1792-querydigitaldistrictorginfo-api-reference.md) · 2026-08-27 → 2026-11-27
+- [获取企业单聊统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1793-queries-the-statistics-on-one-time-enterprise-chats.md) · 2026-08-27 → 2026-11-27
+- [获取企业群聊统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1794-obtain-enterprise-group-chat-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业日志统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1795-obtain-enterprise-log-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业邮箱统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1796-queries-enterprise-email-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业文档统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1797-get-enterprise-document-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业签到统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1798-queries-enterprise-check-in-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业公告统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1799-queries-corporate-announcement-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业考勤统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1800-queries-enterprise-attendance-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业审批统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1801-obtains-enterprise-approval-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业发红包统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1802-obtains-the-statistics-on-red-packets-issued-by-enterprises.md) · 2026-08-27 → 2026-11-27
+- [获取企业群直播统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1803-obtains-the-live-stream-statistics-for-an-enterprise-group.md) · 2026-08-27 → 2026-11-27
+- [获取企业全员圈统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1804-obtains-the-statistical-data-of-all-employees-of-an-enterprise.md) · 2026-08-27 → 2026-11-27
+- [获取企业用户在线统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1805-retrieve-online-statistics-of-enterprise-users.md) · 2026-08-27 → 2026-11-27
+- [获取企业电话会议统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1806-get-enterprise-teleconference-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业视频会议统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1807-get-enterprise-video-conference-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业接收红包统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1808-queries-the-red-envelope-receiving-statistics-of-an-enterprise.md) · 2026-08-27 → 2026-11-27
+- [获取企业钉钉运动统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1809-queries-dingtalk-movement-statistics.md) · 2026-08-27 → 2026-11-27
+- [获取企业员工类型统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1810-obtains-statistics-on-employee-types.md) · 2026-08-27 → 2026-11-27
+- [获取企业DING发送统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1811-obtain-sending-statistics-of-an-enterprise-ding.md) · 2026-08-27 → 2026-11-27
+- [获取企业用户激活状态统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1812-obtains-statistics-on-user-activation-status.md) · 2026-08-27 → 2026-11-27
+- [获取企业DING接收及评论统计数据](docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1813-obtain-statistics-on-receiving-and-comments-of-enterprise-ding.md) · 2026-08-27 → 2026-11-27
+- [JSAPI总览](docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0431-mini-program-jsapi-overview.md) · 2026-09-01 → 2026-11-30
+- [获取Wi-Fi列表](docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0638-get-wi-fi-list.md) · 2026-09-01 → 2026-11-30
+- [创建地图对象MapContext](docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0646-create-the-map-object-mapcontex.md) · 2026-09-01 → 2026-11-30
+- [小程序可用微应用JSAPI列表](docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0713-the-list-of-js-api-operations-that-can-be-called.md) · 2025-09-17 → 2026-11-27
+- [JSAPI总览](docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0714-jsapi-overview-1.md) · 2026-09-02 → 2026-11-30
+- [根据openConversationId跳转到对应会话](docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0771-redirects-to-the-specified-session-based-on-the-openconversationid.md) · 2026-09-02 → 2026-11-27
+- [事件订阅总览](docs/01-应用开发/04-LFcRvVD08N-事件订阅/0002-org-event-overview.md) · 2026-11-17 → 2026-11-27
+- [配置Stream推送](docs/01-应用开发/04-LFcRvVD08N-事件订阅/0259-stream.md) · 2026-09-02 → 2026-11-27
+- [配置RDS推送（推荐）](docs/01-应用开发/04-LFcRvVD08N-事件订阅/0336-configure-rds-push-table.md) · 2026-09-02 → 2026-11-27
+- [钉钉DWS权限管控指南](docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md) · 2026-10-29 → 2026-11-27
+- [更新日志](docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0029-dws-cli-log.md) · 2026-11-20 → 2026-11-27
+- [创建私有部署服务](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0027-create-a-private-deployment-service.md) · 2026-08-25 → 2026-11-27
+- [技术规范](docs/01-应用开发/07-TjCzIgfQs3-平台服务/0033-technical-specification-for-dingtalk-product-solution-provider.md) · 2026-08-19 → 2026-11-27
+- [Token鉴权](docs/02-连接平台/02-XdgyZifJkr-我的连接/0021-token-authentication-1.md) · 2026-07-27 → 2026-11-27
+- [成为连接平台管理员](docs/02-连接平台/04-5Mr1FuwILo-配置中心/0002-become-a-connected-platform-administrator-1.md) · 2026-07-24 → 2026-11-27
+- [管理连接项目](docs/02-连接平台/04-5Mr1FuwILo-配置中心/0004-manage-project-members.md) · 2026-07-24 → 2026-11-27
+- [OA审批通过后发布公告](docs/02-连接平台/05-gUzBRSLRRd-连接器中心/0012-announcement-approval.md) · 2026-07-30 → 2026-11-27
+- [翻译文本内容](docs/02-连接平台/05-gUzBRSLRRd-连接器中心/0013-translate-text-content.md) · 2026-05-19 → 2026-11-30
+- [连接器配置](docs/02-连接平台/05-gUzBRSLRRd-连接器中心/0019-connector-configuration.md) · 2026-01-22 → 2026-12-04
+- [表单加载外部数据源](docs/02-连接平台/05-gUzBRSLRRd-连接器中心/0021-load-external-source.md) · 2026-01-22 → 2026-11-27
+- [表单提交时校验](docs/02-连接平台/05-gUzBRSLRRd-连接器中心/0022-verification-submission.md) · 2026-01-22 → 2026-11-27
+- [表单数据同步到外部系统](docs/02-连接平台/05-gUzBRSLRRd-连接器中心/0023-synchronize-form-system.md) · 2026-01-22 → 2026-11-27
+- [OA审批场景接入子流程](docs/02-连接平台/05-gUzBRSLRRd-连接器中心/0024-oa-approval-integration.md) · 2026-01-22 → 2026-11-27
+- [接入流程](docs/05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0022-interactive-card-usage-example.md) · 2026-08-07 → 2026-11-30
+- [面板介绍](docs/05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0024-outline-tree-panel.md) · 2026-08-05 → 2026-11-27
+- [JSON 构建卡片](docs/05-互动卡片/03-lHGhOeTVdR-JSON-构建卡片（AI）/0001-json-build-card.md) · 2026-10-29 → 2026-12-04
+- [设计规范](docs/05-互动卡片/03-lHGhOeTVdR-JSON-构建卡片（AI）/0012-json-card-design-specification.md) · 2026-09-30 → 2026-11-27
+- [开发 Android 插件](docs/06-专属版客户端插件/02-sakFIe9HDV-Android-插件/0001-process-overview.md) · 2026-08-12 → 2026-11-27
+- [计费模型](docs/07-数据资产/01-fIz0pQ6X4y-平台介绍/0005-billing-model-1.md) · 2026-06-02 → 2026-11-27
+- [数据资产接口调整说明](docs/07-数据资产/01-fIz0pQ6X4y-平台介绍/0006-data-asset-interface-adjustment-description-1.md) · 2025-09-23 → 2026-11-27
+- [概述](docs/08-工作台/01-ECKYIf1yqx-平台介绍/0001-custom-workbench-and-self-built-components.md) · 2026-08-19 → 2026-11-30
+- [组件监控](docs/08-工作台/02-Qzb8Lpee2t-使用教程/0010-component-monitoring-1.md) · 2025-10-22 → 2026-11-27
+- [三方 工作台卡片的创建和使用](docs/08-工作台/02-Qzb8Lpee2t-使用教程/0017-creation-and-use-of-tripartite-ecological-cards.md) · 2026-08-19 → 2026-11-27
+- [开发规范](docs/08-工作台/02-Qzb8Lpee2t-使用教程/0026-development-specification.md) · 2026-08-19 → 2026-11-30
+
+## 目录位置移动（内容未变）
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0017-cooperation-process-of-customized-services-from-product-solution-providers.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0001-cooperation-process-of-customized-services-from-product-solution-providers.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0018-customize-application-development-process.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0002-customize-application-development-process.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0019-step-1-apply-to-become-a-dingtalk-customization-service-provider-1.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0003-step-1-apply-to-become-a-dingtalk-customization-service-provider-1.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0020-step-2-a-service-provider-initiates-a-custom-console-commission-1.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0004-step-2-a-service-provider-initiates-a-custom-console-commission-1.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0021-step-3-the-service-provider-receives-the-order-and-completes-1.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0005-step-3-the-service-provider-receives-the-order-and-completes-1.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0022-step-4-the-service-provider-designs-and-builds-the-workbench-1.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0006-step-4-the-service-provider-designs-and-builds-the-workbench-1.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0023-step-5-the-customer-confirms-and-releases-the-results-1.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0007-step-5-the-customer-confirms-and-releases-the-results-1.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0024-step-6-modify-solution-1.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0008-step-6-modify-solution-1.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0025-step-7-export-console-list-from-service-providers-1.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0009-step-7-export-console-list-from-service-providers-1.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0026-exclusive-industry-version-isv-cooperation-full-process-guidelines.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0010-exclusive-industry-version-isv-cooperation-full-process-guidelines.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0027-isv-cooperation-guide.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0011-isv-cooperation-guide.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0028-become-an-application-service-provider.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0029-application-development-and-self-inspection.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0013-application-development-and-self-inspection.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0030-submit-your-product-to-the-shelves.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0014-submit-your-product-to-the-shelves.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0031-application-market-open-capability-access.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0015-application-market-open-capability-access.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0032-platform-charging-rules.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0016-platform-charging-rules.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0033-beneficiary-account-number.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0017-beneficiary-account-number.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0034-transaction-test.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0018-transaction-test.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0035-platform-rule.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0019-platform-rule.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0036-learning-platform-of-product-solution-provider.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0020-learning-platform-of-product-solution-provider.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0037-traffic-management.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0021-traffic-management.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0038-application-management.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0022-application-management.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0039-platform-marketing-promotion.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0023-platform-marketing-promotion.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0040-tianyuan-system.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0024-tianyuan-system.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0041-customer-management.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0025-customer-management.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0042-transaction-management.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0026-transaction-management.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0002-open-platform-developer-service-agreement.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0029-open-platform-developer-service-agreement.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0003-dingtalk-service-agreement-with-customized-service-providers.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0030-dingtalk-service-agreement-with-customized-service-providers.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0004-dingtalk-software-vendor-cooperation-service-agreement.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0031-dingtalk-software-vendor-cooperation-service-agreement.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0005-design-specification-for-dingtalk-product-solution-provider.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0032-design-specification-for-dingtalk-product-solution-provider.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0007-safety-specification-for-dingtalk-product-solution-providers.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0034-safety-specification-for-dingtalk-product-solution-providers.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0008-dingtalk-product-solution-provider-margin-specification.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0035-dingtalk-product-solution-provider-margin-specification.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0009-become-sales-service-provider.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0036-become-sales-service-provider.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0010-xblw3k.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0037-xblw3k.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0011-delivery-service-provider-cooperation-guide.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0038-delivery-service-provider-cooperation-guide.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0012-dingtalk-product-solution-provider-entry-specification.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0039-dingtalk-product-solution-provider-entry-specification.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0013-access-requirements.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0040-access-requirements.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0014-personalapp-commercial-release.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0041-personalapp-commercial-release.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0015-product-design-specification.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0042-product-design-specification.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0016-product-installation-process.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0043-product-installation-process.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0044-ngliko.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0066-ngliko.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0045-mr22h2.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0067-mr22h2.md
+- docs/01-应用开发/07-TjCzIgfQs3-平台服务/0046-eupgs5.md → docs/01-应用开发/07-TjCzIgfQs3-平台服务/0068-eupgs5.md
+
+## 后续动作
+- 结构层（index/ graph/ meta/kb_manifest）：--apply 已全量重建；未 --apply 则本报告仅供预览。
+- 认知层（index/TOPICS.md）：对照上面清单，凡命中 TOPICS 引用的文档（可用 `rg <path> index/TOPICS.md` 与 `graph/links.jsonl` 反查），由 LLM 复核该主题条目是否要改写。

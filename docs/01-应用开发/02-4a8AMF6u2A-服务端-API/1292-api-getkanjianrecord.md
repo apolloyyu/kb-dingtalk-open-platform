@@ -7,16 +7,16 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "视听智能服务 > DingTalk BV > 看鉴记录 > 查询看鉴记录详情"
 doc_id: "doc_e287c1a5c4114e43"
-updated_at: "2026-11-17 17:35:09"
+updated_at: "2026-12-01 14:05:48"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-getkanjianrecord
 > Path: 应用开发 / 服务端 API / 视听智能服务 > DingTalk BV > 看鉴记录 > 查询看鉴记录详情
-> Updated: 2026-11-17 17:35:09
+> Updated: 2026-12-01 14:05:48
 
 # 查询看鉴记录详情
 
-调用本接口，按记录 ID 查询看鉴 BV 记录详情，返回基础信息、媒体地址、分析版本、AI 描述和当前分析版本生成的总结报告。未生成总结时该字段为空。
+调用本接口，按记录 ID 查询看鉴 BV 记录详情，返回基础信息、媒体地址、分析版本、AI 描述和当前分析版本生成的总结报告。
 
 ## **请求**
 
@@ -450,12 +450,19 @@ namespace AlibabaCloud.SDK.Sample
 | recordId | String | 记录 ID。 |
 | reportContent | String | 主任务配置的报告要求文本，不是生成的报告。 |
 | startTime | Long | 录制开始时间，毫秒时间戳。 |
-| status | String | 记录状态   - **uploading**：上传中 - **uploaded**：已上传 - **pendingAnalysis**：待分析 - **analyzed**：已分析 - **aiSummaried**：已总结 |
+| status | String | 记录状态：   - **uploading**：上传中 - **uploaded**：已上传 - **pendingAnalysis**：待分析 - **analyzed**：已分析 - **aiSummaried**：已总结 |
 | thumbnailUrl | String | 封面临时签名 URL。 |
 | title | String | 记录标题。 |
 | uploadProgress | Long | 上传进度百分比。 |
 | versionNo | Long | 分析版本号。 |
-| summary | String | 看鉴总结。 |
+| summary | String | 看鉴总结，未生成总结时该字段为空。 |
+| fields | Array | 结构化字段。 |
+| id | String | 字段标识，与任务 `reportFields.id` 对齐。 |
+| label | String | 要求名称。 |
+| type | String | 字段类型：   - **number**：数字 - **single\_select**：单选 - **multi\_select**：多选 - **string**：文本 |
+| listVisible | Boolean | 列表是否透出：   - **true**：列表透出 - **false**：列表不透出 |
+| value | Any | FILLED 时为数字、字符串或字符串数组，`NO_EVIDENCE`、`FAILED` 为 null。 |
+| status | String | 结构化字段提取结果：   - **FILLED**：已提取到符合该字段类型的值。 - **NO\_EVIDENCE**：已完成该字段提取，记录材料中没有足够依据可填。 - **FAILED**：该字段未能生成有效结果。 |
 
 ### **响应体示例**
 
@@ -481,7 +488,15 @@ Content-Type:application/json
     "title" : "store-check",
     "uploadProgress" : 100,
     "versionNo" : 1,
-    "summary" : "store check passed"
+    "summary" : "store check passed",
+    "fields" : [ {
+      "id" : "f1",
+      "label" : "迎宾情况",
+      "type" : "single_select",
+      "listVisible" : false,
+      "value" : "有异常",
+      "status" : "FILLED"
+    } ]
   }
 }
 ```

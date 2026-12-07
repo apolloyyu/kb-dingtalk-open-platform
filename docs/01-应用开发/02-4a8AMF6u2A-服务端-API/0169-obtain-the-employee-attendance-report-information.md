@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 集成方案 > 考勤日报生成：按天统计与多维度数据分析"
 doc_id: "0nxu85pR9m"
-updated_at: "2026-09-23 12:04:30"
+updated_at: "2026-11-27 18:12:09"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-the-employee-attendance-report-information
 > Path: 应用开发 / 服务端 API / 考勤 > 集成方案 > 考勤日报生成：按天统计与多维度数据分析
-> Updated: 2026-09-23 12:04:30
+> Updated: 2026-11-27 18:12:09
 
 # 考勤日报生成：按天统计与多维度数据分析
 
@@ -111,10 +111,10 @@ updated_at: "2026-09-23 12:04:30"
 
 在实施方案前，需满足以下条件：
 
-- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](https://open.dingtalk.com/document/dingstart/create-application.md)。
+- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 - **权限要求**：拥有钉钉企业管理员或子管理员权限。
 - **开发环境**：已安装Java开发环境（JDK1.6及以上）及Maven构建工具。
-- **SDK准备**：下载钉钉服务端SDK，详情参见[服务端SDK下载](https://open.dingtalk.com/document/development/download-server-side-sdk)，支持Java/Python/Go等多语言。
+- **SDK准备**：下载钉钉服务端SDK，详情参见[服务端SDK下载](0002-download-the-server-side-sdk.md)，支持Java/Python/Go等多语言。
 - **智能统计开启**：确认企业考勤打卡应用已开启智能统计能力（旧版UI可能未开启，需调用接口确认）。
 
 ### 代码实现

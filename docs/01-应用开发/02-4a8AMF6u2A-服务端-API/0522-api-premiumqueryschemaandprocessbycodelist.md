@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 高级版专享接口 > 官方 OA 审批 > 审批表单 > 批量获取表单模板schema（包含表单和流程配置信息）"
 doc_id: "lBZGzTMZie"
-updated_at: "2026-06-03 10:12:42"
+updated_at: "2026-11-30 14:43:14"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-premiumqueryschemaandprocessbycodelist
 > Path: 应用开发 / 服务端 API / OA 审批 > 高级版专享接口 > 官方 OA 审批 > 审批表单 > 批量获取表单模板schema（包含表单和流程配置信息）
-> Updated: 2026-06-03 10:12:42
+> Updated: 2026-11-30 14:43:14
 
 # 批量获取表单模板schema（包含表单和流程配置信息）
 
@@ -20,13 +20,11 @@ updated_at: "2026-06-03 10:12:42"
 
 ## **接口调用说明**
 
-当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景。[查看全部专享OpenAPI](https://open.dingtalk.com/document/orgapp/description-of-new-oa-approval-premium-exclusive-openapi-and-solutions#a56c9869e4v0i)。
+当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景。[查看全部专享OpenAPI](1452-description-of-new-oa-approval-premium-exclusive-openapi-and-solutions.md)。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/premium/processes/schemas/batchQuery |
 | HTTP Method | POST |

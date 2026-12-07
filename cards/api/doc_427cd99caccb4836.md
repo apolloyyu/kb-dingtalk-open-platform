@@ -20,16 +20,19 @@ permissions: Dvi.KanJian.Task.Write
 
 ## Body
 - description (String, required): 任务描述，作为任务指令。
-- executorUserIds (Array of String, required): 执行者。
+- executorUserIds (Array of String, required): 执行人 userId 列表。 **[!NOTE]** 至少 1 个本企业员工，空白值和重复值会被忽略，操作人不会自动加入。
 - operatorUserId (String, required): 操作人 userId，作为任务创建人。
-- adminUserIds (Array of String, required): 管理员userId。
-- optional: subTasks(Array), instruction(String), name(String), taskId(String), reportContent(String)
+- adminUserIds (Array of String, required): 任务管理员 userId 列表。 **[!NOTE]** 不含创建人，创建人始终是管理员，空白值和重复值会被忽略。
+- optional: subTasks(Array), instruction(String), name(String), taskId(String), reportContent(String), reportFields(Array), id(String), label(String), requirement(String), type(String), listVisible(Boolean), options(Array)
 
 ## Returns
 - optional: result(Object), taskId(String)
 
 ## Limits
-- none stated
+- 执行人 userId 列表。 **[!NOTE]** 至少 1 个本企业员工，空白值和重复值会被忽略，操作人不会自动加入。
+- 要求名称，默认最多 10 字。
+- 口径说明，默认最多 1000 字。
+- 选项，默认最多 10 项。
 
 source_url: https://open.dingtalk.com/document/development/api-createkanjiantask
-updated_at: 2026-11-17 17:35:15
+updated_at: 2026-12-01 14:05:49

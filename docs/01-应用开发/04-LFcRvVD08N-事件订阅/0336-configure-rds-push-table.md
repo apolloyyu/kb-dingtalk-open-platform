@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "事件订阅"
 breadcrumb: "历史文档（不推荐） > RDS推送/SyncHTTP推送 > 配置数据推送 > 配置RDS推送（推荐）"
 doc_id: "lcBu5OMCIz"
-updated_at: "2026-09-02 18:14:51"
+updated_at: "2026-11-27 18:15:16"
 ---
 
 > Source: https://open.dingtalk.com/document/development/configure-rds-push-table
 > Path: 应用开发 / 事件订阅 / 历史文档（不推荐） > RDS推送/SyncHTTP推送 > 配置数据推送 > 配置RDS推送（推荐）
-> Updated: 2026-09-02 18:14:51
+> Updated: 2026-11-27 18:15:16
 
 # 配置RDS推送（推荐）
 
@@ -70,7 +70,7 @@ updated_at: "2026-09-02 18:14:51"
 
    > **[!NOTE]**
    >
-   > DMS登录报错时请参考[登录数据库](https://open.dingtalk.com/document/service-support/log-on-to-the-database)。
+   > DMS登录报错时请参考[登录数据库](https://help.aliyun.com/zh/dms/support/log-on-to-the-database)。
 8. 在数据库管理页面，打开已创建的数据库**ding\_cloud\_push**，然后打开SQL操作界面，执行如下SQL创建数据表。
 
    - open\_sync\_biz\_data表用于接收高优先级事件的推送信息。

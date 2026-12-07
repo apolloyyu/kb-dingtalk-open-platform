@@ -217,7 +217,7 @@ func StartRobot() {
 - [Python SDK及示例代码](https://github.com/open-dingtalk/dingtalk-stream-sdk-python)
 - [Node.js SDK及示例代码](https://github.com/open-dingtalk/dingtalk-stream-sdk-nodejs)
 
-过程中有问题也可以通过[技术支持](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)提交反馈和问题交流。
+过程中有问题也可以通过[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)提交反馈和问题交流。
 
 ### **错误码**
 

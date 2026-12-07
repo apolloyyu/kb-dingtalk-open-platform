@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "更多开放 > 客户管理（官方CRM） > 使用教程 > 根据unionId获取客户信息流程"
 doc_id: "DqQsdnWUet"
-updated_at: "2026-07-21 09:26:16"
+updated_at: "2026-11-27 18:14:30"
 ---
 
 > Source: https://open.dingtalk.com/document/development/retrieves-customer-information-based-on-the-union-id
 > Path: 应用开发 / 服务端 API / 更多开放 > 客户管理（官方CRM） > 使用教程 > 根据unionId获取客户信息流程
-> Updated: 2026-07-21 09:26:16
+> Updated: 2026-11-27 18:14:30
 
 # 根据unionId获取客户信息流程
 
@@ -24,7 +24,7 @@ updated_at: "2026-07-21 09:26:16"
 
 步骤二：获取AppKey和AppSecret。
 
-步骤三：[申请客户管理接口权限](https://open.dingtalk.com/document/orgapp/apply-for-crm-api-permission)。搜索“CRM”，申请相应的权限。
+步骤三：[申请客户管理接口权限](0003-add-api-permission.md)。搜索“CRM”，申请相应的权限。
 
 步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 

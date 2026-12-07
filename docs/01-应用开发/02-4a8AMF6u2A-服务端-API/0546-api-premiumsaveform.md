@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 高级版专享接口 > 数据表单 > 表单模板 > 创建或更新数据表单模板"
 doc_id: "3SXrx7U5DH"
-updated_at: "2026-06-03 10:13:02"
+updated_at: "2026-11-30 14:43:16"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-premiumsaveform
 > Path: 应用开发 / 服务端 API / OA 审批 > 高级版专享接口 > 数据表单 > 表单模板 > 创建或更新数据表单模板
-> Updated: 2026-06-03 10:13:02
+> Updated: 2026-11-30 14:43:16
 
 # 创建或更新数据表单模板
 
@@ -22,7 +22,7 @@ updated_at: "2026-06-03 10:13:02"
 
 > **[!NOTE]**
 >
-> 当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景。[查看全部专享OpenAPI](https://open.dingtalk.com/document/orgapp/description-of-new-oa-approval-premium-exclusive-openapi-and-solutions#a56c9869e4v0i)
+> 当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景。[查看全部专享OpenAPI](1452-description-of-new-oa-approval-premium-exclusive-openapi-and-solutions.md)。
 
 - 调用该接口创建的数据表单模板，使用的模板名称和接口返回的processCode值，请务必注意保存，方便后续调用其他接口使用。
 - 数据表单模板仅支持文档下方所展示的表单组件，其他组件均不支持。
@@ -32,13 +32,11 @@ updated_at: "2026-06-03 10:13:02"
 - 未填写该参数，表示新建一个模板。
 - 填写该参数，表示更新所传值对应的审批模板。
 
-**如何获取processCode**：在钉钉管理后台-审批模板查看，新旧版钉钉管理后台，获取方式不同：可参见[OA审批概述-名词解释-processCode](https://open.dingtalk.com/document/orgapp/workflow-overview)。
+**如何获取processCode**：在钉钉管理后台-审批模板查看，新旧版钉钉管理后台，获取方式不同：可参见[processCode](0477-workflow-overview.md#6fada3928c317)说明。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/premium/dataForms/templates |
 | HTTP Method | POST |

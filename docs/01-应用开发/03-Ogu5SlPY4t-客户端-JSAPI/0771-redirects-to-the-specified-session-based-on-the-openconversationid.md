@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "客户端 JSAPI"
 breadcrumb: "历史文档（不推荐） > H5微应用 > JSAPI参考 > 会话 > 根据openConversationId跳转到对应会话"
 doc_id: "pqUBz0Q6Yb"
-updated_at: "2026-09-02 18:14:09"
+updated_at: "2026-11-27 18:15:01"
 ---
 
 > Source: https://open.dingtalk.com/document/development/redirects-to-the-specified-session-based-on-the-openconversationid
 > Path: 应用开发 / 客户端 JSAPI / 历史文档（不推荐） > H5微应用 > JSAPI参考 > 会话 > 根据openConversationId跳转到对应会话
-> Updated: 2026-09-02 18:14:09
+> Updated: 2026-11-27 18:15:01
 
 # 根据openConversationId跳转到对应会话
 
@@ -24,7 +24,7 @@ updated_at: "2026-09-02 18:14:09"
 
 ## 使用说明
 
-调用本接口前，请先引入钉钉js，参考[准备工作](https://open.dingtalk.com/document/orgapp/read-before-development)。
+调用本接口前，请先引入钉钉js，参考[客户端SDK](../01-XOnnmGCTbn-开发指南/0031-webapp-read-before-development.md)。
 
 | **客户端** | **是否需要鉴权** | **Android** | **iOS** | **PC** |
 | --- | --- | --- | --- | --- |

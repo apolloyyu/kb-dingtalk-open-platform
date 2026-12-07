@@ -29,4 +29,4 @@ permissions: Contact.UnionBranchData.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/data-authorized-by-a-branch-of-an-associated-organization
-updated_at: 2026-06-02 09:24:48
+updated_at: 2026-11-27 18:12:05

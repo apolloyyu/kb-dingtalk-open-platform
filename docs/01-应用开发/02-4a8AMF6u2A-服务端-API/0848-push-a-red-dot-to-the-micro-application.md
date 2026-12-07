@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "专属钉钉 > 专属小红点推送"
 doc_id: "Cqas9klo5d"
-updated_at: "2026-06-04 19:10:01"
+updated_at: "2026-11-30 14:43:19"
 ---
 
 > Source: https://open.dingtalk.com/document/development/push-a-red-dot-to-the-micro-application
 > Path: 应用开发 / 服务端 API / 专属钉钉 > 专属小红点推送
-> Updated: 2026-06-04 19:10:01
+> Updated: 2026-11-30 14:43:19
 
 # 专属小红点推送
 
@@ -24,9 +24,7 @@ updated_at: "2026-06-04 19:10:01"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/exclusive/exclusiveDesigns/redPoints/push |
 | HTTP Method | POST |
@@ -37,7 +35,7 @@ updated_at: "2026-06-04 19:10:01"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证：   - 企业内部应用可调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -46,7 +44,7 @@ updated_at: "2026-06-04 19:10:01"
 | badgeItems | Array | 否 | 推送列表，建议不超过100。 |
 | userId | String | 否 | 员工userId。 |
 | pushValue | String | 否 | 推送的内容（目前仅限数字）。   - 当该参数值为"0"时，表示移除对应的小红点推送。 |
-| agentId | String | 是 | 微应用agentId，请参考[基础概念-AgentId](https://open.dingtalk.com/document/orgapp/basic-concepts-beta#813cbd7067yn0)。 |
+| agentId | String | 是 | 微应用agentId，请参考[基础概念-AgentId](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#ef841f7f37kba)。 |
 | pushType | String | 是 | 推送类型取值：   - Number：pushValue值为数字 |
 | version | Long | 否 | 推送版本字段，必须为调用时生成的毫秒时间戳（如 1737299280123）。 1. 传非时间戳值（短数字、长数字）将引发故障。一旦发生，概不负责。 2. 不传则服务端用接收时刻时间戳补全，低并发下不会有影响。 3. 为什么需要这个字段？因网络不可靠，“先发”未必“先到”，只有发出时刻的时间戳能真实反映业务意图顺序。 |
 

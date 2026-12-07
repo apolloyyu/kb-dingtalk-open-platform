@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "智能人事 > 花名册 > 更新员工花名册信息"
 doc_id: "NRlzyHXJcI"
-updated_at: "2026-05-29 09:13:56"
+updated_at: "2026-11-30 16:21:32"
 ---
 
 > Source: https://open.dingtalk.com/document/development/intelligent-personnel-update-employee-file-information
 > Path: 应用开发 / 服务端 API / 智能人事 > 花名册 > 更新员工花名册信息
-> Updated: 2026-05-29 09:13:56
+> Updated: 2026-11-30 16:21:32
 
 # 更新员工花名册信息
 
@@ -44,7 +44,7 @@ updated_at: "2026-05-29 09:13:56"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| agentid | Number | 是 | 23470561 | 应用的AgentId。   - 企业内部应用，应用详情页获取[应用 AgentId](https://open.dingtalk.com/document/orgapp/basic-concepts-beta#813cbd7067yn0)。 - 第三方企业应用，通过[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取agentid传说中。 |
+| agentid | Number | 是 | 23470561 | 应用的AgentId。   - 企业内部应用，应用详情页获取[应用 AgentId](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#ef841f7f37kba)。 - 第三方企业应用，通过[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取agentid传说中。 |
 | param | EmpUpdateByCustomParam | 是 |  | 员工信息。 |
 | groups | EmpGroupFieldVo[] | 否 |  | 花名册分组。 |
 | sections | EmpListFieldVo[] | 否 |  | 分组下明细，非明细分组仅一条明细。 |

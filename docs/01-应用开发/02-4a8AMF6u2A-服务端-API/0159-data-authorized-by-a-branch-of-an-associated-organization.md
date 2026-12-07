@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 上下级组织（原关联组织） > 获取上下级组织分支授权的数据"
 doc_id: "Erp8rtF4zE"
-updated_at: "2026-06-02 09:24:48"
+updated_at: "2026-11-27 18:12:05"
 ---
 
 > Source: https://open.dingtalk.com/document/development/data-authorized-by-a-branch-of-an-associated-organization
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 上下级组织（原关联组织） > 获取上下级组织分支授权的数据
-> Updated: 2026-06-02 09:24:48
+> Updated: 2026-11-27 18:12:05
 
 # 获取上下级组织分支授权的数据
 
@@ -26,9 +26,7 @@ updated_at: "2026-06-02 09:24:48"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/branchAuthDatas/search |
 | HTTP Method | POST |
@@ -46,13 +44,13 @@ updated_at: "2026-06-02 09:24:48"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | branchCorpId | String | 是 | 分支组织的corpId，可通过[获取分支组织列表](0157-obtains-the-branch-organization-list.md)接口获取union\_corpid参数值。 |
-| code | String | 是 | 子类数据编码，详情可参考[授权数据编码及入参条件概览](https://open.dingtalk.com/document/development/data-authorized-by-a-branch-of-an-associated-organization-instructions)。 |
+| code | String | 是 | 子类数据编码，详情可参考[授权数据编码及入参条件概览](0162-overview-of-authorized-data-encoding-and-input-conditions.md)。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-|  | Map<String, String> | 否 | 数据查询条件，可参考[授权数据编码及入参条件概览](https://open.dingtalk.com/document/development/data-authorized-by-a-branch-of-an-associated-organization-instructions)。 |
+|  | Map<String, String> | 否 | 数据查询条件，可参考[授权数据编码及入参条件概览](0162-overview-of-authorized-data-encoding-and-input-conditions.md)。 |
 
 ### 请求示例
 
@@ -61,7 +59,7 @@ HTTP
 ```
 POST /v1.0/contact/branchAuthDatas/search?branchCorpId=ding1b1ed7160e8e47353d8fd98s67sa786fg&code=GROUP_GRO_ORG_OPEN_ORG HTTP/1.1
 Host:api.dingtalk.com
-x-acs-dingtalk-access-token:74fadfda243fsd23253d309d8744bcrdafa
+x-acs-dingtalk-access-token:74fadxxxx744bcrdafa
 Content-Type:application/json
 
 {
@@ -551,3 +549,7 @@ Content-Type:application/json
   } ]
 }
 ```
+
+### **错误码**
+
+若调用该接口报错，可根据错误信息在[全局错误码](0013-server-api-error-codes-1.md)文档中查找解决方案。

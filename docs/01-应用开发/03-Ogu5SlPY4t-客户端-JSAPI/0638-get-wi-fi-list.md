@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "客户端 JSAPI"
 breadcrumb: "历史文档（不推荐） > 小程序 > 设备 > Wi-Fi > 获取Wi-Fi列表"
 doc_id: "QtynrCwvnM"
-updated_at: "2026-09-01 09:16:54"
+updated_at: "2026-11-30 16:21:51"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-wi-fi-list
 > Path: 应用开发 / 客户端 JSAPI / 历史文档（不推荐） > 小程序 > 设备 > Wi-Fi > 获取Wi-Fi列表
-> Updated: 2026-09-01 09:16:54
+> Updated: 2026-11-30 16:21:51
 
 # 获取Wi-Fi列表
 
@@ -31,7 +31,7 @@ updated_at: "2026-09-01 09:16:54"
 > **[!NOTE]**
 >
 > - iOS 11.0 及 iOS 11.1 两个版本因系统问题，该方法失效。
-> - 需在 [startWifi](https://open.dingtalk.com/document/orgapp/initialize-the-wi-fi-module) 中使用。
+> - 需在[初始化Wi-Fi模块](0640-initialize-the-wi-fi-module.md)中使用。
 
 ## **示例代码**
 

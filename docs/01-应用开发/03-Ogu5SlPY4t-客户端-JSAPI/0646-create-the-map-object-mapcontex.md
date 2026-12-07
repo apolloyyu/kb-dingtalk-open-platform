@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "客户端 JSAPI"
 breadcrumb: "历史文档（不推荐） > 小程序 > 地图 > 创建地图对象MapContext"
 doc_id: "rTnYj4xwCk"
-updated_at: "2026-09-01 09:16:55"
+updated_at: "2026-11-30 16:21:52"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-the-map-object-mapcontex
 > Path: 应用开发 / 客户端 JSAPI / 历史文档（不推荐） > 小程序 > 地图 > 创建地图对象MapContext
-> Updated: 2026-09-01 09:16:55
+> Updated: 2026-11-30 16:21:52
 
 # 创建地图对象MapContext
 
@@ -69,7 +69,7 @@ Object 类型，属性：
 
 ## **返回值**
 
-[MapContext](https://open.dingtalk.com/document/orgapp/mapcontext-overview)
+[MapContext](0647-mapcontext-overview.md)
 
 ## **PageContext.setData(Object)**
 

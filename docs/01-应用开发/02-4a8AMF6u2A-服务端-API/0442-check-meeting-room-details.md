@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "音视频 > 智能会议室 > 会议室 > 查询会议室详情"
 doc_id: "zc7fIwbqpM"
-updated_at: "2026-06-03 10:12:08"
+updated_at: "2026-11-27 18:12:23"
 ---
 
 > Source: https://open.dingtalk.com/document/development/check-meeting-room-details
 > Path: 应用开发 / 服务端 API / 音视频 > 智能会议室 > 会议室 > 查询会议室详情
-> Updated: 2026-06-03 10:12:08
+> Updated: 2026-11-27 18:12:23
 
 # 查询会议室详情
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-03 10:12:08"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/rooms/meetingRooms/{roomId} |
 | HTTP Method | GET |
@@ -33,7 +31,7 @@ updated_at: "2026-06-03 10:12:08"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：  企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。  第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
@@ -470,7 +468,7 @@ namespace AlibabaCloud.SDK.Sample
 | deviceUnionIds | Array of String | UnionId列表。 |
 | reservationAuthority | Object | roomStatus部分权限时，设置的会议室预定权限。 |
 | authorizedMembers | Array | 有权限的成员列表。 |
-| memberId | String | 成员的id，memberType设置  人员：成员unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取获取。  部门：部门id，dept\_id，可调用[获取部门列表](https://open.dingtalk.com/document/development/obtain-the-department-list-v2)接口获取。 |
+| memberId | String | 成员的id，memberType设置   - **人员**：成员unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取 - **部门**：部门id，dept\_id，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 | memberType | String | 成员的类型，类型：   - **人员**：user - **部门**：dept |
 | memberName | String | 成员的名称：   - **人员**：人员昵称 - **部门**：部门名称 |
 | enableCycleReservation | Boolean | 会议室是否支持循环周期预定：   - **true**：是 - **false**：否 |

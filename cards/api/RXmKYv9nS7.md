@@ -10,7 +10,7 @@ app_types: 第三方个人应用
 permissions: Calendar.Event.Write
 
 ## Request headers
-- x-acs-dingtalk-access-token (String, required): 调用该接口的访问凭证，通过以下获取： - 企业内部应用，调用获取企业内部应用的accessToken接口获取。 - 第三方企业应用，调用获取企业accessToken(应用商店应用)接口获取。 - 第三方个人应用，调用获取用户token接口获取。
+- x-acs-dingtalk-access-token (String, required): 调用该接口的访问凭证，通过以下获取： - 企业内部应用，调用获取企业内部应用的accessToken接口获取。 - 第三方企业应用，调用获取第三方应用授权企业的accessToken接口获取。 - 第三方个人应用，调用获取用户token接口获取。
 - optional: x-client-token(String)
 
 ## Path params
@@ -37,4 +37,4 @@ permissions: Calendar.Event.Write
 - - 每次日程参与者操作最大支持500人，最大支持操作5000人的日程。
 
 source_url: https://open.dingtalk.com/document/development/create-schedule
-updated_at: 2026-06-02 09:24:57
+updated_at: 2026-11-27 18:12:11

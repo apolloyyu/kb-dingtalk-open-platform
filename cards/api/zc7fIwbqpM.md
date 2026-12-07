@@ -10,7 +10,7 @@ app_types: 第三方企业应用
 permissions: VideoConference.Conference.Read
 
 ## Request headers
-- x-acs-dingtalk-access-token (String, required): 调用该接口的访问凭证，通过以下获取： 企业内部应用，调用获取企业内部应用的accessToken接口获取。 第三方企业应用，调用获取第三方应用授权企业的accessToken接口获取。
+- x-acs-dingtalk-access-token (String, required): 调用该接口的访问凭证，通过以下获取： - 企业内部应用，调用获取企业内部应用的accessToken接口获取。 - 第三方企业应用，调用获取第三方应用授权企业的accessToken接口获取。
 
 ## Path params
 - roomId (String, required): 会议室ID，可调用查询会议室列表接口获取。
@@ -28,4 +28,4 @@ permissions: VideoConference.Conference.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/check-meeting-room-details
-updated_at: 2026-06-03 10:12:08
+updated_at: 2026-11-27 18:12:23

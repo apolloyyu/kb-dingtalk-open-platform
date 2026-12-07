@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 通讯录可见性管理 > 新增或更新通讯录隐藏设置"
 doc_id: "tm0L0laGVe"
-updated_at: "2026-06-02 09:24:43"
+updated_at: "2026-11-27 18:12:01"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-address-book-hide-settings
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 通讯录可见性管理 > 新增或更新通讯录隐藏设置
-> Updated: 2026-06-02 09:24:43
+> Updated: 2026-11-27 18:12:01
 
 # 新增或更新通讯录隐藏设置
 
@@ -30,9 +30,7 @@ updated_at: "2026-06-02 09:24:43"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/contactHideSettings |
 | HTTP Method | PUT |
@@ -52,10 +50,10 @@ updated_at: "2026-06-02 09:24:43"
 | name | String | 否 | 设置名称。 |
 | description | String | 否 | 设置描述信息。 |
 | objectStaffIds | Array of String | 否 | 需要被隐藏的员工userId列表，可通过[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)获得userId参数值。      objectStaffIds、objectDeptIds、objectTagIds三个参数内元素个数之和不能超过50。 |
-| objectDeptIds | Array of Long | 否 | 需要被隐藏的部门ID列表，可通过[获取部门列表](https://open.dingtalk.com/document/development/obtain-the-department-list-v2)接口获得dept\_id参数值。      objectStaffIds、objectDeptIds、objectTagIds三个参数内元素个数之和不能超过50。 |
+| objectDeptIds | Array of Long | 否 | 需要被隐藏的部门ID列表，可通过[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获得dept\_id参数值。      objectStaffIds、objectDeptIds、objectTagIds三个参数内元素个数之和不能超过50。 |
 | objectTagIds | Array of Long | 否 | 需要被隐藏的角色roleId列表，可通过[获取角色列表](0088-obtains-a-list-of-enterprise-roles.md)接口获得id参数值。      objectStaffIds、objectDeptIds、objectTagIds三个参数内元素个数之和不能超过50。 |
 | excludeStaffIds | Array of String | 否 | 不受本次隐藏设置影响的员工userId列表，可通过[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)获得userId参数值。      excludeStaffIds、excludeDeptIds、excludeTagIds三个参数内元素个数之和不能超过50。 |
-| excludeDeptIds | Array of Long | 否 | 不受本次隐藏设置影响的部门ID列表，可通过[获取部门列表](https://open.dingtalk.com/document/development/obtain-the-department-list-v2)接口获得dept\_id参数值。      excludeStaffIds、excludeDeptIds、excludeTagIds三个参数内元素个数之和不能超过50。 |
+| excludeDeptIds | Array of Long | 否 | 不受本次隐藏设置影响的部门ID列表，可通过[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获得dept\_id参数值。      excludeStaffIds、excludeDeptIds、excludeTagIds三个参数内元素个数之和不能超过50。 |
 | excludeTagIds | Array of Long | 否 | 不受本次隐藏设置影响的角色ID列表，可通过[获取角色列表](0088-obtains-a-list-of-enterprise-roles.md)接口获得id参数值。      excludeStaffIds、excludeDeptIds、excludeTagIds三个参数内元素个数之和不能超过50。 |
 | active | Boolean | 否 | 该设置是否激活，取值为：   - true：激活 - false：不激活 |
 | id | Long | 否 | 设置ID。     - 新增时设置ID为空。 - 修改时设置ID为需要修改的ID。 |

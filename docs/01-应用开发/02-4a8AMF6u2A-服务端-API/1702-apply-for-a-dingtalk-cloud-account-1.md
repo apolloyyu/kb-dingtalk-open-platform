@@ -29,7 +29,7 @@ updated_at: "2026-08-27 12:31:19"
 
 **前提条件：企业必须已完成产品方案商入驻，方可申请钉钉云账号。**
 
-- 若尚未入驻，请参考[合作全流程指引](../07-TjCzIgfQs3-平台服务/0027-isv-cooperation-guide.md)完成相关认证与签约流程。
+- 若尚未入驻，请参考[合作全流程指引](../07-TjCzIgfQs3-平台服务/0011-isv-cooperation-guide.md)完成相关认证与签约流程。
 - 入驻成功后，系统将自动开通钉钉云账号申请权限，如下图所示：
 
   ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/6238725671/p163327.png "image.png")

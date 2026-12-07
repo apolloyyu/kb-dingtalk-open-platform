@@ -7,12 +7,12 @@ group: "工作台"
 tab: "使用教程"
 breadcrumb: "合作伙伴教程 > 第三方全码组件 > 组件规范 > 开发规范"
 doc_id: "L0HlGrrIJc"
-updated_at: "2026-08-19 09:12:37"
+updated_at: "2026-11-30 14:44:54"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/development-specification
 > Path: 工作台 / 使用教程 / 合作伙伴教程 > 第三方全码组件 > 组件规范 > 开发规范
-> Updated: 2026-08-19 09:12:37
+> Updated: 2026-11-30 14:44:54
 
 # 开发规范
 
@@ -300,7 +300,7 @@ PC端示意图：
   openLink --> import openLink from 'dingtalk-jsapi/api/biz/util/openLink'
   ```
 
-  JSAPI使用文档：[H5微应用JSAPI总览](https://open.dingtalk.com/document/orgapp/jsapi-overview)。
+  JSAPI使用文档：[H5微应用JSAPI总览](../../01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0714-jsapi-overview-1.md)。
 
   > **[!NOTE]**
   >

@@ -22,7 +22,7 @@ updated_at: "2026-07-22 16:55:13"
 
 - 已经了解了钉钉开放平台的基础概念，详细内容参见[基础概念](0001-basic-concepts-beta.md)。
 - 已经了解了钉钉开放平台的应用类型，详细内容参见[应用类型与能力说明](0002-application-type-introduction.md)。
-- 如果在开发过程中遇到问题，可参见[技术支持](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)提供工单。
+- 如果在开发过程中遇到问题，可参见[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)提供工单。
 - 在正式开始前，你需要[获取开发者权限](0006-get-developer-permissions.md)，成为钉钉开发者。
 
 ## 创建和配置应用
@@ -296,7 +296,7 @@ public class IndexController {
 
 在产品正式上线前，需提交产品审核。应用首次发布上线，钉钉团队将会对产品进行审核。审核通过后，钉钉用户将可以在钉钉内打开并使用该应用。
 
-提交审核前，建议先阅读[第三方个人应用发布规范](../07-TjCzIgfQs3-平台服务/0014-personalapp-commercial-release.md)，将会大大提升通过审核的概率。
+提交审核前，建议先阅读[第三方个人应用发布规范](../07-TjCzIgfQs3-平台服务/0041-personalapp-commercial-release.md)，将会大大提升通过审核的概率。
 
 ![p190704 ](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/2059592871/p256782.png)
 
@@ -322,9 +322,9 @@ public class IndexController {
 
    > **[!NOTE]**
    >
-   > 如果没有进行钉钉组织认证和服务商认证，会提示先进行认证。您可以按照开发者后台提示流程进行认证，也可以参考[合作全流程指引](../07-TjCzIgfQs3-平台服务/0027-isv-cooperation-guide.md)。
+   > 如果没有进行钉钉组织认证和服务商认证，会提示先进行认证。您可以按照开发者后台提示流程进行认证，也可以参考[合作全流程指引](../07-TjCzIgfQs3-平台服务/0011-isv-cooperation-guide.md)。
 3. 在产品审核页面，依次进行安全扫描、产品审核等。![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8842462061/p165987.png "image.png")
 
    1. 单击安全扫描下的**点击进入**，对提交应用进行安全扫描，并将展示安全扫描报告。![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8842462061/p165988.png "image.png")
-   2. 查看产品审核标准，可以查看第三方个人应用的产品设计规范，见[产品设计规范](../07-TjCzIgfQs3-平台服务/0015-product-design-specification.md)。
+   2. 查看产品审核标准，可以查看第三方个人应用的产品设计规范，见[产品设计规范](../07-TjCzIgfQs3-平台服务/0042-product-design-specification.md)。
    3. 单击提交审核下的**点此进入**，提交审核。![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8842462061/p165989.png "image.png")

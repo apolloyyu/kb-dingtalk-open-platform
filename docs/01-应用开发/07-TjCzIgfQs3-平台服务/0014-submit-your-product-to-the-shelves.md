@@ -187,7 +187,7 @@ updated_at: "2026-08-25 09:45:08"
      > **[!NOTE]**
      >
      > 打款账号需与服务商入驻主体保持一致（**括号格式为英文括号**），否则保证金审核无法通过。提交凭证后，钉钉开放平台会在1个工作日完成审核。
-- 通过安全审核，安全审核材料提交请参考[安全准入评估指南](https://open.dingtalk.com/document/services/security-access-evaluation-guide)。
+- 通过安全审核，安全审核材料提交请参考[安全准入评估指南](0056-security-access-evaluation-guide.md)。
 
   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8032267871/p1095887.png)
 - 通过稳定性校验，稳定性校验标准如下图。

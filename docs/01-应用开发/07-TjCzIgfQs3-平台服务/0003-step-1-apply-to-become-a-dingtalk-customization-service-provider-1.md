@@ -20,7 +20,7 @@ updated_at: "2026-08-19 09:15:41"
 
 ## 一、产品方案商入驻
 
-完成产品方案商入驻，详情请参考[入驻成为产品方案商](0028-become-an-application-service-provider.md)。
+完成产品方案商入驻，详情请参考[入驻成为产品方案商](0012-become-an-application-service-provider.md)。
 
 ## 二、人员管理的关联操作
 

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 机器人 > 消息发送与接收类型"
 doc_id: "vzHFldOC5l"
-updated_at: "2026-05-15 18:23:29"
+updated_at: "2026-11-27 18:14:14"
 ---
 
 > Source: https://open.dingtalk.com/document/development/robot-message-type
 > Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 消息发送与接收类型
-> Updated: 2026-05-15 18:23:29
+> Updated: 2026-11-27 18:14:14
 
 # 消息发送与接收类型
 
@@ -629,11 +629,11 @@ public class Test {
 
 | 错误码（errorCode） | 错误信息（errorMessage） | **说明** | 解决方案 |
 | --- | --- | --- | --- |
-| 20001 | 受调用量超量影响，当前我的消息服务已经暂停。请联系你所在的组织管理员并予以处理  接收消息中，新增 **errorMessage** 字段，用于展示错误信息。 | - 接收消息中无 text 和 content 字段内容 - 登录[开发者后台](https://open-dev.dingtalk.com/)即可查看调用量。  image | 需要升级钉钉专业版或购买增购包，详情参看[企业增购包购买说明](https://open.dingtalk.com/document/orgapp/purchase-instructions-for-enterprise-additional-purchase-package)。 |
+| 20001 | 受调用量超量影响，当前我的消息服务已经暂停。请联系你所在的组织管理员并予以处理  接收消息中，新增 **errorMessage** 字段，用于展示错误信息。 | - 接收消息中无 text 和 content 字段内容 - 登录[开发者后台](https://open-dev.dingtalk.com/)即可查看调用量。  image | 需要升级钉钉专业版或购买增购包。 |
 
 ### **相关文档**
 
-- [企业机器人发送群聊消息](https://open.dingtalk.com/document/dingstart/the-application-robot-in-the-enterprise-sends-group-chat-messages)
-- [企业机器人发送单聊消息](https://open.dingtalk.com/document/dingstart/the-application-robot-in-the-enterprise-sends-a-single-chat)
-- [自定义机器人发送群聊消息](https://open.dingtalk.com/document/dingstart/custom-bot-to-send-group-chat-messages)
-- [群模板机器人发送群聊消息](https://open.dingtalk.com/document/dingstart/group-template-robot-sends-group-chat-message)
+- [企业机器人发送群聊消息](0697-the-application-robot-in-the-enterprise-sends-group-chat-messages.md)
+- [企业机器人发送单聊消息](0698-the-application-robot-in-the-enterprise-sends-a-single-chat.md)
+- [自定义机器人发送群聊消息](0699-custom-bot-to-send-group-chat-messages.md)
+- [群模板机器人发送群聊消息](0700-group-template-robot-sends-group-chat-message.md)

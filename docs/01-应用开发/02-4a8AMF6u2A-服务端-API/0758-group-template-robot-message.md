@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 会话管理 > 场景群 > 群助手 > 发送群助手消息"
 doc_id: "zmELpYZKVk"
-updated_at: "2026-07-14 09:22:07"
+updated_at: "2026-11-30 16:21:28"
 ---
 
 > Source: https://open.dingtalk.com/document/development/group-template-robot-message
 > Path: 应用开发 / 服务端 API / 即时通信 > 会话管理 > 场景群 > 群助手 > 发送群助手消息
-> Updated: 2026-07-14 09:22:07
+> Updated: 2026-11-30 16:21:28
 
 # 发送群助手消息
 
@@ -45,11 +45,11 @@ updated_at: "2026-07-14 09:22:07"
 | msg\_template\_id | String | 是 | offical\_template\_test\_action\_card | 消息模板ID，详情参见下文场景群通用消息模板。 |
 | msg\_param\_map | String | 否 | {\"text1\":\"hello\",\"text2\":\"world\"} | 消息模板内容替换参数，普通文本类型。  **[!NOTE]**  取值为Json格式的字符串。 |
 | msg\_media\_id\_param\_map | String | 否 | {\"pic1\":\"@123\",\"pic2\":\"@456\"} | 消息模板内容替换参数，多媒体类型。  **[!NOTE]**  取值为Json格式的字符串。 |
-| receiver\_user\_ids | String[] | 否 | "072\*\*\*\*\*,manager422\*\*\*\*\*" | 消息接收人userId列表，调用[查询群成员](0746-query-group-members.md)接口获取`member_user_ids`参数值。  **[!NOTE]**  不设置任何接收人则消息对群内所有成员可见。 |
+| receiver\_user\_ids | String[] | 否 | "072\*\*\*\*\*,manager422\*\*\*\*\*" | 消息接收人userId列表，调用[查询场景群成员](0746-query-group-members.md)接口获取`member_user_ids`参数值。  **[!NOTE]**  不设置任何接收人则消息对群内所有成员可见。 |
 | receiver\_union\_ids | String | 否 | "jHs\*\*\*\*\*,atc\*\*\*\*\*" | 消息接收人unionId列表，调用[查询用户详情](0055-query-user-details.md)接口获取`unionid`参数值。  **[!NOTE]**  不设置任何接收人则消息对群内所有成员可见。 |
 | receiver\_mobiles | String | 否 | "137\*\*\*\*\*000,158\*\*\*\*\*000" | 消息接收人手机号列表，调用[查询用户详情](0055-query-user-details.md)接口获取`mobile`参数值。  **[!NOTE]**  不设置任何接收人则消息对群内所有成员可见。 |
 | at\_mobiles | String | 否 | "137\*\*\*\*\*000" | @人的手机号列表，调用[查询用户详情](0055-query-user-details.md)接口获取`mobile`参数值。  **[!NOTE]**  一次调用最多支持50人。 |
-| at\_users | String | 否 | "072\*\*\*\*\*" | @人的userid列表，调用[查询群成员](0746-query-group-members.md)接口获取`member_user_ids`参数值。  **[!NOTE]**  一次调用最多支持50人。 |
+| at\_users | String | 否 | "072\*\*\*\*\*" | @人的userid列表，调用[查询场景群成员](0746-query-group-members.md)接口获取`member_user_ids`参数值。  **[!NOTE]**  一次调用最多支持50人。 |
 | is\_at\_all | Boolean | 否 | true | 是否@所有人：   - **true**：是 - **false**：否 |
 | robot\_code | String | 是 | fTv5O\*\*\*\*\* | 机器人编码，登录[开发者后台 > 开放能力 > 场景群 > 机器人](https://open-dev.dingtalk.com/fe/im#/robot/list)查看id。 |
 
@@ -178,15 +178,15 @@ Console.WriteLine(rsp.Body);
 | 错误码（errorcode） | 错误码描述（errmsg） | 解决方案 |
 | --- | --- | --- |
 | 40036 | 入参为空 | 根据接口要求，传入必要参数。 |
-| 660001 | 群编码为空 | 请传入正确的群ID，可通过[创建群](https://open.dingtalk.com/document/orgapp/create-a-scene-group-v2)接口获取。 |
+| 660001 | 群编码为空 | 请传入正确的群ID，可通过[创建场景群](0741-create-a-scene-group.md)接口获取。 |
 | 660002 | 机器人编码为空 | 请传入正确的机器人code。 |
-| 660012 | 不允许往该群发送卡片 | 请检查该群是否正确启用了群模板，可通过[启用群模板](https://open.dingtalk.com/document/orgapp/enable-a-group-template)接口启用群模板。 |
+| 660012 | 不允许往该群发送卡片 | 请检查该群是否正确启用了群模板，可通过[启用群模板](0754-enable-a-group-template.md)接口启用群模板。 |
 | 660014 | 查无此机器人 | 请检查传入的群机器人编码是否正确。 |
-| 660015 | 查无此场景群 | 请检查传入的openConversationId是否正确，可通过[创建群](https://open.dingtalk.com/document/orgapp/create-a-scene-group-v2)接口获取。 |
+| 660015 | 查无此场景群 | 请检查传入的openConversationId是否正确，可通过[创建场景群](0741-create-a-scene-group.md)接口获取。 |
 | 660016 | 机器人不可用 | 对应机器人已不可用（可能已被群管理员删除），请重新绑定群助手机器人。 |
-| 660018 | 查询图片文件地址失败 | 请检查指定的图片mediaId是否正确，可通过[上传媒体文件](https://open.dingtalk.com/document/orgapp/upload-media-files)接口获取。 |
+| 660018 | 查询图片文件地址失败 | 请检查指定的图片mediaId是否正确，可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |
 | 660020 | 重复的占位符KEY | 文本和多媒体占位符不能包含同名占位符，请修改消息内容中的占位符。 |
-| 660022 | 接收人识别失败 | 请检查接收人参数是否错误，可通过[查询群成员](https://open.dingtalk.com/document/orgapp/query-group-members)接口获取。 |
+| 660022 | 接收人识别失败 | 请检查接收人参数是否错误，可通过[查询场景群成员](0746-query-group-members.md)接口获取。 |
 | 660023 | 群编码解码失败 | 请检查群编码是否填写正确。 |
 | 660024 | 查无此消息模板 | 请检查消息模板是否正确。 |
 | 660025 | 消息模板渲染失败 | 请检查消息模板动参的入参是否合法。 |
@@ -202,7 +202,7 @@ Console.WriteLine(rsp.Body);
 
 如果你的应用是企业内部应用，可以直接使用企业内部应用公共模板，可用的模板如下：
 
-> 如果以下消息模板无法满足你的需求，可以使用[互动卡片](https://open.dingtalk.com/document/orgapp/overview-card)。
+> 如果以下消息模板无法满足你的需求，可以使用[互动卡片](0774-overview-card.md)。
 
 - 文本消息模板：**msg\_template\_id**取值为`inner_app_template_text`。
 

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "音视频 > 智能会议室 > 会议室 > 创建会议室预定黑名单"
 doc_id: "O23nOyz3GL"
-updated_at: "2026-06-02 13:04:56"
+updated_at: "2026-11-27 18:12:24"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-createbookingblacklist
 > Path: 应用开发 / 服务端 API / 音视频 > 智能会议室 > 会议室 > 创建会议室预定黑名单
-> Updated: 2026-06-02 13:04:56
+> Updated: 2026-11-27 18:12:24
 
 # 创建会议室预定黑名单
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 13:04:56"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/rooms/bookings/blacklist |
 | HTTP Method | POST |
@@ -39,7 +37,7 @@ updated_at: "2026-06-02 13:04:56"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 操作人unionId。 |
+| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
 | blacklistUnionId | String | 是 | 黑名单用户的unionId。 |
 | startTime | Long | 是 | 封禁开始时间，毫秒级UTC时间戳。 |
 | endTime | Long | 否 | 封禁结束时间，毫秒级UTC时间戳。不传表示永久封禁。 |
@@ -52,7 +50,7 @@ HTTP
 ```
 POST /v1.0/rooms/bookings/blacklist HTTP/1.1
 Host:api.dingtalk.com
-x-acs-dingtalk-access-token:ff1f230ff0c539249b39abcba59c1718
+x-acs-dingtalk-access-token:ff1f23xxxxa59c1718
 Content-Type:application/json
 
 {

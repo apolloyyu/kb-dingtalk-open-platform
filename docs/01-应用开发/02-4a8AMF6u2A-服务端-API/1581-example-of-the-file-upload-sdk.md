@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "历史文档（不推荐） > 文档/文件 > 钉盘 > 文件传输 > 文件上传流程"
 doc_id: "VaJmPLGflq"
-updated_at: "2026-08-25 09:38:28"
+updated_at: "2026-11-27 18:14:48"
 ---
 
 > Source: https://open.dingtalk.com/document/development/example-of-the-file-upload-sdk
 > Path: 应用开发 / 服务端 API / 历史文档（不推荐） > 文档/文件 > 钉盘 > 文件传输 > 文件上传流程
-> Updated: 2026-08-25 09:38:28
+> Updated: 2026-11-27 18:14:48
 
 # 文件上传流程
 
@@ -204,5 +204,5 @@ updated_at: "2026-08-25 09:38:28"
 
    > **[!NOTE]**
    >
-   > 此Demo示例为本地文件上传，更多文件上传方式请参考[简单上传](https://open.dingtalk.com/document/object/simple-upload)。
+   > 此Demo示例为本地文件上传，更多文件上传方式请参考[简单上传](https://help.aliyun.com/zh/oss/user-guide/simple-upload)。
 3. 调用[添加文件（夹）](1574-add-file-and-folder.md)接口添加钉盘文件源信息。

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "事件订阅"
 breadcrumb: "历史文档（不推荐） > Stream推送 > 配置Stream推送"
 doc_id: "QOaHZW7pZ7"
-updated_at: "2026-09-02 18:14:34"
+updated_at: "2026-11-27 18:15:14"
 ---
 
 > Source: https://open.dingtalk.com/document/development/stream
 > Path: 应用开发 / 事件订阅 / 历史文档（不推荐） > Stream推送 > 配置Stream推送
-> Updated: 2026-09-02 18:14:34
+> Updated: 2026-11-27 18:15:14
 
 # 配置Stream推送
 
@@ -20,7 +20,7 @@ Stream 模式是钉钉开放平台推荐使用的事件订阅方式，使用 Str
 
 ## 准备工作
 
-1. 所在钉钉组织[入驻产品方案商](../07-TjCzIgfQs3-平台服务/0028-become-an-application-service-provider.md)。
+1. 所在钉钉组织[入驻产品方案商](../07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)。
 2. 拥有所在钉钉组织的[开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
 3. 拥有所在钉钉组织的[第三方企业应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 4. 拥有访问公网的运行环境。
@@ -35,7 +35,7 @@ Stream 模式是钉钉开放平台推荐使用的事件订阅方式，使用 Str
 
 #### **Java接入方式**
 
-1. 添加依赖项到工程的pom.xml文件，SDK最新版本可以在[这里](https://s01.oss.sonatype.org/?spm=openapi-amp.sdkpublish.0.0.78cefAyIfAyImO#nexus-search;gav~com.dingtalk.open~dingtalk-stream~~~)查看和下载。
+1. 添加依赖项到工程的pom.xml文件，SDK最新版本可以在[这里](https://central.sonatype.com/artifact/com.dingtalk.open/dingtalk-stream)查看和下载。
 
    ```
    <dependency>

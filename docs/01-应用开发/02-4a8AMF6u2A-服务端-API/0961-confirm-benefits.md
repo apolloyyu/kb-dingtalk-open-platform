@@ -43,7 +43,7 @@ updated_at: "2026-06-04 19:10:35"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| rightsCode | String | 是 | 权益码，常见权益码如下：   - RIGHTS\_ATS\_ADVANCED：智能招聘高级版       其他权益场景需线下提供，请通过[技术支持-在线答疑自助工具](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)咨询。 |
+| rightsCode | String | 是 | 权益码，常见权益码如下：   - RIGHTS\_ATS\_ADVANCED：智能招聘高级版       其他权益场景需线下提供，请通过[技术支持-在线答疑自助工具](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)咨询。 |
 
 ### 查询参数
 

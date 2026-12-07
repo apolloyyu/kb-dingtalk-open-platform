@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "钉钉 CLI"
 breadcrumb: "更新日志"
 doc_id: "JqaPUpyWXl"
-updated_at: "2026-11-20 15:52:46"
+updated_at: "2026-11-27 13:40:12"
 ---
 
 > Source: https://open.dingtalk.com/document/development/dws-cli-log
 > Path: 应用开发 / 钉钉 CLI / 更新日志
-> Updated: 2026-11-20 15:52:46
+> Updated: 2026-11-27 13:40:12
 
 # 更新日志
 
@@ -40,6 +40,84 @@ dws upgrade --list
 - 钉钉 CLI 每周发布更新，开发者可扫描下方二维码加入"**dws 开源沟通群**"获取最新动态。
 
   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/6160536871/p1094200.png)
+
+## **2026-****11-26**
+
+### **更新说明**
+
+本周重点：**网络出口可统一配置代理与自签 CA**、**钉钉运动新增管理员预检**，以及**日历、AI 表格等一批查询与写入修复**。建议通过 `dws upgrade` 升级到最新版[v1.0.70](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/tag/v1.0.70)。
+
+### 新增功能
+
+#### **开发者专属：网络出口统一配置代理与自签 CA**
+
+新增统一的网络出口配置：认证、开放接口调用和聊天文件上传下载共用一套策略，解决只能经代理出网时“查询正常、下载或解密失败”的问题。
+
+- 自动跟随环境变量、指定代理地址（支持 `http`/`https`/`socks5`）或强制直连三种方式，可临时传参，也可按 profile 保存；
+- 内网地址可加入绕过列表（支持域名、IP、CIDR、端口和 `*`）；企业自签证书用 `DWS_CA_BUNDLE` 或 `dws config network set --ca-bundle` 信任；
+- `dws config network explain` 可离线查看某个地址最终走代理还是直连；代理连不上不会自动改直连。
+- 相关命令：`dws config network set`、`dws config network show --effective`、`dws config network explain --url <URL>`、`dws config network reset`
+- 示例：`dws --proxy http://127.0.0.1:7890 chat message download-media <原有参数>`
+
+#### **钉钉运动：管理员身份可预检，创建比赛支持会话 ID**
+
+比赛运营里能不能导出、删除、审批，取决于当前用户是不是企业管理员；这次可以提前判断。创建比赛也不再必须先拿到数字群 ID。
+
+- 新增 `dws sport org admin`：判断当前用户是否企业管理员（企业主与子管理员都算），只读、无业务入参、身份由平台注入；返回 `true`/`false`，组织服务查询失败时直接报错，不会把失败当成“非管理员”；
+- `dws sport competition create` 的绑定群改为 `--group-id` 与 `--open-conversation-id` 至少提供一个（都传时以群 ID 为准），只有 `cid...==` 加密会话 ID 也能建赛。
+- 相关命令：`dws sport org admin`、`dws sport competition create`
+- 示例：`dws sport org admin --format json`
+
+### **体验优化**
+
+- **AI 外呼：任务怎么写、开场白怎么配，指引给全了**
+
+  `dws outbound-call create` 的 Help、Schema 与 Skill 指引统一指向外呼入口，并补上任务写法：`--task` 按【角色】【任务流程】【话术示例】【重要注意事项】四个栏目填写；`--opening` 要包含问好、明确的 AI 助手身份和来电目的，以问句结尾，并与任务流程和话术示例中的开场白逐字一致。
+
+  - 相关命令：`dws outbound-call create`
+
+### **问题优化**
+
+- **日历：本人邮箱共享日历不再漏查**
+
+  - 修复个人日程查询把 `type=shared`、`privilege=owner` 的本人邮箱日历排除的问题；日历 Skill 先发现日历本，再按真实 ID 汇总本人拥有的钉钉与邮箱主日历，不再只查 primary；
+  - 补齐逐本分页、来源保留、实例去重、取消状态和部分失败提示；CLI 的默认语义与 Schema 不变。
+  - 相关命令：`dws calendar +agenda`
+- **AI 表格：表单条件显隐、条件填色与写后核验补齐**
+
+  - 表单题目支持条件显隐：`dws aitable form field update` 与 `dws aitable +form-field-update` 可用 `--display-condition` 设置、`--clear-display-condition=true` 清除；条件只支持一个 `and`/`or` 根节点，最多 20 个 `eq` 叶子，写完逐项回读核验；
+  - 条件填色支持复选框字段，`dws aitable view update fill-color-rule --json` 可直接传 JSON 布尔；字段类型未就绪时整批不提交，不会先写一半；
+
+  记录写入结果未知时保留只读恢复入口和附件核验状态；附件上传补齐签名请求头处理；向已有表追加导入时按目标字段名和源表头映射，不再依赖列顺序。
+
+  - 相关命令：`dws aitable form field update`、`dws aitable view update fill-color-rule`、`dws aitable +import-data`、`dws aitable +record-upsert`、`dws aitable +record-write-result`
+- **钉钉日志：模板里的自定义字段类型可以直接提交**
+
+  - `dws report entry submit` 的 `contents[].type` 现在接受 `dws report template get` 返回的任意正整数 `field_type`（如 13、15、16），不再只允许 1/2/3/5/7/8/9；常用名称别名继续可用。
+  - 相关命令：`dws report entry submit`、`dws report template get`
+- **文档回读：不再被服务端补全内容干扰**
+
+  - `dws doc read --content-format jsonml` 回读时忽略服务端补全的页面设置和空文本节点，并区分“回读失败”与“内容确实不一致”；
+  - 插入图片或附件后，回执明确区分“服务端已回读”与“客户端能否显示”：网页端不显示通常是本地网络拦截了 OSS/alidocs 预览域名，回执会给出提示，不要重复插入。
+  - 相关命令：`dws doc read --content-format jsonml`、`dws doc block media insert`
+- **超时与写入结果：错误分得更细，重试前先回读**
+
+  - 上游服务内部调用超时（例如固定 3 秒上限）单独标记为 `upstream_execution_timeout`，并说明 `--timeout` 只控制客户端请求，无法延长这个上限；
+  - 写操作遇到可能“已执行但结果未知”时，提示先按原参数只读核对，再决定是否重试，避免重复写入。
+  - 相关命令：所有写操作；具体原因看输出中的 `reason`
+- **AI 外呼回查：Windows 上任务 ID 可直接复制执行**
+
+  - `meta.operation.next_command` 里的任务 ID 现在按平台安全引用；Windows 上无法安全内联时使用 `TASK_ID` 占位符，原 ID 仍保留在 `meta.operation.id` 和业务回执中。
+  - 相关命令：`dws outbound-call create`、`dws outbound-call detail`
+- **白板：多行文本行距可配置并保留**
+
+  - 白板文本支持设置多行行距，读回和 SVG 导出会保留该设置。
+  - 相关命令：`dws whiteboard update`
+- **在线电子表格：批量更新的位置参数报错更明确**
+
+  - `dws sheet batch-update` 的 `update` 子操作中，`index` 只能单独更新，不能和 `name`/`title`/`hidden`/冻结行列/标签颜色混用；混用会在本地直接报错，并提示拆成两次 `update`、使用相同的 `sheet-id`；
+  - 独立的 `dws sheet update` 不受影响，仍可组合更新。
+  - 相关命令：`dws sheet batch-update`
 
 ## **2026-****11-19**
 

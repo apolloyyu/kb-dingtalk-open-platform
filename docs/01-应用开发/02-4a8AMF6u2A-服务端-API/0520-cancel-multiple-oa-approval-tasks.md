@@ -7,22 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 自有 OA 审批 > 流程中心任务 > 批量取消流程中心待处理任务"
 doc_id: "0AYB3HGo9G"
-updated_at: "2026-06-02 15:54:15"
+updated_at: "2026-11-27 18:12:52"
 ---
 
 > Source: https://open.dingtalk.com/document/development/cancel-multiple-oa-approval-tasks
 > Path: 应用开发 / 服务端 API / OA 审批 > 自有 OA 审批 > 流程中心任务 > 批量取消流程中心待处理任务
-> Updated: 2026-06-02 15:54:15
+> Updated: 2026-11-27 18:12:52
 
 # 批量取消流程中心待处理任务
 
-用于批量取消流程中心待处理任务。调用时通过 POST 请求提交 processInstanceId、activityId、activityIds 等业务字段。
+调用本接口，用于批量取消流程中心待处理任务。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/processCentres/tasks/cancel |
 | HTTP Method | POST |
@@ -39,8 +37,8 @@ updated_at: "2026-06-02 15:54:15"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| processInstanceId | String | 是 | OA审批流程实例ID，调用[创建实例](0514-create-a-ticket-approval-instance.md)接口获取processInstanceId参数值。 |
-| activityId | String | 是 | 待办组ID，调用[创建流程中心待处理任务](https://open.dingtalk.com/document/orgapp/create-pending-tasks-in-process-center)接口获取，最大长度512字符。  **[!NOTE]**    需要在调用创建流程中心待处理任务接口时，主动设置该值。 |
+| processInstanceId | String | 是 | OA审批流程实例ID，调用[创建实例](0514-create-a-ticket-approval-instance.md)接口获取`processInstanceId`参数值。 |
+| activityId | String | 是 | 待办组ID，调用[创建流程中心待处理任务](0517-create-pending-tasks-in-process-center.md)接口获取，最大长度512字符。      需要在调用创建流程中心待处理任务接口时，主动设置该值。 |
 | activityIds | Array of String | 否 | 待办组ID列表，调用[创建流程中心待处理任务](0517-create-pending-tasks-in-process-center.md)接口获取。 |
 
 ### 请求示例
@@ -497,7 +495,7 @@ Content-Type:application/json
 | HttpCode | 错误码 | 错误信息 | 说明 |
 | --- | --- | --- | --- |
 | 400 | integrated.permission.error | 非流程中心集成审批流，无权操作 | 非流程中心集成审批流，无权操作 |
-| 400 | integrated.permission.error | 无操作审批流的权限，请检查审批实例或者模版是否正确 | 无操作审批流的权限，请检查审批实例或者模版是否正确 |
+| 400 | integrated.permission.error | 无操作审批流的权限，请检查审批实例或者模板是否正确 | 无操作审批流的权限，请检查审批实例或者模板是否正确 |
 | 400 | integrated.state.invalid | 流程实例不存在 | 流程实例不存在 |
 | 400 | integrated.state.invalid | 参数错误，请检查流程实例ID是否正确 | 参数错误，请检查流程实例ID是否正确 |
 | 400 | internalError | %s | 系统内部异常 |

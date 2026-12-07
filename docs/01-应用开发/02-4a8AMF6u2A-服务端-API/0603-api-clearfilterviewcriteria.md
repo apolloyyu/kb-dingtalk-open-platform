@@ -7,26 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 表格 > 筛选视图 > 删除筛选视图条件"
 doc_id: "dsVzhzFDWF"
-updated_at: "2026-06-04 19:09:25"
+updated_at: "2026-11-27 18:13:59"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-clearfilterviewcriteria
 > Path: 应用开发 / 服务端 API / 文档/文件 > 表格 > 筛选视图 > 删除筛选视图条件
-> Updated: 2026-06-04 19:09:25
+> Updated: 2026-11-27 18:13:59
 
 # 删除筛选视图条件
 
-调用本接口可清除指定筛选视图中某一列的筛选条件，使该列不再参与筛选计算。适用于在个人筛选视图中取消某列的过滤规则但保留其他列筛选状态的场景。
-
-## **接口调用说明**
-
-清除操作仅影响当前筛选视图，不影响全局筛选或其他筛选视图。
+调用本接口，清除指定筛选视图中某一列的筛选条件，使该列不再参与筛选计算，清除操作仅影响当前筛选视图，不影响全局筛选或其他筛选视图。适用于在个人筛选视图中取消某列的过滤规则但保留其他列筛选状态的场景。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/doc/workbooks/{workbookId}/sheets/{sheetId}/filterViews/{filterViewId}/clearColumnFilterCriteria |
 | HTTP Method | POST |
@@ -43,15 +37,15 @@ updated_at: "2026-06-04 19:09:25"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| workbookId | String | 是 | 表格文件 ID ，[知识库 API](https://open.dingtalk.com/document/orgapp/knowledge-base-overview) 返回的`nodeId(dentryUuid)`即是表格`workbookId`，可通过调用[获取节点](https://open.dingtalk.com/document/orgapp/get-node)和[创建知识库文档](https://open.dingtalk.com/document/orgapp/create-team-space-document)接口获取。 |
-| sheetId | String | 是 | 工作表ID或名称，可调用[获取所有工作表](https://open.dingtalk.com/document/orgapp/obtain-all-worksheets)接口获取id或name参数值。 |
+| workbookId | String | 是 | 表格文件 ID ，[知识库 API](0554-dingtalk-document-overview.md#e2f4a445d6sef) 返回的`nodeId(dentryUuid)`即是表格`workbookId`，可通过调用[获取节点](0635-get-knowledge-base-acquisition-node.md)接口获取。 |
+| sheetId | String | 是 | 工作表ID或名称，可调用[获取所有工作表](0596-obtain-all-worksheets.md)接口获取id和name。 |
 | filterViewId | String | 是 | 筛选视图的 ID。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作人的unionId。   - 可通过[通过免登码获取用户信息](https://open.dingtalk.com/document/orgapp/obtain-the-userid-of-a-user-by-using-the-log-free)接口获取unionid参数值。 - 可调用[查询用户详情](https://open.dingtalk.com/document/orgapp/query-user-details)接口获取unionid参数值。       若操作人无权限，接口会报错`The operator has no permission`。 |
+| operatorId | String | 是 | 操作人的unionId，通过[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)或[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。  若操作人无权限，接口会报错`The operator has no permission`。 |
 
 ### 请求体
 

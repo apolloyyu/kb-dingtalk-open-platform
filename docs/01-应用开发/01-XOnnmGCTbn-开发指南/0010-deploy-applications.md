@@ -92,4 +92,4 @@ updated_at: "2026-09-02 18:14:24"
    ![应用自检1 ](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/2737987361/p359096.png)
 10. 上架应用广场：
 
-    应用自检流程通过计算巢部署方式后，推广方式可以选择上广场推广，详情请参考[提交应用商品上架](../07-TjCzIgfQs3-平台服务/0030-submit-your-product-to-the-shelves.md)。
+    应用自检流程通过计算巢部署方式后，推广方式可以选择上广场推广，详情请参考[提交应用商品上架](../07-TjCzIgfQs3-平台服务/0014-submit-your-product-to-the-shelves.md)。

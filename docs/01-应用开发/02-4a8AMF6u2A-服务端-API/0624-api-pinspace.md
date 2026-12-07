@@ -7,22 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 知识库 > 知识库管理 > 置顶知识库"
 doc_id: "HpM4guzAUA"
-updated_at: "2026-06-02 17:37:09"
+updated_at: "2026-11-27 18:14:07"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-pinspace
 > Path: 应用开发 / 服务端 API / 文档/文件 > 知识库 > 知识库管理 > 置顶知识库
-> Updated: 2026-06-02 17:37:09
+> Updated: 2026-11-27 18:14:07
 
 # 置顶知识库
 
-调用本接口根据知识库 ID 和 操作者 UnionID，将对应知识库置顶。
+调用本接口，根据知识库 ID 和 操作者 unionid，将对应知识库置顶。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/doc/spaces/{spaceId}/pin |
 | HTTP Method | POST |
@@ -39,13 +37,13 @@ updated_at: "2026-06-02 17:37:09"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 知识库 。 |
+| spaceId | String | 是 | 知识库ID，可通过[获取知识库列表](0625-get-knowledge-base-list.md)接口获取`workspaceId`。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作人 UnionID。 |
+| operatorId | String | 是 | 操作人 unionid。 |
 
 ### 请求示例
 

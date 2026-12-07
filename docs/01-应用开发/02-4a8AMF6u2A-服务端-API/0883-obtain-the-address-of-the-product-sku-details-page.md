@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "应用市场 > 应用内购 > 获取内购商品SKU页面地址"
 doc_id: "BgwBOGE2Wa"
-updated_at: "2026-06-08 09:43:52"
+updated_at: "2026-11-27 18:14:20"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-the-address-of-the-product-sku-details-page
 > Path: 应用开发 / 服务端 API / 应用市场 > 应用内购 > 获取内购商品SKU页面地址
-> Updated: 2026-06-08 09:43:52
+> Updated: 2026-11-27 18:14:20
 
 # 获取内购商品SKU页面地址
 
@@ -139,9 +139,9 @@ Console.WriteLine(rsp.Body);
 
 | **应用类型** | **打开方法** |
 | --- | --- |
-| H5微应用 | 调用前端JSAPI-[打开目标页面](https://open.dingtalk.com/document/isvapp/open-the-target-page)。 |
+| H5微应用 | 调用前端JSAPI-[打开目标页面](../03-Ogu5SlPY4t-客户端-JSAPI/0836-open-link-on-new-window.md)。 |
 | 小程序 | 1. 目标页面引入dingtalk-jsapi。      ```    import 'dingtalk-jsapi/entry/mobile';    import openLink from 'dingtalk-jsapi/api/biz/util/openLink';    ``` 2. 在当前页面调用openLink跳转sku页面。      ```     openLink(){        openLink({          url:"https:\/\/h5.dingtalk.com\/open-mxxxxx"        })      },    ``` |
 
 ### **PC端**
 
-PC端应用打开侧边栏，可以使用JSAPI-[打开侧边面板](https://open.dingtalk.com/document/isvapp/open-side-panel)。
+PC端应用打开侧边栏，可以使用JSAPI-[打开侧边面板](../03-Ogu5SlPY4t-客户端-JSAPI/0837-open-side-panel.md)。

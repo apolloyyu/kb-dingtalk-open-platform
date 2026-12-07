@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 通讯录ID转译 > 异步转译通讯录ID"
 doc_id: "Tb2VE3RKXf"
-updated_at: "2026-07-02 10:35:53"
+updated_at: "2026-11-30 14:43:08"
 ---
 
 > Source: https://open.dingtalk.com/document/development/asynchronous-address-book-file-content-translation
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 通讯录ID转译 > 异步转译通讯录ID
-> Updated: 2026-07-02 10:35:53
+> Updated: 2026-11-30 14:43:08
 
 # 异步转译通讯录ID
 
@@ -37,7 +37,7 @@ updated_at: "2026-07-02 10:35:53"
    > **[!NOTE]**
    >
    > 调用本接口后，如果文件转译成功，会触发异步任务回调通知。
-4. 调用[获取异步转译任务结果](https://open.dingtalk.com/document/isvapp/obtains-the-results-of-an-asynchronous-translation-task)接口，获取转译后的文件下载链接。
+4. 调用[获取异步转译任务结果](0136-obtains-the-results-of-an-asynchronous-translation-task.md)接口，获取转译后的文件下载链接。
 
    > **[!NOTE]**
    >

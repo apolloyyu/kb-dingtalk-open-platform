@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "API 调用指南 > 申请 API 权限 > 应用使用敏感权限"
 doc_id: "pROxoPXvvK"
-updated_at: "2026-08-07 14:50:52"
+updated_at: "2026-11-27 18:11:53"
 ---
 
 > Source: https://open.dingtalk.com/document/development/use-sensitive-permissions
 > Path: 应用开发 / 服务端 API / API 调用指南 > 申请 API 权限 > 应用使用敏感权限
-> Updated: 2026-08-07 14:50:52
+> Updated: 2026-11-27 18:11:53
 
 # 应用使用敏感权限
 
@@ -64,7 +64,7 @@ updated_at: "2026-08-07 14:50:52"
 
 ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/4079592871/p797100.png)
 
-如果你在开发者后台没有敏感权限点`qyapi_manage_addresslist`，你需要联系[技术支持](../07-TjCzIgfQs3-平台服务/0044-ngliko.md)，说明你的业务需求，评估通过后，平台会为你的开发者组织开放敏感权限。
+如果你在开发者后台没有敏感权限点`qyapi_manage_addresslist`，你需要联系[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)，说明你的业务需求，评估通过后，平台会为你的开发者组织开放敏感权限。
 
 > 权限申请后，开发者需要再接入[钉钉统一授权套件](0007-function-description.md)，触达授权组织管理员，让授权组织管理员进行授权。否则调用接口将会显示 403。
 
@@ -108,7 +108,7 @@ updated_at: "2026-08-07 14:50:52"
 
 #### **在钉钉管理后台授权**
 
-1. 组织或通讯录管理员角色登录[钉钉管理后台](https://open.dingtalk.com/document/development/www.oa.dingtalk.com)，在【工作台】的【应用管理】下搜索需要授权的应用名称，找到对应需要授权的应用，点击【设置】进入应用的管理页面。
+1. 组织或通讯录管理员角色登录[钉钉管理后台](https://oa.dingtalk.com/#/welcome)，在【工作台】的【应用管理】下搜索需要授权的应用名称，找到对应需要授权的应用，点击【设置】进入应用的管理页面。
 
    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5884425171/p797150.png)
 2. 在【应用权限】下有【查看】和【更新授权】等授权管理相关的操作。![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/4079592871/p797152.png)

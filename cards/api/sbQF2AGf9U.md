@@ -28,4 +28,4 @@ permissions: VideoConference.Conference.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-sendcentralcontrol
-updated_at: 2026-06-01 14:27:50
+updated_at: 2026-11-27 18:12:30

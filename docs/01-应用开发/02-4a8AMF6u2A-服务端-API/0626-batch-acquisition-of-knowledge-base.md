@@ -7,22 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 知识库 > 知识库管理 > 批量获取知识库"
 doc_id: "rwETWtH5vB"
-updated_at: "2026-06-02 17:37:10"
+updated_at: "2026-11-27 18:14:10"
 ---
 
 > Source: https://open.dingtalk.com/document/development/batch-acquisition-of-knowledge-base
 > Path: 应用开发 / 服务端 API / 文档/文件 > 知识库 > 知识库管理 > 批量获取知识库
-> Updated: 2026-06-02 17:37:10
+> Updated: 2026-11-27 18:14:10
 
 # 批量获取知识库
 
-用于批量获取知识库。调用时通过 POST 请求提交 workspaceIds、option、withPermissionRole 等业务字段。
+调用本接口，用于批量获取知识库。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/wiki/workspaces/batchQuery |
 | HTTP Method | POST |
@@ -45,22 +43,22 @@ updated_at: "2026-06-02 17:37:10"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| workspaceIds | Array of String | 是 | 知识库id，可通过调用[获取知识库列表](0625-get-knowledge-base-list.md)接口，获取返回参数`workspaceId`字段。  **[!NOTE]**    最大size20。 |
+| workspaceIds | Array of String | 是 | 知识库id，可通过调用[获取知识库列表](0625-get-knowledge-base-list.md)接口，获取返回参数`workspaceId`字段。      最大size20。 |
 | option | Object | 否 | 可选参数 |
-| withPermissionRole | Boolean | 否 | 是否获取权限信息：   - **true**：获取 - **false**：不获取   **[!NOTE]**  默认值false。 |
+| withPermissionRole | Boolean | 否 | 是否获取权限信息：   - **true**：获取 - **false**：不获取     默认值false。 |
 
 ### 请求示例
 
 HTTP
 
 ```
-POST /v2.0/wiki/workspaces/batchQuery?operatorId=tXguN309iPhE4roSKPlLURAiEiE HTTP/1.1
+POST /v2.0/wiki/workspaces/batchQuery?operatorId=tXguN3xxxxURAiEiE HTTP/1.1
 Host:api.dingtalk.com
 x-acs-dingtalk-access-token:access_token
 Content-Type:application/json
 
 {
-  "workspaceIds" : [ "9r09jSO3WARyxd8A" ],
+  "workspaceIds" : [ "9r0xxxxxd8A" ],
   "option" : {
     "withPermissionRole" : false
   }
@@ -493,7 +491,7 @@ namespace AlibabaCloud.SDK.Sample
 | workspaces | Array | 知识库列表。 |
 | workspaceId | String | 知识库id(spaceUuid)。 |
 | corpId | String | 知识库归属企业的corpId。 |
-| teamId | String | 知识库归属知识小组的id。  **[!NOTE]**    不归属任何知识小组的时候, 返回空。 |
+| teamId | String | 知识库归属知识小组的id。      不归属任何知识小组的时候, 返回空。 |
 | rootNodeId | String | 根节点id(根节点dentryUuid)。 |
 | name | String | 知识库名称。 |
 | type | String | 知识库类型，枚举值:   - **TEAM**：知识库 - **PERSONAL**：我的文档 |

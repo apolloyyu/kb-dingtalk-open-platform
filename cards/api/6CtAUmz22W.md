@@ -32,4 +32,4 @@ permissions: Calendar.Event.Read
 - 每个日程的参与者查询个数，默认100，最大100。 如果参会人数超过100人，需要拉取全部参会人请使用获取日程参与者接口获取。
 
 source_url: https://open.dingtalk.com/document/development/query-an-event-list
-updated_at: 2026-06-02 09:25:01
+updated_at: 2026-11-27 18:12:15

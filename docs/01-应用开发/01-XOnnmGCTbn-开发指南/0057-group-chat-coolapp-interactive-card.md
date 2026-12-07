@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "开发指南"
 breadcrumb: "开发酷应用 > 开发群聊酷应用 > 开发参考 > 互动卡片"
 doc_id: "3v3i5MFZu4"
-updated_at: "2026-11-25 18:46:46"
+updated_at: "2026-11-30 14:44:53"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/group-chat-coolapp-interactive-card
 > Path: 应用开发 / 开发指南 / 开发酷应用 > 开发群聊酷应用 > 开发参考 > 互动卡片
-> Updated: 2026-11-25 18:46:46
+> Updated: 2026-11-30 14:44:53
 
 # 互动卡片
 
@@ -138,7 +138,7 @@ updated_at: "2026-11-25 18:46:46"
 
 ### **测试互动卡片模板**
 
-调用服务单API-[发送钉钉互动卡片（高级版）](https://open.dingtalk.com/document/orgapp/send-interactive-dynamic-cards-1)接口，实现发送吊顶卡片。
+调用服务单API-[发送钉钉互动卡片（高级版）](../02-4a8AMF6u2A-服务端-API/0780-create-and-deliver-cards.md)接口，实现发送吊顶卡片。
 
 ```
 POST /v1.0/im/interactiveCards/send HTTP/1.1

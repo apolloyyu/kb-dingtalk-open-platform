@@ -16,7 +16,7 @@ permissions: Workflow.Form.Read
 - none
 
 ## Query params
-- name (String, required): 模板名称，最大长度64字符，可通过创建或更新审批模版接口入参字段表单模板名称`name`字段获取。
+- name (String, required): 模板名称，最大长度64字符，可通过创建或更新审批模板接口入参字段表单模板名称`name`字段获取。
 
 ## Body
 - none
@@ -25,7 +25,7 @@ permissions: Workflow.Form.Read
 - optional: result(Object), processCode(String), gmtModified(String)
 
 ## Limits
-- 模板名称，最大长度64字符，可通过创建或更新审批模版接口入参字段表单模板名称`name`字段获取。
+- 模板名称，最大长度64字符，可通过创建或更新审批模板接口入参字段表单模板名称`name`字段获取。
 
 source_url: https://open.dingtalk.com/document/development/obtain-the-template-code
-updated_at: 2026-06-02 15:41:20
+updated_at: 2026-11-27 18:12:42

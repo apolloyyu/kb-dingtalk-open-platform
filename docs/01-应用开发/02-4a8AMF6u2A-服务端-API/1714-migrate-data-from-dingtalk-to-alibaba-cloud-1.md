@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "历史文档（不推荐） > 钉钉云 > 迁移方案 > 钉钉云迁移聚石塔"
 doc_id: "2BKkGEME0c"
-updated_at: "2026-08-27 12:31:27"
+updated_at: "2026-11-27 18:14:51"
 ---
 
 > Source: https://open.dingtalk.com/document/development/migrate-data-from-dingtalk-to-alibaba-cloud-1
 > Path: 应用开发 / 服务端 API / 历史文档（不推荐） > 钉钉云 > 迁移方案 > 钉钉云迁移聚石塔
-> Updated: 2026-08-27 12:31:27
+> Updated: 2026-11-27 18:14:51
 
 # 钉钉云迁移聚石塔
 
@@ -85,7 +85,7 @@ updated_at: "2026-08-27 12:31:27"
    3. 开启DTS同步任务。
 
       ![启动任务](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5477533061/p175713.png)
-2. 迁移MongoDB，可参考[跨阿里云账号迁移MongoDB实例](https://open.dingtalk.com/document/migration/use-dts-to-migrate-mongodb-databases-across-alibaba-cloud-accounts)。
+2. 迁移MongoDB，可参考[跨阿里云账号迁移MongoDB实例](https://help.aliyun.com/zh/dts/user-guide/use-dts-to-migrate-mongodb-databases-across-alibaba-cloud-accounts)。
 
    1. 在[MongoDB控制台](https://console.cloud.tmall.com/resourceView#/aliyun/product?productCode=mongodb)创建MongoDB实例。
 
@@ -110,7 +110,7 @@ updated_at: "2026-08-27 12:31:27"
 3. 迁移OSS。
 
    1. 获取源OSS和目标OSS的AK和SK。
-   2. 迁移配置，请参考[ossimport概述](https://open.dingtalk.com/document/deprecated/overview-36)文档。
+   2. 迁移配置，请参考[ossimport](https://help.aliyun.com/zh/data-online-migration/user-guide/ossimport-overview)文档。
    3. 启动迁移任务。
 
       ```
@@ -131,7 +131,7 @@ updated_at: "2026-08-27 12:31:27"
 
 1. 使用钉钉账号登录[聚石塔](https://console.cloud.tmall.com/home)。
 2. 将EIP绑定到已购买的ECS上，然后在ECS中启动应用。
-3. 配置SLB实例，添加监听并将ECS挂载为后端服务器。详情请参考[配置负载均衡实例](https://open.dingtalk.com/document/c04e06/configure-a-clb-instance)。
+3. 配置SLB实例，添加监听并将ECS挂载为后端服务器。详情请参考[CLB快速实现IPv4服务的负载均衡](https://help.aliyun.com/zh/slb/classic-load-balancer/getting-started/use-clb-to-balance-loads-for-ipv4-services)。
 4. 使用SLB的公网IP访问应用，验证服务可访问。
 
 ## 步骤五：应用切换

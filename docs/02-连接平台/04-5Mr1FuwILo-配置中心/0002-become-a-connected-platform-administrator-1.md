@@ -7,12 +7,12 @@ group: "连接平台"
 tab: "配置中心"
 breadcrumb: "连接项目 > 成为连接平台管理员"
 doc_id: "XFSp8Pqy94"
-updated_at: "2026-07-24 09:20:51"
+updated_at: "2026-11-27 18:12:21"
 ---
 
 > Source: https://open.dingtalk.com/document/connection/become-a-connected-platform-administrator-1
 > Path: 连接平台 / 配置中心 / 连接项目 > 成为连接平台管理员
-> Updated: 2026-07-24 09:20:51
+> Updated: 2026-11-27 18:12:21
 
 # 成为连接平台管理员
 
@@ -20,7 +20,7 @@ updated_at: "2026-07-24 09:20:51"
 
 ## **管理员添加权限**
 
-1. 登录[钉钉管理后台](https://open.dingtalk.com/document/orgapp/obtain-developer-permissions)，单击左侧导航栏**安全与权限**>**权限管理**>**子管理员**>**添加子管理员。**
+1. 登录[钉钉管理后台](https://oa.dingtalk.com/)，单击左侧导航栏**安全与权限**>**权限管理**>**子管理员**>**添加子管理员。**
 2. 在**配置权限** > **钉钉官方应用权限**中，单击设置，并添加**工作台与应用开发** > **连接平台管理权限**。
 
    ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1506584871/p737801.png)

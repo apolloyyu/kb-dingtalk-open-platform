@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "历史文档（不推荐） > 智能人事 > 花名册 > 获取员工花名册字段信息"
 doc_id: "cML4vGTM12"
-updated_at: "2026-08-25 09:39:08"
+updated_at: "2026-11-30 16:21:35"
 ---
 
 > Source: https://open.dingtalk.com/document/development/intelligent-personnel-obtain-employee-roster-information
 > Path: 应用开发 / 服务端 API / 历史文档（不推荐） > 智能人事 > 花名册 > 获取员工花名册字段信息
-> Updated: 2026-08-25 09:39:08
+> Updated: 2026-11-30 16:21:35
 
 # 获取员工花名册字段信息
 
@@ -51,7 +51,7 @@ updated_at: "2026-08-25 09:39:08"
 | --- | --- | --- | --- | --- |
 | userid\_list | String | 是 | user123,user456 | 员工的userid列表，多个userid之间使用逗号分隔，一次最多支持传100个值。 |
 | field\_filter\_list | String | 否 | sys01-positionLevel,sys05-nowContractEndTime | 需要获取的花名册字段field\_code值列表，多个字段之间使用逗号分隔，一次最多支持传100个值。  **[!NOTE]**   - 该参数不传时，获取全部字段信息。 - 查询字段越少，RT越低，建议按需查询。   - 企业内部应用：    - 查看[花名册自定义字段业务code](0943-roster-custom-field-business-code.md)中field\_code字段。   - 调用[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口获取field\_code参数值。 - 第三方企业应用，调用[查询花名册中有权限的字段列表](0942-query-the-list-of-fields-with-permissions-in-the-roster.md)接口获取field\_code参数值。 |
-| agentid | Number | 是 | 1 | 应用的AgentId。   - 企业内部应用，应用详情页获取[应用 AgentId](https://open.dingtalk.com/document/orgapp/basic-concepts-beta#813cbd7067yn0)。 - 第三方企业应用可以调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取agentid参数值。 |
+| agentid | Number | 是 | 1 | 应用的AgentId。   - 企业内部应用，应用详情页获取[应用 AgentId](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#ef841f7f37kba)。 - 第三方企业应用可以调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取agentid参数值。 |
 
 ## 返回参数
 

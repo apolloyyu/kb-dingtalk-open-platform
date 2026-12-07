@@ -30,4 +30,4 @@ permissions: Contact.Visibility.ReadWrite
 - > 本接口的限制查看设置与OA后台的限制查看设置是相互独立存储，最终生效结果两边的设置是或的关系。比如：同一个部门，本接口或者OA后台有任意一方设置了仅能查看自己，最终这个部门就只能查看自己。
 
 source_url: https://open.dingtalk.com/document/development/add-or-modify-visibility-settings-for-address-book-restrictions
-updated_at: 2026-06-02 09:24:45
+updated_at: 2026-11-30 14:43:09

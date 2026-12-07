@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "钉钉应用 > 应用管理 > 更新企业内部应用"
 doc_id: "tG02MsNilC"
-updated_at: "2026-07-14 09:22:20"
+updated_at: "2026-11-30 14:43:19"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-internal-h5-applications
 > Path: 应用开发 / 服务端 API / 钉钉应用 > 应用管理 > 更新企业内部应用
-> Updated: 2026-07-14 09:22:20
+> Updated: 2026-11-30 14:43:19
 
 # 更新企业内部应用
 
@@ -20,9 +20,7 @@ updated_at: "2026-07-14 09:22:20"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/microApp/apps/{agentId} |
 | HTTP Method | PUT |
@@ -39,7 +37,7 @@ updated_at: "2026-07-14 09:22:20"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| agentId | Long | 是 | 应用的agentId，请参考[基础概念-AgentId](https://open.dingtalk.com/document/orgapp/basic-concepts-beta#813cbd7067yn0)。 |
+| agentId | Long | 是 | 应用的agentId，请参考[基础概念-AgentId](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#ef841f7f37kba)。 |
 
 ### 请求体
 
@@ -48,7 +46,7 @@ updated_at: "2026-07-14 09:22:20"
 | opUnionId | String | 是 | 操作更新的员工unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。      操作更新的员工必须有该应用的管理权限，否则会出现**没有操作应用的权限**的错误。 应用管理权限查看路径：管理员登录[钉钉管理后台](https://oa.dingtalk.com) **> 安全与权限 > 权限管理 > 管理组查看**。 |
 | name | String | 否 | 应用名称，名称可以由中文、数字以及字母组成，长度范围要求2-20个字符。 |
 | desc | String | 否 | 应用描述，最大长度200个字符。 |
-| icon | String | 否 | 应用图标，可调用[上传媒体文件](https://open.dingtalk.com/document/orgapp/upload-media-files)接口获取media\_id参数值。 |
+| icon | String | 否 | 应用图标，可调用[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |
 | homepageLink | String | 否 | 应用首页地址，请输入http或https开头的网址链接。  例如：`https://www.dingtalk.com`。 |
 | pcHomepageLink | String | 否 | 应用PC端地址，请输入http或https开头的链接。  例如：`https://www.dingtalk.com`。 |
 | ompLink | String | 否 | 应用管理后台地址，输入http或https开头的链接。  例如：`https://www.dingtalk.com`。 |

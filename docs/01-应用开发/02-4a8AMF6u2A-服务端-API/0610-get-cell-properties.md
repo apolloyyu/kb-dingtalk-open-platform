@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 表格 > 单元格区域 > 获取单元格区域"
 doc_id: "x4dqwU9M4D"
-updated_at: "2026-06-04 19:09:14"
+updated_at: "2026-11-27 18:13:33"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-cell-properties
 > Path: 应用开发 / 服务端 API / 文档/文件 > 表格 > 单元格区域 > 获取单元格区域
-> Updated: 2026-06-04 19:09:14
+> Updated: 2026-11-27 18:13:33
 
 # 获取单元格区域
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-04 19:09:14"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/doc/workbooks/{workbookId}/sheets/{sheetId}/ranges/{rangeAddress} |
 | HTTP Method | GET |
@@ -39,8 +37,8 @@ updated_at: "2026-06-04 19:09:14"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| workbookId | String | 是 | 表格文件 ID ，[知识库 API](https://open.dingtalk.com/document/development/knowledge-base-overview) 返回的`nodeId(dentryUuid)`即是表格`workbookId`，可通过调用[获取节点](https://open.dingtalk.com/document/development/get-node)和[创建知识库文档](0632-create-team-space-document.md)接口获取。 |
-| sheetId | String | 是 | 工作表ID或名称，可调用[获取所有工作表](0596-obtain-all-worksheets.md)接口获取id或name参数值。 |
+| workbookId | String | 是 | 表格文件 ID ，[知识库 API](0554-dingtalk-document-overview.md#e2f4a445d6sef) 返回的`nodeId(dentryUuid)`即是表格`workbookId`，可通过调用[获取节点](0635-get-knowledge-base-acquisition-node.md)接口获取。 |
+| sheetId | String | 是 | 工作表ID或标题，可调用[获取所有工作表](0596-obtain-all-worksheets.md)接口获取id和工作表的标题。 |
 | rangeAddress | String | 是 | Range地址。 |
 
 ### 查询参数
@@ -48,7 +46,7 @@ updated_at: "2026-06-04 19:09:14"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | select | String | 否 | 筛选要返回的字段，该参数不传则返回所有字段。   - 如`select=values`，该接口只返回values字段。 - 返回多个字段时，使用逗号分隔，例如`select=values,formulas`，该接口只返回values和formulas字段。     建议指定此参数以提高性能，并避免后续增加返回值时造成API超时。 |
-| operatorId | String | 是 | 操作人的unionId。   - 可通过[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取unionid参数值。 - 可调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。     若操作人无权限，接口会报错`The operator has no permission`。 |
+| operatorId | String | 是 | 操作人的unionId，通过[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)或[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。  若操作人无权限，接口会报错`The operator has no permission`。 |
 
 ### 请求示例
 

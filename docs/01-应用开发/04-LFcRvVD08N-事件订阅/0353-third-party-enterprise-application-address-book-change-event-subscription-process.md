@@ -41,7 +41,7 @@ updated_at: "2026-09-02 18:14:48"
 
 在开始本文前，确保你已经完成了以下准备工作：
 
-- 入驻成为产品方案商，详情请参考文档[入驻成为产品方案商](../07-TjCzIgfQs3-平台服务/0028-become-an-application-service-provider.md)。
+- 入驻成为产品方案商，详情请参考文档[入驻成为产品方案商](../07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)。
 - 需要成为钉钉开发者，详情请参考[成为钉钉开发者](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
 
 ## 步骤一：创建第三方企业应用

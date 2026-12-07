@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 表格 > 行列 > 设置自动行高"
 doc_id: "a6LtVCUl2C"
-updated_at: "2026-06-04 19:09:09"
+updated_at: "2026-11-27 18:13:10"
 ---
 
 > Source: https://open.dingtalk.com/document/development/set-row-height-automatically
 > Path: 应用开发 / 服务端 API / 文档/文件 > 表格 > 行列 > 设置自动行高
-> Updated: 2026-06-04 19:09:09
+> Updated: 2026-11-27 18:13:10
 
 # 设置自动行高
 
@@ -26,9 +26,7 @@ updated_at: "2026-06-04 19:09:09"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/doc/workbooks/{workbookId}/sheets/{sheetId}/autofitRows |
 | HTTP Method | POST |
@@ -39,14 +37,14 @@ updated_at: "2026-06-04 19:09:09"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，可调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 路径参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| workbookId | String | 是 | 表格文件 ID，传递`nodeId`（dentryUuid）即表格`workbookId`，可通过调用[获取节点](0635-get-knowledge-base-acquisition-node.md)和[创建知识库文档](0632-create-team-space-document.md)接口获取。 |
-| sheetId | String | 是 | 工作表的ID或标题，可调用[获取所有工作表](https://open.dingtalk.com/document/development/obtain-all-worksheets.md)接口获取或填写工作表的标题。 image |
+| workbookId | String | 是 | 表格文件 ID ，[知识库 API](0554-dingtalk-document-overview.md#e2f4a445d6sef) 返回的`nodeId(dentryUuid)`即是表格`workbookId`，可通过调用[获取节点](0635-get-knowledge-base-acquisition-node.md)接口获取。 |
+| sheetId | String | 是 | 工作表的ID或标题，可调用[获取所有工作表](0596-obtain-all-worksheets.md)接口获取或填写工作表的标题。 image |
 
 ### 查询参数
 

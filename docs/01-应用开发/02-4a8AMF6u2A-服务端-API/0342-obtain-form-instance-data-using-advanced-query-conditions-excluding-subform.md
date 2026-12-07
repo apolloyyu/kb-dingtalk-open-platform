@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "宜搭 > 表单 > 通过高级查询条件获取表单实例数据（不包括子表单组件数据）"
 doc_id: "xdvMGafHOW"
-updated_at: "2026-06-03 10:11:50"
+updated_at: "2026-11-27 18:12:16"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-form-instance-data-using-advanced-query-conditions-excluding-subform
 > Path: 应用开发 / 服务端 API / 宜搭 > 表单 > 通过高级查询条件获取表单实例数据（不包括子表单组件数据）
-> Updated: 2026-06-03 10:11:50
+> Updated: 2026-11-27 18:12:16
 
 # 通过高级查询条件获取表单实例数据（不包括子表单组件数据）
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-03 10:11:50"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/yida/forms/instances/advances/query |
 | HTTP Method | POST |
@@ -41,14 +39,14 @@ updated_at: "2026-06-03 10:11:50"
 | --- | --- | --- | --- |
 | pageNumber | Integer | 否 | 当前页码，从1开始。 |
 | formUuid | String | 是 | 页面编码，获取方式可参考下图所示： |
-| searchCondition | String | 否 | 用于检索表单实例数据的检索条件，格式参考[宜搭表单筛选的组件格式说明](https://open.dingtalk.com/document/development/use-the-filter-conditions-in-the-form-data-management-for)。 |
+| searchCondition | String | 否 | 用于检索表单实例数据的检索条件，格式参考[表单筛选组件格式](0371-instructions-for-creating-or-updating-form-data-format.md#d902d581d1k3s)。 |
 | modifiedToTimeGMT | String | 否 | 表单实例修改截止时间。 |
 | systemToken | String | 是 | 应用密钥，获取方式可参考下图所示： |
 | modifiedFromTimeGMT | String | 否 | 表单实例修改开始时间。 |
 | pageSize | Integer | 否 | 每页条目数，最大值100。 |
 | userId | String | 是 | 用户userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
 | appType | String | 是 | 应用编码，获取方式可参考下图所示： |
-| orderConfigJson | String | 否 | 排序规则，详情参考[根据表单组件ID和宜搭内置字段对搜索结果排序](https://open.dingtalk.com/document/development/built-in-fields-that-can-be-used-in-search-results-sorting)。 |
+| orderConfigJson | String | 否 | 排序规则，详情参考[搜索结果排序](0371-instructions-for-creating-or-updating-form-data-format.md#7be08f6f76tk0)。 |
 | originatorId | String | 否 | 表单实例提交人的userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
 | createToTimeGMT | String | 否 | 表单实例创建截止时间。 |
 | createFromTimeGMT | String | 否 | 表单实例创建开始时间。 |
@@ -64,13 +62,13 @@ Content-Type:application/json
 
 {
   "pageNumber" : 1,
-  "formUuid" : "FORM-GX866MC1NC1VOFF6WVQW33FD16E23L3CPMKVKA",
+  "formUuid" : "FORM-GX866xxxx3CPMKVKA",
   "searchCondition" : "[{\"key\":\"currentNodeName\",\"value\":\"当前审批节点名称\",\"type\":\"TEXT\",\"operator\":\"like\",\"componentName\":\"TextField\"}]。详情参考 https://www.yuque.com/yida/support/agb8im#F4S8e",
   "modifiedToTimeGMT" : "2021-09-10 10:10:10",
-  "systemToken" : "09866181UTZVVD4R3DC955FNKIM52HVPU5WWK7",
+  "systemToken" : "0986618xxxxx2HVPU5WWK7",
   "modifiedFromTimeGMT" : "2021-05-01 10:10:10",
   "pageSize" : 100,
-  "userId" : "ding173982232112232",
+  "userId" : "ding17xxxx112232",
   "appType" : "APP_XCE0EVXS6DYG3YDYC5RD",
   "orderConfigJson" : "例如按照创建时间升序再按照文本组件值升序排序则填{'gmt_create':'+','textField_1234':'+'}。详情参考 https://www.yuque.com/yida/support/agb8im#CQro8",
   "originatorId" : "manager123",
@@ -610,7 +608,7 @@ int main(int argc, char *args[]) {
 | serialNumber | String | 流水号。 |
 | modifiedTimeGMT | String | 表单实例修改时间。 |
 | modifier | String | 表单实例修改者的userId。 |
-| formData | Map | 表单实例数据，参考[宜搭表单实例FormData结构说明](https://open.dingtalk.com/document/development/formdata-structure-description-for-returned-form-instances)。 |
+| formData | Map | 表单实例数据，参考[表单实例FormData结构](0371-instructions-for-creating-or-updating-form-data-format.md#fd1baaed40ddo)。 |
 | originator | Object | 表单实例提交人信息。 |
 | name | Object | 表单实例提交人的姓名信息。 |
 | nameInChinese | String | 表单实例提交人的中文名字。 |

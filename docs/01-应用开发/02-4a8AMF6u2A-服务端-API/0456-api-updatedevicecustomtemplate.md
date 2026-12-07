@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "音视频 > 智能会议室 > 自定义屏幕模板 > 更新自定义屏幕模板"
 doc_id: "u6kpLHkXcy"
-updated_at: "2026-06-02 13:18:22"
+updated_at: "2026-11-27 18:12:33"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-updatedevicecustomtemplate
 > Path: 应用开发 / 服务端 API / 音视频 > 智能会议室 > 自定义屏幕模板 > 更新自定义屏幕模板
-> Updated: 2026-06-02 13:18:22
+> Updated: 2026-11-27 18:12:33
 
 # 更新自定义屏幕模板
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 13:18:22"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/rooms/devices/screens/templates |
 | HTTP Method | PUT |
@@ -33,7 +31,7 @@ updated_at: "2026-06-02 13:18:22"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 接口调用凭证，调用[获取用户token](0031-obtain-user-token.md)接口获取。  **[!NOTE]**    获取用户token的请求中，使用的入参`code`参数，在通过构造链接获取的过程中，scope范围必须为用户id和组织id，即`scope=openid corpid`。 |
+| x-acs-dingtalk-access-token | String | 是 | 接口调用凭证，调用[获取用户token](0031-obtain-user-token.md)接口获取。      获取用户token的请求中，使用的入参`code`参数，在通过构造链接获取的过程中，scope范围必须为用户id和组织id，即`scope=openid corpid`。 |
 
 ### 请求体
 
@@ -57,7 +55,7 @@ updated_at: "2026-06-02 13:18:22"
 | deviceUnionIds | Array of String | 否 | 设备unionId。该参数从订阅[设备绑定会议室变更](../04-LFcRvVD08N-事件订阅/0002-org-event-overview.md)事件中获取。 |
 | groupIds | Array of Long | 否 | 分组id，可调用[查询会议室分组列表](0452-query-meeting-rooms-groups.md)接口获取。 |
 | roomIds | Array of String | 否 | 会议室id，可调用[查询会议室列表](0441-check-the-meeting-room-list.md)接口获取。 |
-| templateId | Long | 是 | 模板id，可调用[查询自定义屏幕模板列表](https://open.dingtalk.com/document/development/api-querydevicecustomtemplatelist)接口获取。 |
+| templateId | Long | 是 | 模板id，可调用[查询自定义屏幕模板列表](0458-api-querylistdevicecustomscreentemplate.md)接口获取。 |
 
 ### 请求示例
 
@@ -71,7 +69,7 @@ Content-Type:application/json
 
 {
   "templateName" : "测试模板",
-  "logo" : "$iwElAqNwbmcDBgTRAMgxxxx8FAgACattZWV0aW5nUm9vbQoAC9EYzg",
+  "logo" : "$iwElAqNwbmcDBgTRxxxx9EYzg",
   "orgName" : "测试企业",
   "customDoc" : "测试文本",
   "bgUrl" : "https://img.alicdn.com/imgextra/i2/O1CN01GxxxxD9EHej_!!600000000xxx.png",

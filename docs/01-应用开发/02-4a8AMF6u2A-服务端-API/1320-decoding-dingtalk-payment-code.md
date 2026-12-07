@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "更多开放 > 钉工牌 > 使用SuiteAccessToken调用 > 解码钉工牌电子码"
 doc_id: "mOjXv1UkX8"
-updated_at: "2026-06-04 19:11:57"
+updated_at: "2026-11-30 14:43:21"
 ---
 
 > Source: https://open.dingtalk.com/document/development/decoding-dingtalk-payment-code
 > Path: 应用开发 / 服务端 API / 更多开放 > 钉工牌 > 使用SuiteAccessToken调用 > 解码钉工牌电子码
-> Updated: 2026-06-04 19:11:57
+> Updated: 2026-11-30 14:43:21
 
 # 解码钉工牌电子码
 
@@ -453,7 +453,7 @@ int main(int argc, char *args[]) {
 | userCorpRelationType | String | 用户和企业关系，取值：   - **INTERNAL\_STAFF**：企业内部员工 - **EXTERNAL\_CONTACT**：外部联系人 - **NO\_RELATION**：普通用户与组织无关 |
 | codeIdentity | String | 码标识，取值：   - **DT\_IDENTITY**：工牌码 - **DT\_VISITOR**：访客码 - **DT\_CONFERENCE**：会展码 |
 | codeId | String | 码ID，例如访客码ID或会展码等。 |
-| outBizId | String | 外部业务ID。   - 第三方企业应用，值为[创建钉工牌电子码](https://open.dingtalk.com/document/isvapp/create-a-user-code-instance)接口传入的参数requestId。 |
+| outBizId | String | 外部业务ID。   - 第三方企业应用，值为[创建钉工牌电子码](1311-create-a-badge-user-instance.md)接口传入的参数requestId。 |
 | extInfo | String | 扩展信息。 |
 
 ### 响应体示例

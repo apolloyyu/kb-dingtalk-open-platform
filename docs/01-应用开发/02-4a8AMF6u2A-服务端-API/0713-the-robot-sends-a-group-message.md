@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 机器人 > 发送普通消息 > 机器人发送群聊消息"
 doc_id: "D0ciWlxnVB"
-updated_at: "2026-07-14 09:29:38"
+updated_at: "2026-11-30 16:21:26"
 ---
 
 > Source: https://open.dingtalk.com/document/development/the-robot-sends-a-group-message
 > Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 发送普通消息 > 机器人发送群聊消息
-> Updated: 2026-07-14 09:29:38
+> Updated: 2026-11-30 16:21:26
 
 # 机器人发送群聊消息
 
@@ -24,9 +24,7 @@ updated_at: "2026-07-14 09:29:38"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/robot/groupMessages/send |
 | HTTP Method | POST |
@@ -45,7 +43,7 @@ updated_at: "2026-07-14 09:29:38"
 | --- | --- | --- | --- |
 | msgParam | String | 是 | 消息模板参数，详情参考[消息发送与接收类型](0696-robot-message-type.md)。长度限制 15000 字节以内。 |
 | msgKey | String | 是 | 消息模板key，详情参考[消息发送与接收类型](0696-robot-message-type.md)。 |
-| openConversationId | String | 是 | 会话ID：   - 如果是企业内部群    - 新创建企业内部群，企业内部应用，可调用[创建企业内部群](https://open.dingtalk.com/document/development/create-group-session)接口获取。已存在的企业内部群，可调用[chooseChat](../03-Ogu5SlPY4t-客户端-JSAPI/0319-jsapi-choose-chat.md)获取。 - 如果是场景群    - 企业内部应用，可调用[创建场景群](1496-create-a-scene-group-v2.md)接口获取。已存在的场景群，可调用 [chooseChat](https://open.dingtalk.com/document/orgapp/jsapi-choose-chat) 选择会话 JSAPI 获取。 |
+| openConversationId | String | 是 | 会话ID：   - 如果是企业内部群    - 新创建企业内部群，可调用[创建群会话](0733-create-common-group-new-version-v2.md)接口获取。已存在的企业内部群，可调用[chooseChat](../03-Ogu5SlPY4t-客户端-JSAPI/0319-jsapi-choose-chat.md)获取。 - 如果是场景群    - 可调用[创建场景群](0741-create-a-scene-group.md)接口获取。已存在的场景群，可调用[chooseChat](../03-Ogu5SlPY4t-客户端-JSAPI/0319-jsapi-choose-chat.md)选择会话 JSAPI 获取。 |
 | robotCode | String | 是 | 机器人的编码，详情参考[机器人 ID](0695-development-robot-overview.md)。 |
 | coolAppCode | String | 否 | 群聊酷应用编码，详情参考[群聊酷应用](../01-XOnnmGCTbn-开发指南/0046-configuration-group-chat-quick-entry.md)。    当使用群聊酷应用的方式安装机器人时，**必须**传入此参数。 |
 
@@ -62,9 +60,9 @@ Content-Type:application/json
 {
   "msgParam" : "{\"content\":\"钉钉，让进步发生\"}",
   "msgKey" : "sampleText",
-  "openConversationId" : "cid6KeBBLoveMJOGXoYKF5x7EeiodoA==",
+  "openConversationId" : "cid6KeBBLoxxxxoA==",
   "robotCode" : "dingue4kfzdxbynxxxxxx",
-  "coolAppCode" : "COOLAPP-1-10182EEDD1AC0BA600D9000J"
+  "coolAppCode" : "COOLAxxxx0BA600D9000J"
 }
 ```
 

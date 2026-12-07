@@ -19,7 +19,7 @@ permissions: VideoConference.Conference.Write
 - none
 
 ## Body
-- unionId (String, required): 操作人unionId。
+- unionId (String, required): 操作人的unionId，可调用查询用户详情接口获取。
 - blacklistUnionId (String, required): 黑名单用户的unionId。
 - startTime (Long, required): 封禁开始时间，毫秒级UTC时间戳。
 - optional: endTime(Long), memo(String)
@@ -31,4 +31,4 @@ permissions: VideoConference.Conference.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-createbookingblacklist
-updated_at: 2026-06-02 13:04:56
+updated_at: 2026-11-27 18:12:24

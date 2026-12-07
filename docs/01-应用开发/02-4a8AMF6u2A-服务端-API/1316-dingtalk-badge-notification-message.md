@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "更多开放 > 钉工牌 > 钉工牌通知消息"
 doc_id: "oNh5Q8FhiJ"
-updated_at: "2026-06-04 19:11:54"
+updated_at: "2026-11-27 18:14:29"
 ---
 
 > Source: https://open.dingtalk.com/document/development/dingtalk-badge-notification-message
 > Path: 应用开发 / 服务端 API / 更多开放 > 钉工牌 > 钉工牌通知消息
-> Updated: 2026-06-04 19:11:54
+> Updated: 2026-11-27 18:14:29
 
 # 钉工牌通知消息
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-04 19:11:54"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/badge/notices |
 | HTTP Method | POST |
@@ -33,7 +31,7 @@ updated_at: "2026-06-04 19:11:54"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](https://open.dingtalk.com/document/orgapp/obtain-the-access_token-of-an-internal-app)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](https://open.dingtalk.com/document/isvapp/obtain-the-access_token-of-the-authorized-enterprise)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -51,7 +49,7 @@ HTTP
 ```
 POST /v1.0/badge/notify/create HTTP/1.1
 Host:api.dingtalk.com
-x-acs-dingtalk-access-token:fc6ac830f3f232c3a7fb8bfc783815e1
+x-acs-dingtalk-access-token:fc6axxxx83815e1
 Content-Type:application/json
 
 {

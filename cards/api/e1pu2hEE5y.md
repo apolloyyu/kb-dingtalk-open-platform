@@ -35,4 +35,4 @@ permissions: Esign.Common.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/use-the-api-to-initiate-a-signature-process
-updated_at: 2026-06-04 19:11:13
+updated_at: 2026-11-27 18:14:23

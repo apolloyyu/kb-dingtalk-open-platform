@@ -7,12 +7,12 @@ group: "连接平台"
 tab: "配置中心"
 breadcrumb: "连接项目 > 管理连接项目"
 doc_id: "SU5FlalgV5"
-updated_at: "2026-07-24 09:20:54"
+updated_at: "2026-11-27 18:12:22"
 ---
 
 > Source: https://open.dingtalk.com/document/connection/manage-project-members
 > Path: 连接平台 / 配置中心 / 连接项目 > 管理连接项目
-> Updated: 2026-07-24 09:20:54
+> Updated: 2026-11-27 18:12:22
 
 # 管理连接项目
 
@@ -20,7 +20,7 @@ updated_at: "2026-07-24 09:20:54"
 
 ## **前提条件**
 
-完成[创建连接项目](https://open.dingtalk.com/document/connector/create-a-connection-project)流程。
+完成[创建连接项目](0003-create-a-connection-project-1.md)流程。
 
 ## **管理项目成员**
 

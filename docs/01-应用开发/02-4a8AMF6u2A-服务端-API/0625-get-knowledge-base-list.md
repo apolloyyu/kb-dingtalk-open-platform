@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 知识库 > 知识库管理 > 获取知识库列表"
 doc_id: "BiEQAAaK3j"
-updated_at: "2026-06-10 18:26:28"
+updated_at: "2026-11-27 18:14:09"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-knowledge-base-list
 > Path: 应用开发 / 服务端 API / 文档/文件 > 知识库 > 知识库管理 > 获取知识库列表
-> Updated: 2026-06-10 18:26:28
+> Updated: 2026-11-27 18:14:09
 
 # 获取知识库列表
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-10 18:26:28"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/wiki/workspaces |
 | HTTP Method | GET |
@@ -504,7 +502,7 @@ Content-Type:application/json
   "workspaces" : [ {
     "workspaceId" : "By8jQS1ZYjGn5b0M",
     "corpId" : "ding16b241fd05********288",
-    "rootNodeId" : "ZgpG2NdyVXXjrKKzIBqMp5zkVMwvDqPk",
+    "rootNodeId" : "ZgpG2NdxxxxkVMwvDqPk",
     "name" : "workspace_name",
     "type" : "TEAM",
     "description" : "workspace_description",

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 自有 OA 审批 > 流程中心任务 > 更新流程中心任务状态"
 doc_id: "J1ZfyML41C"
-updated_at: "2026-06-02 15:54:14"
+updated_at: "2026-11-27 18:12:51"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-process-center-task-status
 > Path: 应用开发 / 服务端 API / OA 审批 > 自有 OA 审批 > 流程中心任务 > 更新流程中心任务状态
-> Updated: 2026-06-02 15:54:14
+> Updated: 2026-11-27 18:12:51
 
 # 更新流程中心任务状态
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 15:54:14"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/processCentres/tasks |
 | HTTP Method | PUT |
@@ -39,7 +37,7 @@ updated_at: "2026-06-02 15:54:14"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| processInstanceId | String | 否 | OA审批流程实例ID，调用[创建实例](0514-create-a-ticket-approval-instance.md)接口获取`processInstanceId`参数值。 |
+| processInstanceId | String | 否 | OA审批流程实例ID，可调用[创建实例](0514-create-a-ticket-approval-instance.md)接口获取`processInstanceId`参数值。 |
 | tasks | Array | 是 | OA审批任务列表，最多20个数。 |
 | taskId | Long | 是 | OA审批任务ID，可调用[查询通过流程中心集成的OA审批任务](0518-query-oa-approval-tasks-integrated-through-process-center.md)接口获取taskId参数值。 |
 | status | String | 是 | 更新为目标任务状态：   - **CANCELED**：撤销 - **COMPLETED**：完成 |

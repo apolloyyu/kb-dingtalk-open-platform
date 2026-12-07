@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "历史文档（不推荐） > 数据目录 > 数据统计 > 视频直播统计 > 获取企业视频直播统计数据"
 doc_id: "d2BDDoDaIZ"
-updated_at: "2026-08-27 14:08:15"
+updated_at: "2026-11-27 15:33:19"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-live-streaming-statistics
 > Path: 应用开发 / 服务端 API / 历史文档（不推荐） > 数据目录 > 数据统计 > 视频直播统计 > 获取企业视频直播统计数据
-> Updated: 2026-08-27 14:08:15
+> Updated: 2026-11-27 15:33:19
 
 # 获取企业视频直播统计数据
 
@@ -20,11 +20,12 @@ updated_at: "2026-08-27 14:08:15"
 
 > **[!IMPORTANT]**
 >
-> 1. 为了更好支持组织对钉钉数据分析和管理的需求，钉钉数据资产平台将统一所有数据资产相关的产品和服务，从数据层、功能层、业务层做升级，提供更好的服务体验。为此，我们将数据资产类 OpenAPI 接口的使用路径和产品定位做了调整，本开发者文档中所述 OpenAPI 接口及 60 个其他的[数据资产类OpenAPI](https://open.dingtalk.com/document/dataservice/data-asset-interface-adjustment-description)接口，已于 2023 年 9 月 1 日**关闭开发者后台应用开发的权限申请入口**，客户可以通过[钉钉数据资产平台](https://open.dingtalk.com/document/dataservice/overview)获取相应的数据服务。
-> 2. 本文档已于 2023 年 9 月 1 日迁移至历史文档（不推荐）目录，且本接口仅保持现有功能，不再新增支持其他能力，说明如下：
+> 为统一数据资产管理体验，钉钉数据资产平台已整合原分散的数据服务。本接口及另外 60 个[数据资产类OpenAPI](../../07-数据资产/01-fIz0pQ6X4y-平台介绍/0006-data-asset-interface-adjustment-description-1.md) 已于 2023 年 9 月 1 日停止新权限申请，本文档同步迁入「历史文档」目录。
 >
->    - 如果未使用本接口，推荐使用[钉钉数据资产平台](https://open.dingtalk.com/document/dataservice/overview)。
->    - 如果已使用本接口，建议您根据自身实际情况评估是否切换至[钉钉数据资产平台](https://open.dingtalk.com/document/dataservice/overview)。
+> 本接口仅保持现有功能，不再新增支持其他能力，说明如下：
+>
+> - **未接入用户**：请直接使用[钉钉数据资产平台](../../07-数据资产/01-fIz0pQ6X4y-平台介绍/0001-dataopen-overview.md)获取数据服务。
+> - **已接入用户**：请评估业务情况，逐步切换至钉钉数据资产平台。
 
 ## 权限
 

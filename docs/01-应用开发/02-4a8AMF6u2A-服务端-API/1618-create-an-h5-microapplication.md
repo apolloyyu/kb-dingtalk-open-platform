@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "历史文档（不推荐） > 应用管理 > 创建企业内部应用H5微应用"
 doc_id: "usM4n1Dxpm"
-updated_at: "2026-08-25 09:39:04"
+updated_at: "2026-11-27 18:14:50"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-an-h5-microapplication
 > Path: 应用开发 / 服务端 API / 历史文档（不推荐） > 应用管理 > 创建企业内部应用H5微应用
-> Updated: 2026-08-25 09:39:04
+> Updated: 2026-11-27 18:14:50
 
 # 创建企业内部应用H5微应用
 
@@ -21,14 +21,7 @@ updated_at: "2026-08-25 09:39:04"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[获取企业所有应用列表](0863-obtains-a-list-of-all-enterprise-applications.md)接口，已接入用户不受影响。
-
-> **[!IMPORTANT]**
->
-> 为提升接口使用体验，针对**应用管理**相关接口规范进行升级，从[旧版升级到新版](https://open.dingtalk.com/document/orgapp/differences-between-server-apis-and-new-server-apis)。本文旧版规范接口文档已于**2022年6月24日**迁移至**历史文档（不推荐）**目录，且**本接口仅保持现有功能，不再新增支持其他能力。**
->
-> - 如果未使用本接口，推荐使用新版规范[创建企业内部应用](0860-create-an-h5-application-for-your-enterprise.md)接口。
-> - 如果已使用本接口，建议您根据自身实际情况评估是否切换至推荐接口。
+> - 未接入的开发者建议使用新版[创建企业内部应用](0860-create-an-h5-application-for-your-enterprise.md)接口，已接入用户不受影响。
 
 ## 权限
 

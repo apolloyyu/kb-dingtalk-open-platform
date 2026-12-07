@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 企业账号 > 企业账号概述"
 doc_id: "mqXKgJOl0A"
-updated_at: "2025-09-10 19:27:25"
+updated_at: "2026-11-30 14:43:07"
 ---
 
 > Source: https://open.dingtalk.com/document/development/dedicated-account-overview
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 企业账号 > 企业账号概述
-> Updated: 2025-09-10 19:27:25
+> Updated: 2026-11-30 14:43:07
 
 # 企业账号概述
 
@@ -37,7 +37,7 @@ updated_at: "2025-09-10 19:27:25"
 
 | API | 说明 | 新版规范（新版服务端API） | 旧版规范（服务端API） |
 | --- | --- | --- | --- |
-| 创建企业账号用户 | 创建企业账号新用户。 | - | [创建企业账号用户](https://open.dingtalk.com/document/orgapp/create-dedicated-accounts)  **[!NOTE]**  文档已迁移至历史文档目录下。   - 如果未使用本接口，推荐根据账号类型选择使用[创建SSO企业账号](0103-create-an-sso-account.md)或者[创建钉钉自建企业账号](0105-create-dingtalk-user-created-dedicated-account.md)或者[邀请其他组织企业账号加入](0117-invite-other-organization-specific-accounts-to-join.md)接口。 - 如果已使用本接口，建议您根据自身实际情况评估是否切换至推荐接口。 |
+| 创建企业账号用户 | 创建企业账号新用户。 | - | [创建专属账号用户](1466-create-dedicated-accounts.md)  **[!NOTE]**  文档已迁移至历史文档目录下。   - 如果未使用本接口，推荐根据账号类型选择使用[创建SSO企业账号](0103-create-an-sso-account.md)或者[创建钉钉自建企业账号](0105-create-dingtalk-user-created-dedicated-account.md)或者[邀请其他组织企业账号加入](0117-invite-other-organization-specific-accounts-to-join.md)接口。 - 如果已使用本接口，建议您根据自身实际情况评估是否切换至推荐接口。 |
 | 创建SSO企业账号 | 创建SSO企业账号新用户。 | - | [创建SSO企业账号](0103-create-an-sso-account.md) |
 | 创建钉钉自建企业账号 | 创建钉钉自建企业账号新用户。 | - | [创建钉钉自建企业账号](0105-create-dingtalk-user-created-dedicated-account.md) |
 | 邀请其他组织企业账号加入 | 邀请其他组织企业账号加入。 | - | [邀请其他组织企业账号加入](0117-invite-other-organization-specific-accounts-to-join.md) |
@@ -53,7 +53,7 @@ updated_at: "2025-09-10 19:27:25"
 | 查询企业账号拥有的组织 | 查询企业账号在哪些企业下拥有创建者身份，并获取这些企业信息。 | [查询企业账号拥有的组织](0115-you-can-call-this-operation-to-query-the-organization-that.md) | - |
 | 企业账号转交主管理员（创建者） | 将本组织内某企业账号有所有权的组织，转交给另一企业账号，如果接收的账号不在该组织内则自动加入。 | [企业账号转交主管理员（创建者）](0120-transfer-exclusive-account-to-main-administrator-creator.md) | - |
 | 根据迁移后的dingId查询原dingId | 根据迁移后的dingId查询原dingId。 | [根据迁移后的dingId查询原dingId](0121-query-the-original-dingid-based-on-the-dingid-after-migration.md) | - |
-| 根据迁移后的unionId查询原unionId | 根据迁移后的unionId查询原unionId。 | [根据迁移后的unionId查询原unionId](https://open.dingtalk.com/document/orgapp/query-the-original-union-id-based-on-the-union-id)[根据迁移后的unionId查询原unionId](0122-query-the-original-union-id-based-on-the-union-id.md) | - |
+| 根据迁移后的unionId查询原unionId | 根据迁移后的unionId查询原unionId。 | 普通账号迁移为专属账号后，[根据迁移后的unionId查询原unionId](0122-query-the-original-union-id-based-on-the-union-id.md) | - |
 | 根据原dingId查询迁移后的dingId | 根据原dingId查询迁移后的dingId。 | [根据原dingId查询迁移后的dingId](0123-query-the-new-dingid-based-on-the-original-dingid.md) | - |
 | 根据原unionId查询迁移后的unionId | 根据原unionId查询迁移后的unionId。 | [根据原unionId查询迁移后的unionId](0124-the-union-id-that-you-want-to-query-you-can.md) | - |
 

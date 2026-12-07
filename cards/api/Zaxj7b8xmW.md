@@ -16,7 +16,7 @@ permissions: Workflow.Form.Write
 - none
 
 ## Query params
-- processCode (String, required): 模板code。 - 企业内部应用，通过调用获取模板code接口获取。
+- processCode (String, required): 模板code，企业内部应用通过获取模板code接口获取。
 - optional: cleanRunningTask(Boolean)
 
 ## Body
@@ -29,4 +29,4 @@ permissions: Workflow.Form.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/self-owned-approval-deletion-template
-updated_at: 2026-06-03 10:12:37
+updated_at: 2026-11-27 18:12:43

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "音视频 > 智能会议室 > 会议室 > 删除会议室预定黑名单"
 doc_id: "39lRhgioQU"
-updated_at: "2026-06-02 13:04:57"
+updated_at: "2026-11-27 18:12:25"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-deletebookingblacklist
 > Path: 应用开发 / 服务端 API / 音视频 > 智能会议室 > 会议室 > 删除会议室预定黑名单
-> Updated: 2026-06-02 13:04:57
+> Updated: 2026-11-27 18:12:25
 
 # 删除会议室预定黑名单
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 13:04:57"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/rooms/bookings/blacklist/remove |
 | HTTP Method | POST |
@@ -40,7 +38,7 @@ updated_at: "2026-06-02 13:04:57"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | blacklistUnionIds | Array of String | 否 | 黑名单用户id，个数不能超过100。 |
-| unionId | String | 否 | 操作者unionId。 |
+| unionId | String | 否 | 操作人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

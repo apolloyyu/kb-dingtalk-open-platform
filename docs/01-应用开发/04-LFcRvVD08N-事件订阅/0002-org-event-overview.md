@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "事件订阅"
 breadcrumb: "事件订阅总览"
 doc_id: "XfFwKhqxhk"
-updated_at: "2026-11-17 18:14:40"
+updated_at: "2026-11-27 18:15:04"
 ---
 
 > Source: https://open.dingtalk.com/document/development/org-event-overview
 > Path: 应用开发 / 事件订阅 / 事件订阅总览
-> Updated: 2026-11-17 18:14:40
+> Updated: 2026-11-27 18:15:04
 
 # 事件订阅总览
 
@@ -46,9 +46,9 @@ updated_at: "2026-11-17 18:14:40"
 
 | **名称** | **描述** |
 | --- | --- |
-| [文件更新](0015-event-storage-dentry-update.md) | 文件或文件夹更新事件数据。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](https://open.dingtalk.com/document/orgapp/subscribe-to-file-change-events)。 |
-| [文件或文件夹删除](0016-event-storage-dentry-delete.md) | 文件或文件夹删除事件。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](https://open.dingtalk.com/document/orgapp/subscribe-to-file-change-events)。 |
-| [文件或文件夹添加](0017-event-storage-dentry-create.md) | 文件或文件夹添加事件数据。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](https://open.dingtalk.com/document/orgapp/subscribe-to-file-change-events)。 |
+| [文件更新](0015-event-storage-dentry-update.md) | 文件或文件夹更新事件数据。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](../02-4a8AMF6u2A-服务端-API/0692-subscribe-to-file-change-events.md)。 |
+| [文件或文件夹删除](0016-event-storage-dentry-delete.md) | 文件或文件夹删除事件。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](../02-4a8AMF6u2A-服务端-API/0692-subscribe-to-file-change-events.md)。 |
+| [文件或文件夹添加](0017-event-storage-dentry-create.md) | 文件或文件夹添加事件数据。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](../02-4a8AMF6u2A-服务端-API/0692-subscribe-to-file-change-events.md)。 |
 
 ### **日程**
 
@@ -414,8 +414,8 @@ updated_at: "2026-11-17 18:14:40"
 | [企业逻辑停用微应用](0206-enterprise-logic-deactivates-microapps.md) | 该事件为企业停用第三方企业应用停用的时刻推送的数据。 |
 | [企业物理删除微应用](0207-enterprise-physical-deletion-of-micro-applications.md) | 该事件为第三方企业应用第三方企业应用删除。 |
 | [企业微应用可见范围变更](0208-enterprise-micro-application-visible-range-change.md) | 该事件为第三方企业应用可见范围变更推送的数据。 |
-| [小程序版本发布事件](https://open.dingtalk.com/document/orgapp/event-inner-app-version-publish) | 当开发者在开发者后台操作或者调用开放平台接口对企业内部小程序的开发版本进行体验发布和线上发布，推送的小程序版本发布事件数据。 |
-| [小程序版本回滚事件](https://open.dingtalk.com/document/orgapp/event-inner-app-version-rollback) | 开发者在开发者后台操作或者调用开放平台接口对企业内部小程序的历史线上版本进行回滚时，推送的小程序版本回滚事件数据。 |
+| [小程序版本发布事件](0209-enterprise-self-built-application-version-release-events.md) | 当开发者在开发者后台操作或者调用开放平台接口对企业内部小程序的开发版本进行体验发布和线上发布，推送的小程序版本发布事件数据。 |
+| [小程序版本回滚事件](0210-enterprise-self-built-application-version-rollback-events.md) | 开发者在开发者后台操作或者调用开放平台接口对企业内部小程序的历史线上版本进行回滚时，推送的小程序版本回滚事件数据。 |
 | [企业内部应用发布](0211-enterprise-self-built-application-release.md) | 当开发者对企业内部应用进行发布时，推送事件相关数据。 |
 | [企业内部应用状态变更](0212-enterprise-self-built-application-status-change.md) | 当开发者对企业内部应用进行启用/停用/删除时，推送事件相关数据。 |
 | [企业内部应用可使用范围变更](0213-enterprise-self-built-applications-can-be-used-to-change-the-scope.md) | 当开发者对企业内部应用进行可使用范围变更时，推送事件相关数据。 |

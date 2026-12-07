@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "客户端 JSAPI"
 breadcrumb: "历史文档（不推荐） > 小程序 > JSAPI总览"
 doc_id: "6ZDGHB3l20"
-updated_at: "2026-09-01 09:15:53"
+updated_at: "2026-11-30 16:21:39"
 ---
 
 > Source: https://open.dingtalk.com/document/development/mini-program-jsapi-overview
 > Path: 应用开发 / 客户端 JSAPI / 历史文档（不推荐） > 小程序 > JSAPI总览
-> Updated: 2026-09-01 09:15:53
+> Updated: 2026-11-30 16:21:39
 
 # JSAPI总览
 
@@ -70,16 +70,16 @@ updated_at: "2026-09-01 09:15:53"
 
 | **类目** | **API名称** | **API说明** | **支持范围** |
 | --- | --- | --- | --- |
-| **图片** | [dd.chooseImage](0499-dd-chooseimage.md) | [选择图片](https://open.dingtalk.com/document/orgapp/dd-chooseimage) | - 企业内部应有 - 第三方企业应用 - 第三方个人应用 |
-| [dd.previewImage](0500-dd-previewimage.md) | [预览图片](https://open.dingtalk.com/document/orgapp/dd-previewimage) |
-| [dd.saveImage](0504-dd-saveimage.md) | [保存图片到手机相册](https://open.dingtalk.com/document/orgapp/dd-saveimage) |
-| [dd.compressImage](0501-dd-compressimage.md) | [压缩图片](https://open.dingtalk.com/document/orgapp/dd-compressimage) |
-| [dd.getImageInfo](0503-dd-getimageinfo.md) | [获取图片信息](https://open.dingtalk.com/document/orgapp/dd-getimageinfo) |
-| [dd.editPicture](0502-dd-editpicture.md) | [编辑图片](https://open.dingtalk.com/document/orgapp/dd-editpicture) |
-| **录音管理** | [dd.getRecorderManager](0505-dd-getrecordermanager.md) | [获取录音管理器](https://open.dingtalk.com/document/orgapp/dd-getrecordermanager) |
-| **背景音频管理** | [dd.getBackgroundAudioManager](0506-dd-getbackgroundaudiomanager.md) | [获取背景音频管理](https://open.dingtalk.com/document/orgapp/dd-getbackgroundaudiomanager) |
-| **视频** | [dd.chooseVideo](0507-dd-choosevideo.md) | [选择视频](https://open.dingtalk.com/document/orgapp/dd-choosevideo) |
-| [dd.createVideoContext(videoId)](0508-dd-createvideocontext-videoid.md) | [创建video对象](https://open.dingtalk.com/document/orgapp/dd-createvideocontext-videoid) |
+| **图片** | [dd.chooseImage](0499-dd-chooseimage.md) | 选择图片 | - 企业内部应有 - 第三方企业应用 - 第三方个人应用 |
+| [dd.previewImage](0500-dd-previewimage.md) | 预览图片 |
+| [dd.saveImage](0504-dd-saveimage.md) | 保存图片到手机相册 |
+| [dd.compressImage](0501-dd-compressimage.md) | 压缩图片 |
+| [dd.getImageInfo](0503-dd-getimageinfo.md) | 获取图片信息 |
+| [dd.editPicture](0502-dd-editpicture.md) | 编辑图片 |
+| **录音管理** | [dd.getRecorderManager](0505-dd-getrecordermanager.md) | 获取录音管理器 |
+| **背景音频管理** | [dd.getBackgroundAudioManager](0506-dd-getbackgroundaudiomanager.md) | 获取背景音频管理 |
+| **视频** | [dd.chooseVideo](0507-dd-choosevideo.md) | 选择视频 |
+| [dd.createVideoContext(videoId)](0508-dd-createvideocontext-videoid.md) | 创建video对象 |
 
 ## 界面
 

@@ -21,7 +21,7 @@ permissions: qyapi_holiday_manage
 ## Body
 - leaveViewUnit (String, required): 请假单位。 - **day**：天 - **halfDay**：半天 - **hour**：小时
 - bizType (String, required): 假期类型。 - **general_leave**：普通假期 - **lieu_leave**：加班转调休
-- leaveCode (String, required): 接口添加的假期规则标识，leave_code必须是通过接口添加的假期类型。 - 企业内部应用，调用添加假期规则接口获取的leave_code参数值。 - 第三方企业应用，调用添加假期规则接口获取的leave_code参数值。
+- leaveCode (String, required): 接口添加的假期规则标识，leave_code必须是通过接口添加的假期类型，可调用添加假期规则接口获取的leave_code参数值。
 - optional: leaveName(String), naturalDayLeave(Boolean), hoursInPerDay(Long), extras(String), visibilityRules(Array), visible(Array of String), type(String), submitTimeRule(Object), timeValue(Long), timeUnit(String), timeType(String), enableTimeLimit(Boolean), leaveCertificate(Object), unit(String), duration(double), enable(Boolean), promptInformation(String)
 
 ## Returns
@@ -38,4 +38,4 @@ permissions: qyapi_holiday_manage
 - 如下图所示，在**考勤应用** > **假期管理** > **假期规则**页面，可以查看共4个假期规则。
 
 source_url: https://open.dingtalk.com/document/development/update-holiday-rules
-updated_at: 2026-06-02 09:24:53
+updated_at: 2026-11-30 14:43:14

@@ -29,4 +29,4 @@ permissions: VideoConference.Conference.Read
 - 请求分页大小，默认值20，最大值100。
 
 source_url: https://open.dingtalk.com/document/development/check-the-meeting-room-list
-updated_at: 2026-06-03 10:12:08
+updated_at: 2026-11-27 18:12:22

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 上下级组织（原关联组织） > 批量通过伙伴组织的加入申请"
 doc_id: "RthW8ckVRv"
-updated_at: "2026-05-26 09:01:02"
+updated_at: "2026-11-27 18:12:04"
 ---
 
 > Source: https://open.dingtalk.com/document/development/batch-through-the-application-of-partner-organizations-to-join-contact
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 上下级组织（原关联组织） > 批量通过伙伴组织的加入申请
-> Updated: 2026-05-26 09:01:02
+> Updated: 2026-11-27 18:12:04
 
 # 批量通过伙伴组织的加入申请
 
@@ -35,14 +35,14 @@ updated_at: "2026-05-26 09:01:02"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取企业accessToken(应用商店应用)](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### **请求体**
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 |  | Array | 否 | 需要处理的申请列表，一次请求最多处理10个申请。 |
-| branchCorpId | String | 否 | 申请的分支组织CorpId，详情参见[基础概念](https://open.dingtalk.com/document/development/development-basic-concepts#section-bbk-mv0-oxd)。 |
+| branchCorpId | String | 否 | 申请的分支组织CorpId，详情参见[CorpId](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#91c2ae57b23p9)。 |
 | unionRootName | String | 否 | 分支组织在主干组织内的名称。 |
 | linkDeptId | Long | 否 | 分支组织在主干组织内的位置，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 

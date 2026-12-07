@@ -327,21 +327,21 @@ AI接口是由阿里巴巴达摩院提供的功能服务，用于提升企业办
 
 | **模块** | **核心能力** |
 | --- | --- |
-| 文本消息 | 批量发送机器人单聊文本消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0711-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
-| 图片消息 | 批量发送机器人单聊图片消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0711-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
-| 链接消息 | 批量发送机器人单聊链接消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0711-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
-| Markdown 消息 | 批量发送机器人单聊 Markdown 消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0711-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
-| 按钮消息 | 批量发送单按钮/横向多按钮/竖向 2-5 个按钮消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0711-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
+| 文本消息 | 批量发送机器人单聊文本消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
+| 图片消息 | 批量发送机器人单聊图片消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
+| 链接消息 | 批量发送机器人单聊链接消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
+| Markdown 消息 | 批量发送机器人单聊 Markdown 消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
+| 按钮消息 | 批量发送单按钮/横向多按钮/竖向 2-5 个按钮消息，更多信息查看[批量发送人与机器人会话中机器人消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-chatbots-send-one-on-one-chat-messages-in-batches.md)接口介绍。 |
 
 #### **自定义机器人**
 
 | **模块** | **核心能力** |
 | --- | --- |
-| 文本消息 | 发送自定义机器人文本消息，更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-custom-robots-send-group-messages.md)接口介绍。 |
-| 链接消息 | 发送自定义机器人链接消息，更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-custom-robots-send-group-messages.md)接口介绍。 |
-| Markdown 消息 | 发送自定义机器人 Markdown 消息，更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-custom-robots-send-group-messages.md)接口介绍。 |
-| ActionCard 消息 | 发送单按钮/横排多按钮/竖排多按钮 ActionCard 消息，更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-custom-robots-send-group-messages.md)接口介绍。 |
-| FeedCard 消息 | 发送 FeedCard 消息（多图卡片），更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0714-custom-robots-send-group-messages.md)接口介绍。 |
+| 文本消息 | 发送自定义机器人文本消息，更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0717-custom-robots-send-group-messages.md)接口介绍。 |
+| 链接消息 | 发送自定义机器人链接消息，更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0717-custom-robots-send-group-messages.md)接口介绍。 |
+| Markdown 消息 | 发送自定义机器人 Markdown 消息，更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0717-custom-robots-send-group-messages.md)接口介绍。 |
+| ActionCard 消息 | 发送单按钮/横排多按钮/竖排多按钮 ActionCard 消息，更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0717-custom-robots-send-group-messages.md)接口介绍。 |
+| FeedCard 消息 | 发送 FeedCard 消息（多图卡片），更多信息查看[自定义机器人发送群消息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0717-custom-robots-send-group-messages.md)接口介绍。 |
 
 ### **使用教程**
 
@@ -699,13 +699,13 @@ OA审批常用组件包含基础控件、增强控件和套件：
 
 | **模块** | **核心能力** |
 | --- | --- |
-| 创建场景群 | 根据业务场景创建专属群聊，更多信息查看[创建场景群](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0741-create-a-scene-group.md)接口介绍。 |
-| 更新场景群 | 更新场景群的基本信息（如群名称、群头像等），更多信息查看[更新场景群](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0742-api-updatescenegroup.md)接口介绍。 |
-| 新增群成员 | 向场景群中添加成员，更多信息查看[添加群成员](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0744-api-addscenegroupmember.md)接口介绍。 |
-| 删除群成员 | 从场景群中移除成员，更多信息查看[删除群成员](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0745-api-removescenegroupmember.md)接口介绍。 |
-| 停用群模板 | 停用已启用的群模板，更多信息查看[停用群模板](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0755-disable-a-group-template.md)接口介绍。 |
-| 获取场景群成员 | 查询场景群中的成员列表，更多信息查看[查询群成员](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0746-query-group-members.md)接口介绍。 |
-| 查询场景群基本信息 | 获取场景群的基本信息（如群 ID、群名称、创建时间等），更多信息查看[查询群信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0750-queries-the-basic-information-of-a-scenario-group.md)接口介绍。 |
+| 创建场景群 | 根据业务场景创建专属群聊，更多信息查看[创建场景群](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0742-create-a-scene-group.md)接口介绍。 |
+| 更新场景群 | 更新场景群的基本信息（如群名称、群头像等），更多信息查看[更新场景群](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0743-api-updatescenegroup.md)接口介绍。 |
+| 新增群成员 | 向场景群中添加成员，更多信息查看[添加群成员](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0745-api-addscenegroupmember.md)接口介绍。 |
+| 删除群成员 | 从场景群中移除成员，更多信息查看[删除群成员](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0746-api-removescenegroupmember.md)接口介绍。 |
+| 停用群模板 | 停用已启用的群模板，更多信息查看[停用群模板](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0756-disable-a-group-template.md)接口介绍。 |
+| 获取场景群成员 | 查询场景群中的成员列表，更多信息查看[查询群成员](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0747-query-group-members.md)接口介绍。 |
+| 查询场景群基本信息 | 获取场景群的基本信息（如群 ID、群名称、创建时间等），更多信息查看[查询群信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0751-queries-the-basic-information-of-a-scenario-group.md)接口介绍。 |
 
 ### **使用教程**
 

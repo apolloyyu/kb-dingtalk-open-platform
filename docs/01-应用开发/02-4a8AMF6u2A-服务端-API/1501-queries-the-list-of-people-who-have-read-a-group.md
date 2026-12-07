@@ -20,7 +20,7 @@ updated_at: "2026-08-25 09:37:20"
 
 > **[!IMPORTANT]**
 >
-> - 为提升接口的使用体验，当前接口计划升级，重新开放时间请[开放概览](0761-message-corpconversation-overview.md#section-rtj-q87-8ea)。
+> - 为提升接口的使用体验，当前接口计划升级，重新开放时间请[开放概览](0762-message-corpconversation-overview.md#section-rtj-q87-8ea)。
 > - 不再支持新应用接入，已接入用户不受影响。
 
 ## 权限

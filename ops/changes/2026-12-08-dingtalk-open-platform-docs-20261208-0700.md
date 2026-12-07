@@ -1,0 +1,82 @@
+# 快照对账 2026-12-08
+
+- 旧：3712 篇（本库 meta/documents.jsonl）
+- 新：3712 篇（/home/yuweilun.ywl/Documents/工作/开放平台/wiki/dingtalk-open-platform-docs-20261208-0700）
+- 新增 0 / 更新 0 / 移动 71 / 删除 0
+
+## 目录位置移动（内容未变）
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0731-group-assistant-sends-a-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0695-group-assistant-sends-a-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0732-group-session-operation-process.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0696-group-session-operation-process.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0765-work-notice-option.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0697-work-notice-option.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0695-development-robot-overview.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0698-development-robot-overview.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0696-robot-message-type.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0699-robot-message-type.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0697-the-application-robot-in-the-enterprise-sends-group-chat-messages.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0700-the-application-robot-in-the-enterprise-sends-group-chat-messages.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0698-the-application-robot-in-the-enterprise-sends-a-single-chat.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0701-the-application-robot-in-the-enterprise-sends-a-single-chat.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0699-custom-bot-to-send-group-chat-messages.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0702-custom-bot-to-send-group-chat-messages.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0700-group-template-robot-sends-group-chat-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0703-group-template-robot-sends-group-chat-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0701-single-chat-bot-overview.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0704-single-chat-bot-overview.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0702-task-notification.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0705-task-notification.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0703-timing-push.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0706-timing-push.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0704-monitoring-alarm.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0707-monitoring-alarm.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0705-interactive-query-1.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0708-interactive-query-1.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0706-group-chat-bot-overview.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0709-group-chat-bot-overview.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0707-project-collaboration-1.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0710-project-collaboration-1.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0708-interactive-group-message-1.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0711-interactive-group-message-1.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0709-robot-sends-nail-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0712-robot-sends-nail-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0710-robot-withdraws-pin-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0713-robot-withdraws-pin-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0711-chatbots-send-one-on-one-chat-messages-in-batches.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0714-chatbots-send-one-on-one-chat-messages-in-batches.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0712-the-robot-sends-ordinary-messages-in-a-person-to-person-conversation.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0715-the-robot-sends-ordinary-messages-in-a-person-to-person-conversation.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0713-the-robot-sends-a-group-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0716-the-robot-sends-a-group-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0714-custom-robots-send-group-messages.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0717-custom-robots-send-group-messages.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0715-receive-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0718-receive-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0716-download-the-file-content-of-the-robot-receiving-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0719-download-the-file-content-of-the-robot-receiving-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0717-chatbot-batch-query-the-read-status-of-messages.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0720-chatbot-batch-query-the-read-status-of-messages.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0718-query-the-read-list-of-robot-messages-in-person-to-person-conversations.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0721-query-the-read-list-of-robot-messages-in-person-to-person-conversations.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0719-chatbot-queries-the-read-status-of-a-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0722-chatbot-queries-the-read-status-of-a-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0720-batch-message-recall-chat.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0723-batch-message-recall-chat.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0721-batch-withdrawal-of-single-chat-robot-messages-in-person-to-person-conversations.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0724-batch-withdrawal-of-single-chat-robot-messages-in-person-to-person-conversations.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0722-enterprise-chatbot-withdraws-internal-group-messages.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0725-enterprise-chatbot-withdraws-internal-group-messages.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0723-obtain-the-list-of-robots-in-the-group.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0726-obtain-the-list-of-robots-in-the-group.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0724-set-robot-quick-entrance.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0727-set-robot-quick-entrance.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0725-quick-entrance-of-inquiry-single-chat-robot.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0728-quick-entrance-of-inquiry-single-chat-robot.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0726-clear-single-chat-robot-quick-entry.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0729-clear-single-chat-robot-quick-entry.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0727-im-session-overview.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0730-im-session-overview.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0728-create-a-group-chat-session.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0731-create-a-group-chat-session.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0729-create-a-group-plug-in.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0732-create-a-group-plug-in.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0730-pure-pull-mode-process-guide.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0733-pure-pull-mode-process-guide.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0733-create-common-group-new-version-v2.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0734-create-common-group-new-version-v2.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0734-api-updategroup.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0735-api-updategroup.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0735-obtain-a-group-session.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0736-obtain-a-group-session.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0736-set-a-group-nickname.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0737-set-a-group-nickname.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0737-batch-setup-group-administrator.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0738-batch-setup-group-administrator.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0738-set-private-chat.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0739-set-private-chat.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0739-obtain-a-qr-code-link.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0740-obtain-a-qr-code-link.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0740-obtain-group-openconversationid.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0741-obtain-group-openconversationid.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0741-create-a-scene-group.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0742-create-a-scene-group.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0742-api-updatescenegroup.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0743-api-updatescenegroup.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0743-api-dsbandopenscenegroup.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0744-api-dsbandopenscenegroup.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0744-api-addscenegroupmember.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0745-api-addscenegroupmember.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0745-api-removescenegroupmember.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0746-api-removescenegroupmember.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0746-query-group-members.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0747-query-group-members.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0747-update-group-administrators.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0748-update-group-administrators.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0748-query-group-silence-status.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0749-query-group-silence-status.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0749-query-group-information.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0750-query-group-information.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0750-queries-the-basic-information-of-a-scenario-group.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0751-queries-the-basic-information-of-a-scenario-group.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0751-set-group-members-access-control.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0752-set-group-members-access-control.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0752-update-group-nicknames.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0753-update-group-nicknames.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0753-search-group-scene-template-robot.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0754-search-group-scene-template-robot.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0754-enable-a-group-template.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0755-enable-a-group-template.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0755-disable-a-group-template.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0756-disable-a-group-template.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0756-send-group-helper-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0757-send-group-helper-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0757-close-interactive-card-ceiling.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0758-close-interactive-card-ceiling.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0758-group-template-robot-message.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0759-group-template-robot-message.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0759-step-3-create-a-scene-group.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0760-step-3-create-a-scene-group.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0760-create-a-swarm-plug-in-1.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0761-create-a-swarm-plug-in-1.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0761-message-corpconversation-overview.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0762-message-corpconversation-overview.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0762-manage-message-templates.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0763-manage-message-templates.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0763-redirect-micro-applications-to-work-messages.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0764-redirect-micro-applications-to-work-messages.md
+- docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0764-send-personal-work-notifications.md → docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0765-send-personal-work-notifications.md
+
+## 后续动作
+- 结构层（index/ graph/ meta/kb_manifest）：--apply 已全量重建；未 --apply 则本报告仅供预览。
+- 认知层（index/TOPICS.md）：对照上面清单，凡命中 TOPICS 引用的文档（可用 `rg <path> index/TOPICS.md` 与 `graph/links.jsonl` 反查），由 LLM 复核该主题条目是否要改写。

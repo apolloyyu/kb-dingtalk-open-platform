@@ -20,7 +20,7 @@ updated_at: "2026-06-04 19:09:57"
 
 ## 接口调用说明
 
-- 该文档将不再维护，如需使用请使用[发送DING消息](0709-robot-sends-nail-message.md)新接口。
+- 该文档将不再维护，如需使用请使用[发送DING消息](0712-robot-sends-nail-message.md)新接口。
 - 专属钉钉API接口仅针对专属钉钉客户开放，专属钉钉简介和本文档中API使用问题咨询请[查看专属钉钉说明](https://oa.dingtalk.com/register_new.htm?spm=ding_open_doc.document.0.0.20851fcacmWWQT&source=50061&useMt2=1#/)。
 
 ## 请求

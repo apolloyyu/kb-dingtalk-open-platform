@@ -30,7 +30,7 @@
 - 30 ← [获取部门列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1232-obtains-the-department-node-list.md)（服务端 API）
 - 28 ← [发起审批实例](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0498-create-an-approval-instance.md)（服务端 API）
 - 26 ← [dd.canIUse](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0478-dd-caniuse.md)（客户端 JSAPI）
-- 25 ← [创建场景群](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0741-create-a-scene-group.md)（服务端 API）
+- 25 ← [创建场景群](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0742-create-a-scene-group.md)（服务端 API）
 - 24 ← [添加接口调用权限](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0003-add-api-permission.md)（服务端 API）
 - 24 ← [调用授权](../docs/03-AI-PaaS/03-9d1vBG1t78-DEAP·企业AI平台/0017-configuration-memory-1.md)（DEAP·企业AI平台）
 - 22 ← [概述](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0477-workflow-overview.md)（服务端 API）
@@ -68,9 +68,9 @@
 - 13 ← [获取部门详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0080-query-department-details0-v2.md)（服务端 API）
 - 13 ← [groupId转换为groupKey](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0194-groupid-to-groupkey.md)（服务端 API）
 - 13 ← [获取多个表单实例ID](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0328-api-searchformdataidlist-v2.md)（服务端 API）
-- 13 ← [概述](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0695-development-robot-overview.md)（服务端 API）
-- 13 ← [消息发送与接收类型](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0696-robot-message-type.md)（服务端 API）
-- 13 ← [创建群会话](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0733-create-common-group-new-version-v2.md)（服务端 API）
+- 13 ← [概述](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0698-development-robot-overview.md)（服务端 API）
+- 13 ← [消息发送与接收类型](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0699-robot-message-type.md)（服务端 API）
+- 13 ← [创建群会话](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0734-create-common-group-new-version-v2.md)（服务端 API）
 - 13 ← [创建课程](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1213-create-course.md)（服务端 API）
 - 13 ← [uploadAttachmentToDingTalk](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0333-jsapi-upload-attachment-to-ding-talk.md)（客户端 JSAPI）
 - 13 ← [添加执行动作](../docs/02-连接平台/02-XdgyZifJkr-我的连接/0012-add-execution-action-1.md)（我的连接）

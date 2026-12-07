@@ -85,7 +85,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 描述 |
 | --- | --- | --- |
-| processQueryKey | String | 加密消息id，根据此id可查询消息已读状态和撤回消息，请参考[查询企业机器人群聊消息用户已读状态](0719-chatbot-queries-the-read-status-of-a-message.md)和[企业机器人撤回内部群消息](0722-enterprise-chatbot-withdraws-internal-group-messages.md)。 |
+| processQueryKey | String | 加密消息id，根据此id可查询消息已读状态和撤回消息，请参考[查询企业机器人群聊消息用户已读状态](0722-chatbot-queries-the-read-status-of-a-message.md)和[企业机器人撤回内部群消息](0725-enterprise-chatbot-withdraws-internal-group-messages.md)。 |
 
 ## 示例
 

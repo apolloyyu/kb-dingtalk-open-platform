@@ -45,7 +45,7 @@ updated_at: "2026-11-30 16:21:26"
 | msgKey | String | 是 | 消息模板key，详情参考[消息发送与接收类型](0699-robot-message-type.md)。 |
 | openConversationId | String | 是 | 会话ID：   - 如果是企业内部群    - 新创建企业内部群，可调用[创建群会话](0734-create-common-group-new-version-v2.md)接口获取。已存在的企业内部群，可调用[chooseChat](../03-Ogu5SlPY4t-客户端-JSAPI/0319-jsapi-choose-chat.md)获取。 - 如果是场景群    - 可调用[创建场景群](0742-create-a-scene-group.md)接口获取。已存在的场景群，可调用[chooseChat](../03-Ogu5SlPY4t-客户端-JSAPI/0319-jsapi-choose-chat.md)选择会话 JSAPI 获取。 |
 | robotCode | String | 是 | 机器人的编码，详情参考[机器人 ID](0698-development-robot-overview.md)。 |
-| coolAppCode | String | 否 | 群聊酷应用编码，详情参考[群聊酷应用](../01-XOnnmGCTbn-开发指南/0046-configuration-group-chat-quick-entry.md)。    当使用群聊酷应用的方式安装机器人时，**必须**传入此参数。 |
+| coolAppCode | String | 否 | 群聊酷应用编码，详情参考[群聊酷应用](../01-XOnnmGCTbn-开发指南/0050-configuration-group-chat-quick-entry.md)。    当使用群聊酷应用的方式安装机器人时，**必须**传入此参数。 |
 
 ### 请求示例
 

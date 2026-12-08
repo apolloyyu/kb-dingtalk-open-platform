@@ -56,6 +56,6 @@ updated_at: "2026-11-25 18:46:48"
 
 如需进一步增强单聊酷应用能力，可参考以下文档继续开发：
 
-- [接入机器人能力](0047-group-chat-coolapp-access-robot-app.md)：为应用添加消息收发、自动回复等机器人功能。
+- [接入机器人能力](0046-group-chat-coolapp-access-robot-app.md)：为应用添加消息收发、自动回复等机器人功能。
 - [开发互动卡片](0065-private-chat-coolapp-develop-interactive-cards.md)：提升交互体验，支持按钮点击、表单提交等富交互操作。
 - [批量安装酷应用到单聊会话](../03-Ogu5SlPY4t-客户端-JSAPI/0277-batch-chat-session.md)：实现自动化部署，快速覆盖多个会话场景。

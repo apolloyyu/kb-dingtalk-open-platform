@@ -20,7 +20,7 @@ updated_at: "2026-09-02 18:14:25"
 
 ## 准备工作
 
-已完成聚石塔入驻，详情请参考[入驻聚石塔](0334-create-tmallcloud-account.md)。
+已完成聚石塔入驻，详情请参考[入驻聚石塔](0335-create-tmallcloud-account.md)。
 
 ## 步骤一：创建RDS实例
 

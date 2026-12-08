@@ -66,18 +66,18 @@ updated_at: "2026-11-25 18:46:44"
   >
   > 如果你需要接入群聊酷应用其他功能，可根据下方进行选择：
   >
-  > - [接入机器人能力](0047-group-chat-coolapp-access-robot-app.md)
-  > - [管理酷应用](0050-manage-group-chat-coolapp.md)
+  > - [接入机器人能力](0046-group-chat-coolapp-access-robot-app.md)
+  > - [管理酷应用](0049-manage-group-chat-coolapp.md)
   > - [互动卡片](0057-group-chat-coolapp-interactive-card.md)
   > - [吊顶卡片](0058-permanent-type-suspended-ceiling.md)
   > - [感知群变化（事件订阅）](0060-group-chat-coolapp-event.md)
 - **第三方企业应用**
 
-  群聊酷应用提交审核后，如果你需要上架群聊酷应用到酷应用市场，请参考[上架群聊酷应用（ISV应用）](0049-grounding-group-chat-coolapp.md)。
+  群聊酷应用提交审核后，如果你需要上架群聊酷应用到酷应用市场，请参考[上架群聊酷应用（ISV应用）](0048-grounding-group-chat-coolapp.md)。
 
   > **[!NOTE]**
   >
   > 如果你需要接入群聊酷应用其他功能，可根据下方进行选择：
   >
-  > - [接入机器人能力](0047-group-chat-coolapp-access-robot-app.md)
-  > - [开发互动卡片](0048-develop-group-chat-coolapp-interactive-card.md)
+  > - [接入机器人能力](0046-group-chat-coolapp-access-robot-app.md)
+  > - [开发互动卡片](0047-develop-group-chat-coolapp-interactive-card.md)

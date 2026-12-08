@@ -20,7 +20,7 @@ updated_at: "2026-06-30 09:00:52"
 
 ## **前提条件**
 
-需要完成接入[接入群聊酷应用](0046-configuration-group-chat-quick-entry.md)流程。
+需要完成接入[接入群聊酷应用](0050-configuration-group-chat-quick-entry.md)流程。
 
 ## **操作步骤**
 

@@ -95,7 +95,7 @@ updated_at: "2026-10-16 09:23:15"
 
 ### **前置条件**
 
-- **应用准备：** 完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)的流程。
+- **应用准备：** 完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)的流程。
 - **权限要求：** 申请以下接口权限：
 
   - `qyapi_hrm_read_user`（智能人事花名册读权限）

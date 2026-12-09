@@ -39,8 +39,8 @@ updated_at: "2026-06-08 09:48:23"
 | --- | --- | --- | --- | --- |
 | open\_feed\_query\_param | OpenFeedQueryParam | 否 |  | 请求结构。 |
 | cursor | Number | 否 | 1620704981000 | 分页游标，第一页传入系统时间，毫秒。  **[!NOTE]**  返回的数据的时间戳不超过该数值 |
-| student\_id | String | 否 | stu123 | 学生的userId，可调用[获取人员列表](1233-obtains-a-list-of-home-school-user-identities.md)接口获取userid参数值。 |
-| class\_id | Number | 否 | 26347 | 班级ID，可调用[获取部门列表](1232-obtains-the-department-node-list.md)接口获取dept\_id参数值。 |
+| student\_id | String | 否 | stu123 | 学生的userId，可调用[获取人员列表](1232-obtains-a-list-of-home-school-user-identities.md)接口获取userid参数值。 |
+| class\_id | Number | 否 | 26347 | 班级ID，可调用[获取部门列表](1256-obtains-the-department-node-list.md)接口获取dept\_id参数值。 |
 | topic\_id | Number | 否 | 19827347 | 话题ID，可调用[获取班级圈话题列表](1270-obtain-a-topic-list-of-class-circles.md)接口获取topic\_id参数值。 |
 | biz\_type | Number | 否 | 4 | 业务类型，固定值为**4**，表示班级圈。 |
 | feed\_type | Number | 否 | 0 | 动态类型，固定值**0**。 |

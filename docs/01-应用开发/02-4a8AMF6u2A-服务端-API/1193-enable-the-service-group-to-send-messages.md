@@ -104,7 +104,7 @@ updated_at: "2026-10-19 09:11:48"
 
 在实施方案前，需满足以下条件：
 
-- **应用准备：** 已完成钉钉开发者账号注册并完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+- **应用准备：** 已完成钉钉开发者账号注册并完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 - **权限要求：**已在钉钉开发者后台为应用添加以下接口权限：
 
   - ServiceGroup.Group.ReadWrite （服务群读写权限）

@@ -41,9 +41,9 @@ updated_at: "2026-11-27 13:40:46"
 | 通讯录权限 | 获取管理员在组织内部的权限范围 | 统一管理组织内用户信息 | [获取管理员通讯录权限范围](../02-4a8AMF6u2A-服务端-API/0069-query-permissions-of-the-administrator-address-book.md) |
 | 外部联系人 | 获取组织的客户管理列表与详情 | 统一管理组织的客户/外部联系人 | [获取外部联系人列表](../02-4a8AMF6u2A-服务端-API/0099-obtain-the-external-contact-list.md) |
 | 钉盘相关 | 上传文件、发送文件 | 在钉钉可以统一管理团队文件 | [云盘](../02-4a8AMF6u2A-服务端-API/0554-dingtalk-document-overview.md#d7b5ec92cedeh) |
-| 电话 | 拨打电话联系 | 拨打钉钉电话，使用智能办公电话 | [拨打钉钉电话](../03-Ogu5SlPY4t-客户端-JSAPI/0773-call-dingtalk-h5.md)  [拨打钉钉电话](../03-Ogu5SlPY4t-客户端-JSAPI/0700-call-dingtalk.md) |
-| 选人 | 通讯录选人 | 选择组织中的人或部门 | [微应用选择部门和人](../03-Ogu5SlPY4t-客户端-JSAPI/0737-select-department-and-person.md)  [小程序选人与部门](../03-Ogu5SlPY4t-客户端-JSAPI/0692-candidates-and-departments.md) |
-| DING | 发送紧急通知 | 通过DING发送紧急事项，可支持唤起DING、任务、会议 | [微应用发DING](../03-Ogu5SlPY4t-客户端-JSAPI/0777-ding-2-0-hair-pin.md)  [小程序发DING](../03-Ogu5SlPY4t-客户端-JSAPI/0699-ding-1.md) |
+| 电话 | 拨打电话联系 | 拨打钉钉电话，使用智能办公电话 | [拨打钉钉电话](../03-Ogu5SlPY4t-客户端-JSAPI/0772-call-dingtalk-h5.md)  [拨打钉钉电话](../03-Ogu5SlPY4t-客户端-JSAPI/0700-call-dingtalk.md) |
+| 选人 | 通讯录选人 | 选择组织中的人或部门 | [微应用选择部门和人](../03-Ogu5SlPY4t-客户端-JSAPI/0736-select-department-and-person.md)  [小程序选人与部门](../03-Ogu5SlPY4t-客户端-JSAPI/0692-candidates-and-departments.md) |
+| DING | 发送紧急通知 | 通过DING发送紧急事项，可支持唤起DING、任务、会议 | [微应用发DING](../03-Ogu5SlPY4t-客户端-JSAPI/0776-ding-2-0-hair-pin.md)  [小程序发DING](../03-Ogu5SlPY4t-客户端-JSAPI/0699-ding-1.md) |
 
 ### **接入要求**
 
@@ -126,7 +126,7 @@ updated_at: "2026-11-27 13:40:46"
 
 #### **权限申请流程**
 
-对于本规范发布后创建或上架的应用需使用的权限点，或存量应用拟新增的权限点，开发者应提交权限申请流程。详细的权限申请流程暂可参考[添加接口调用权限](../02-4a8AMF6u2A-服务端-API/0003-add-api-permission.md)。我们将会在未来对权限点的描述以及申请流程进行全面升级，届时会通过操作指引文档的形式对升级后的权限申请流程通知到您。
+对于本规范发布后创建或上架的应用需使用的权限点，或存量应用拟新增的权限点，开发者应提交权限申请流程。详细的权限申请流程暂可参考[添加接口调用权限](../02-4a8AMF6u2A-服务端-API/0005-add-api-permission.md)。我们将会在未来对权限点的描述以及申请流程进行全面升级，届时会通过操作指引文档的形式对升级后的权限申请流程通知到您。
 
 钉钉开放平台的审核流程通过后，在您组织开通应用时，同样需要经过企业管理员的授权同意后，应用申请的权限点才可以在该企业内使用。
 

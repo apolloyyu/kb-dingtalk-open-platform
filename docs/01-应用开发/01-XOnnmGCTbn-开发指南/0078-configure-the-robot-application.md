@@ -20,7 +20,7 @@ updated_at: "2026-06-30 09:01:10"
 
 ## **前提条件**
 
-需要完成[应用创建与配置](0007-create-application.md)流程。
+需要完成[应用创建与配置](0023-create-application.md)流程。
 
 ## **操作步骤**
 
@@ -42,4 +42,4 @@ updated_at: "2026-06-30 09:01:10"
 
 ## **后续步骤**
 
-机器人发布后，必须要发布应用，详情参考[发布应用](0019-publish-dingtalk-application.md)。
+机器人发布后，必须要发布应用，详情参考[发布应用](0018-publish-dingtalk-application.md)。

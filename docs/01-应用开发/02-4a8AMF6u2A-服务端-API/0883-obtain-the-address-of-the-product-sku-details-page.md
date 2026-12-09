@@ -139,9 +139,9 @@ Console.WriteLine(rsp.Body);
 
 | **应用类型** | **打开方法** |
 | --- | --- |
-| H5微应用 | 调用前端JSAPI-[打开目标页面](../03-Ogu5SlPY4t-客户端-JSAPI/0836-open-link-on-new-window.md)。 |
+| H5微应用 | 调用前端JSAPI-[打开目标页面](../03-Ogu5SlPY4t-客户端-JSAPI/0835-open-link-on-new-window.md)。 |
 | 小程序 | 1. 目标页面引入dingtalk-jsapi。      ```    import 'dingtalk-jsapi/entry/mobile';    import openLink from 'dingtalk-jsapi/api/biz/util/openLink';    ``` 2. 在当前页面调用openLink跳转sku页面。      ```     openLink(){        openLink({          url:"https:\/\/h5.dingtalk.com\/open-mxxxxx"        })      },    ``` |
 
 ### **PC端**
 
-PC端应用打开侧边栏，可以使用JSAPI-[打开侧边面板](../03-Ogu5SlPY4t-客户端-JSAPI/0837-open-side-panel.md)。
+PC端应用打开侧边栏，可以使用JSAPI-[打开侧边面板](../03-Ogu5SlPY4t-客户端-JSAPI/0836-open-side-panel.md)。

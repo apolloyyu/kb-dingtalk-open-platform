@@ -43,7 +43,7 @@ updated_at: "2026-06-08 09:48:00"
 | title | String | 是 | 考试 | 内容标题。 |
 | userid | String | 是 | user01 | 当前用户的userId。 |
 | period\_code | String | 是 | primary\_school | 学段编码，可通过[获取学段元数据列表](1204-dingtalk-the-main-data-of-the-education-ecosystem-to-query.md)接口获取period\_code参数值。 |
-| class\_id | Number | 否 | 677995086 | 班级ID，调用[获取部门列表](1232-obtains-the-department-node-list.md)接口获取dept\_type为class时的dept\_id参数值。 |
+| class\_id | Number | 否 | 677995086 | 班级ID，调用[获取部门列表](1256-obtains-the-department-node-list.md)接口获取dept\_type为class时的dept\_id参数值。 |
 | return\_url | String | 是 | http://ao.cxxxx.com | 回跳地址。 |
 | subject\_code | String | 否 | cn\_p\_shuxue | 学科编码，可通过[获取学科元数据列表](1210-dingtalk-the-main-data-of-the-education-ecosystem-query-the-subject.md)获取subject\_code参数值。 |
 | textbook\_code | String | 否 | FBnCv218004 | 教材版本。 |

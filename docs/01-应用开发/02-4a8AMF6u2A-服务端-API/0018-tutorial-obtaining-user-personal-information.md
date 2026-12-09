@@ -81,7 +81,7 @@ updated_at: "2026-11-18 15:56:46"
 ### **前置条件**
 
 - 已经获取开发者权限。
-- 已经申请了`Contact.User.mobile`和`Contact.User.Read`权限点，如何申请可参考[添加接口调用权限](0003-add-api-permission.md)。
+- 已经申请了`Contact.User.mobile`和`Contact.User.Read`权限点，如何申请可参考[添加接口调用权限](0005-add-api-permission.md)。
 
 ### **代码实现**
 

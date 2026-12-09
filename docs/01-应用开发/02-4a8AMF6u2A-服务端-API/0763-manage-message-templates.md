@@ -72,8 +72,8 @@ updated_at: "2026-09-23 09:49:37"
 >
 > 企业内部应用不支持配置消息模板，只支持第三方企业应用。
 
-1. 登录[开发者后台](https://open-dev.dingtalk.com/?version=5.86.5#/appMgr/provider/eapp/57406/2)，创建一个第三方企业应用，如何创建可参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
-2. 应用创建成功后，根据[添加应用能力](../01-XOnnmGCTbn-开发指南/0007-create-application.md#e052f533e1kd3)文档， 添加机器人的能力。
+1. 登录[开发者后台](https://open-dev.dingtalk.com/?version=5.86.5#/appMgr/provider/eapp/57406/2)，创建一个第三方企业应用，如何创建可参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+2. 应用创建成功后，根据[添加应用能力](../01-XOnnmGCTbn-开发指南/0023-create-application.md#e052f533e1kd3)文档， 添加机器人的能力。
 3. 选择**机器人**，在消息模板管理区域，单击**新增**。
 
    ![iShot2022-02-08 10](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3356433671/p399173.png)

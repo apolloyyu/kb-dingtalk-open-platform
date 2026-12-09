@@ -52,7 +52,7 @@ updated_at: "2026-09-02 18:13:44"
 | --- | --- | --- | --- | --- |
 | suite\_key | String | 是 | suitexxxx | 第三方应用的SuiteKey。  可在[钉钉开发者后台](https://open-dev.dingtalk.com/#/index)的第三方应用详情页面获取。 |
 | auth\_corpid | String | 是 | ding1234 | 授权企业的CorpId。  HTTP回调事件中推送的CorpId。 |
-| permanent\_code | Sting | 是 | xxxx | 授权企业的永久授权码。  通过[获取授权企业的永久授权码](1880-obtain-a-permanent-authorization-code.md)接口获取。 |
+| permanent\_code | Sting | 是 | xxxx | 授权企业的永久授权码。  通过[获取授权企业的永久授权码](1878-obtain-a-permanent-authorization-code.md)接口获取。 |
 
 ## 返回参数
 

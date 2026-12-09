@@ -26,7 +26,7 @@ updated_at: "2026-06-30 09:01:08"
 
 ## **前提条件**
 
-需要完成[应用创建与配置](0007-create-application.md)流程。
+需要完成[应用创建与配置](0023-create-application.md)流程。
 
 ## **通过 Webhook 发送消息**
 
@@ -117,6 +117,6 @@ updated_at: "2026-06-30 09:01:08"
 
 ## **后续步骤**
 
-机器人发送消息开发完成后，需进行[发布应用](0019-publish-dingtalk-application.md)。
+机器人发送消息开发完成后，需进行[发布应用](0018-publish-dingtalk-application.md)。
 
 > 如果机器人的消息样式无法满足你的需求，可参考[互动卡片](../02-4a8AMF6u2A-服务端-API/0774-overview-card.md)。

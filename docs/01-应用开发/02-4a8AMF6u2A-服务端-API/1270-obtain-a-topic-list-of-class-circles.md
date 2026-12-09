@@ -37,7 +37,7 @@ updated_at: "2026-06-08 09:48:21"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| class\_id | Number | 是 | 12348756 | 班级ID，调用[获取部门列表](1232-obtains-the-department-node-list.md)接口获取dept\_id参数值。 |
+| class\_id | Number | 是 | 12348756 | 班级ID，调用[获取部门列表](1256-obtains-the-department-node-list.md)接口获取dept\_id参数值。 |
 | biz\_type | Number | 是 | 4 | 业务类型，固定值为**4**，表示班级圈。 |
 | userid | String | 是 | user456 | 用户userId，建议传当前班级内老师的userId。 |
 

@@ -56,7 +56,7 @@ updated_at: "2026-08-25 09:37:55"
 | --- | --- | --- | --- | --- |
 | request | SaveFakeProcessInstanceRequest | 是 |  | 请求对象。 |
 | agentid | Number | 是 | 1234 | 应用标识。可在[开发者后台](https://open-dev.dingtalk.com/)的应用详情页获取。应用的agentid。   - 企业内部应用可在[开发者后台](https://open-dev.dingtalk.com/)的应用详情页获取。  image - 第三方企业应用可调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取   **[!IMPORTANT]**  如果是第三方企业应用必须指定该参数。 |
-| process\_code | String | 是 | PROC-EF6YJL35P2xxxx | 审批模板唯一码，调用[创建或更新审批模板](1542-save-approval-template.md)接口获取process\_code参数值。 |
+| process\_code | String | 是 | PROC-EF6YJL35P2xxxx | 审批模板唯一码，调用[创建或更新审批模板](1548-save-approval-template.md)接口获取process\_code参数值。 |
 | originator\_user\_id | String | 是 | manager | 审批实例接收人的userid。 |
 | form\_component\_values | FormComponentValueVo[] | 是 |  | 表单参数列表。 |
 | name | String | 是 | 请假类型 | 表单名称。表单每一栏的名称，对应表单组件的label字段。 |
@@ -149,7 +149,7 @@ System.out.println(rsp.getBody());
 | -1 | 系统繁忙 | 系统繁忙 | 请稍后重试 |
 | 400001 | 系统繁忙 | 系统繁忙 | 请稍后重试 |
 | 830001 | 审批流不存在 | 模板code参数错误 | 请确认表单code参数是否正确 |
-| 8100017 | 无操作审批流的权限，请检查审批实例或者模板是否正确 | processCode参数不正确 | processCode必须使用[创建或更新审批模板](1542-save-approval-template.md)接口返回的processCode，并且参数fake\_mode必须传true。 |
+| 8100017 | 无操作审批流的权限，请检查审批实例或者模板是否正确 | processCode参数不正确 | processCode必须使用[创建或更新审批模板](1548-save-approval-template.md)接口返回的processCode，并且参数fake\_mode必须传true。 |
 | 810003 | 审批流的表单格式错误 | 审批流的表单格式错误 | 请参照本文中「支持的表单参数」部分进行传值 |
 
 ## 支持的表单参数

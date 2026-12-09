@@ -70,7 +70,7 @@ updated_at: "2026-09-10 14:33:01"
 
 - 需要[获取开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
 - 企业需要完成[产品方案商](../07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)入驻。
-- 创建[第三方企业应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
+- 创建[第三方企业应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
 - 添加小程序应用能力，并配置小程序**是否支持pc端**和**pc端应用访问地址**信息。
 
   > **[!NOTE]**

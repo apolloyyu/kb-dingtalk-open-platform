@@ -40,7 +40,7 @@ updated_at: "2026-06-08 09:47:38"
 | cursor | Number | 是 | 0 | 分页游标，从0开始。 |
 | level | Number | 否 | 2 | 层级。 |
 | operator\_userid | String | 是 | user0012 | 用户的userId。 |
-| parent\_id | Number | 否 | 11 | 父ID，调用[获取部门列表](1232-obtains-the-department-node-list.md)接口获取dept\_type为period时的dept\_id参数值。 |
+| parent\_id | Number | 否 | 11 | 父ID，调用[获取部门列表](1256-obtains-the-department-node-list.md)接口获取dept\_type为period时的dept\_id参数值。 |
 | period\_code | String | 是 | primary\_school | 学段编码，调用[获取学科元数据列表](#)接口获取period\_code参数值。 |
 | data\_order\_type | Number | 否 | 0 | 排序依赖字段类型。 |
 | area\_code | String | 是 | CN | 地区编码。 |

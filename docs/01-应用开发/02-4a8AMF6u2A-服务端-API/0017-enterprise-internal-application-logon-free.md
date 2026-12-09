@@ -63,8 +63,8 @@ updated_at: "2026-11-18 16:09:36"
 ### **前置条件**
 
 - 成为[钉钉开发者](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-- 创建[钉钉企业应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
-- 完成[添加网页应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)能力。
+- 创建[钉钉企业应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
+- 完成[添加网页应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)能力。
 
 ### **代码实现**
 
@@ -81,7 +81,7 @@ updated_at: "2026-11-18 16:09:36"
    >
    > - 在使用该 JSAPI 之前，请确保网页应用的首页地址/重定向 URL（回调地址）/端内免登地址与运行该 JSAPI 的地址域名保持一致。
    > - 网页应用首页地址配置请参考[配置网页应用](../01-XOnnmGCTbn-开发指南/0032-configure-web-application.md)。
-   > - 端内免登地址/重定向URL（回调地址），[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)后，单击左侧导航栏的开发配置 > 安全设置，进入页面即可进行配置*。*
+   > - 端内免登地址/重定向URL（回调地址），[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)后，单击左侧导航栏的开发配置 > 安全设置，进入页面即可进行配置*。*
 
    ```
    import * as dd from 'dingtalk-jsapi';

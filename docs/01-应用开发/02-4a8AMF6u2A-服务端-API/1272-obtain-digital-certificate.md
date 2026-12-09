@@ -37,7 +37,7 @@ updated_at: "2026-06-08 09:48:24"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| userid | String | 是 | user01 | 学校老师的userId，可调用[获取人员列表](1233-obtains-a-list-of-home-school-user-identities.md)接口获取userid参数值。 |
+| userid | String | 是 | user01 | 学校老师的userId，可调用[获取人员列表](1232-obtains-a-list-of-home-school-user-identities.md)接口获取userid参数值。 |
 
 ### **请求示例**
 

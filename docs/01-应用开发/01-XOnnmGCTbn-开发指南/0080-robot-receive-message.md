@@ -24,7 +24,7 @@ updated_at: "2026-11-25 18:46:53"
 
 ## **前提条件**
 
-需要完成[应用创建与配置](0007-create-application.md)流程。
+需要完成[应用创建与配置](0023-create-application.md)流程。
 
 ## **操作步骤**
 

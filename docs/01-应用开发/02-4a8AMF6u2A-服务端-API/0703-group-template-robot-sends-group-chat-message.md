@@ -25,7 +25,7 @@ updated_at: "2026-05-15 13:07:49"
 ## **前提条件**
 
 1. 完成[创建群模板机器人](../01-XOnnmGCTbn-开发指南/0094-creation-and-installation-of-swarm-template-robots.md)流程。
-2. 完成 OpenAPI 接口的[调用权限申请](0003-add-api-permission.md)，需申请`钉钉群消息管理权限`。
+2. 完成 OpenAPI 接口的[调用权限申请](0005-add-api-permission.md)，需申请`钉钉群消息管理权限`。
 3. 开发环境准备：
 
    - Java：已安装 JDK 1.8 及以上

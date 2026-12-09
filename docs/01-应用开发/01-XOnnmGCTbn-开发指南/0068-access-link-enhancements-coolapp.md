@@ -35,7 +35,7 @@ updated_at: "2026-08-07 14:52:48"
 
 ## **前提条件**
 
-- 已完成[创建酷应用](0007-create-application.md)流程。
+- 已完成[创建酷应用](0023-create-application.md)流程。
 - 应用类型为企业内部应用或第三方企业应用。
 
 ## **操作步骤**
@@ -129,7 +129,7 @@ updated_at: "2026-08-07 14:52:48"
 
 ## **后续步骤**
 
-链接增强酷应用完成发布后，需要完成[发布应用](0019-publish-dingtalk-application.md)。
+链接增强酷应用完成发布后，需要完成[发布应用](0018-publish-dingtalk-application.md)。
 
 ## **常见问题**
 

@@ -107,7 +107,7 @@ updated_at: "2026-11-17 17:52:53"
 
 在实施方案前，需满足以下条件：
 
-- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 - **权限要求**：拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `qyapi_get_department_list` （通讯录部门信息读权限）
@@ -118,7 +118,7 @@ updated_at: "2026-11-17 17:52:53"
 
 ### **代码实现**
 
-步骤一：完成[添加网页应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)流程，并接入[企业内部网页应用免登](0017-enterprise-internal-application-logon-free.md)。
+步骤一：完成[添加网页应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)流程，并接入[企业内部网页应用免登](0017-enterprise-internal-application-logon-free.md)。
 
 步骤二：获取应用凭证信息，获取应用 Client ID 和 Client Secret。
 
@@ -143,7 +143,7 @@ updated_at: "2026-11-17 17:52:53"
 
 ### **步骤一：接入免登**
 
-1. 创建应用，并完成[添加网页应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)流程。
+1. 创建应用，并完成[添加网页应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)流程。
 2. 接入[企业内部网页应用免登](0017-enterprise-internal-application-logon-free.md)。
 
    ```

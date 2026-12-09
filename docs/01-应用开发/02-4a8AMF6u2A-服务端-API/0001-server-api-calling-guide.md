@@ -69,7 +69,7 @@ updated_at: "2026-07-02 10:34:59"
 
 > **[!IMPORTANT]**
 >
-> 在获取**Access Token**前，需要确定接口需要申请的是[普通权限](0003-add-api-permission.md)还是[敏感权限](0004-use-sensitive-permissions.md)，两种方式的获取方式不一样。
+> 在获取**Access Token**前，需要确定接口需要申请的是[普通权限](0005-add-api-permission.md)还是[敏感权限](0003-use-sensitive-permissions.md)，两种方式的获取方式不一样。
 
 ### **普通权限API**
 
@@ -117,7 +117,7 @@ updated_at: "2026-07-02 10:34:59"
 
 #### **申请接口权限**
 
-通过[应用使用敏感权限](0004-use-sensitive-permissions.md)文档内容，申请接口调用权限。
+通过[应用使用敏感权限](0003-use-sensitive-permissions.md)文档内容，申请接口调用权限。
 
 #### **接入授权套件**
 

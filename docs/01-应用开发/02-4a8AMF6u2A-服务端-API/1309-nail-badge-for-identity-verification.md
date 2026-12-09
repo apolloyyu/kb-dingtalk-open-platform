@@ -24,7 +24,7 @@ updated_at: "2026-07-20 09:21:56"
 
 ## 流程简介
 
-前提条件：完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)的流程。
+前提条件：完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)的流程。
 
 步骤一：获取应用凭证信息，获取应用 Client ID 和 Client Secret。
 
@@ -35,12 +35,12 @@ updated_at: "2026-07-20 09:21:56"
 步骤四：调用服务端钉工牌相关API。
 
 1. 调用服务端API-[配置企业钉工牌](1310-save-dingtalk-enterprise-instance.md)接口，为企业开通钉工牌电子码。
-2. 调用服务端API-[创建钉工牌电子码](1311-create-a-badge-user-instance.md)接口，进行用户访客码的创建，获取用户码codeId。
-3. 根据用户码codeId，调用服务端API-[更新钉工牌电子码](1312-update-dingtalk-user-instance.md)接口，进行用户访客码的更新。
+2. 调用服务端API-[创建钉工牌电子码](1323-create-a-badge-user-instance.md)接口，进行用户访客码的创建，获取用户码codeId。
+3. 根据用户码codeId，调用服务端API-[更新钉工牌电子码](1311-update-dingtalk-user-instance.md)接口，进行用户访客码的更新。
 
 ## **前提条件**
 
-完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)的流程。
+完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)的流程。
 
 ## **步骤一：获取应用凭证**
 
@@ -111,11 +111,11 @@ updated_at: "2026-07-20 09:21:56"
            }
        }
    ```
-2. 调用服务端API-[创建钉工牌电子码](1311-create-a-badge-user-instance.md)接口，进行用户访客码的创建，获取用户码codeId。
+2. 调用服务端API-[创建钉工牌电子码](1323-create-a-badge-user-instance.md)接口，进行用户访客码的创建，获取用户码codeId。
 
    > **[!NOTE]**
    >
-   > [创建钉工牌电子码](1311-create-a-badge-user-instance.md)中参数codeIdentity选择访客码标识**DT\_VISITOR**。
+   > [创建钉工牌电子码](1323-create-a-badge-user-instance.md)中参数codeIdentity选择访客码标识**DT\_VISITOR**。
 
    ```
    public void  createBadgeCode() throws Exception {
@@ -166,11 +166,11 @@ updated_at: "2026-07-20 09:21:56"
            }
        }
    ```
-3. 根据用户码codeId，调用服务端API-[更新钉工牌电子码](1312-update-dingtalk-user-instance.md)接口，进行用户访客码的更新。
+3. 根据用户码codeId，调用服务端API-[更新钉工牌电子码](1311-update-dingtalk-user-instance.md)接口，进行用户访客码的更新。
 
    > **[!NOTE]**
    >
-   > [更新钉工牌电子码](1312-update-dingtalk-user-instance.md)中参数codeIdentity选择访客码标识**DT\_VISITOR**。
+   > [更新钉工牌电子码](1311-update-dingtalk-user-instance.md)中参数codeIdentity选择访客码标识**DT\_VISITOR**。
 
    ```
    public void updateBadgeCode() throws Exception {

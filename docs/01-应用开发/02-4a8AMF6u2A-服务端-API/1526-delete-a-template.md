@@ -56,7 +56,7 @@ updated_at: "2026-08-25 09:37:54"
 | --- | --- | --- | --- | --- |
 | request | DeleteProcessRequest | 是 |  | 请求对象。 |
 | agentid | Number | 是 | 123456 | 应用标识。可在[开发者后台](https://open-dev.dingtalk.com/)的应用详情页获取。应用的agentid。   - 企业内部应用可在[开发者后台](https://open-dev.dingtalk.com/)的应用详情页获取。  image - 第三方企业应用可调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取。   **[!IMPORTANT]**  如果是第三方企业应用必须指定该参数。 |
-| process\_code | String | 是 | PROC-7C8BB7AE-E758-4Axxxx | 审批模板唯一码，调用[创建或更新审批模板](1542-save-approval-template.md)接口获取process\_code参数值。 |
+| process\_code | String | 是 | PROC-7C8BB7AE-E758-4Axxxx | 审批模板唯一码，调用[创建或更新审批模板](1548-save-approval-template.md)接口获取process\_code参数值。 |
 | clean\_running\_task | Boolean | 否 | true | 是否清理运行中的任务：   - **true**：清理 - **false**（默认）：不清理 |
 
 ## 返回参数

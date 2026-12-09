@@ -26,7 +26,7 @@ updated_at: "2026-07-14 09:21:56"
 
 1. 完成[配置企业机器人](../01-XOnnmGCTbn-开发指南/0078-configure-the-robot-application.md)流程（消息接收模式选择 Stream 模式）。
 2. 机器人创建完成后，你需要[添加机器人入群](../01-XOnnmGCTbn-开发指南/0079-add-robot-to-group.md)。
-3. 完成 OpenAPI 接口的[调用权限申请](0003-add-api-permission.md)，需申请`企业内机器人发送消息权限`。
+3. 完成 OpenAPI 接口的[调用权限申请](0005-add-api-permission.md)，需申请`企业内机器人发送消息权限`。
 4. 开发环境准备：
 
    | **开发环境** | **说明** |

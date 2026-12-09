@@ -28,7 +28,7 @@ updated_at: "2026-06-30 09:00:34"
 
 ## **前提条件**
 
-在配置网页应用信息前，需要完成[应用创建与配置](0007-create-application.md)流程。
+在配置网页应用信息前，需要完成[应用创建与配置](0023-create-application.md)流程。
 
 ## **操作步骤**
 
@@ -59,7 +59,7 @@ updated_at: "2026-06-30 09:00:34"
 
 ## **后续步骤**
 
-配置完成后，你可以进行[发布应用](0019-publish-dingtalk-application.md)，使其对组织内成员可见并可用。如需进一步开发网页应用前端或服务端功能，请参考：
+配置完成后，你可以进行[发布应用](0018-publish-dingtalk-application.md)，使其对组织内成员可见并可用。如需进一步开发网页应用前端或服务端功能，请参考：
 
 - [开发网页应用前端](0033-develop-webapp-frontend.md)
 - [开发网页应用服务端](0034-develop-webapp-backend.md)

@@ -69,8 +69,8 @@ updated_at: "2026-09-10 14:32:56"
 ### **前置条件**
 
 1. 成为[钉钉开发者](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-2. 创建[钉钉企业应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
-3. 完成[添加小程序应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)能力。
+2. 创建[钉钉企业应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
+3. 完成[添加小程序应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)能力。
 
 ### **代码实现**
 

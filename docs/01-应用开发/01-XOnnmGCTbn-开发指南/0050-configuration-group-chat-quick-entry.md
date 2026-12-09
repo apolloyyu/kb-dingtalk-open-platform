@@ -20,7 +20,7 @@ updated_at: "2026-11-25 18:46:44"
 
 ## **前提条件**
 
-完成[应用创建与配置](0007-create-application.md)流程，并创建一个酷应用。
+完成[应用创建与配置](0023-create-application.md)流程，并创建一个酷应用。
 
 ## **操作步骤**
 
@@ -60,7 +60,7 @@ updated_at: "2026-11-25 18:46:44"
 
 - **企业内部应用**
 
-  群聊酷应用发布完成后，需要进行[发布应用](0019-publish-dingtalk-application.md)。
+  群聊酷应用发布完成后，需要进行[发布应用](0018-publish-dingtalk-application.md)。
 
   > **[!NOTE]**
   >

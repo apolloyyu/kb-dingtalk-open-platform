@@ -108,7 +108,7 @@ updated_at: "2026-09-23 12:04:21"
 
 在实施方案前，需满足以下条件：
 
-- **应用准备：**完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+- **应用准备：**完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 - **权限要求：**拥有钉钉企业管理员或子管理员权限。
 - **开发环境：**已安装Java开发环境（JDK1.6及以上）及Maven构建工具。
 - **SDK准备：**下载钉钉服务端SDK，详情参见[服务端SDK下载](0002-download-the-server-side-sdk.md)，支持Java/Python/Go等多语言。

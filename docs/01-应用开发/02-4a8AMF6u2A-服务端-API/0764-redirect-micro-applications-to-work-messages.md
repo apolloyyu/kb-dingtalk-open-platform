@@ -22,7 +22,7 @@ updated_at: "2026-07-14 09:22:10"
 
 ## **前提条件**
 
-完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)的流程。
+完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)的流程。
 
 ## **操作步骤**
 

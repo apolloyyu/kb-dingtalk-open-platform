@@ -107,7 +107,7 @@ updated_at: "2026-10-22 17:12:12"
 
 ### **前置条件**
 
-- **应用准备**：完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+- **应用准备**：完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 - **权限要求**：拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `qyapi_crm_maindata_read`（CRM主数据读权限）

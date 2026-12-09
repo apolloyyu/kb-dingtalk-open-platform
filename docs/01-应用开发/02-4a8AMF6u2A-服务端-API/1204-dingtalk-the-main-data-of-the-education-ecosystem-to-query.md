@@ -43,7 +43,7 @@ updated_at: "2026-06-08 09:47:30"
 | sort\_type | Number | 否 | 0 | 排序规则。   - **0**：升序 - **1**：降序 |
 | area\_code | String | 是 | CN | 地区编码。   - **CN**：中国编码 |
 | level | Number | 否 | 1 | 层级。 |
-| parent\_id | Number | 否 | 1 | 父ID，调用[获取部门列表](1232-obtains-the-department-node-list.md)接口获取dept\_type为period时的dept\_id参数值。 |
+| parent\_id | Number | 否 | 1 | 父ID，调用[获取部门列表](1256-obtains-the-department-node-list.md)接口获取dept\_type为period时的dept\_id参数值。 |
 | operator\_userid | String | 是 | user01121 | 用户的userId。 |
 
 ### **请求示例**

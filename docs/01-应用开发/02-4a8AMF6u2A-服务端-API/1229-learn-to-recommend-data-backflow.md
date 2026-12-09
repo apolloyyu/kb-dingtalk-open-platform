@@ -43,7 +43,7 @@ updated_at: "2026-06-08 09:47:58"
 | type | String | 是 | 4 | 类型。   - **1**：词汇 - **2**：课文 - **3**：题目 - **4**：考试 - **5**：知识点 - **6**：课程 - **7**：其他 |
 | title | String | 是 | 考试 | 内容标题。 |
 | userid | String | 是 | user01 | 学习孩子的userId。 |
-| class\_id | Number | 否 | 677995086 | 班级ID，调用[获取部门列表](1232-obtains-the-department-node-list.md)接口获取dept\_type为class时的dept\_id参数值。 |
+| class\_id | Number | 否 | 677995086 | 班级ID，调用[获取部门列表](1256-obtains-the-department-node-list.md)接口获取dept\_type为class时的dept\_id参数值。 |
 | return\_url | String | 是 | http://ao.cxxxx.com | 回跳地址。 |
 | subject\_code | String | 否 | cn\_p\_shuxue | 学段编码，可通过[获取学段元数据列表](1204-dingtalk-the-main-data-of-the-education-ecosystem-to-query.md)接口获取period\_code参数值。 |
 | result\_type | Number | 是 | 4 | 结果分值类型。   - **1**：对错 - **2**：百分打分 - **3**：百分比打分 - **4**：数值 |

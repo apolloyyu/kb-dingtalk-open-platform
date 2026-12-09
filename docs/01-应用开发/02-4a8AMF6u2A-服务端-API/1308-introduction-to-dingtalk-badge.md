@@ -54,18 +54,18 @@ updated_at: "2026-05-19 20:32:08"
 - 场景描述：某科技公司为方便企业内员工在食堂就餐，开发了一个企业内部应用，接入了钉工牌的能力，为企业内部员工分配电子码，然后采用虚拟账户充值机制，当员工在食堂消费时只从该虚拟账户扣款。
 - 相关接口：
 
-  - [解码钉工牌电子码](1313-stack-dingtalk-badge.md)
-  - [通知支付结果](1314-sync-dingtalk-badge-code-payment-result.md)
-  - [通知退款结果](1315-notification-dingtalk-badge-code-refund-result.md)
+  - [解码钉工牌电子码](1324-stack-dingtalk-badge.md)
+  - [通知支付结果](1312-sync-dingtalk-badge-code-payment-result.md)
+  - [通知退款结果](1313-notification-dingtalk-badge-code-refund-result.md)
 
 ##### **示例二**
 
 - 场景描述：某科技公司为方便企业内员工在食堂就餐，开发了一个企业内部应用，接入了钉工牌的能力，为企业内部员工分配电子码，然后采用虚拟账户充值机制，如果员工的虚拟户或者点券余额不足消费金额时，需要从员工的支付宝账号免密扣款。
 - 相关接口：
 
-  - [解码钉工牌电子码](1313-stack-dingtalk-badge.md)
-  - [通知支付结果](1314-sync-dingtalk-badge-code-payment-result.md)
-  - [通知退款结果](1315-notification-dingtalk-badge-code-refund-result.md)
+  - [解码钉工牌电子码](1324-stack-dingtalk-badge.md)
+  - [通知支付结果](1312-sync-dingtalk-badge-code-payment-result.md)
+  - [通知退款结果](1313-notification-dingtalk-badge-code-refund-result.md)
   - [支付宝相关的收单接口](https://opendocs.alipay.com/open/01zuoj)
 
     > **[!NOTE]**
@@ -85,18 +85,18 @@ updated_at: "2026-05-19 20:32:08"
 - 场景描述：某公司是一个门禁服务商，其上架的第三方企业应用中集成了钉工牌能力，实现为其客户公司员工定制的门禁系统。
 - 相关接口：
 
-  - [创建钉工牌电子码](1311-create-a-badge-user-instance.md)
-  - [解码钉工牌电子码](1313-stack-dingtalk-badge.md)
-  - [同步钉工牌码验证结果](1317-notification-dingtalk-badge-verification-result.md)
+  - [创建钉工牌电子码](1323-create-a-badge-user-instance.md)
+  - [解码钉工牌电子码](1324-stack-dingtalk-badge.md)
+  - [同步钉工牌码验证结果](1325-notification-dingtalk-badge-verification-result.md)
 
 #### **场景三：临时场景**
 
 - 场景描述：某公司是一个门禁服务商，其上架的第三方企业应用中集成了钉工牌能力，实现为其客户公司员工定制的门禁系统。
 - 相关接口：
 
-  - [解码钉工牌电子码](1320-decoding-dingtalk-payment-code.md)
-  - [创建钉工牌电子码](1318-create-a-user-code-instance.md)
-  - [更新钉工牌电子码](1319-update-user-code-instance.md)
+  - [解码钉工牌电子码](1317-decoding-dingtalk-payment-code.md)
+  - [创建钉工牌电子码](1315-create-a-user-code-instance.md)
+  - [更新钉工牌电子码](1316-update-user-code-instance.md)
 
 ## 如何使用钉工牌
 
@@ -129,21 +129,21 @@ updated_at: "2026-05-19 20:32:08"
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [创建钉工牌电子码](1311-create-a-badge-user-instance.md) | 调用本接口为用户创建钉工牌电子码实例，主要用于访客、会展等临时证场景。 | 新版 |
-| [更新钉工牌电子码](1312-update-dingtalk-user-instance.md) | 调用本接口更新用户钉工牌码的相关信息。 | 新版 |
-| [解码钉工牌电子码](1313-stack-dingtalk-badge.md) | 用本接口解码钉工牌码，获取关联的企业、用户userid等信息。 | 新版 |
-| [通知支付结果](1314-sync-dingtalk-badge-code-payment-result.md) | 用户使用钉工牌码扫码支付完成后，可调用本接口同步支付结果，并通知用户完成消费，同时为用户记录账单。 | 新版 |
-| [通知退款结果](1315-notification-dingtalk-badge-code-refund-result.md) | 用户使用钉工牌码支付后，如果发生退款，退款完成后，调用本接口同步退款结果，生成对应账单。 | 新版 |
-| [同步钉工牌码验证结果](1317-notification-dingtalk-badge-verification-result.md) | 用户使用钉工牌码进行身份验证后，可调用本接口通知身份验证结果。 | 新版 |
+| [创建钉工牌电子码](1323-create-a-badge-user-instance.md) | 调用本接口为用户创建钉工牌电子码实例，主要用于访客、会展等临时证场景。 | 新版 |
+| [更新钉工牌电子码](1311-update-dingtalk-user-instance.md) | 调用本接口更新用户钉工牌码的相关信息。 | 新版 |
+| [解码钉工牌电子码](1324-stack-dingtalk-badge.md) | 用本接口解码钉工牌码，获取关联的企业、用户userid等信息。 | 新版 |
+| [通知支付结果](1312-sync-dingtalk-badge-code-payment-result.md) | 用户使用钉工牌码扫码支付完成后，可调用本接口同步支付结果，并通知用户完成消费，同时为用户记录账单。 | 新版 |
+| [通知退款结果](1313-notification-dingtalk-badge-code-refund-result.md) | 用户使用钉工牌码支付后，如果发生退款，退款完成后，调用本接口同步退款结果，生成对应账单。 | 新版 |
+| [同步钉工牌码验证结果](1325-notification-dingtalk-badge-verification-result.md) | 用户使用钉工牌码进行身份验证后，可调用本接口通知身份验证结果。 | 新版 |
 | [配置企业钉工牌](1310-save-dingtalk-enterprise-instance.md) | 调用本接口为企业企业开通钉工牌电子码。 | 新版 |
-| [钉工牌通知消息](1316-dingtalk-badge-notification-message.md) | 调用本接口，可用于在企业钉工牌页面，发送企业针对员工的通知消息。 | 新版 |
-| [创建钉工牌电子码](1318-create-a-user-code-instance.md) | 调用本接口为用户创建钉工牌电子码实例，主要用于访客、会展等临时证场景。 | 新版 |
-| [更新钉工牌电子码](1319-update-user-code-instance.md) | 调用本接口更新用户钉工牌码的相关信息。 | 新版 |
-| [解码钉工牌电子码](1320-decoding-dingtalk-payment-code.md) | 用本接口解码钉工牌码，获取关联的企业、用户userid等信息。 | 新版 |
-| [通知支付结果](1321-notify-dingtalk-payment-code-payment-result.md) | 户使用钉工牌码扫码支付完成后，可调用本接口同步支付结果，并通知用户完成消费，同时为用户记录账单。 | 新版 |
-| [通知退款结果](1322-dingtalk-payment-code-refund-information-synchronization-operation.md) | 用户使用钉工牌码支付后，如果发生退款，退款完成后，调用本接口同步退款结果，生成对应账单。 | 新版 |
-| [同步钉工牌码验证结果](1323-sync-pin-badge-code-verification-result.md) | 用户使用钉工牌码进行身份验证后，可调用本接口通知身份验证结果。 | 新版 |
-| [配置企业钉工牌](1324-set-up-enterprise-payment-code-configuration-interface.md) | 调用本接口为企业企业开通钉工牌电子码。 | 新版 |
+| [钉工牌通知消息](1314-dingtalk-badge-notification-message.md) | 调用本接口，可用于在企业钉工牌页面，发送企业针对员工的通知消息。 | 新版 |
+| [创建钉工牌电子码](1315-create-a-user-code-instance.md) | 调用本接口为用户创建钉工牌电子码实例，主要用于访客、会展等临时证场景。 | 新版 |
+| [更新钉工牌电子码](1316-update-user-code-instance.md) | 调用本接口更新用户钉工牌码的相关信息。 | 新版 |
+| [解码钉工牌电子码](1317-decoding-dingtalk-payment-code.md) | 用本接口解码钉工牌码，获取关联的企业、用户userid等信息。 | 新版 |
+| [通知支付结果](1318-notify-dingtalk-payment-code-payment-result.md) | 户使用钉工牌码扫码支付完成后，可调用本接口同步支付结果，并通知用户完成消费，同时为用户记录账单。 | 新版 |
+| [通知退款结果](1319-dingtalk-payment-code-refund-information-synchronization-operation.md) | 用户使用钉工牌码支付后，如果发生退款，退款完成后，调用本接口同步退款结果，生成对应账单。 | 新版 |
+| [同步钉工牌码验证结果](1320-sync-pin-badge-code-verification-result.md) | 用户使用钉工牌码进行身份验证后，可调用本接口通知身份验证结果。 | 新版 |
+| [配置企业钉工牌](1321-set-up-enterprise-payment-code-configuration-interface.md) | 调用本接口为企业企业开通钉工牌电子码。 | 新版 |
 
 ### **回调事件列表**
 

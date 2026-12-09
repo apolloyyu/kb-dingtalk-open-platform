@@ -85,7 +85,7 @@ ISV或企业内部在构建管理后台系统时，面临以下核心痛点：
 
 - 需要[获取开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
 - 已经获取了ssoSecret，如何获取请参考[SSOSecret](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#section-ryi-zog-sgi)。
-- 完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
+- 完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
 - 参考[配置网页应用](../01-XOnnmGCTbn-开发指南/0032-configure-web-application.md#undefined)说明，配置**管理后台地址**并完成**应用发布**。
 
   > **[!NOTE]**

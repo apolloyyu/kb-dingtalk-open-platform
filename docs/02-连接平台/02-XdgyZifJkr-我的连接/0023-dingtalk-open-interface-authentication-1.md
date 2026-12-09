@@ -23,7 +23,7 @@ updated_at: "2026-07-27 17:25:50"
 ## **准备工作**
 
 1. 拥有所在钉钉组织开发者后台的[成为钉钉开发者](../../01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-2. 拥有一个所在钉钉组织开发者后台的[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+2. 拥有一个所在钉钉组织开发者后台的[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 3. 拥有一个所在钉钉组织连接平台的[创建连接器](0010-create-connector.md)。
 
 ## **鉴权示例**
@@ -168,7 +168,7 @@ updated_at: "2026-07-27 17:25:50"
               ![验证请求入参](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0534415871/p629581.png)
           - 返回结果：
 
-            提示接口没有权限，需申请接口权限后重新鉴权验证即可，详情参见[添加接口调用权限](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0003-add-api-permission.md)。
+            提示接口没有权限，需申请接口权限后重新鉴权验证即可，详情参见[添加接口调用权限](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0005-add-api-permission.md)。
 
             ![旧版权限申请](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0534415871/p629584.png)
      4. 单击**完成**保存鉴权配置。

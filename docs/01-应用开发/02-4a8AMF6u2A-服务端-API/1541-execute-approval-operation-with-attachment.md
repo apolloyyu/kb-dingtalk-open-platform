@@ -64,7 +64,7 @@ updated_at: "2026-08-25 09:37:51"
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | request | ExecuteTaskRequest | 否 |  | 请求参数。 |
-| process\_instance\_id | String | 是 | 88c2fxxxxx | 审批实例id，调用[获取审批实例ID列表](1543-operation-to-retrieve-a-list-of.md)接口获取。 |
+| process\_instance\_id | String | 是 | 88c2fxxxxx | 审批实例id，调用[获取审批实例ID列表](1542-operation-to-retrieve-a-list-of.md)接口获取。 |
 | remark | String | 否 | 同意 | 审批意见，可为空。 |
 | result | String | 是 | agree | 审批操作，取值。   - **agree**：同意 - **refuse**：拒绝 |
 | file | File | 否 |  | 文件。 |
@@ -75,8 +75,8 @@ updated_at: "2026-08-25 09:37:51"
 | file\_name | String | 否 | 打卡证明 | 文件名称。 |
 | file\_type | String | 否 | file | 文件类型。 |
 | photos | String[] | 否 | ["https://url1","https://url1"] | 图片URL地址。 |
-| actioner\_userid | String | 是 | user123 | 操作人userid，调用[获取单个审批实例详情](1545-get-details-single-approval-instance.md)接口获取。 |
-| task\_id | Number | 是 | 67583405630 | 任务节点id，调用[获取单个审批实例详情](1545-get-details-single-approval-instance.md)接口获取。 |
+| actioner\_userid | String | 是 | user123 | 操作人userid，调用[获取单个审批实例详情](1549-get-details-single-approval-instance.md)接口获取。 |
+| task\_id | Number | 是 | 67583405630 | 任务节点id，调用[获取单个审批实例详情](1549-get-details-single-approval-instance.md)接口获取。 |
 
 ## 返回参数
 

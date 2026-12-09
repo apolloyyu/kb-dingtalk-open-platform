@@ -43,7 +43,7 @@ updated_at: "2026-06-08 09:47:56"
 | thumbnail\_url | String | 否 | http://www.aaa.jpg | 媒体缩略图链接。 |
 | media\_uid | String | 否 | 390898402 | 媒体用户的userId。 |
 | fee\_type | Number | 是 | 1 | 同步类型。   - **1**：全量同步 - **2**：单个同步 |
-| dept\_id | Number | 否 | 12398 | 部门或班级ID，可调用[获取部门列表](1232-obtains-the-department-node-list.md)接口获取dept\_id参数值。 |
+| dept\_id | Number | 否 | 12398 | 部门或班级ID，可调用[获取部门列表](1256-obtains-the-department-node-list.md)接口获取dept\_id参数值。 |
 | album\_id | String | 否 | al1342 | 媒体相册ID。 |
 | send\_uid | String | 否 | 23428409328 | 媒体发送用户的userId。 |
 | op\_userId | String | 否 | 2384082340 | 操作人的userId。 |

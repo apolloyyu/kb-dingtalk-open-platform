@@ -50,7 +50,7 @@ updated_at: "2026-08-25 09:37:42"
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | request | TerminateProcessInstanceRequestV2 | 是 |  | 终止审批请求。 |
-| process\_instance\_id | String | 是 | a171de6c-8bxxxx | 审批实例ID，调用[获取审批实例ID列表](1543-operation-to-retrieve-a-list-of.md)接口获取。 |
+| process\_instance\_id | String | 是 | a171de6c-8bxxxx | 审批实例ID，调用[获取审批实例ID列表](1542-operation-to-retrieve-a-list-of.md)接口获取。 |
 | is\_system | Boolean | 是 | false | 是否通过系统操作：   - **true**：由系统直接终止 - **false**：由指定的操作者终止 |
 | remark | String | 否 | 说明 | 终止说明。 |
 | operating\_userid | String | 否 | 133743186427339452 | 操作人的userid。  当**is\_system**为**false**时，该参数必传。 |

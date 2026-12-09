@@ -108,7 +108,7 @@ updated_at: "2026-10-22 17:12:15"
 
 在实施方案前，需满足以下条件：
 
-- **应用准备**：完成创建[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+- **应用准备**：完成创建[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 - **权限要求**：拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `qyapi_crm_customdata_read`（CRM自定义对象数据读权限）

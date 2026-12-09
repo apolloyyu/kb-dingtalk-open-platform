@@ -105,7 +105,7 @@ updated_at: "2026-10-16 09:22:54"
 
 ### 前置条件
 
-- **应用准备**： 已完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)流程，获取应用 Client ID 和 Client Secret。
+- **应用准备**： 已完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)流程，获取应用 Client ID 和 Client Secret。
 - **权限要求**： 拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `Workflow.Form.Write`（工作流模板写权限）

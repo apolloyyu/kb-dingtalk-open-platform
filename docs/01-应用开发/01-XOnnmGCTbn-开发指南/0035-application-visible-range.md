@@ -88,7 +88,7 @@ updated_at: "2026-06-30 09:00:37"
 
 本文以企业自主开发的企业内部应用为例介绍。
 
-**步骤一**：登录[钉钉开发者后台](https://open-dev.dingtalk.com/)，单击[应用创建与配置](0007-create-application.md)所创建的企业内部应用。
+**步骤一**：登录[钉钉开发者后台](https://open-dev.dingtalk.com/)，单击[应用创建与配置](0023-create-application.md)所创建的企业内部应用。
 
 **步骤二**：设置企业内部应用的可使用范围，可以任选以下一种设置类型。
 
@@ -113,7 +113,7 @@ updated_at: "2026-06-30 09:00:37"
 
    > **[!NOTE]**
    >
-   > 如何创建企业内部应用**测试H5微应用**，请参考文档[应用创建与配置](0007-create-application.md)。
+   > 如何创建企业内部应用**测试H5微应用**，请参考文档[应用创建与配置](0023-create-application.md)。
 
    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/7321872871/p508297.png)
 3. 单击**版本管理与发布 > 创建新版本**。![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/7321872871/p508298.png)
@@ -144,7 +144,7 @@ updated_at: "2026-06-30 09:00:37"
 
 > **[!NOTE]**
 >
-> 本文以应用同时设置了移动端首页地址、PC端首页地址为例介绍。如何设置首页地址请查看[应用创建与配置](0007-create-application.md)。
+> 本文以应用同时设置了移动端首页地址、PC端首页地址为例介绍。如何设置首页地址请查看[应用创建与配置](0023-create-application.md)。
 
 ### 添加应用到工作台-我的
 

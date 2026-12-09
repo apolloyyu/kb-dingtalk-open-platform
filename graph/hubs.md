@@ -9,7 +9,7 @@
 - 385 ← [获取企业内部应用的access_token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1456-obtain-orgapp-token.md)（服务端 API）
 - 288 ← [查询用户详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0055-query-user-details.md)（服务端 API）
 - 247 ← [服务商获取第三方应用授权企业的access_token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1458-obtain-isvapp-token.md)（服务端 API）
-- 100 ← [应用创建与配置](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0007-create-application.md)（开发指南）
+- 100 ← [应用创建与配置](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0023-create-application.md)（开发指南）
 - 78 ← [获取用户token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0031-obtain-user-token.md)（服务端 API）
 - 63 ← [什么是数据资产平台](../docs/07-数据资产/01-fIz0pQ6X4y-平台介绍/0001-dataopen-overview.md)（平台介绍）
 - 62 ← [数据资产接口调整说明](../docs/07-数据资产/01-fIz0pQ6X4y-平台介绍/0006-data-asset-interface-adjustment-description-1.md)（平台介绍）
@@ -27,11 +27,11 @@
 - 37 ← [获取用户通讯录个人信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0053-dingtalk-retrieve-user-information.md)（服务端 API）
 - 37 ← [添加空间](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0647-add-space.md)（服务端 API）
 - 34 ← [获取文件或文件夹列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0661-get-a-list-of-files-or-folders.md)（服务端 API）
-- 30 ← [获取部门列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1232-obtains-the-department-node-list.md)（服务端 API）
+- 30 ← [获取部门列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1256-obtains-the-department-node-list.md)（服务端 API）
 - 28 ← [发起审批实例](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0498-create-an-approval-instance.md)（服务端 API）
 - 26 ← [dd.canIUse](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0478-dd-caniuse.md)（客户端 JSAPI）
 - 25 ← [创建场景群](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0742-create-a-scene-group.md)（服务端 API）
-- 24 ← [添加接口调用权限](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0003-add-api-permission.md)（服务端 API）
+- 24 ← [添加接口调用权限](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0005-add-api-permission.md)（服务端 API）
 - 24 ← [调用授权](../docs/03-AI-PaaS/03-9d1vBG1t78-DEAP·企业AI平台/0017-configuration-memory-1.md)（DEAP·企业AI平台）
 - 22 ← [概述](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0477-workflow-overview.md)（服务端 API）
 - 22 ← [创建并投放卡片](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0780-create-and-deliver-cards.md)（服务端 API）
@@ -74,13 +74,13 @@
 - 13 ← [创建课程](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1213-create-course.md)（服务端 API）
 - 13 ← [uploadAttachmentToDingTalk](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0333-jsapi-upload-attachment-to-ding-talk.md)（客户端 JSAPI）
 - 13 ← [添加执行动作](../docs/02-连接平台/02-XdgyZifJkr-我的连接/0012-add-execution-action-1.md)（我的连接）
-- 12 ← [发布应用](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0019-publish-dingtalk-application.md)（开发指南）
+- 12 ← [发布应用](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0018-publish-dingtalk-application.md)（开发指南）
 - 12 ← [根据手机号查询用户](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0062-query-users-by-phone-number.md)（服务端 API）
 - 12 ← [获取数据表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0464-api-notable-getsheet.md)（服务端 API）
 - 12 ← [搜索文件](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0616-search-for-files.md)（服务端 API）
 - 12 ← [创建卡片](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0777-interface-for-creating-a-card-instance.md)（服务端 API）
 - 12 ← [注册卡片回调地址](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0783-register-card-callback-address.md)（服务端 API）
-- 12 ← [获取人员列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1233-obtains-a-list-of-home-school-user-identities.md)（服务端 API）
+- 12 ← [获取人员列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1232-obtains-a-list-of-home-school-user-identities.md)（服务端 API）
 - 12 ← [小程序开发工具](../docs/01-应用开发/06-JDICnQyZLF-开发工具/0001-miniapp-tool.md)（开发工具）
 - 11 ← [获取通讯录权限范围](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0052-obtain-corpsecret-authorization-scope.md)（服务端 API）
 - 11 ← [获取部门用户详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0061-queries-the-complete-information-of-a-department-user.md)（服务端 API）

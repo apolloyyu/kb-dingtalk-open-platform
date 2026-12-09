@@ -37,7 +37,7 @@ updated_at: "2026-07-20 09:21:48"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| dept\_id | Number | 是 | 132691544 | 家校部门ID，可调用[获取部门列表](1232-obtains-the-department-node-list.md)接口获取dept\_id参数值。 |
+| dept\_id | Number | 是 | 132691544 | 家校部门ID，可调用[获取部门列表](1256-obtains-the-department-node-list.md)接口获取dept\_id参数值。 |
 
 ### **请求示例**
 

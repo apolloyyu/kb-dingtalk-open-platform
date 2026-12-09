@@ -179,7 +179,7 @@ switch (env.platform) {
 
 1. 应用适配完成后，单击对应应用，进入应用详情页面。
 
-   > 如果你还未创建应用，详情参考[应用创建与配置](0007-create-application.md)文档。
+   > 如果你还未创建应用，详情参考[应用创建与配置](0023-create-application.md)文档。
 2. 单击**基础信息** > **凭证与基础信息**，在**操作系统模块**中，开启“鸿蒙系统”开关。
 
    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/2307123371/p882216.png)

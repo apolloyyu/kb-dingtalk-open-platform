@@ -100,7 +100,7 @@ updated_at: "2026-09-23 12:04:32"
 
 在实施方案前，需满足以下条件：
 
-- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 - **权限要求**：拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `qyapi_get_department_member`（通讯录部门成员读权限）
@@ -112,7 +112,7 @@ updated_at: "2026-09-23 12:04:32"
 
 步骤一：获取应用凭证信息，获取应用 Client ID 和 Client Secret。
 
-步骤二：[添加接口调用权限](0003-add-api-permission.md)。查找“通讯录”、“考勤”，申请对应接口的权限。
+步骤二：[添加接口调用权限](0005-add-api-permission.md)。查找“通讯录”、“考勤”，申请对应接口的权限。
 
 步骤三：获取应用访问凭证[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)。调用接口时，通过accessToken鉴权调用者身份。
 

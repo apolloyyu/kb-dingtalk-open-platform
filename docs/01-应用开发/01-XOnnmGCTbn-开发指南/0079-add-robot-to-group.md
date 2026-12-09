@@ -21,7 +21,7 @@ updated_at: "2026-07-21 15:01:08"
 ## **前提条件**
 
 1. 完成[配置企业机器人](0078-configure-the-robot-application.md)流程。
-2. 完成[发布应用](0019-publish-dingtalk-application.md)流程。
+2. 完成[发布应用](0018-publish-dingtalk-application.md)流程。
 
 ## **操作步骤**
 

@@ -7,12 +7,12 @@ group: "互动卡片"
 tab: "模板搭建卡片"
 breadcrumb: "搭建平台 > 高级版搭建平台 > 接入流程"
 doc_id: "RMkJN3vKgN"
-updated_at: "2026-08-07 14:53:32"
+updated_at: "2026-11-30 16:21:30"
 ---
 
 > Source: https://open.dingtalk.com/document/development/interactive-card-usage-example
 > Path: 互动卡片 / 模板搭建卡片 / 搭建平台 > 高级版搭建平台 > 接入流程
-> Updated: 2026-08-07 14:53:32
+> Updated: 2026-11-30 16:21:30
 
 # 接入流程
 
@@ -47,9 +47,9 @@ updated_at: "2026-08-07 14:53:32"
 
 步骤三：定义字段以及绑定数据。
 
-步骤四：调用钉钉开放平台提供的[发送钉钉互动卡片](https://open.dingtalk.com/document/group/send-interactive-dynamic-cards#topic-2043166)接口发送卡片。
+步骤四：调用钉钉开放平台提供的[发送钉钉互动卡片（高级版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1488-send-interactive-dynamic-cards-1.md)接口发送卡片。
 
-步骤五：调用钉钉开放平台提供的[更新钉钉互动卡片](https://open.dingtalk.com/document/group/update-dingtalk-interactive-cards#doc-api-dingtalk-UpdateInteractiveCard)接口更新互动卡片。
+步骤五：调用钉钉开放平台提供的[更新钉钉互动卡片](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1489-update-dingtalk-interactive-cards.md)接口更新互动卡片。
 
 ## 步骤一：分析卡片需求
 
@@ -154,7 +154,7 @@ updated_at: "2026-08-07 14:53:32"
 
 ## 步骤四：发送互动卡片高级版内容
 
-完成模板搭建后，调用钉钉开放平台提供的[发送钉钉互动卡片](https://open.dingtalk.com/document/group/send-interactive-dynamic-cards#topic-2043166)接口发送卡片。
+完成模板搭建后，调用钉钉开放平台提供的[发送钉钉互动卡片（高级版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1488-send-interactive-dynamic-cards-1.md)接口发送卡片。
 
 **示例代码**：
 
@@ -280,4 +280,4 @@ Content-Type:application/json
 
 `updateCardDataByKey` 代表此次更新卡片的数据，只需更新指定字段，其他字段保持原有值。返回新数据后，钉钉互动卡片会及时刷新为最新状态。
 
-至此就完成了卡片的状态更新的流程，详情参见[更新钉钉互动卡片](https://open.dingtalk.com/document/group/update-dingtalk-interactive-cards#doc-api-dingtalk-UpdateInteractiveCard)。
+至此就完成了卡片的状态更新的流程，详情参见[更新钉钉互动卡片](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1489-update-dingtalk-interactive-cards.md)。

@@ -105,7 +105,7 @@ updated_at: "2026-09-23 12:04:19"
 
 在实施方案前，需满足以下条件：
 
-- **应用准备：**完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+- **应用准备：**完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 - **权限要求：**拥有钉钉企业管理员或子管理员权限。
 - **开发环境：**已安装Java开发环境（JDK1.6及以上）及Maven构建工具。
 - **SDK准备：**下载钉钉服务端SDK，详情参见[服务端SDK下载](0002-download-the-server-side-sdk.md)，支持Java/Python/Go等多语言。
@@ -118,7 +118,7 @@ updated_at: "2026-09-23 12:04:19"
 
 步骤二：申请接口权限，申请通讯录管理相关接口权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的access\_token](1441-obtain-orgapp-token.md)。调用接口时，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)。调用接口时，通过accessToken鉴权调用者身份。
 
 步骤四：调用通讯录相关API：
 
@@ -157,7 +157,7 @@ updated_at: "2026-09-23 12:04:19"
 
 ### **步骤三：获取访问凭证（access\_token）**
 
-根据步骤一中的 `Client ID` 和 `Client Secret`，调用[获取企业内部应用的access\_token](1441-obtain-orgapp-token.md)接口，获取应用访问凭证。
+根据步骤一中的 `Client ID` 和 `Client Secret`，调用[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)接口，获取应用访问凭证。
 
 ```
 public void getAccessToken() throws ApiException {

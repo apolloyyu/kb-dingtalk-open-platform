@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "认证与授权 > 身份验证（免登） > 集成方案 > 企业内部应用 > 企业内部网页应用免登"
 doc_id: "NtFrVltzL7"
-updated_at: "2026-09-16 09:04:56"
+updated_at: "2026-11-18 16:09:36"
 ---
 
 > Source: https://open.dingtalk.com/document/development/enterprise-internal-application-logon-free
 > Path: 应用开发 / 服务端 API / 认证与授权 > 身份验证（免登） > 集成方案 > 企业内部应用 > 企业内部网页应用免登
-> Updated: 2026-09-16 09:04:56
+> Updated: 2026-11-18 16:09:36
 
 # 企业内部网页应用免登
 
@@ -63,8 +63,8 @@ updated_at: "2026-09-16 09:04:56"
 ### **前置条件**
 
 - 成为[钉钉开发者](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-- 创建[钉钉企业应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
-- 完成[添加网页应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)能力。
+- 创建[钉钉企业应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
+- 完成[添加网页应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)能力。
 
 ### **代码实现**
 
@@ -81,7 +81,7 @@ updated_at: "2026-09-16 09:04:56"
    >
    > - 在使用该 JSAPI 之前，请确保网页应用的首页地址/重定向 URL（回调地址）/端内免登地址与运行该 JSAPI 的地址域名保持一致。
    > - 网页应用首页地址配置请参考[配置网页应用](../01-XOnnmGCTbn-开发指南/0032-configure-web-application.md)。
-   > - 端内免登地址/重定向URL（回调地址），[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)后，单击左侧导航栏的开发配置 > 安全设置，进入页面即可进行配置*。*
+   > - 端内免登地址/重定向URL（回调地址），[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)后，单击左侧导航栏的开发配置 > 安全设置，进入页面即可进行配置*。*
 
    ```
    import * as dd from 'dingtalk-jsapi';
@@ -168,7 +168,7 @@ updated_at: "2026-09-16 09:04:56"
 #### **步骤四：构建服务**
 
 1. 确保完成上述准备工作，完成下方 Demo 运行的条件。
-2. 你可以下载示例[web-app-sso.zip](https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20251113/vrmiiu/web-app-sso.zip)Demo。
+2. 你可以下载示例[web-app-sso.zip](https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20261118/mujtqm/web-app-sso.zip)Demo。
 3. 打开 IDE，并导入已下载的 Demo。
 
    > *示例代码分为 backend（后端代码目录）和frontend（前端代码目录）。*

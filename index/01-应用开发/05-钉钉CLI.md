@@ -4,7 +4,7 @@
 
 - [DingTalk CLI — 让 AI 真正帮你在钉钉里干活](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0001-dingtalk-cli-performing-tasks-within.md) · 新手入门 · 2026-07-14
 - [安装与使用指南](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0002-dingtalk-dws-cli-install-guide.md) · 新手入门 · 2026-10-29
-- [钉钉DWS权限管控指南](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md) · 新手入门 › 权限管理 · 2026-10-29
+- [钉钉DWS权限管控指南](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md) · 新手入门 › 权限管理 · 2026-11-27
 - [如何开通组织成员CLI权限申请](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0004-cli-permissions-organizational-members.md) · 新手入门 › 权限管理 · 2026-10-29
 - [如何单独管理企业自建Agent的权限](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0005-manage-permissions-enterprise.md) · 新手入门 › 权限管理 · 2026-11-02
 - [开发者命令行 · CLI 应用管理指南](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0006-dev-cli-app-management-guide.md) · 新手入门 › 命令速查 · 2026-06-26
@@ -30,4 +30,4 @@
 - [项目进度管理 Agent](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0026-project-progress-management-agent.md) · Agent 场景案例库 › 典型 Agent 实现 › 项目进度管理 Agent  · 2026-06-16
 - [多 Agent 垂直专家协同](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0027-multi-agent-expert-collaboration.md) · Agent 场景案例库 › 典型 Agent 实现 · 2026-06-16
 - [常见问题](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0028-dws-cli-frequently-asked-questions.md) · 2026-08-12
-- [更新日志](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0029-dws-cli-log.md) · 2026-11-12
+- [更新日志](../../docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0029-dws-cli-log.md) · 2026-11-27

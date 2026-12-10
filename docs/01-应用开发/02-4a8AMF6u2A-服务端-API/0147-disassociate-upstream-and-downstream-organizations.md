@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 上下游组织（原合作空间） > 解除关联组织"
 doc_id: "PknyHppNIK"
-updated_at: "2026-06-02 09:24:47"
+updated_at: "2026-11-30 14:43:10"
 ---
 
 > Source: https://open.dingtalk.com/document/development/disassociate-upstream-and-downstream-organizations
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 上下游组织（原合作空间） > 解除关联组织
-> Updated: 2026-06-02 09:24:47
+> Updated: 2026-11-30 14:43:10
 
 # 解除关联组织
 
@@ -26,13 +26,11 @@ updated_at: "2026-06-02 09:24:47"
 
 调用本接口，解除“测试演示组织”、“体验组织”上下游组织关联，效果同下图产品功能解除上下游组织关联。解除关联关系前”测试演示组织“只有1个关联组织，解除关联后，解除后”体验组织“不在”测试演示组织“的关联组织列表中，关联组织列表为空。
 
-![iShot2022-03-24 19](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/2713218461/p422661.png)
+![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0990206971/p1115564.png)
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/cooperateCorps/separate |
 | HTTP Method | POST |
@@ -49,7 +47,7 @@ updated_at: "2026-06-02 09:24:47"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| attachDeptId | Long | 是 | 伙伴组织在上下游组织内的部门ID，上下游组织通过[获取部门列表](https://open.dingtalk.com/document/development/obtain-the-department-list-v2)接口获取dept\_id参数值。 |
+| attachDeptId | Long | 是 | 伙伴组织在上下游组织内的部门ID，上下游组织通过[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 
 ### 请求示例
 

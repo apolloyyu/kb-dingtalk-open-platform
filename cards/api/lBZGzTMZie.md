@@ -28,4 +28,4 @@ permissions: Premium.Workflow.ReadWrite.All
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-premiumqueryschemaandprocessbycodelist
-updated_at: 2026-06-03 10:12:42
+updated_at: 2026-11-30 14:43:14

@@ -23,7 +23,7 @@ updated_at: "2026-07-22 16:25:24"
 ### **前提条件**
 
 1. 拥有所在钉钉组织开发者后台的[开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-2. 拥有所在钉钉组织的[企业内部应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+2. 拥有所在钉钉组织的[企业内部应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 
 ### **操作步骤**
 
@@ -43,7 +43,7 @@ updated_at: "2026-07-22 16:25:24"
 
 1. 拥有公网可访问的请求网址。
 2. 拥有所在钉钉组织开发者后台的[开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-3. 拥有所在钉钉组织的[企业内部应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+3. 拥有所在钉钉组织的[企业内部应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 
 ### **操作步骤**
 
@@ -104,7 +104,7 @@ updated_at: "2026-07-22 16:25:24"
 
 1. 拥有公网可访问的请求地址。
 2. 拥有所在钉钉组织开发者后台的[开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-3. 拥有所在钉钉组织的[第三方企业应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+3. 拥有所在钉钉组织的[第三方企业应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 
 ### **操作步骤**
 

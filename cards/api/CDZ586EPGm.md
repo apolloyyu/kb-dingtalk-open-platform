@@ -38,4 +38,4 @@ permissions: Workflow.Form.Write
 - 表单创建PC端地址，最大长度1024字符。
 
 source_url: https://open.dingtalk.com/document/development/create-orupdate-the-approval-template-new
-updated_at: 2026-06-03 10:12:36
+updated_at: 2026-11-27 18:12:40

@@ -7,12 +7,12 @@ group: "互动卡片"
 tab: "模板搭建卡片"
 breadcrumb: "模板搭建器 > 面板介绍"
 doc_id: "FvezLxBVdD"
-updated_at: "2026-08-05 09:10:12"
+updated_at: "2026-11-27 18:14:18"
 ---
 
 > Source: https://open.dingtalk.com/document/development/outline-tree-panel
 > Path: 互动卡片 / 模板搭建卡片 / 模板搭建器 > 面板介绍
-> Updated: 2026-08-05 09:10:12
+> Updated: 2026-11-27 18:14:18
 
 # 面板介绍
 
@@ -330,7 +330,7 @@ updated_at: "2026-08-05 09:10:12"
 
 > **[!NOTE]**
 >
-> 对于条件渲染、循环渲染以及点击事件，详情参见[组件属性设置面板](https://open.dingtalk.com/document/development/component-property-settings-panel)。
+> 对于条件渲染、循环渲染以及点击事件，详情参见[组件属性设置面板](#41817b64b84wa)。
 
 ### **模拟器配置**
 

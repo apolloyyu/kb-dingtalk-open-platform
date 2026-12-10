@@ -33,4 +33,4 @@ permissions: not_stated
 - H5微应用的名称。长度限制为1~10个字符。
 
 source_url: https://open.dingtalk.com/document/development/create-an-h5-microapplication
-updated_at: 2026-08-25 09:39:04
+updated_at: 2026-11-27 18:14:50

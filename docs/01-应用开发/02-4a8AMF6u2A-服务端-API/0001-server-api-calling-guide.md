@@ -25,7 +25,7 @@ updated_at: "2026-07-02 10:34:59"
 ## **前置工作**
 
 1. **基础概念**：已了解钉钉开放平台的基础概念及各产品块文档说明，详见[基础概念](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md)文档说明。
-2. **接口频率限制：**已了解API的调用频率限制，详见[调用频次与限流](1430-how-to-process-api-throttling-on-the-dingtalk-server.md)文档说明。
+2. **接口频率限制：**已了解API的调用频率限制，详见[调用频次与限流](1445-how-to-process-api-throttling-on-the-dingtalk-server.md)文档说明。
 3. **开发者权限**：具有[开发者后台](https://open-dev.dingtalk.com/?spm=dd_developers.header.unLogin.openDevBtn&hash=%23%2F#/)子管理员和开发者权限，也可以登录钉钉开发者完成新用户的注册与激活。
 4. **获取用户**`UserId`：登录[钉钉管理后台](http://oa.dingtalk.com/)并在**通讯录 > 成员管理**下查看`UserId`，详见[基础概念](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md)说明。
 
@@ -69,7 +69,7 @@ updated_at: "2026-07-02 10:34:59"
 
 > **[!IMPORTANT]**
 >
-> 在获取**Access Token**前，需要确定接口需要申请的是[普通权限](0003-add-api-permission.md)还是[敏感权限](0004-use-sensitive-permissions.md)，两种方式的获取方式不一样。
+> 在获取**Access Token**前，需要确定接口需要申请的是[普通权限](0005-add-api-permission.md)还是[敏感权限](0003-use-sensitive-permissions.md)，两种方式的获取方式不一样。
 
 ### **普通权限API**
 
@@ -117,7 +117,7 @@ updated_at: "2026-07-02 10:34:59"
 
 #### **申请接口权限**
 
-通过[应用使用敏感权限](0004-use-sensitive-permissions.md)文档内容，申请接口调用权限。
+通过[应用使用敏感权限](0003-use-sensitive-permissions.md)文档内容，申请接口调用权限。
 
 #### **接入授权套件**
 

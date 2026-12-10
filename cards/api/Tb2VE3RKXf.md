@@ -31,4 +31,4 @@ permissions: qyapi_get_member
 - 异步转译任务ID，最大长度为64字符。 **jobId**用于接口获取异步转译任务结果传递。
 
 source_url: https://open.dingtalk.com/document/development/asynchronous-address-book-file-content-translation
-updated_at: 2026-07-02 10:35:53
+updated_at: 2026-11-30 14:43:08

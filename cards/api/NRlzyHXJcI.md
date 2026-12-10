@@ -31,4 +31,4 @@ permissions: qyapi_hrm_manager
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/intelligent-personnel-update-employee-file-information
-updated_at: 2026-05-29 09:13:56
+updated_at: 2026-11-30 16:21:32

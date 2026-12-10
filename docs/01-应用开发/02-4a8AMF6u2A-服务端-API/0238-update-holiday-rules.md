@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 假期管理 > 更新假期规则"
 doc_id: "srZ9Fyuwom"
-updated_at: "2026-06-02 09:24:53"
+updated_at: "2026-11-30 14:43:14"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-holiday-rules
 > Path: 应用开发 / 服务端 API / 考勤 > 假期管理 > 更新假期规则
-> Updated: 2026-06-02 09:24:53
+> Updated: 2026-11-30 14:43:14
 
 # 更新假期规则
 
@@ -70,7 +70,7 @@ updated_at: "2026-06-02 09:24:53"
 | bizType | String | 是 | 假期类型。   - **general\_leave**：普通假期 - **lieu\_leave**：加班转调休 |
 | naturalDayLeave | Boolean | 否 | 是否按照自然日统计请假时长。   - **true**：是 - **false**：否     例如，员工小明提交请假审批单，开始时间是2022年4月11日上午9:30，结束时间是2022年4月18日下午18:30，其中4月16和4月17为周六日休息。   - 当该参数传true时，小明发起该请假审批单后，计入的请假天数为8天。包含员工未排班的休息日或者法定节假日。 - 当该参数传false时，小明发起该请假审批单后，计入的请假天数为6天。不包含员工未排班的休息日或者法定节假日。 |
 | hoursInPerDay | Long | 否 | 每天折算的工作时长，为参数值的百分之一。    例如，某企业员工所在的班次工时是8小时，则该参数值为8\*100=800。 |
-| leaveCode | String | 是 | 接口添加的假期规则标识，leave\_code必须是通过接口添加的假期类型。   - 企业内部应用，调用[添加假期规则](https://open.dingtalk.com/document/orgapp/holiday-type-added)接口获取的leave\_code参数值。 - 第三方企业应用，调用[添加假期规则](https://open.dingtalk.com/document/isvapp/holiday-type-added)接口获取的leave\_code参数值。 |
+| leaveCode | String | 是 | 接口添加的假期规则标识，leave\_code必须是通过接口添加的假期类型，可调用[添加假期规则](0237-add-holiday-rules.md)接口获取的leave\_code参数值。 |
 | extras | String | 否 | 调休假有效期规则。   - **validity\_type**：有效类型    - **absolute\_time**：绝对时间   - **relative\_time**：相对时间 - **validity\_value**：延长日期    - 当validity\_type为**absolute\_time**，该值不为空且满足“yy-mm”格式。   - 当validity\_type为**relative\_time**，该值为大于1的整数。 |
 | visibilityRules | Array | 否 | 适用范围规则列表，不传默认为全公司。 |
 | visible | Array of String | 否 | 适用范围内数据列表。   - 当type=staff时，传员工userId列表。 - 当type=dept时，传部门id列表。 - 当type=label时，传角色id列表。 |

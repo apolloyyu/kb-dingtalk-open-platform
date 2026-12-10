@@ -30,17 +30,17 @@ updated_at: "2026-08-07 14:53:22"
 
 在开始前，请确认已完成以下准备：
 
-- 已成为钉钉开发者，详情请参考[成为钉钉开发者](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0003-add-api-permission.md)。
+- 已成为钉钉开发者，详情请参考[成为钉钉开发者](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0005-add-api-permission.md)。
 - 明确关键参数获取方式：
 
   - **cardBizId**：开发者自定义的卡片业务标识 ID，需保证在同一会话中唯一。
-  - **openConversationId**：群会话 ID，获取方式参考[机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1471-robots-send-interactive-cards.md)。
+  - **openConversationId**：群会话 ID，获取方式参考[机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1486-robots-send-interactive-cards.md)。
 
 ## 接入流程简介
 
 本流程适用于**企业内部应用**开发者，用于通过机器人能力在群聊或单聊中发送和更新互动卡片消息。整体流程如下：
 
-步骤一：登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0007-create-application.md)。
+步骤一：登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-create-application.md)。
 
 步骤二：获取AppKey和AppSecret。
 
@@ -52,8 +52,8 @@ updated_at: "2026-08-07 14:53:22"
 
 步骤六：调用服务端 API 发送及更新互动卡片：
 
-- 调用新版服务端API-[机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1471-robots-send-interactive-cards.md)接口，实现发送卡片信息。
-- 根据cardBizId卡片标识ID，调用新版服务端API-[更新机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1472-update-the-robot-to-send-interactive-cards.md)接口，实现更新卡片内容。
+- 调用新版服务端API-[机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1486-robots-send-interactive-cards.md)接口，实现发送卡片信息。
+- 根据cardBizId卡片标识ID，调用新版服务端API-[更新机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1487-update-the-robot-to-send-interactive-cards.md)接口，实现更新卡片内容。
 
 ## 步骤一：创建企业内部应用
 
@@ -61,7 +61,7 @@ updated_at: "2026-08-07 14:53:22"
 >
 > 如果已有企业内部应用，可跳过此步骤。
 
-1. 登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0007-create-application.md)。![创建企业内部应用](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5648614561/p444437.png)
+1. 登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-create-application.md)。![创建企业内部应用](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5648614561/p444437.png)
 2. 填写应用的基本信息，然后单击**确定创建**。
 
    - 应用类型：选择H5微应用。
@@ -89,7 +89,7 @@ updated_at: "2026-08-07 14:53:22"
 ## 步骤六：调用服务端API
 
 1. 下载新版SDK，详情参考[服务端SDK下载](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0002-download-the-server-side-sdk.md)。
-2. 调用新版服务端API-[机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1471-robots-send-interactive-cards.md)接口，实现互动卡片发送。
+2. 调用新版服务端API-[机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1486-robots-send-interactive-cards.md)接口，实现互动卡片发送。
 
    ```
    public void sendDingCard() throws Exception {
@@ -306,7 +306,7 @@ updated_at: "2026-08-07 14:53:22"
            }
        }
    ```
-3. 调用新版服务端API-[更新机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1472-update-the-robot-to-send-interactive-cards.md)接口，实现互动卡片发送。
+3. 调用新版服务端API-[更新机器人发送互动卡片（普通版）](../../01-应用开发/02-4a8AMF6u2A-服务端-API/1487-update-the-robot-to-send-interactive-cards.md)接口，实现互动卡片发送。
 
    ```
     public void interactiveCardsUpdate() throws Exception {

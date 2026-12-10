@@ -29,7 +29,7 @@ permissions: qyapi_chat_manage
 
 ## Limits
 - @人的手机号列表，调用查询用户详情接口获取`mobile`参数值。 **[!NOTE]** 一次调用最多支持50人。
-- @人的userid列表，调用查询群成员接口获取`member_user_ids`参数值。 **[!NOTE]** 一次调用最多支持50人。
+- @人的userid列表，调用查询场景群成员接口获取`member_user_ids`参数值。 **[!NOTE]** 一次调用最多支持50人。
 
 source_url: https://open.dingtalk.com/document/development/group-template-robot-message
-updated_at: 2026-07-14 09:22:07
+updated_at: 2026-11-30 16:21:28

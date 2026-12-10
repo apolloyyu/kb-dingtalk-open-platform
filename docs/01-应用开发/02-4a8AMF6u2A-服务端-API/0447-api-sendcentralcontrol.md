@@ -7,22 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "音视频 > 智能会议室 > 会议室 > 发送Rooms中控API信令"
 doc_id: "sbQF2AGf9U"
-updated_at: "2026-06-01 14:27:50"
+updated_at: "2026-11-27 18:12:30"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-sendcentralcontrol
 > Path: 应用开发 / 服务端 API / 音视频 > 智能会议室 > 会议室 > 发送Rooms中控API信令
-> Updated: 2026-06-01 14:27:50
+> Updated: 2026-11-27 18:12:30
 
 # 发送Rooms中控API信令
 
-给会议室中的设备发送中控信令，属于高级功能。
+调用本接口，给会议室中的设备发送中控信令，该功能属于高级功能。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/rooms/central/control |
 | HTTP Method | POST |
@@ -39,9 +37,9 @@ updated_at: "2026-06-01 14:27:50"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 否 | 操作人unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
-| roomId | String | 否 | 会议室ID，可通过调用[查询会议室列表](0441-check-the-meeting-room-list.md) 接口获取。 |
-| controlBody | String | 否 | 中控信令。  **[!NOTE]**    该参数请联系对应的客户经理获取。 |
+| unionId | String | 否 | 操作人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| roomId | String | 否 | 会议室ID，可调用[查询会议室列表](0441-check-the-meeting-room-list.md)接口获取。 |
+| controlBody | String | 否 | 中控信令。      该参数请联系对应的客户经理获取。 |
 
 ### 请求示例
 

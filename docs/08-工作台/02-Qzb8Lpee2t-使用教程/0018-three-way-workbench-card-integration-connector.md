@@ -20,7 +20,7 @@ updated_at: "2026-08-19 09:12:32"
 
 ## **准备工作**
 
-- 企业已入驻为产品方案商，详情请参考[入驻成为产品方案商](../../01-应用开发/07-TjCzIgfQs3-平台服务/0028-become-an-application-service-provider.md)。
+- 企业已入驻为产品方案商，详情请参考[入驻成为产品方案商](../../01-应用开发/07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)。
 
 ## **步骤一：创建连接器**
 

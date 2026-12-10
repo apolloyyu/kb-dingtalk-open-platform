@@ -29,4 +29,4 @@ permissions: Workflow.Data.Clean
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/clear-oa-approval-data
-updated_at: 2026-06-03 10:12:41
+updated_at: 2026-11-27 18:12:54

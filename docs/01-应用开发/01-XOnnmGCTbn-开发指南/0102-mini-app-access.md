@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "开发指南"
 breadcrumb: "接入移动客户端 > 接入钉钉分享 > 接入流程"
 doc_id: "T1ayomqmbQ"
-updated_at: "2026-07-02 10:31:47"
+updated_at: "2026-11-25 18:46:54"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/mini-app-access
 > Path: 应用开发 / 开发指南 / 接入移动客户端 > 接入钉钉分享 > 接入流程
-> Updated: 2026-07-02 10:31:47
+> Updated: 2026-11-25 18:46:54
 
 # 接入流程
 
@@ -33,8 +33,8 @@ updated_at: "2026-07-02 10:31:47"
 | MD5值 | 1585c506a5feaf540509919b03a4fac0 |
 | 最新版本 | 3.1.0 |
 | 下载地址 | [点击下载](https://files.alicdn.com/tpsservice/94a5e78286e0d71c935165a28da1514b.zip) |
-| 使用说明 | - 安装钉钉客户端2.7.0及以上版本。 - iOS DTShareSDK部署系统版本为 iOS 12.0 及以上。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0002-open-platform-developer-service-agreement.md)》。 |
-| 个人信息处理规则 | 规则：   - [iOS分享SDK合规指南](0103-mini-app-ios-sharing-sdk-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md) |
+| 使用说明 | - 安装钉钉客户端2.7.0及以上版本。 - iOS DTShareSDK部署系统版本为 iOS 12.0 及以上。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0029-open-platform-developer-service-agreement.md)》。 |
+| 个人信息处理规则 | 规则：   - [iOS分享SDK合规指南](0103-mini-app-ios-sharing-sdk-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md) |
 | 更新日期 | 2024-01-11 |
 
 ### **Android**
@@ -48,9 +48,9 @@ updated_at: "2026-07-02 10:31:47"
 | MD5值 | 8ece42b7615a2fb86880737ccf60b91a |
 | 最新版本 | 1.2.0.3 |
 | 下载地址 | [点击下载](https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20260325/qrxlhj/Android%E5%88%86%E4%BA%AB%E5%B7%A5%E5%85%B7%E5%8C%85.zip)（文件包含Demo和Jar包） |
-| 使用说明 | - 安装钉钉客户端2.7.0及以上版本。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0002-open-platform-developer-service-agreement.md)》。 |
+| 使用说明 | - 安装钉钉客户端2.7.0及以上版本。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0029-open-platform-developer-service-agreement.md)》。 |
 | 更新日期 | 2024-03-04 |
-| 个人信息处理规则 | 规则：   - [Android分享SDK合规指南](0104-mini-app-android-share-sdk-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md) |
+| 个人信息处理规则 | 规则：   - [Android分享SDK合规指南](0104-mini-app-android-share-sdk-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md) |
 
 > Android用户注册需要提供签名，具体步骤参考 SDK 下载压缩包里面“常见问题.docx”文件。
 
@@ -65,8 +65,8 @@ updated_at: "2026-07-02 10:31:47"
 | MD5值 | 534953fa4f8874a44faa27f0c568ee1a |
 | 最新版本 | 1.1.5 |
 | 下载地址 | [点击下载](https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/zh-CN/20251031/zqfluo/ddsharesdk.har) |
-| 使用说明 | - IDE 5.0.3.906 以上，API 12及以上。 - 安装钉钉客户端7.6.23及以上版本。 - iOS DTShareSDK部署系统版本为 iOS 12.0 及以上。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0002-open-platform-developer-service-agreement.md)》。 |
-| 个人信息处理规则 | 规则：   - [鸿蒙分享SDK合规指南](0105-harmony-share-sdk-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0001-open-latform-privacy-policy.md) |
+| 使用说明 | - IDE 5.0.3.906 以上，API 12及以上。 - 安装钉钉客户端7.6.23及以上版本。 - iOS DTShareSDK部署系统版本为 iOS 12.0 及以上。 - 下载并使用本SDK，即表示您已阅读并同意《[钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md)》、《[钉钉开放平台开发者服务协议](../07-TjCzIgfQs3-平台服务/0029-open-platform-developer-service-agreement.md)》。 |
+| 个人信息处理规则 | 规则：   - [鸿蒙分享SDK合规指南](0105-harmony-share-sdk-compliance-guide.md) - [钉钉开放平台隐私权政策](../07-TjCzIgfQs3-平台服务/0028-open-latform-privacy-policy.md) |
 | 更新日期 | 2025.10.22 |
 
 ## **iOS接入分享**
@@ -224,7 +224,7 @@ updated_at: "2026-07-02 10:31:47"
 
    > **[!NOTE]**
    >
-   > 签名获取方式请参考[签名方法](https://open.dingtalk.com/document/orgapp/share-sdk-download)。
+   > 签名获取方式请参考[签名方法](#c335a21c79o75)。
 
    ![image..png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5128872871/p676009.png)
 

@@ -16,7 +16,7 @@ permissions: Calendar.Event.Write
 ## Path params
 - userId (String, required): 期望删除的日程所属的用户uninoId。 - 企业内部应用和第三方企业应用，调用查询用户详情接口获取unionid参数值。 - 第三方个人应用，调用获取用户通讯录个人信息接口获取unionId参数值。
 - calendarId (String, required): 日程所属的日历ID，统一为primary，表示用户的主日历。
-- eventId (String, required): 日程ID，可调用创建日程接口或查询日程列表接口获取id参数值。
+- eventId (String, required): 日程ID，可调用查询日程列表接口获取id参数值。
 
 ## Query params
 - optional: pushNotification(Boolean)
@@ -31,4 +31,4 @@ permissions: Calendar.Event.Write
 - 幂等校验。 - 相同的`x-client-token`表示同一次请求。 - 过期失效，1天。
 
 source_url: https://open.dingtalk.com/document/development/delete-event
-updated_at: 2026-06-02 09:24:58
+updated_at: 2026-11-27 18:12:12

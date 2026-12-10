@@ -7,12 +7,12 @@ group: "连接平台"
 tab: "我的连接"
 breadcrumb: "开发参考 > 鉴权设置 > Token鉴权"
 doc_id: "kcZeiqkDto"
-updated_at: "2026-07-27 17:25:46"
+updated_at: "2026-11-27 18:12:20"
 ---
 
 > Source: https://open.dingtalk.com/document/connection/token-authentication-1
 > Path: 连接平台 / 我的连接 / 开发参考 > 鉴权设置 > Token鉴权
-> Updated: 2026-07-27 17:25:46
+> Updated: 2026-11-27 18:12:20
 
 # Token鉴权
 
@@ -80,7 +80,7 @@ Token鉴权根据验证通过后获取的Token进行鉴权，在连接平台您�
 
    - **固定值**：填写已知的固定值作为传参的值。
    - **鉴权字段**：引用鉴权字段中的accessKey或accessSecret的值。
-   - **表达式**：通过表达式进行参数加密或者字符串转换等来设置值，表达式如何使用，详情请参考[表达式](https://open.dingtalk.com/document/connector/overview-of-expressions)。
+   - **表达式**：通过表达式进行参数加密或者字符串转换等来设置值，表达式如何使用，详情请参考[表达式](0008-expression-overview.md)。
 6. **Token失效判断**，选择**自定义**方式，填写$.Body.errorCode获取方法和判断值token\_not\_effective。
 
    > **[!IMPORTANT]**

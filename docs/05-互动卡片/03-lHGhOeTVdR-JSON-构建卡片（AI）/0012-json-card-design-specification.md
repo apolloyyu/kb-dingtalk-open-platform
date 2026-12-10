@@ -7,12 +7,12 @@ group: "互动卡片"
 tab: "JSON 构建卡片（AI）"
 breadcrumb: "构建卡片结构 > 设计规范"
 doc_id: "aq9qSttIYR"
-updated_at: "2026-09-30 09:14:06"
+updated_at: "2026-11-27 18:14:19"
 ---
 
 > Source: https://open.dingtalk.com/document/development/json-card-design-specification
 > Path: 互动卡片 / JSON 构建卡片（AI） / 构建卡片结构 > 设计规范
-> Updated: 2026-09-30 09:14:06
+> Updated: 2026-11-27 18:14:19
 
 # 设计规范
 
@@ -32,7 +32,7 @@ updated_at: "2026-09-30 09:14:06"
 
 ## 适用范围
 
-本文只覆盖 JSON 构建这条链路的组件级设计约定。 卡片在 IM、吊顶、工作台等场域下的尺寸与视觉规范与构建方式无关， 两条链路共用，见开放平台的[卡片规范](https://open.dingtalk.com/document/development/card-specification-1)。
+本文只覆盖 JSON 构建这条链路的组件级设计约定。 卡片在 IM、吊顶、工作台等场域下的尺寸与视觉规范与构建方式无关， 两条链路共用，见开放平台的[设计规范](../02-MhNX42mFB1-模板搭建卡片/0039-design-specification.md)。
 
 > **[!NOTE]**
 >

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 自有 OA 审批 > 审批表单 > 创建或更新审批模板"
 doc_id: "CDZ586EPGm"
-updated_at: "2026-06-03 10:12:36"
+updated_at: "2026-11-27 18:12:40"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-orupdate-the-approval-template-new
 > Path: 应用开发 / 服务端 API / OA 审批 > 自有 OA 审批 > 审批表单 > 创建或更新审批模板
-> Updated: 2026-06-03 10:12:36
+> Updated: 2026-11-27 18:12:40
 
 # 创建或更新审批模板
 
@@ -27,9 +27,7 @@ updated_at: "2026-06-03 10:12:36"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/processCentres/schemas |
 | HTTP Method | POST |
@@ -40,7 +38,7 @@ updated_at: "2026-06-03 10:12:36"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](https://open.dingtalk.com/document/orgapp/obtain-the-access_token-of-an-internal-app)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](https://open.dingtalk.com/document/isvapp/obtain-the-access_token-of-the-authorized-enterprise)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -57,9 +55,9 @@ updated_at: "2026-06-03 10:12:36"
 | pcUrl | String | 否 | 三方自定义的pc端跳转链接，最大长度1024字符。 |
 | mobileUrl | String | 否 | 三方自定义的手机端跳转链接，最大长度1024字符。 |
 | runType | String | 否 | 运行方式。 当features.name为`TASK_EXECUTE`时，支持   - **ORIGIN**：原生运行，即在官方审批内运行对应功能，将会回调callback中配置的回调接口 - **REDIRECT**：外部跳转运行，需要跳转到三方地址运行对应功能，将会跳转到pcUrl、mobileUrl中配置的地址   当features.name为`SYNC_BOXSTER`时，支持   - **DEFAULT**：默认将审批任务同步待办 - **OUTBIZ\_CUSTOM**：不同步待办，由业务自定义实现   当features.name为`CUSTOM_SHORTCUT`时，支持   - **ORIGIN**：原生运行，打开待办详情页时，将会跳转到官方审批的详情页地址 - **REDIRECT**：外部跳转运行，打开待办详情页时，将会跳转到pcUrl、mobileUrl中配置的地址   当features.name为`AFFILIATION_DIR`时，支持   - **OUTBIZ\_CUSTOM**：指定待办分组，由业务自定义指定待办归属的分类信息 |
-| callback | Object | 否 | 网关回调配置，runType选ORIGIN类型时该参数必填。  网关回调钉钉外数据接口需要统一在“数据源管理”中注册成网关，详细的使用说明请参考[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)。 |
-| appUuid | String | 否 | 网关appUuid，runType选ORIGIN类型时该参数必填。  传[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)时所属企业corpId值。 |
-| apiKey | String | 否 | 网关apiKey，runType选ORIGIN类型时该参数必填。通过[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)内容获取`apiKey`。       - 在网关回调外部接口时，钉钉侧会根据不同业务场景，回传一些业务处理所需的参数给到ISV，ISV在收到回调请求后，若需要解析获取对应参数信息，需要在[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)时配置对应的参数key。   例如，TASK\_EXECUTE任务执行模块，即详情页的同意、拒绝按钮配置回调时，钉钉侧回传的固定参数如下：`{"outResult":"agree","processInstanceId":"xxx","activityId":"xxx","corpId":"dingxxx","data":[],"remark":"同意","title":"xxx提交的资产领用申请","taskId":111,"operator":"manager0001"}`。 - ISV在创建数据源时，对应的参数配置需按业务需要填对应的key进行解析：outResult,processInstanceId,activityId,corpId,remark,title,taskId,operator |
+| callback | Object | 否 | 网关回调配置，runType选ORIGIN类型时该参数必填。  网关回调钉钉外数据接口需要统一在“数据源管理”中注册成网关，详细的使用说明请参考[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)。 |
+| appUuid | String | 否 | 网关appUuid，runType选ORIGIN类型时该参数必填。  传[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)时所属企业corpId值。 |
+| apiKey | String | 否 | 网关apiKey，runType选ORIGIN类型时该参数必填。通过[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)内容获取`apiKey`。       - 在网关回调外部接口时，钉钉侧会根据不同业务场景，回传一些业务处理所需的参数给到ISV，ISV在收到回调请求后，若需要解析获取对应参数信息，需要在[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)时配置对应的参数key。   例如，TASK\_EXECUTE任务执行模块，即详情页的同意、拒绝按钮配置回调时，钉钉侧回传的固定参数如下：`{"outResult":"agree","processInstanceId":"xxx","activityId":"xxx","corpId":"dingxxx","data":[],"remark":"同意","title":"xxx提交的资产领用申请","taskId":111,"operator":"manager0001"}`。 - ISV在创建数据源时，对应的参数配置需按业务需要填对应的key进行解析：outResult,processInstanceId,activityId,corpId,remark,title,taskId,operator |
 | version | String | 否 | 网关接口版本       - runType选ORIGIN类型时该参数必填。 - 默认传1。 |
 | config | String | 否 | 三方进行自定义配置的功能模块对应的配置信息。 |
 | templateConfig | Object | 否 | 流程中心模板配置。 |

@@ -29,4 +29,4 @@ permissions: not_stated
 - - timestamp 与系统当前时间戳如果相差1小时以上，则认为是非法的请求。
 
 source_url: https://open.dingtalk.com/document/development/robot-message-type
-updated_at: 2026-05-15 18:23:29
+updated_at: 2026-11-27 18:14:14

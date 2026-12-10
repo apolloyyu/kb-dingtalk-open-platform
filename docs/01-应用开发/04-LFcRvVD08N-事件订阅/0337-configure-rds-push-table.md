@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "事件订阅"
 breadcrumb: "历史文档（不推荐） > RDS推送/SyncHTTP推送 > 配置数据推送 > 配置RDS推送（推荐）"
 doc_id: "lcBu5OMCIz"
-updated_at: "2026-09-02 18:14:51"
+updated_at: "2026-11-27 18:15:16"
 ---
 
 > Source: https://open.dingtalk.com/document/development/configure-rds-push-table
 > Path: 应用开发 / 事件订阅 / 历史文档（不推荐） > RDS推送/SyncHTTP推送 > 配置数据推送 > 配置RDS推送（推荐）
-> Updated: 2026-09-02 18:14:51
+> Updated: 2026-11-27 18:15:16
 
 # 配置RDS推送（推荐）
 
@@ -70,7 +70,7 @@ updated_at: "2026-09-02 18:14:51"
 
    > **[!NOTE]**
    >
-   > DMS登录报错时请参考[登录数据库](https://open.dingtalk.com/document/service-support/log-on-to-the-database)。
+   > DMS登录报错时请参考[登录数据库](https://help.aliyun.com/zh/dms/support/log-on-to-the-database)。
 8. 在数据库管理页面，打开已创建的数据库**ding\_cloud\_push**，然后打开SQL操作界面，执行如下SQL创建数据表。
 
    - open\_sync\_biz\_data表用于接收高优先级事件的推送信息。
@@ -124,7 +124,7 @@ updated_at: "2026-09-02 18:14:51"
 
 ### **计算巢配置RDS数据源**
 
-1. 应用部署页选择部署方式是以下任意一种方式时，详情请参考文档[计算巢应用部署](../01-XOnnmGCTbn-开发指南/0010-deploy-applications.md)。
+1. 应用部署页选择部署方式是以下任意一种方式时，详情请参考文档[计算巢应用部署](../01-XOnnmGCTbn-开发指南/0009-deploy-applications.md)。
 
    ![计算巢部署方式](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1904438871/p421609.png)
 2. 将RDS关联到计算巢应用。
@@ -172,8 +172,8 @@ updated_at: "2026-09-02 18:14:51"
 >
 > 已入驻聚石塔的应用，可以在聚石塔配置RDS数据源。新应用无法入驻聚石塔，部署方式请选择计算巢。
 
-1. 完成聚石塔账号绑定，在钉钉业务域下的vpc完成RDS购买，详情请参考文档[入驻聚石塔](https://open.dingtalk.com/document/development/create-tmallcloud-account)。
-2. 完成聚石塔RDS配置，详情请参考文档[使用聚石塔RDS数据库](https://open.dingtalk.com/document/development/use-tmallcloud-rds)。
+1. 完成聚石塔账号绑定，在钉钉业务域下的vpc完成RDS购买，详情请参考文档[入驻聚石塔](0335-create-tmallcloud-account.md)。
+2. 完成聚石塔RDS配置，详情请参考文档[使用聚石塔RDS数据库](0336-use-tmallcloud-rds.md)。
 3. 登录开发者后台，选择聚石塔 > 云推送数据源。找到已创建的RDS实例，然后单击设置。
 
    ![设置数据源](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8429018461/p422214.png)

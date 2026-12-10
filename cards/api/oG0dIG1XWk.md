@@ -29,4 +29,4 @@ permissions: not_stated
 - > 为统一数据资产管理体验，钉钉数据资产平台已整合原分散的数据服务。本接口及另外 60 个数据资产类OpenAPI 已停止新权限申请，本文档同步迁入「历史文档」目录。
 
 source_url: https://open.dingtalk.com/document/development/query-log-statistics
-updated_at: 2026-08-25 09:38:08
+updated_at: 2026-11-27 15:18:10

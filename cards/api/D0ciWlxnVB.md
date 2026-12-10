@@ -21,7 +21,7 @@ permissions: qyapi_robot_sendmsg
 ## Body
 - msgParam (String, required): 消息模板参数，详情参考消息发送与接收类型。长度限制 15000 字节以内。
 - msgKey (String, required): 消息模板key，详情参考消息发送与接收类型。
-- openConversationId (String, required): 会话ID： - 如果是企业内部群 - 新创建企业内部群，企业内部应用，可调用创建企业内部群接口获取。已存在的企业内部群，可调用chooseChat获取。 - 如果是场景群 - 企业内部应用，可调用创建场景群接口获取。已存在的场景群，可调用 chooseChat 选择会话 JSAPI 获取。
+- openConversationId (String, required): 会话ID： - 如果是企业内部群 - 新创建企业内部群，可调用创建群会话接口获取。已存在的企业内部群，可调用chooseChat获取。 - 如果是场景群 - 可调用创建场景群接口获取。已存在的场景群，可调用chooseChat选择会话 JSAPI 获取。
 - robotCode (String, required): 机器人的编码，详情参考机器人 ID。
 - optional: coolAppCode(String)
 
@@ -32,4 +32,4 @@ permissions: qyapi_robot_sendmsg
 - 消息模板参数，详情参考消息发送与接收类型。长度限制 15000 字节以内。
 
 source_url: https://open.dingtalk.com/document/development/the-robot-sends-a-group-message
-updated_at: 2026-07-14 09:29:38
+updated_at: 2026-11-30 16:21:26

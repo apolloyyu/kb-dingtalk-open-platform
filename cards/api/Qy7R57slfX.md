@@ -28,4 +28,4 @@ permissions: qyapi_get_department_list
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/user-management-acquires-the-list-departments
-updated_at: 2026-05-27 13:09:15
+updated_at: 2026-12-04 09:40:29

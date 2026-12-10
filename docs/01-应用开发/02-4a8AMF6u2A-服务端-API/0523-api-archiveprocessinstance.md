@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 高级版专享接口 > 官方 OA 审批 > 审批实例 > 归档审批实例"
 doc_id: "EGr8KincJu"
-updated_at: "2026-06-03 10:12:42"
+updated_at: "2026-11-30 14:43:15"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-archiveprocessinstance
 > Path: 应用开发 / 服务端 API / OA 审批 > 高级版专享接口 > 官方 OA 审批 > 审批实例 > 归档审批实例
-> Updated: 2026-06-03 10:12:42
+> Updated: 2026-11-30 14:43:15
 
 # 归档审批实例
 
@@ -22,7 +22,7 @@ updated_at: "2026-06-03 10:12:42"
 
 > **[!NOTE]**
 >
-> 当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景。[查看全部专享OpenAPI](https://open.dingtalk.com/document/orgapp/description-of-new-oa-approval-premium-exclusive-openapi-and-solutions#a56c9869e4v0i)。
+> 当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景。[查看全部专享OpenAPI](1452-description-of-new-oa-approval-premium-exclusive-openapi-and-solutions.md)。
 
 - 当前接口仅支持已OA审批管理员身份调用，即opUserId需要传OA审批管理员userId才能归档。
 - 本接口只能归档已审批完成的审批实例，不能归档流程中的审批实例。归档后将不允许用户再次修改该审批实例。
@@ -30,9 +30,7 @@ updated_at: "2026-06-03 10:12:42"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/premium/processInstances/archive |
 | HTTP Method | POST |

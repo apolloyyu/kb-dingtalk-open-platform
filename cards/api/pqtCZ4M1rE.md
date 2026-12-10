@@ -29,4 +29,4 @@ permissions: Esign.Common.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/get-the-details-of-process-signing
-updated_at: 2026-06-04 19:11:14
+updated_at: 2026-11-27 18:14:25

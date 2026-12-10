@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "日程 > 日程 > 查询单个日程详情"
 doc_id: "OV2eKcPPgz"
-updated_at: "2026-06-02 09:25:00"
+updated_at: "2026-11-27 18:12:13"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-details-about-an-event
 > Path: 应用开发 / 服务端 API / 日程 > 日程 > 查询单个日程详情
-> Updated: 2026-06-02 09:25:00
+> Updated: 2026-11-27 18:12:13
 
 # 查询单个日程详情
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 09:25:00"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/calendar/users/{userId}/calendars/{calendarId}/events/{eventId} |
 | HTTP Method | GET |

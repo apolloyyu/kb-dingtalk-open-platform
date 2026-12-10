@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 自有 OA 审批 > 审批实例 > 创建实例"
 doc_id: "pMujhtQZs9"
-updated_at: "2026-06-03 10:12:38"
+updated_at: "2026-11-27 18:12:44"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-a-ticket-approval-instance
 > Path: 应用开发 / 服务端 API / OA 审批 > 自有 OA 审批 > 审批实例 > 创建实例
-> Updated: 2026-06-03 10:12:38
+> Updated: 2026-11-27 18:12:44
 
 # 创建实例
 
@@ -31,9 +31,7 @@ updated_at: "2026-06-03 10:12:38"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/processCentres/instances |
 | HTTP Method | POST |
@@ -56,7 +54,7 @@ updated_at: "2026-06-03 10:12:38"
 | name | String | 否 | 表单名称。表单每一栏的名称，对应表单组件的label字段，最大长度64字符。 |
 | value | String | 否 | 表单值，最大长度65535字符。 |
 | extValue | String | 否 | 表单扩展值，最大长度8192字符。      目前联系人控件、关联审批单控件需要指定该值才能生成实例成功，具体请参照请求示例规范填写。 |
-| id | String | 否 | 控件id，最大长度64字符，可调用[创建或更新审批模板](https://open.dingtalk.com/document/development/create-or-update-approval-templates-new)接口，获取[FormComponent参数说明](0478-oa-formcomponent-message.md#900adc515fxr6)内的componentId参数值。 |
+| id | String | 否 | 控件id，最大长度64字符，可调用[创建或更新审批模板](0511-create-orupdate-the-approval-template-new.md)接口，获取[FormComponent参数说明](0478-oa-formcomponent-message.md#900adc515fxr6)内的componentId参数值。 |
 | bizAlias | String | 否 | 控件别名，最大长度64字符。 |
 | componentType | String | 否 | 控件类型，最大长度64字符，详情请参考[FormComponent参数说明](0478-oa-formcomponent-message.md#900adc515fxr6)。   - **TextField**：单行输入框 - **TextareaField**：多行输入框 - **NumberField**：数字输入框 - **DDSelectField**：单选框       选项值应当被配置在选项列表中     - **DDMultiSelectField**：多选框       选项值均应当被配置在选项列表中     - **DDDateField**：日期控件 - **DDDateRangeField**：时间区间控件 - **TextNote**：文字说明控件（审批模板上设置好的场景，不支持发起审批实例时修改） - **DDPhotoField**：图片控件 - **MoneyField**：金额控件 - **TableField**：明细控件 - **DDAttachment**：附件 - **InnerContactField**：联系人控件       联系人控件中的userID应当是当前组织下在职成员的userID     - **RelateField**：关联审批单       关联审批单传入的审批实例ID应当是当前组织下存在的审批实例ID     - **AddressField**：省市区控件 - **StarRatingField**：评分控件 - **DepartmentField**：部门控件       部门控件中应当传入当前组织下存在的部门ID |
 | title | String | 否 | 实例标题，最大长度64字符。 |
@@ -70,9 +68,9 @@ updated_at: "2026-06-03 10:12:38"
 | pcUrl | String | 否 | 三方自定义的pc端跳转链接，最大长度1024字符。 |
 | mobileUrl | String | 否 | 三方自定义的手机端跳转链接，最大长度1024字符。 |
 | runType | String | 否 | 运行方式。  当features.name为`CUSTOM_SHORTCUT`时，支持   - **ORIGIN**：原生运行，打开待办详情页时，将会跳转到官方审批的详情页地址 - **REDIRECT**：外部跳转运行，打开待办详情页时，将会跳转到pcUrl、mobileUrl中配置的地址   当features.name为`AFFILIATION_DIR`时，支持   - **OUTBIZ\_CUSTOM**：指定待办分组，由业务自定义指定待办归属的分类信息 |
-| callback | Object | 否 | 网关回调配置，需支持快捷操作按钮时该参数必填。  网关回调钉钉外数据接口需要统一在“数据源管理”中注册成网关，详细的使用说明请参考[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)。 |
-| appUuid | String | 否 | 网关appUuid，需支持快捷操作按钮时该参数必填。  传[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)时所属企业corpId值。 |
-| apiKey | String | 否 | 网关apiKey，需支持快捷操作按钮时该参数必填。通过[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)内容获取`apiKey`。       - 在网关回调外部接口时，钉钉侧会根据不同业务场景，回传一些业务处理所需的参数给到ISV，ISV在收到回调请求后，若需要解析获取对应参数信息，需要在[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)时配置对应的参数key。   例如，TASK\_EXECUTE任务执行模块，即详情页的同意、拒绝按钮配置回调时，钉钉侧回传的固定参数如下：`{"outResult":"agree","processInstanceId":"xxx","activityId":"xxx","corpId":"dingxxx","data":[],"remark":"同意","title":"xxx提交的资产领用申请","taskId":111,"operator":"manager0001"}`。 - ISV在创建数据源时，对应的参数配置需按业务需要填对应的key进行解析：outResult,processInstanceId,activityId,corpId,remark,title,taskId,operator |
+| callback | Object | 否 | 网关回调配置，需支持快捷操作按钮时该参数必填。  网关回调钉钉外数据接口需要统一在“数据源管理”中注册成网关，详细的使用说明请参考[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)。 |
+| appUuid | String | 否 | 网关appUuid，需支持快捷操作按钮时该参数必填。  传[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)时所属企业corpId值。 |
+| apiKey | String | 否 | 网关apiKey，需支持快捷操作按钮时该参数必填。通过[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)内容获取`apiKey`。       - 在网关回调外部接口时，钉钉侧会根据不同业务场景，回传一些业务处理所需的参数给到ISV，ISV在收到回调请求后，若需要解析获取对应参数信息，需要在[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)时配置对应的参数key。   例如，TASK\_EXECUTE任务执行模块，即详情页的同意、拒绝按钮配置回调时，钉钉侧回传的固定参数如下：`{"outResult":"agree","processInstanceId":"xxx","activityId":"xxx","corpId":"dingxxx","data":[],"remark":"同意","title":"xxx提交的资产领用申请","taskId":111,"operator":"manager0001"}`。 - ISV在创建数据源时，对应的参数配置需按业务需要填对应的key进行解析：outResult,processInstanceId,activityId,corpId,remark,title,taskId,operator |
 | version | String | 否 | 网关接口版本       - 需支持快捷操作按钮时该参数必填。 - 默认传1。 |
 | config | String | 否 | 三方进行自定义配置的功能模块对应的配置信息，最大长度1024字符。 |
 | bizData | String | 否 | 用户自定义业务参数（json字符串格式），最大长度1024字符。 |

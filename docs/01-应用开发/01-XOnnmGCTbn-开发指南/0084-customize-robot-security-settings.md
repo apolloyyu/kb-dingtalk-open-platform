@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "开发指南"
 breadcrumb: "开发机器人应用 > 自定义机器人 > 自定义机器人安全设置"
 doc_id: "QAg84yOrSu"
-updated_at: "2026-07-22 16:55:24"
+updated_at: "2026-12-04 09:40:53"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/customize-robot-security-settings
 > Path: 应用开发 / 开发指南 / 开发机器人应用 > 自定义机器人 > 自定义机器人安全设置
-> Updated: 2026-07-22 16:55:24
+> Updated: 2026-12-04 09:40:53
 
 # 自定义机器人安全设置
 
@@ -28,13 +28,15 @@ updated_at: "2026-07-22 16:55:24"
 
 完成[创建自定义机器人](0083-custom-bot-creation-and-installation.md)流程。
 
-## 自定义关键词
+## **安全设置**
+
+### **自定义关键词**
 
 最多可以设置10个关键词，消息中至少包含其中1个关键词才可以发送成功。
 
 例如添加了一个自定义关键词：**监控报警**，则这个机器人所发送的消息，必须包含**监控报警**这个词，才能发送成功。
 
-## 加签
+### **加签**
 
 加签的方式是钉钉机器人与开发者双向进行安全认证，以此来验证安全性。具体加签计算步骤如下：
 
@@ -99,9 +101,9 @@ updated_at: "2026-07-22 16:55:24"
    | timestamp | 开发者计算 sign 签名值时使用到的时间戳。 |
    | sign | 步骤一获取的签名值。 |
 
-   详情可参考[自定义机器人发送群聊消息](../02-4a8AMF6u2A-服务端-API/0699-custom-bot-to-send-group-chat-messages.md)。
+   详情可参考[自定义机器人发送群聊消息](../02-4a8AMF6u2A-服务端-API/0702-custom-bot-to-send-group-chat-messages.md)。
 
-## IP地址（段）
+### **IP地址（段）**
 
 设定后，只有来自IP地址范围内的请求才会被正常处理。支持两种设置方式：IP地址和IP地址段，暂不支持IPv6地址白名单，格式如下：
 
@@ -114,5 +116,5 @@ updated_at: "2026-07-22 16:55:24"
 
 ## **相关文档**
 
-- [自定义机器人发送群聊消息](../02-4a8AMF6u2A-服务端-API/0699-custom-bot-to-send-group-chat-messages.md)
-- [自定义机器人发送群消息 OpenAPI](../02-4a8AMF6u2A-服务端-API/0714-custom-robots-send-group-messages.md)
+- [自定义机器人发送群聊消息](../02-4a8AMF6u2A-服务端-API/0702-custom-bot-to-send-group-chat-messages.md)
+- [自定义机器人发送群消息 OpenAPI](../02-4a8AMF6u2A-服务端-API/0717-custom-robots-send-group-messages.md)

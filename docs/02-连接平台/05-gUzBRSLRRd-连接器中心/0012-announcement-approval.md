@@ -7,12 +7,12 @@ group: "连接平台"
 tab: "连接器中心"
 breadcrumb: "官方连接器 > 使用教程 > 公告 > OA审批通过后发布公告"
 doc_id: "KV0bTS4PL4"
-updated_at: "2026-07-30 09:19:01"
+updated_at: "2026-11-27 18:12:23"
 ---
 
 > Source: https://open.dingtalk.com/document/connection/announcement-approval
 > Path: 连接平台 / 连接器中心 / 官方连接器 > 使用教程 > 公告 > OA审批通过后发布公告
-> Updated: 2026-07-30 09:19:01
+> Updated: 2026-11-27 18:12:23
 
 # OA审批通过后发布公告
 
@@ -74,10 +74,6 @@ OA审批通过后发布公告基本流程，如下图所示：
      ![公告参数配置.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/6617925871/p707257.png)
 
      配置完成后，单击**保存。**
-
-     > **[!NOTE]**
-     >
-     > 更多参数详情，请参见[公告参数说明-创建企业公告](https://open.dingtalk.com/document/connection/1)。
 4. 保存完成后，单击发布，即可完成审批表单全部配置。
 
    ![完成公告审批表单创建.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0908925871/p707258.png)

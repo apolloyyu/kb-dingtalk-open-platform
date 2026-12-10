@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 企业账号 > 更新企业账号用户信息"
 doc_id: "XT62t9idMV"
-updated_at: "2026-09-10 14:33:11"
+updated_at: "2026-11-30 16:21:24"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-dedicated-accounts-information
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 企业账号 > 更新企业账号用户信息
-> Updated: 2026-09-10 14:33:11
+> Updated: 2026-11-30 16:21:24
 
 # 更新企业账号用户信息
 
@@ -31,7 +31,7 @@ updated_at: "2026-09-10 14:33:11"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | be3Fxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1441-obtain-orgapp-token.md)接口获取。 |
+| access\_token | String | 是 | be3Fxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)接口获取。 |
 
 ### **请求体**
 
@@ -66,7 +66,7 @@ updated_at: "2026-09-10 14:33:11"
 | init\_password | String | 否 | init\_password220 | 钉钉企业账号的初始密码，初始密码至少8个字符。  **[!NOTE]**   - 不能全是字母或者数字。 - 仅支持钉钉企业账号更新该字段，SSO企业账号暂不支持 - 建议不要携带手机号、邮箱、链接等联系信息，避免短信被运营商管控拦截。 |
 | send\_password\_to\_user | Boolean | 否 | false | 发送账密，默认值false：   - **false**：不发送 - **true**：发送   **[!NOTE]**   - 该参数为**true**时，`init_password`参数必填，否则不会发送。 - 发送时，会通过员工手机号发送短消息或个人邮箱发送电子邮件。 - 仅支持钉钉企业账号设置该字段，SSO企业账号暂不支持。 |
 | exclusive\_mobile | String | 否 | 150xxxxxxx | 企业账号手机号。 |
-| avatarMediaId | String | 否 | @lALPDfmVUw19YdrNA-jNA-g | 更新本组织企业账号时可指定头像MediaId，只支持jpg/png格式，可调用[上传媒体文件](https://open.dingtalk.com/document/orgapp/upload-media-files)接口获取。  **[!NOTE]**  支持自建企业账号和 SSO 企业账号 |
+| avatarMediaId | String | 否 | @lALPDfmVUw19YdrNA-jNA-g | 更新本组织企业账号时可指定头像MediaId，只支持jpg/png格式，可调用[上传媒体文件](0643-upload-media-files.md)接口获取。  **[!NOTE]**  支持自建企业账号和 SSO 企业账号 |
 | nickname | String | 否 | 昵称 | 企业账号的昵称。  **[!NOTE]**  支持自建企业账号和 SSO 企业账号 |
 | dept\_position\_list | DeptPosition[] | 否 |  | 部门内任职信息。 |
 | extension\_i18n | Json | 否 | {"爱好":  {"zh\_ CN":  "旅游",  "en\_ US":  "travel",  "aJP":"旅  行"} | 扩展属性的国际化值。 |
@@ -79,14 +79,14 @@ curl
 ```
 curl -X POST "https://oapi.dingtalk.com/topapi/v2/user/update" \
 -H 'Content-Type:application/x-www-form-urlencoded;charset=utf-8' \
--d 'access_token=9321cd22-5087-4456-969a-190ad398e925' \
+-d 'access_token=9321cd2xxxxad398e925' \
 -d 'userid=zhangsan' \
--d 'name=%E5%BC%A0%E4%B8%89' \
+-d 'name=%E5%BCxxxxB8%89' \
 -d 'mobile=1851xxxx676' \
 -d 'hide_mobile=false' \
 -d 'telephone=010-86123456-2345' \
 -d 'job_number=4' \
--d 'title=%E6%8A%80%E6%9C%AF%E6%80%BB%E7%9B%91' \
+-d 'title=%E6%8A%80xxxx7%9B%91' \
 -d 'email=test%40xxx.com'
 ```
 

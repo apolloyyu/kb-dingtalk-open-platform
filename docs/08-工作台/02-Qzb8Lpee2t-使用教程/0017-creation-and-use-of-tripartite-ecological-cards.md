@@ -7,12 +7,12 @@ group: "工作台"
 tab: "使用教程"
 breadcrumb: "合作伙伴教程 > 第三方低码组件 > 三方工作台卡片的创建和使用"
 doc_id: "N8U3QbfS48"
-updated_at: "2026-08-19 09:12:31"
+updated_at: "2026-11-27 18:13:00"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/creation-and-use-of-tripartite-ecological-cards
 > Path: 工作台 / 使用教程 / 合作伙伴教程 > 第三方低码组件 > 三方工作台卡片的创建和使用
-> Updated: 2026-08-19 09:12:31
+> Updated: 2026-11-27 18:13:00
 
 # 三方工作台卡片的创建和使用
 
@@ -24,7 +24,7 @@ updated_at: "2026-08-19 09:12:31"
 
 ## **准备工作**
 
-企业已入驻为产品方案商，详情请参考[入驻成为产品方案商](../../01-应用开发/07-TjCzIgfQs3-平台服务/0028-become-an-application-service-provider.md)。
+企业已入驻为产品方案商，详情请参考[入驻成为产品方案商](../../01-应用开发/07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)。
 
 ## **步骤一：创建三方工作台卡片模板**
 
@@ -93,7 +93,7 @@ updated_at: "2026-08-19 09:12:31"
 1. 在插件管理页面，查看创建的卡片实例，目前为已上架状态。
 
    ![iShot2022-11-10 17](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1591017871/p516029.png)
-2. 已上架状态的插件，需要经过产品验收审核后才能正常使用。提交组件验收申请，请参考[组件上架和审核](https://open.dingtalk.com/document/dashboard/component-installation-and-review)。
+2. 已上架状态的插件，需要经过产品验收审核后才能正常使用。提交组件验收申请，请参考[组件上架和审核](0024-step-3-component-shelf-and-review.md)。
 3. 组件验收申请通过后，卡片实例状态变更为验收通过，单击**版本管理**。
 
    ![iShot2022-11-10 17](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1591017871/p516036.png)

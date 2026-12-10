@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 上下游组织（原合作空间） > 设置伙伴组织在上下游组织内的可见范围"
 doc_id: "NTOntm4lJv"
-updated_at: "2026-06-01 16:31:55"
+updated_at: "2026-11-30 14:43:13"
 ---
 
 > Source: https://open.dingtalk.com/document/development/set-the-visible-range-of-the-branch-in-the-group-1
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 上下游组织（原合作空间） > 设置伙伴组织在上下游组织内的可见范围
-> Updated: 2026-06-01 16:31:55
+> Updated: 2026-11-30 14:43:13
 
 # 设置伙伴组织在上下游组织内的可见范围
 
@@ -33,7 +33,7 @@ updated_at: "2026-06-01 16:31:55"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。   **[!NOTE]**    调用本接口，需要使用上下游组织的访问凭证，不能使用所属组织的访问凭证。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。       调用本接口，需要使用上下游组织的访问凭证，不能使用所属组织的访问凭证。 |
 
 ### 请求体
 
@@ -44,7 +44,7 @@ updated_at: "2026-06-01 16:31:55"
 | type | Long | 是 | 设置可见性类型，取值：   - **0**：在上下游组织通讯录隐藏伙伴组织，即其它伙伴组织都看不到，额外设置的分支和部门可以看到。 - **1**：仅可见伙伴组织自己，即只能看到自己企业加入的成员，额外设置分支和部门可以被看到。 |
 | open | Boolean | 是 | 是否开启，取值：   - **true**：开启 - **false**：关闭 |
 | visibleBranchCorpIds | Array of String | 否 | 设置例外的加入合作空间或关联组织的分支企业corpId列表，详情参见[CorpId](https://open.dingtalk.com/document/development/basic-concepts-beta#section-bbk-mv0-oxd)。 |
-| visibleDeptIds | Array of Long | 否 | 设置例外的部门deptId列表，可调用[获取部门列表](https://open.dingtalk.com/document/development/obtain-the-department-list-v2)接口获取dept\_id参数值。 |
+| visibleDeptIds | Array of Long | 否 | 设置例外的部门deptId列表，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 
 ### 请求示例
 

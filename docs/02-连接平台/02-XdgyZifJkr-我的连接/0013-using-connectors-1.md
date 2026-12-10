@@ -66,4 +66,4 @@ updated_at: "2026-07-24 09:20:45"
 
 如果你需要上架连接器，可以参考[上架连接器](0014-connector-shelf-specification-1.md)。
 
-> 上架连接器需要成为钉钉的[产品方案商](../../01-应用开发/07-TjCzIgfQs3-平台服务/0028-become-an-application-service-provider.md)。
+> 上架连接器需要成为钉钉的[产品方案商](../../01-应用开发/07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)。

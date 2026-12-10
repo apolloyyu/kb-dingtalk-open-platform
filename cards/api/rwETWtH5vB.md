@@ -19,14 +19,14 @@ permissions: Wiki.Workspace.Read
 - operatorId (String, required): 操作人unionId。
 
 ## Body
-- workspaceIds (Array of String, required): 知识库id，可通过调用获取知识库列表接口，获取返回参数`workspaceId`字段。 **[!NOTE]** 最大size20。
+- workspaceIds (Array of String, required): 知识库id，可通过调用获取知识库列表接口，获取返回参数`workspaceId`字段。 最大size20。
 - optional: option(Object), withPermissionRole(Boolean)
 
 ## Returns
 - optional: workspaces(Array), workspaceId(String), corpId(String), teamId(String), rootNodeId(String), name(String), type(String), description(String), url(String), icon(Object), value(String), cover(String), creatorId(String), modifierId(String), createTime(String), modifiedTime(String), permissionRole(String)
 
 ## Limits
-- 知识库id，可通过调用获取知识库列表接口，获取返回参数`workspaceId`字段。 **[!NOTE]** 最大size20。
+- 知识库id，可通过调用获取知识库列表接口，获取返回参数`workspaceId`字段。 最大size20。
 
 source_url: https://open.dingtalk.com/document/development/batch-acquisition-of-knowledge-base
-updated_at: 2026-06-02 17:37:10
+updated_at: 2026-11-27 18:14:10

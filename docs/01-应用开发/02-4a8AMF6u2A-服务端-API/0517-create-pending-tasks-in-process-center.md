@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 自有 OA 审批 > 流程中心任务 > 创建流程中心待处理任务"
 doc_id: "mxGLeu4NYE"
-updated_at: "2026-06-02 15:54:12"
+updated_at: "2026-11-27 18:12:49"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-pending-tasks-in-process-center
 > Path: 应用开发 / 服务端 API / OA 审批 > 自有 OA 审批 > 流程中心任务 > 创建流程中心待处理任务
-> Updated: 2026-06-02 15:54:12
+> Updated: 2026-11-27 18:12:49
 
 # 创建流程中心待处理任务
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 15:54:12"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/processCentres/tasks |
 | HTTP Method | POST |
@@ -43,7 +41,7 @@ updated_at: "2026-06-02 15:54:12"
 | activityId | String | 否 | 自定义审批节点ID，自定义参数，最大长度256字符。 |
 | tasks | Array | 是 | 任务列表，最多20个元素。 |
 | userId | String | 否 | 用户userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
-| url | String | 否 | 待办事项跳转URL，最大长度1024字符。  **[!NOTE]**   - 创建审批实例里的url，实现的是钉钉审批应用里的审批单跳转。 - 本接口的url，实现的是钉钉待办页面，对应的待办卡片的跳转。 - 钉钉的待办页面，同时支持移动端和PC端，所以本接口传的url参数，它所对应的页面需要适配移动端和PC端。 |
+| url | String | 否 | 待办事项跳转URL，最大长度1024字符。     - 创建审批实例里的url，实现的是钉钉审批应用里的审批单跳转。 - 本接口的url，实现的是钉钉待办页面，对应的待办卡片的跳转。 - 钉钉的待办页面，同时支持移动端和PC端，所以本接口传的url参数，它所对应的页面需要适配移动端和PC端。 |
 | customData | String | 否 | 用户自定义数据，页面跳转时将通过url参数回传，最大长度500字符。 |
 | dueTimestamp | Long | 否 | 任务截止时间，Unix时间戳，单位毫秒。设置该参数后，将在钉钉待办中心展示审批任务截止时间信息，支持按截止时间排序，今日截止、已逾期等标签筛选等。 |
 | featureConfig | Object | 否 | 流程中心集成配置，支持任务维度指定待办、卡片通知中的快捷操作按钮入口配置。 |
@@ -52,10 +50,10 @@ updated_at: "2026-06-02 15:54:12"
 | pcUrl | String | 否 | 三方自定义的pc端跳转链接，最大长度1024字符。 |
 | mobileUrl | String | 否 | 三方自定义的手机端跳转链接，最大长度1024字符。 |
 | runType | String | 否 | 运行方式。  当features.name为`CUSTOM_SHORTCUT`时，支持   - **ORIGIN**：原生运行，打开待办详情页时，将会跳转到官方审批的详情页地址 - **REDIRECT**：外部跳转运行，打开待办详情页时，将会跳转到pcUrl、mobileUrl中配置的地址 |
-| callback | Object | 否 | 网关回调配置，需支持快捷操作按钮时该参数必填。 网关回调钉钉外数据接口需要统一在“数据源管理”中注册成网关，详细的使用说明请参考[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)。 |
-| appUuid | String | 否 | 网关appUuid，需支持快捷操作按钮时该参数必填。  传[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)时所属企业corpId值。 |
-| apiKey | String | 否 | 网关apiKey，若需支持快捷操作按钮入口时该参数必填。通过[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)内容获取`apiKey`。  **[!NOTE]**   - 在网关回调外部接口时，钉钉侧会根据不同业务场景，回传一些业务处理所需的参数给到ISV，ISV在收到回调请求后，若需要解析获取对应参数信息，需要在[创建数据源](https://open.dingtalk.com/document/dingstart/create-a-data-source)时配置对应的参数key。   例如，TASK\_EXECUTE任务执行模块，即详情页的同意、拒绝按钮配置回调时，钉钉侧回传的固定参数如下：`{"outResult":"agree","processInstanceId":"xxx","activityId":"xxx","corpId":"dingxxx","data":[],"remark":"同意","title":"xxx提交的资产领用申请","taskId":111,"operator":"manager0001"}`。 - ISV在创建数据源时，对应的参数配置需按业务需要填对应的key进行解析：outResult,processInstanceId,activityId,corpId,remark,title,taskId,operator |
-| version | String | 否 | 网关接口版本  **[!NOTE]**   - 若需支持快捷操作按钮入口时该参数必填。 - 默认传1。 |
+| callback | Object | 否 | 网关回调配置，需支持快捷操作按钮时该参数必填。 网关回调钉钉外数据接口需要统一在“数据源管理”中注册成网关，详细的使用说明请参考[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)。 |
+| appUuid | String | 否 | 网关appUuid，需支持快捷操作按钮时该参数必填。  传[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)时所属企业corpId值。 |
+| apiKey | String | 否 | 网关apiKey，若需支持快捷操作按钮入口时该参数必填。通过[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)内容获取`apiKey`。     - 在网关回调外部接口时，钉钉侧会根据不同业务场景，回传一些业务处理所需的参数给到ISV，ISV在收到回调请求后，若需要解析获取对应参数信息，需要在[创建数据源](../../08-工作台/02-Qzb8Lpee2t-使用教程/0009-dashboard-create-data-source.md#2889d7554fvan)时配置对应的参数key。   例如，TASK\_EXECUTE任务执行模块，即详情页的同意、拒绝按钮配置回调时，钉钉侧回传的固定参数如下：`{"outResult":"agree","processInstanceId":"xxx","activityId":"xxx","corpId":"dingxxx","data":[],"remark":"同意","title":"xxx提交的资产领用申请","taskId":111,"operator":"manager0001"}`。 - ISV在创建数据源时，对应的参数配置需按业务需要填对应的key进行解析：outResult,processInstanceId,activityId,corpId,remark,title,taskId,operator |
+| version | String | 否 | 网关接口版本     - 若需支持快捷操作按钮入口时该参数必填。 - 默认传1。 |
 | config | String | 否 | 三方进行自定义配置的功能模块对应的配置信息，最大长度1024字符。 |
 
 ### 请求示例

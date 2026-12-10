@@ -7,12 +7,12 @@ group: "专属版客户端插件"
 tab: "Android 插件"
 breadcrumb: "开发 Android 插件"
 doc_id: "L59bQVLpsB"
-updated_at: "2026-08-12 09:20:40"
+updated_at: "2026-11-27 18:15:17"
 ---
 
 > Source: https://open.dingtalk.com/document/development/process-overview
 > Path: 专属版客户端插件 / Android 插件 / 开发 Android 插件
-> Updated: 2026-08-12 09:20:40
+> Updated: 2026-11-27 18:15:17
 
 # 开发 Android 插件
 
@@ -304,7 +304,7 @@ updated_at: "2026-08-12 09:20:40"
 
 新引入的 so 文件必须提供 32 位与 64 位两个版本，即`armeabi-v7`、 `arm64-v8a`两种版本。
 
-如遇 so 冲突，可从[钉钉官网](https://open.dingtalk.com/document/direction/www.dingtalk.com)下载最新版本，解压后查看 `lib/` 目录是否存在同名 so 文件。如果有请验证使用钉钉的版本是否存在功能异常。
+如遇 so 冲突，可从[钉钉官网](https://www.dingtalk.com/)下载最新版本，解压后查看 `lib/` 目录是否存在同名 so 文件。如果有请验证使用钉钉的版本是否存在功能异常。
 
 ### **外部依赖三方SDK冲突**
 

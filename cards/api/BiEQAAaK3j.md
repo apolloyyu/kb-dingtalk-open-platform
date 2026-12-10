@@ -30,4 +30,4 @@ permissions: Wiki.Workspace.Read
 - 知识库列表，最大size30。
 
 source_url: https://open.dingtalk.com/document/development/get-knowledge-base-list
-updated_at: 2026-06-10 18:26:28
+updated_at: 2026-11-27 18:14:09

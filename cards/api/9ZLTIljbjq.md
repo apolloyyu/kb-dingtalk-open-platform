@@ -31,4 +31,4 @@ permissions: Workflow.Instance.Write
 - 附件ID列表，支持批量授权，最大列表长度为20。
 
 source_url: https://open.dingtalk.com/document/development/official-authorized-preview-approval-attachment
-updated_at: 2026-06-03 10:12:31
+updated_at: 2026-11-27 18:12:38

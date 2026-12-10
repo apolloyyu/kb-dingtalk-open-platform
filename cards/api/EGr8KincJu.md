@@ -29,4 +29,4 @@ permissions: Premium.Workflow.ReadWrite.All
 - - 本接口只能归档已审批完成的审批实例，不能归档流程中的审批实例。归档后将不允许用户再次修改该审批实例。
 
 source_url: https://open.dingtalk.com/document/development/api-archiveprocessinstance
-updated_at: 2026-06-03 10:12:42
+updated_at: 2026-11-30 14:43:15

@@ -29,4 +29,4 @@ permissions: Wiki.Workspace.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/new-knowledge-base
-updated_at: 2026-06-02 17:37:08
+updated_at: 2026-11-27 18:14:05

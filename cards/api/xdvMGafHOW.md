@@ -32,4 +32,4 @@ permissions: Yida.Form.Read
 - 每页条目数，最大值100。
 
 source_url: https://open.dingtalk.com/document/development/obtain-form-instance-data-using-advanced-query-conditions-excluding-subform
-updated_at: 2026-06-03 10:11:50
+updated_at: 2026-11-27 18:12:16

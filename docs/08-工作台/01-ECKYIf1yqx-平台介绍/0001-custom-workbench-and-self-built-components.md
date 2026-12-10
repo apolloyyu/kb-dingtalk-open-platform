@@ -7,12 +7,12 @@ group: "工作台"
 tab: "平台介绍"
 breadcrumb: "概述"
 doc_id: "OtIzeVUj3x"
-updated_at: "2026-08-19 09:12:40"
+updated_at: "2026-11-30 10:04:43"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/custom-workbench-and-self-built-components
 > Path: 工作台 / 平台介绍 / 概述
-> Updated: 2026-08-19 09:12:40
+> Updated: 2026-11-30 10:04:43
 
 # 概述
 
@@ -23,7 +23,7 @@ updated_at: "2026-08-19 09:12:40"
 自定义工作台是钉钉提供即开即用标准工作台后，面向专业版和专属版客户提供的更灵活和更开放的专属定制工作台类型。自定义工作台包含两个版本：
 
 - **通过设计器自定义：**该版本专业版和专属版客户均可采用，本文档主要阐述的是此种自定义方式的使用方法。
-- **通过H5/宜搭自定义：**该版本仅支持专属版客户采用，可通过提供自定义地址替换钉钉工作台，如需了解，可通过登记[专属版意向](https://pages.dingtalk.com/wow/z/tianyuan/default/opportunity_index?wh_biz=tm&wh_weex=true&channel=aggregation_discover&spm=a2q49.26303778)获取专人支持。
+- **通过H5/宜搭自定义：**该版本支持专属版/AI尊享版/AI旗舰版客户采用，可通过提供自定义地址替换钉钉工作台，如需了解，可通过登记[专属版意向](https://pages.dingtalk.com/wow/z/tianyuan/default/opportunity_index?wh_biz=tm&wh_weex=true&channel=aggregation_discover&spm=a2q49.26303778)获取专人支持。
 
 ## **功能介绍**
 

@@ -40,4 +40,4 @@ permissions: Workflow.Instance.Write
 - 子控件列表，最大元素个数：150。明细控件最大总长度65535字符。
 
 source_url: https://open.dingtalk.com/document/development/create-an-approval-instance
-updated_at: 2026-06-03 10:12:25
+updated_at: 2026-11-27 18:12:36

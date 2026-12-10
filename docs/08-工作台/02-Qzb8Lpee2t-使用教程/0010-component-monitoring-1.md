@@ -7,12 +7,12 @@ group: "工作台"
 tab: "使用教程"
 breadcrumb: "组件教程 > 全码组件 > 组件监控"
 doc_id: "t2O0a94n8v"
-updated_at: "2025-10-22 18:05:56"
+updated_at: "2026-11-27 18:12:59"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/component-monitoring-1
 > Path: 工作台 / 使用教程 / 组件教程 > 全码组件 > 组件监控
-> Updated: 2025-10-22 18:05:56
+> Updated: 2026-11-27 18:12:59
 
 # 组件监控
 
@@ -30,7 +30,7 @@ updated_at: "2025-10-22 18:05:56"
 
 > **[!NOTE]**
 >
-> 只有定制服务商的身份才能查看监控，如何成为定制服务商，请参考[通过产品方案商开通](../01-ECKYIf1yqx-平台介绍/0002-how-to-become-a-dingtalk-customization-service-provider-1.md)。
+> 只有定制服务商的身份才能查看监控，如何成为定制服务商，请参考[开通方式](../01-ECKYIf1yqx-平台介绍/0002-how-to-become-a-dingtalk-customization-service-provider-1.md)。
 
 1. 登录[开发者后台](https://open-dev.dingtalk.com/)。
 2. 依次选择**定制服务**>**插件管理**，选择目标插件，单击**监控中心。**
@@ -152,7 +152,3 @@ updated_at: "2025-10-22 18:05:56"
    > 需要在服务商企业内的员工才能进入告警群。
 
    ![扫描二维码加群](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/7121215261/p290775.png)
-
-### 稳定性运营策略
-
-如果你需要了解工作台组件的稳定性规范和稳定性运营策略，可参考[工作台组件稳定性规范](https://open.dingtalk.com/document/services/inventory-management-console-component-stability-specifications)。

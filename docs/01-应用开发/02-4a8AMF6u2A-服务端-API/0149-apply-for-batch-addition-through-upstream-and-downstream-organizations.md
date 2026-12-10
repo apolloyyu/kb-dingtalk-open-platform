@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 上下游组织（原合作空间） > 批量通过伙伴组织的加入申请"
 doc_id: "Yu9LHSbXJD"
-updated_at: "2026-06-01 16:31:54"
+updated_at: "2026-11-30 14:43:11"
 ---
 
 > Source: https://open.dingtalk.com/document/development/apply-for-batch-addition-through-upstream-and-downstream-organizations
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 上下游组织（原合作空间） > 批量通过伙伴组织的加入申请
-> Updated: 2026-06-01 16:31:54
+> Updated: 2026-11-30 14:43:11
 
 # 批量通过伙伴组织的加入申请
 
@@ -20,7 +20,17 @@ updated_at: "2026-06-01 16:31:54"
 
 ## 接口调用说明
 
-例如，上下游组织的通讯录目前没有任何伙伴组织加入，如下图所示。 ![](https://img.alicdn.com/imgextra/i2/O1CN01pzDlnp1dLo7xApRsF_!!6000000003720-2-tps-2852-800.png) 上下游组织收到两条加入申请，分别为**关联组织**和**体验组织**，申请信息如下图所示。 ![](https://img.alicdn.com/imgextra/i4/O1CN01xQnX7J1ryeKtrKVNG_!!6000000005700-2-tps-1062-710.png) 调用本接口可同时同意这两条加入上下游组织的申请。接口调用成功后，上下游组织的通讯录新增了**关联组织**和**体验组织**，如下图所示。 ![](https://img.alicdn.com/imgextra/i4/O1CN013xmkYD1bZQfwG78sO_!!6000000003479-2-tps-2792-796.png)
+例如，上下游组织的通讯录目前没有任何伙伴组织加入，如下图所示。
+
+![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1990206971/p1115561.png)
+
+上下游组织收到两条加入申请，分别为**关联组织**和**体验组织**，申请信息如下图所示。
+
+![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1990206971/p1115562.png)
+
+调用本接口可同时同意这两条加入上下游组织的申请。接口调用成功后，上下游组织的通讯录新增了**关联组织**和**体验组织**，如下图所示。
+
+![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1990206971/p1115563.png)
 
 ## 请求
 
@@ -46,7 +56,7 @@ updated_at: "2026-06-01 16:31:54"
 |  | Array | 否 | 需要处理的申请列表，一次请求最多处理10个申请。 |
 | branchCorpId | String | 否 | 申请的合作伙伴组织CorpId，详情参见[CorpId](https://open.dingtalk.com/document/development/basic-concepts-beta#section-bbk-mv0-oxd)。 |
 | unionRootName | String | 否 | 合作伙伴组织在上下游组织内的名称。 |
-| linkDeptId | Long | 否 | 合作伙伴组织在上下游组织内的位置，可调用[获取部门列表](https://open.dingtalk.com/document/development/obtain-the-department-list-v2)接口获取dept\_id参数值。 |
+| linkDeptId | Long | 否 | 合作伙伴组织在上下游组织内的位置，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 
 ### 请求示例
 

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 部门管理 > 获取部门列表"
 doc_id: "Qy7R57slfX"
-updated_at: "2026-05-27 13:09:15"
+updated_at: "2026-12-04 09:40:29"
 ---
 
 > Source: https://open.dingtalk.com/document/development/user-management-acquires-the-list-departments
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 部门管理 > 获取部门列表
-> Updated: 2026-05-27 13:09:15
+> Updated: 2026-12-04 09:40:29
 
 # 获取部门列表
 
@@ -31,13 +31,13 @@ updated_at: "2026-05-27 13:09:15"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | bE74xxxx | 调用该API的应用凭证。   - 企业内部应用，通过[获取企业内部应用的access\_token](1441-obtain-orgapp-token.md)接口获取。 - 第三方企业应用，通过[获取第三方企业的access\_token](1443-obtain-isvapp-token.md)接口获取。 |
+| access\_token | String | 是 | bE74xxxx | 调用该API的应用凭证。   - 企业内部应用，通过[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)接口获取。 - 第三方企业应用，通过[获取第三方企业的access\_token](1458-obtain-isvapp-token.md)接口获取。 |
 
 ### **请求体**
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| dept\_id | Number | 否 | 1 | 父部门ID，可调用[获取部门列表](#)接口获取dept\_id参数值。 |
+| dept\_id | Number | 否 | 1 | 父部门ID，可调用[获取部门列表](#)接口获取dept\_id参数值。  **[!NOTE]**  若不填写，则默认为1（根部门）。 |
 | language | String | 否 | zh\_CN | 通讯录语言：   - **zh\_CN**（默认）：中文 - **en\_US**：英文 |
 
 ### **请求示例**

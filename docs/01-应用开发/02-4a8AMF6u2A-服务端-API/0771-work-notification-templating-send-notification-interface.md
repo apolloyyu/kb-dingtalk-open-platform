@@ -22,7 +22,7 @@ updated_at: "2026-07-13 09:45:40"
 
 > **[!IMPORTANT]**
 >
-> 在调用本接口前，确保已经在开发者后台配置并启用了消息模板。详情请参考[创建和配置消息模板](0762-manage-message-templates.md)。
+> 在调用本接口前，确保已经在开发者后台配置并启用了消息模板。详情请参考[创建和配置消息模板](0763-manage-message-templates.md)。
 
 第三方企业应用调用本接口，发送工作通知消息需要注意以下事项：
 
@@ -44,7 +44,7 @@ updated_at: "2026-07-13 09:45:40"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | Be3xxxx | 调用该接口的应用凭证，通过[获取第三方企业的access\_token](1443-obtain-isvapp-token.md)接口获取。 |
+| access\_token | String | 是 | Be3xxxx | 调用该接口的应用凭证，通过[获取第三方企业的access\_token](1458-obtain-isvapp-token.md)接口获取。 |
 
 ### **请求体**
 

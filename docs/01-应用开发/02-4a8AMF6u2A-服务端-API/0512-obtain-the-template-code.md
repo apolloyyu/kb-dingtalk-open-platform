@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 自有 OA 审批 > 审批表单 > 获取模板code"
 doc_id: "oEEisfCAI8"
-updated_at: "2026-06-02 15:41:20"
+updated_at: "2026-11-27 18:12:42"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-the-template-code
 > Path: 应用开发 / 服务端 API / OA 审批 > 自有 OA 审批 > 审批表单 > 获取模板code
-> Updated: 2026-06-02 15:41:20
+> Updated: 2026-11-27 18:12:42
 
 # 获取模板code
 
@@ -39,7 +39,7 @@ updated_at: "2026-06-02 15:41:20"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| name | String | 是 | 模板名称，最大长度64字符，可通过[创建或更新审批模版](https://open.dingtalk.com/document/development/create-or-update-approval-templates-new)接口入参字段表单模板名称`name`字段获取。 |
+| name | String | 是 | 模板名称，最大长度64字符，可通过[创建或更新审批模板](0511-create-orupdate-the-approval-template-new.md)接口入参字段表单模板名称`name`字段获取。 |
 
 ### 请求示例
 

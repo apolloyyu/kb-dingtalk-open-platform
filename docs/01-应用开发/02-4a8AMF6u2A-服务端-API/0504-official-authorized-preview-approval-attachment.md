@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 官方 OA 审批 > 审批钉盘空间&附件 > 授权预览审批附件"
 doc_id: "9ZLTIljbjq"
-updated_at: "2026-06-03 10:12:31"
+updated_at: "2026-11-27 18:12:38"
 ---
 
 > Source: https://open.dingtalk.com/document/development/official-authorized-preview-approval-attachment
 > Path: 应用开发 / 服务端 API / OA 审批 > 官方 OA 审批 > 审批钉盘空间&附件 > 授权预览审批附件
-> Updated: 2026-06-03 10:12:31
+> Updated: 2026-11-27 18:12:38
 
 # 授权预览审批附件
 
@@ -32,9 +32,7 @@ updated_at: "2026-06-03 10:12:31"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/processInstances/spaces/authPreview |
 | HTTP Method | POST |
@@ -52,7 +50,7 @@ updated_at: "2026-06-03 10:12:31"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | userId | String | 是 | 授权允许预览附件的用户userId。 |
-| agentId | Long | 否 | 应用的agentId：   - 企业内部应用，可查看[AgentId](https://open.dingtalk.com/document/development/development-basic-concepts#884d363067bnq)信息。 - 第三方企业应用，可调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取`agentid`参数值。 |
+| agentId | Long | 否 | 应用的agentId：   - 企业内部应用，可查看[AgentId](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#ef841f7f37kba)信息。 - 第三方企业应用，可调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取`agentid`参数值。 |
 | processInstanceId | String | 是 | 审批实例ID。   - 调用[发起审批实例](0498-create-an-approval-instance.md)接口获取`InstanceId`参数值。 - 调用[获取审批实例ID列表](0502-obtain-an-approval-list-of-instance-ids.md)接口获取`list`参数值。 |
 | fileId | String | 是 | 审批附件ID。      fileId必须与发起审批实例中附件组件中的文件fileId保持一致，否则出现无权限错误信息。 |
 | fileIdList | Array of String | 否 | 附件ID列表，支持批量授权，最大列表长度为20。 |

@@ -31,4 +31,4 @@ permissions: Premium.Workflow.ReadWrite.All
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-premiumexternalintegrationprocessinstance
-updated_at: 2026-06-03 10:13:00
+updated_at: 2026-11-27 18:12:55

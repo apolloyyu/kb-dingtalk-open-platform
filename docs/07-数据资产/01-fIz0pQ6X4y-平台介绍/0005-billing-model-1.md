@@ -7,12 +7,12 @@ group: "数据资产"
 tab: "平台介绍"
 breadcrumb: "平台计费 > 计费模型"
 doc_id: "HB3hqGsn4N"
-updated_at: "2026-06-02 21:48:22"
+updated_at: "2026-11-27 18:12:36"
 ---
 
 > Source: https://open.dingtalk.com/document/dataopen/billing-model-1
 > Path: 数据资产 / 平台介绍 / 平台计费 > 计费模型
-> Updated: 2026-06-02 21:48:22
+> Updated: 2026-11-27 18:12:36
 
 # 计费模型
 
@@ -104,4 +104,4 @@ updated_at: "2026-06-02 21:48:22"
 
 数据资产类 OpenAPI 接口的使用路径和计量调整：
 
-获取企业待办统计数据等 [61 个数据资产类 OpenAPI](https://open.dingtalk.com/document/dataservice/data-asset-interface-adjustment-description) 接口，将于 2023 年 9 月 1 日关闭开发者后台应用开发的权限申请入口，客户可通过钉钉数据资产平台获取相应的数据服务。所有数据资产类 OpenAPI 接口将不再做 OpenAPI 计量次数，将统一纳入钉钉数据资产平台的数据项调用次数计量。
+获取企业待办统计数据等 [61 个数据资产类 OpenAPI](0006-data-asset-interface-adjustment-description-1.md) 接口，将于 2023 年 9 月 1 日关闭开发者后台应用开发的权限申请入口，客户可通过钉钉数据资产平台获取相应的数据服务。所有数据资产类 OpenAPI 接口将不再做 OpenAPI 计量次数，将统一纳入钉钉数据资产平台的数据项调用次数计量。

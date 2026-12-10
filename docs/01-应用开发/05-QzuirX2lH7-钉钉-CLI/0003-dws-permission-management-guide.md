@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "钉钉 CLI"
 breadcrumb: "新手入门 > 权限管理 > 钉钉DWS权限管控指南"
 doc_id: "LM6PVPZroC"
-updated_at: "2026-10-29 15:00:28"
+updated_at: "2026-11-27 13:40:13"
 ---
 
 > Source: https://open.dingtalk.com/document/development/dws-permission-management-guide
 > Path: 应用开发 / 钉钉 CLI / 新手入门 > 权限管理 > 钉钉DWS权限管控指南
-> Updated: 2026-10-29 15:00:28
+> Updated: 2026-11-27 13:40:13
 
 # 钉钉DWS权限管控指南
 
@@ -22,11 +22,24 @@ updated_at: "2026-10-29 15:00:28"
 
 DWS CLI（DingTalk WorkSpace CLI）将钉钉的群聊、通讯录、日历、文档、AI 表格、OA 审批等业务能力开放为命令行接口，供开发者与 AI Agent（如千问办公）调用。管理员可以通过开发者后台，从「组织级 → 渠道级 → 人员/权限项级」三个层面控制谁能用、能用到哪些能力。
 
+## 谁具备CLI管理权限
+
+组织的主管理员和子管理员均具备CLI的管理权限。主管理员默认具备CLI的管理权限，子管理员需在钉钉OA后台进行设置。
+
+如何为子管理员设置CLI权限：钉钉OA后台-权限管理-子管理员-钉钉官方应用权限-工作台与应用开发-DWS CLI权限管理。
+
+![谁具备CLI管理权限](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3108575971/p1115457.png)
+
 ## **权限管理产品界面**
 
-- **管理入口**：[钉钉开发者后台](https://open-dev.dingtalk.com/fe/old?hash=%23%2FdeveloperSettings#/developerSettings) > 导航栏**更多** > **基本信息** > 左侧**CLI设置**。
+- **管理入口**：
 
-  ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1695423971/p1109305.png)
+  - 入口一：[钉钉OA后台](https://oa.dingtalk.com/exoa4.htm#/ai-security)-**AI安全**-**DWS CLI管理**。
+
+    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3108575971/p1115458.png)
+  - 入口二：[钉钉开发者后台](https://open-dev.dingtalk.com/fe/old?hash=%23%2FdeveloperSettings#/developerSettings) > 导航栏**更多** > **基本信息** > 左侧**CLI设置**。
+
+    ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1695423971/p1109305.png)
 - **功能介绍：**
 
   - **DWS CLI 管理**：组织总开关、操作日志入口。

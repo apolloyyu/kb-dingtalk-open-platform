@@ -30,4 +30,4 @@ permissions: Esign.Common.ReadWrite
 - 流程地址，用于在浏览器内打开，短链地址30天有效, 不区分移动端或PC端，UI会自适应。 **signContainer**为**2**时，返回该地址。
 
 source_url: https://open.dingtalk.com/document/development/get-signatory-address
-updated_at: 2026-06-04 19:11:13
+updated_at: 2026-11-27 18:14:24

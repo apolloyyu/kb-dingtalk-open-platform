@@ -28,4 +28,4 @@ permissions: Finance.PayCode.Read
 - 请求ID，由调用方随机生成幂等字符串。 例如： - UUID随机字符串 - 时间戳+用户ID等 - 两次调用解码同一个码，传的requestId必须要一致，才能解码成功。 - 调用支付宝解码后，10分钟后码就会过期，再次调用，即使使用相同的**requestId**，支付宝也会返回失败。
 
 source_url: https://open.dingtalk.com/document/development/decoding-dingtalk-payment-code
-updated_at: 2026-06-04 19:11:57
+updated_at: 2026-11-30 14:43:21

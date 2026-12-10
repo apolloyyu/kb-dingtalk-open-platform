@@ -38,4 +38,4 @@ permissions: Workflow.Instance.Write
 - 实例标题，最大长度64字符。
 
 source_url: https://open.dingtalk.com/document/development/create-a-ticket-approval-instance
-updated_at: 2026-06-03 10:12:38
+updated_at: 2026-11-27 18:12:44

@@ -28,4 +28,4 @@ permissions: VideoConference.Conference.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-deletebookingblacklist
-updated_at: 2026-06-02 13:04:57
+updated_at: 2026-11-27 18:12:25

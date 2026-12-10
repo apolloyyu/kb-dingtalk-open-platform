@@ -28,4 +28,4 @@ permissions: VideoConference.Conference.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/delete-a-meeting-room
-updated_at: 2026-06-03 10:12:06
+updated_at: 2026-11-27 18:12:19

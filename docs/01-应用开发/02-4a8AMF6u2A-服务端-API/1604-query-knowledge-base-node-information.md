@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:49"
 >
 > - 新老接口中的ID不兼容, 不支持混用。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[获取节点](0635-get-knowledge-base-acquisition-node.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[获取节点](0634-get-knowledge-base-acquisition-node.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -67,7 +67,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 描述 |
 | --- | --- | --- |
-|  | DentryVO | 节点信息，参考[通用数据格式-DentryVO](0639-common-data-structure.md#DentryVO)。 |
+|  | DentryVO | 节点信息，参考[通用数据格式-DentryVO](0638-common-data-structure.md#DentryVO)。 |
 
 ## 示例
 

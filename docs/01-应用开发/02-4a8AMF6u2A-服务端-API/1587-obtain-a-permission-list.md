@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:38:33"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[获取权限列表](0680-get-permission-list.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[获取权限列表](0679-get-permission-list.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -52,8 +52,8 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 钉盘空间ID，调用[获取空间列表](0620-queries-a-space-list.md)接口获取spaceId参数值。 |
-| fileId | String | 是 | 文件ID，调用[获取文件或文件夹列表](0661-get-a-list-of-files-or-folders.md)接口获取fileId参数值。 |
+| spaceId | String | 是 | 钉盘空间ID，调用[获取空间列表](0619-queries-a-space-list.md)接口获取spaceId参数值。 |
+| fileId | String | 是 | 文件ID，调用[获取文件或文件夹列表](0660-get-a-list-of-files-or-folders.md)接口获取fileId参数值。 |
 
 ## Query参数
 

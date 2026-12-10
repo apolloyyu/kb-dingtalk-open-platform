@@ -59,7 +59,7 @@ updated_at: "2026-07-14 09:21:57"
 | link | Object | 否 |  | 链接类型消息。 |
 | messageUrl | String | 否 | https://www.dingtalk.com | 点击消息跳转的URL。 |
 | title | String | 否 | 这是标题 | 链接消息标题。 |
-| picUrl | String | 否 | @aubHxxxxx | 链接消息内的图片地址，建议使用[上传媒体文件](0644-upload-media-files.md)接口获取。 |
+| picUrl | String | 否 | @aubHxxxxx | 链接消息内的图片地址，建议使用[上传媒体文件](0643-upload-media-files.md)接口获取。 |
 | text | String | 否 | 链接消息的内容 | 链接消息的内容。 |
 | markdown | Object | 否 |  | markdown类型消息。 |
 | text | String | 否 | markdown消息内容 | markdown类型消息的文本内容。 |
@@ -76,7 +76,7 @@ updated_at: "2026-07-14 09:21:57"
 | title | String | 否 | 这是一个按钮 | 按钮上显示的文本。 |
 | feedCard | Object | 否 |  | feedCard类型消息。 |
 | links | Object[] | 否 |  | feedCard消息的内容列表。 |
-| picURL | String | 否 | @aubHxxxxx | feedCard消息内每条内容的图片URL，建议使用[上传媒体文件](0644-upload-media-files.md)接口获取。 |
+| picURL | String | 否 | @aubHxxxxx | feedCard消息内每条内容的图片URL，建议使用[上传媒体文件](0643-upload-media-files.md)接口获取。 |
 | messageURL | String | 否 | https://www.dingtalk.com | feedCard消息内每条内容上午跳转链接。 |
 | title | String | 否 | 消息标题 | feedCard消息内每条内容的标题。 |
 

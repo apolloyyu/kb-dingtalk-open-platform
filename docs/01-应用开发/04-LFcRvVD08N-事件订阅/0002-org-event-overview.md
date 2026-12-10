@@ -46,9 +46,9 @@ updated_at: "2026-11-27 18:15:04"
 
 | **名称** | **描述** |
 | --- | --- |
-| [文件更新](0015-event-storage-dentry-update.md) | 文件或文件夹更新事件数据。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](../02-4a8AMF6u2A-服务端-API/0692-subscribe-to-file-change-events.md)。 |
-| [文件或文件夹删除](0016-event-storage-dentry-delete.md) | 文件或文件夹删除事件。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](../02-4a8AMF6u2A-服务端-API/0692-subscribe-to-file-change-events.md)。 |
-| [文件或文件夹添加](0017-event-storage-dentry-create.md) | 文件或文件夹添加事件数据。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](../02-4a8AMF6u2A-服务端-API/0692-subscribe-to-file-change-events.md)。 |
+| [文件更新](0015-event-storage-dentry-update.md) | 文件或文件夹更新事件数据。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](../02-4a8AMF6u2A-服务端-API/0691-subscribe-to-file-change-events.md)。 |
+| [文件或文件夹删除](0016-event-storage-dentry-delete.md) | 文件或文件夹删除事件。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](../02-4a8AMF6u2A-服务端-API/0691-subscribe-to-file-change-events.md)。 |
+| [文件或文件夹添加](0017-event-storage-dentry-create.md) | 文件或文件夹添加事件数据。如果仅在开发者后台开启存储事件订阅开关，无法接收回调事件，必须与接口配合使用，接口详情参见[订阅文件变更事件](../02-4a8AMF6u2A-服务端-API/0691-subscribe-to-file-change-events.md)。 |
 
 ### **日程**
 

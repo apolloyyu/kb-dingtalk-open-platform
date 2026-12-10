@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:38:31"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[删除回收项](0688-delete-recycle-item.md)或[批量删除回收项](0689-batch-delete-recycle-items.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[删除回收项](0687-delete-recycle-item.md)或[批量删除回收项](0688-batch-delete-recycle-items.md)接口，已接入用户不受影响。
 
 ## 权限
 

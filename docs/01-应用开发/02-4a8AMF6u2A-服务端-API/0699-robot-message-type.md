@@ -83,7 +83,7 @@ Content-Type:application/json
 | --- | --- | --- | --- |
 | 文本类型 | sampleText | ``` {   "content": "xxxx" } ``` |  |
 | Markdown类型 | sampleMarkdown | ``` {   "title": "xxxx",   "text": "xxxx" } ``` |  |
-| 图片类型 | sampleImageMsg | ``` {   "photoURL": "xxxx" } ``` | **[!NOTE]**  photoURL可填写图片的完整URL路径，也可填写图片的mediaId。mediaId可通过[上传媒体文件](0644-upload-media-files.md)接口，获取`media_id`参数值。 |
+| 图片类型 | sampleImageMsg | ``` {   "photoURL": "xxxx" } ``` | **[!NOTE]**  photoURL可填写图片的完整URL路径，也可填写图片的mediaId。mediaId可通过[上传媒体文件](0643-upload-media-files.md)接口，获取`media_id`参数值。 |
 | 链接类型 | sampleLink | ``` {        "text": "消息内容测试",   "title": "sampleLink消息测试",   "picUrl": "@lADOADmaWMzazQKA",   "messageUrl": "http://dingtalk.com"      } ``` | 链接消息。 |
 | ActionCard类型 | sampleActionCard | ``` {   "title": "测试标题",   "text": "内容测试",   "singleTitle": "查看详情",   "singleURL": "https://open.dingtalk.com" } ``` | 卡片消息：一个按钮。一个按钮 |
 | sampleActionCard2 | ``` {   "title": "消息标题测试",   "text": "消息正文测试",   "actionTitle1": "一个按钮",   "actionURL1": "https://www.taobao.com",   "actionTitle2": "两个按钮",   "actionURL2": "https://www.tmall.com" } ``` | 卡片消息：竖向二个按钮。两个按钮竖直按钮 |
@@ -91,9 +91,9 @@ Content-Type:application/json
 | sampleActionCard4 | ``` {   "title":"消息标题测试",   "text":"消息内容测试",   "actionTitle1":"第一个按钮的文本",   "actionURL1":"第一个按钮触发的url",   "actionTitle2":"第二个按钮的文本",   "actionURL2":"第二个按钮触发的url",   "actionTitle3":"第三个按钮的文本",   "actionURL3":"第三个按钮触发的url",   "actionTitle4":"第四个按钮的文本",   "actionURL4":"第四个按钮触发的url" } ``` | 卡片消息：竖向四个按钮。 |
 | sampleActionCard5 | ``` {   "title":"消息标题测试",   "text":"消息内容测试",   "actionTitle1":"第一个按钮的文本",   "actionURL1":"第一个按钮触发的url",   "actionTitle2":"第二个按钮的文本",   "actionURL2":"第二个按钮触发的url",   "actionTitle3":"第三个按钮的文本",   "actionURL3":"第三个按钮触发的url",   "actionTitle4":"第四个按钮的文本",   "actionURL4":"第四个按钮触发的url",   "actionTitle5":"第五个按钮的文本",   "actionURL5":"第五个按钮触发的url" } ``` | 卡片消息：竖向五个按钮。 |
 | sampleActionCard6 | ``` {   "title": "xxxx",   "text": "xxxx",   "buttonTitle1":"xxxxx",   "buttonUrl1":"xxxxx",   "buttonTitle2":"xxxxx",   "buttonUrl2":"xxxxx" } ``` | 卡片消息：横向二个按钮。横向按钮 |
-| 语音类型 | sampleAudio | ``` {   "mediaId": "@IR_P********nFkfhsisbf4A",   "duration":"xxxxx" } ``` | 语音消息：   - **mediaId**：通过[上传媒体文件](0644-upload-media-files.md)接口，获取`media_id`参数值。  **[!NOTE]**  支持ogg、amr格式。 - **duration**：语音消息时长，单位毫秒。   image |
-| 文件类型 | sampleFile | ``` {   "mediaId":"@lAz*********shRs5m2pRL",   "fileName":"表格.xlsx",   "fileType":"xlsx" } ``` | 文件消息：   - **mediaId**：通过[上传媒体文件](0644-upload-media-files.md)接口，获取`media_id`参数值。 - **fileName**：文件名称。 - **fileType**：文件类型。   **[!NOTE]**  文件类型，支持xlsx、pdf、zip、rar、doc、docx格式。  image |
-| 视频类型 | sampleVideo | ``` {   "duration":"999",   "videoMediaId":"$iQEL**********AXNSs6QPPAAABhKN2L3EEzTcTB84BFM7iCAAJomlt",   "videoType":"mp4",   "picMediaId":"$igE**********tAFzQUABtoAIYQBpAtR3SICqrQ7ZX0nEJzAKxUDzwAAAYSjdi2cBM02vwcACAAJomltCgQ"             } ``` | 视频消息：   - **duration**：语音消息时长，单位秒。 - **videoMediaId**：通过[上传媒体文件](0644-upload-media-files.md)接口，获取`media_id`参数值。 - **videoType**：视频类型，支持mp4格式。 - **picMediaId**：视频封面图，通过[上传媒体文件](0644-upload-media-files.md)接口，获取`media_id`参数值。 - **height**：视频展示高度，单位px。 - **width**：视频展示宽度，单位px。 |
+| 语音类型 | sampleAudio | ``` {   "mediaId": "@IR_P********nFkfhsisbf4A",   "duration":"xxxxx" } ``` | 语音消息：   - **mediaId**：通过[上传媒体文件](0643-upload-media-files.md)接口，获取`media_id`参数值。  **[!NOTE]**  支持ogg、amr格式。 - **duration**：语音消息时长，单位毫秒。   image |
+| 文件类型 | sampleFile | ``` {   "mediaId":"@lAz*********shRs5m2pRL",   "fileName":"表格.xlsx",   "fileType":"xlsx" } ``` | 文件消息：   - **mediaId**：通过[上传媒体文件](0643-upload-media-files.md)接口，获取`media_id`参数值。 - **fileName**：文件名称。 - **fileType**：文件类型。   **[!NOTE]**  文件类型，支持xlsx、pdf、zip、rar、doc、docx格式。  image |
+| 视频类型 | sampleVideo | ``` {   "duration":"999",   "videoMediaId":"$iQEL**********AXNSs6QPPAAABhKN2L3EEzTcTB84BFM7iCAAJomlt",   "videoType":"mp4",   "picMediaId":"$igE**********tAFzQUABtoAIYQBpAtR3SICqrQ7ZX0nEJzAKxUDzwAAAYSjdi2cBM02vwcACAAJomltCgQ"             } ``` | 视频消息：   - **duration**：语音消息时长，单位秒。 - **videoMediaId**：通过[上传媒体文件](0643-upload-media-files.md)接口，获取`media_id`参数值。 - **videoType**：视频类型，支持mp4格式。 - **picMediaId**：视频封面图，通过[上传媒体文件](0643-upload-media-files.md)接口，获取`media_id`参数值。 - **height**：视频展示高度，单位px。 - **width**：视频展示宽度，单位px。 |
 
 #### **Markdown支持的语法**
 
@@ -139,7 +139,7 @@ Content-Type:application/json
 >
 > webhook方式只支持在群聊会话。
 
-Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../01-XOnnmGCTbn-开发指南/0081-robot-reply-and-send-messages.md)和[创建自定义机器人](../01-XOnnmGCTbn-开发指南/0083-custom-bot-creation-and-installation.md)。
+Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../01-XOnnmGCTbn-开发指南/0080-robot-reply-and-send-messages.md)和[创建自定义机器人](../01-XOnnmGCTbn-开发指南/0083-custom-bot-creation-and-installation.md)。
 
 #### **文本text类型**
 
@@ -563,7 +563,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
 
 ### **相关内容**
 
-如果[创建企业内部应用机器人](../01-XOnnmGCTbn-开发指南/0078-configure-the-robot-application.md)时，消息接收模式选择了 HTTP模式，在机器人使用过程中，当机器人收到消息时，此时除了上述的消息体，此时还存在 HTTP header参数，格式如下：
+如果[创建企业内部应用机器人](../01-XOnnmGCTbn-开发指南/0081-configure-the-robot-application.md)时，消息接收模式选择了 HTTP模式，在机器人使用过程中，当机器人收到消息时，此时除了上述的消息体，此时还存在 HTTP header参数，格式如下：
 
 ```
 {

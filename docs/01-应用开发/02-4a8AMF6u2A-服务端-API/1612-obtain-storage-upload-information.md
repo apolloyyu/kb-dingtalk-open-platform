@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:59"
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
 > - 如果使用入参为spaceId字段，推荐使用本接口。
-> - 如果使用入参为dentryUuid或者Uuid字段，建议使用新版[获取文件上传信息](0670-obtain-file-upload-informations.md)接口。
+> - 如果使用入参为dentryUuid或者Uuid字段，建议使用新版[获取文件上传信息](0669-obtain-file-upload-informations.md)接口。
 
 ### 接口调用流程
 
@@ -239,7 +239,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 空间Id，调用[添加空间](0647-add-space.md)接口获取id参数值。 |
+| spaceId | String | 是 | 空间Id，调用[添加空间](0646-add-space.md)接口获取id参数值。 |
 
 ## Query参数
 

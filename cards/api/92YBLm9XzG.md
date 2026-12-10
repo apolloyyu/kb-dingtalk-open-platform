@@ -28,4 +28,4 @@ permissions: qyapi_project
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/obtain-the-teambition-enterprise-id
-updated_at: 2026-10-19 09:12:36
+updated_at: 2026-12-10 09:45:18

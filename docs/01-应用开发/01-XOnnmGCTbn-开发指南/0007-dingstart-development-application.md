@@ -27,7 +27,7 @@ updated_at: "2026-05-12 08:53:46"
   > **[!NOTE]**
   >
   > 网页应用的运行环境如果是鸿蒙系统，可参考[鸿蒙适配指南](0036-harmony-adaptation-guide.md)文档，在鸿蒙系统中接入钉钉JSAPI。
-- [开发酷应用](0044-coolapp-overview.md)
+- [开发酷应用](0076-coolapp-overview.md)
 - [开发机器人](0077-robot-application-overview.md)
 
 ## **监控应用**

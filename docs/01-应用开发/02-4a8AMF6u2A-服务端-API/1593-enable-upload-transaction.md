@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:39"
 >
 > - 浏览器可能会转义某些字符导致请求失败，调试时请使用curl或者代码模拟请求。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[获取文件上传信息](0670-obtain-file-upload-informations.md)和[提交文件](0671-submittal-file.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[获取文件上传信息](0669-obtain-file-upload-informations.md)和[提交文件](0670-submittal-file.md)接口，已接入用户不受影响。
 
 ## 权限
 

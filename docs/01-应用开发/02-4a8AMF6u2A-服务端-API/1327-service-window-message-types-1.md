@@ -92,7 +92,7 @@ updated_at: "2026-07-20 09:21:58"
 | 名称 | 类型 | 是否必填 | 示例值 | 说明 |
 | --- | --- | --- | --- | --- |
 | messageUrl | String | 是 | https://www.dingtalk.com/ | 消息链接。   - 最长500个字符 |
-| picUrl | String | 是 | @MOCK-123456 | 图片地址。   - 可以通过[上传媒体文件](0644-upload-media-files.md)接口获取 - 最长500个字符 |
+| picUrl | String | 是 | @MOCK-123456 | 图片地址。   - 可以通过[上传媒体文件](0643-upload-media-files.md)接口获取 - 最长500个字符 |
 | text | String | 是 | 欢迎查看链接消息内容. | 消息描述信息。   - 最长500个字符 |
 | title | String | 是 | 这是一条单发链接消息 | 消息标题。   - 最长128个字符 - 最短1个字符。 - 建议不超过100字符。 |
 

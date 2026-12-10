@@ -47,7 +47,7 @@ updated_at: "2026-06-02 19:00:12"
 | del\_useridlist | Array of String | 否 | userId列表。 |
 | add\_extidlist | Array of String | 否 | unionid列表，可通过[查询用户详情](0062-query-users-by-phone-number.md)接口获取。 |
 | del\_extidlist | Array of String | 否 | unionId列表，可通过[查询用户详情](0062-query-users-by-phone-number.md)接口获取。 |
-| icon | String | 否 | 群头像的mediaId，可通过[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |
+| icon | String | 否 | 群头像的mediaId，可通过[上传媒体文件](0643-upload-media-files.md)接口获取media\_id参数值。 |
 | managementOptions | Object | 否 | 群属性。 |
 | mentionAllAuthority | Integer | 否 | @all 使用范围。   - **0**（默认）：所有人可使用 - **1**：仅群主可@all |
 | showHistoryType | Integer | 否 | 新成员是否可查看100条历史消息。   - **1**：可查看 - **0**：不可查看   **[!NOTE]**    如果不传值，代表不可查看。 |

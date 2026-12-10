@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:39:00"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[提交文件](0671-submittal-file.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[提交文件](0670-submittal-file.md)接口，已接入用户不受影响。
 
 ### 接口调用步骤
 
@@ -237,7 +237,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 空间Id，调用[添加空间](0647-add-space.md)接口获取id参数值。 |
+| spaceId | String | 是 | 空间Id，调用[添加空间](0646-add-space.md)接口获取id参数值。 |
 
 ## Query参数
 
@@ -251,7 +251,7 @@ Content-Type:application/json
 | --- | --- | --- | --- |
 | uploadKey | String | 是 | 添加文件唯一标识，调用[获取文件上传信息](1612-obtain-storage-upload-information.md)接口获取uploadKey参数值。 |
 | name | String | 是 | 文件的名称，带后缀。命名有以下要求：   - 头尾不能包含空格，否则会自动去除 - 不能包含特殊字符，包括：制表符、\*、"、<、>、| - 不能以"."结尾 |
-| parentId | String | 是 | 父目录Id。根目录时，该参数是0，可调用[获取文件或文件夹列表](0661-get-a-list-of-files-or-folders.md)接口获取parentId参数值。 |
+| parentId | String | 是 | 父目录Id。根目录时，该参数是0，可调用[获取文件或文件夹列表](0660-get-a-list-of-files-or-folders.md)接口获取parentId参数值。 |
 | option | Object | 否 | 可选参数。 |
 | size | Long | 否 | 文件大小，单位Byte。 |
 | conflictStrategy | String | 否 | 文件名称冲突策略。   - **AUTO\_RENAME**：自动重命名，默认值 - **OVERWRITE**：覆盖 - **RETURN\_DENTRY\_IF\_EXISTS**：返回已存在文件 - **RETURN\_ERROR\_IF\_EXISTS**：文件已存在时报错 |

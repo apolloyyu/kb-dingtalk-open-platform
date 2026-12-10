@@ -55,7 +55,7 @@ updated_at: "2026-08-25 09:37:16"
 | user\_ids | String | 否 | 072\*\*\*\*\*,013\*\*\*\*\* | 群成员userid列表。  **[!NOTE]**  最多传999个。 |
 | subadmin\_ids | String | 否 | 072\*\*\*\*\*,013\*\*\*\*\* | 群管理员userid列表。 |
 | uuid | String | 否 | axcf\*-\*\*\*\*\*-\*\*\*\*\*-23da\* | 建群去重的业务ID，由接口调用方指定。  **[!NOTE]**  建议长度在64字符以内。 |
-| icon | String | 否 | @lADOADma\*\*\*\*\*QKA | 群头像，格式为`mediaId`。需要调用[上传媒体文件](0644-upload-media-files.md)接口上传群头像，获取mediaId。 |
+| icon | String | 否 | @lADOADma\*\*\*\*\*QKA | 群头像，格式为`mediaId`。需要调用[上传媒体文件](0643-upload-media-files.md)接口上传群头像，获取mediaId。 |
 | mention\_all\_authority | Number | 否 | 0 | @all 权限：   - **0**（默认）：所有人都可以@all - **1**：仅群主可@all |
 | show\_history\_type | Number | 否 | 0 | 新成员是否可查看聊天历史消息：   - **0**（默认）：不可以查看历史记录 - **1**：可以查看历史记录 |
 | validation\_type | Number | 否 | 0 | 入群是否需要验证：   - **0**（默认）：不验证入群 - **1**：入群验证 |

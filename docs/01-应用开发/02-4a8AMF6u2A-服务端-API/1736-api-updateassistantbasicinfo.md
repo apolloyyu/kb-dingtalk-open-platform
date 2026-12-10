@@ -68,7 +68,7 @@ Content-Type:application/json
 | name | String | 否 | AI 助理的名称。 |
 | description | String | 否 | AI 助理的描述。 |
 | instructions | String | 否 | 角色设定。 |
-| icon | String | 否 | 助理头像，采用钉钉多媒体文件标识符 Media ID 表示，调用[上传媒体文件](0644-upload-media-files.md)接口获取钉钉多媒体文件标识符 Media ID参数值。 |
+| icon | String | 否 | 助理头像，采用钉钉多媒体文件标识符 Media ID 表示，调用[上传媒体文件](0643-upload-media-files.md)接口获取钉钉多媒体文件标识符 Media ID参数值。 |
 | welcomeContent | String | 否 | 欢迎语。 |
 | recommendPrompts | Array of String | 否 | 推荐问法。 |
 | fallbackContent | String | 否 | 兜底回复。 |

@@ -19,14 +19,14 @@
 - 52 ← [获取开发者权限](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)（开发指南）
 - 51 ← [获取部门用户userid列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0064-query-the-list-of-department-userids.md)（服务端 API）
 - 48 ← [获取部门列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0081-user-management-acquires-the-list-departments.md)（服务端 API）
-- 43 ← [获取节点](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0635-get-knowledge-base-acquisition-node.md)（服务端 API）
-- 43 ← [上传媒体文件](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0644-upload-media-files.md)（服务端 API）
-- 42 ← [概述](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0554-dingtalk-document-overview.md)（服务端 API）
-- 40 ← [获取所有工作表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0596-obtain-all-worksheets.md)（服务端 API）
+- 43 ← [获取节点](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0634-get-knowledge-base-acquisition-node.md)（服务端 API）
+- 43 ← [上传媒体文件](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0643-upload-media-files.md)（服务端 API）
+- 42 ← [概述](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0694-dingtalk-document-overview.md)（服务端 API）
+- 40 ← [获取所有工作表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0595-obtain-all-worksheets.md)（服务端 API）
 - 38 ← [获取企业授权信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0041-obtains-the-basic-information-of-an-enterprise.md)（服务端 API）
 - 37 ← [获取用户通讯录个人信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0053-dingtalk-retrieve-user-information.md)（服务端 API）
-- 37 ← [添加空间](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0647-add-space.md)（服务端 API）
-- 34 ← [获取文件或文件夹列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0661-get-a-list-of-files-or-folders.md)（服务端 API）
+- 37 ← [添加空间](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0646-add-space.md)（服务端 API）
+- 34 ← [获取文件或文件夹列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0660-get-a-list-of-files-or-folders.md)（服务端 API）
 - 30 ← [获取部门列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1256-obtains-the-department-node-list.md)（服务端 API）
 - 28 ← [发起审批实例](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0498-create-an-approval-instance.md)（服务端 API）
 - 26 ← [dd.canIUse](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0478-dd-caniuse.md)（客户端 JSAPI）
@@ -39,21 +39,21 @@
 - 21 ← [创建连接器](../docs/02-连接平台/02-XdgyZifJkr-我的连接/0010-create-connector.md)（我的连接）
 - 20 ← [客户端SDK介绍](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0031-webapp-read-before-development.md)（开发指南）
 - 19 ← [获取审批实例ID列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0502-obtain-an-approval-list-of-instance-ids.md)（服务端 API）
-- 19 ← [获取文件上传信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0670-obtain-file-upload-informations.md)（服务端 API）
+- 19 ← [获取文件上传信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0669-obtain-file-upload-informations.md)（服务端 API）
 - 19 ← [查询服务号列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0812-query-service-number-list.md)（服务端 API）
 - 19 ← [创建群](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1496-create-a-scene-group-v2.md)（服务端 API）
 - 18 ← [创建视频会议](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0403-create-a-video-conference.md)（服务端 API）
-- 18 ← [获取空间列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0620-queries-a-space-list.md)（服务端 API）
+- 18 ← [获取空间列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0619-queries-a-space-list.md)（服务端 API）
 - 18 ← [技术支持](../docs/01-应用开发/07-TjCzIgfQs3-平台服务/0066-ngliko.md)（平台服务）
 - 17 ← [获取审批钉盘空间信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0503-obtains-the-information-about-approval-nail-disk.md)（服务端 API）
-- 17 ← [根据 dentryUuid 获取 spaceId](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0668-api-getdentryidbyuuid.md)（服务端 API）
-- 17 ← [添加权限](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0677-add-permissions-file.md)（服务端 API）
+- 17 ← [根据 dentryUuid 获取 spaceId](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0667-api-getdentryidbyuuid.md)（服务端 API）
+- 17 ← [添加权限](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0676-add-permissions-file.md)（服务端 API）
 - 17 ← [事件订阅总览](../docs/01-应用开发/04-LFcRvVD08N-事件订阅/0002-org-event-overview.md)（事件订阅）
 - 17 ← [配置事件推送方式](../docs/01-应用开发/04-LFcRvVD08N-事件订阅/0003-configure-stream-push.md)（事件订阅）
-- 16 ← [配置企业机器人](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0078-configure-the-robot-application.md)（开发指南）
+- 16 ← [配置企业机器人](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0081-configure-the-robot-application.md)（开发指南）
 - 16 ← [查询日程列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0258-query-an-event-list.md)（服务端 API）
-- 16 ← [创建知识库文档](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0632-create-team-space-document.md)（服务端 API）
-- 16 ← [提交文件](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0671-submittal-file.md)（服务端 API）
+- 16 ← [创建知识库文档](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0631-create-team-space-document.md)（服务端 API）
+- 16 ← [提交文件](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0670-submittal-file.md)（服务端 API）
 - 16 ← [创建钉钉客联钉外账号](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1857-create-bc-account-association.md)（服务端 API）
 - 15 ← [获取第三方企业应用的suiteAccessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0035-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md)（服务端 API）
 - 15 ← [获取角色列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0088-obtains-a-list-of-enterprise-roles.md)（服务端 API）
@@ -77,7 +77,7 @@
 - 12 ← [发布应用](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0018-publish-dingtalk-application.md)（开发指南）
 - 12 ← [根据手机号查询用户](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0062-query-users-by-phone-number.md)（服务端 API）
 - 12 ← [获取数据表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0464-api-notable-getsheet.md)（服务端 API）
-- 12 ← [搜索文件](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0616-search-for-files.md)（服务端 API）
+- 12 ← [搜索文件](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0615-search-for-files.md)（服务端 API）
 - 12 ← [创建卡片](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0777-interface-for-creating-a-card-instance.md)（服务端 API）
 - 12 ← [注册卡片回调地址](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0783-register-card-callback-address.md)（服务端 API）
 - 12 ← [获取人员列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1232-obtains-a-list-of-home-school-user-identities.md)（服务端 API）
@@ -87,7 +87,7 @@
 - 11 ← [获取实例ID列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0314-api-getinstanceidlist-v2.md)（服务端 API）
 - 11 ← [查询会议室分组列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0452-query-meeting-rooms-groups.md)（服务端 API）
 - 11 ← [获取模板code](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0512-obtain-the-template-code.md)（服务端 API）
-- 11 ← [获取知识库列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0625-get-knowledge-base-list.md)（服务端 API）
+- 11 ← [获取知识库列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0624-get-knowledge-base-list.md)（服务端 API）
 - 11 ← [常见问题](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0787-faq-card.md)（服务端 API）
 - 11 ← [查询项目](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1024-query-enterprise-all-projects.md)（服务端 API）
 - 11 ← [创建自由任务](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1059-create-a-free-task.md)（服务端 API）

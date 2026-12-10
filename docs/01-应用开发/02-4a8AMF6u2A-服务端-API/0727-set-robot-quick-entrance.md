@@ -44,7 +44,7 @@ updated_at: "2026-06-05 13:49:11"
 | pcUrl | String | 否 | pc端会话快捷入口跳转链接。 |
 | mobileUrl | String | 否 | 手机端快捷入口跳转链接。 |
 | name | String | 是 | 快捷入口的名称，支持国际化形式，如`{"en_US":"test123","zh_CN":"测试123"}`。 |
-| icon | String | 是 | 快捷入口的图标id，可通过调用[上传媒体文件](0644-upload-media-files.md)接口获取参数字段`mediaId`。 |
+| icon | String | 是 | 快捷入口的图标id，可通过调用[上传媒体文件](0643-upload-media-files.md)接口获取参数字段`mediaId`。 |
 
 ### 请求示例
 

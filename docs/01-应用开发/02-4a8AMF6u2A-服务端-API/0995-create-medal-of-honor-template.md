@@ -62,8 +62,8 @@ updated_at: "2026-06-04 19:10:41"
 | userId | String | 是 | 创建荣誉勋章模板的管理员所在组织的userId信息。    需要主管理员角色或者子管理员角色。 |
 | medalName | String | 是 | 荣誉勋章名称。     - 最大长度10字符 。 - 不支持表情图标等。 |
 | medalDesc | String | 是 | 荣誉勋章描述。     - 最大长度30字符 。 - 不支持表情图标等。 |
-| medalMediaId | String | 是 | 荣誉勋章图片，可调用[上传媒体文件](0644-upload-media-files.md)接口获取出参`media_id`参数字段。     - 图片尺寸 900\*900，不超过1M，支持PNG 。 - 图片请使用钉钉媒体资源标识符media\_id。 |
-| avatarFrameMediaId | String | 是 | 头像挂件，可调用[上传媒体文件](0644-upload-media-files.md)接口获取出参`media_id`参数字段。     - 图片尺寸 240\*240，不超过1M，支持PNG。 - 图片请使用钉钉媒体资源标识符media\_id。 |
+| medalMediaId | String | 是 | 荣誉勋章图片，可调用[上传媒体文件](0643-upload-media-files.md)接口获取出参`media_id`参数字段。     - 图片尺寸 900\*900，不超过1M，支持PNG 。 - 图片请使用钉钉媒体资源标识符media\_id。 |
+| avatarFrameMediaId | String | 是 | 头像挂件，可调用[上传媒体文件](0643-upload-media-files.md)接口获取出参`media_id`参数字段。     - 图片尺寸 240\*240，不超过1M，支持PNG。 - 图片请使用钉钉媒体资源标识符media\_id。 |
 | defaultBgColor | String | 是 | 背景颜色:   - #FFFBB4 - #FFE7BC - #FFDAF4 - #DAF6A8 - #E4D7FF - #BFDFFF - #B9F2D6       仅以上颜色可选。 |
 
 ### 请求示例

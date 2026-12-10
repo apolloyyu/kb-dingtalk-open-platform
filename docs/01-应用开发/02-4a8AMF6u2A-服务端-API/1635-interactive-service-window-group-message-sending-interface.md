@@ -56,7 +56,7 @@ updated_at: "2026-08-25 09:39:20"
 | unionid | String | 是 | jYdrJoCmTo0iE | 服务号的unionid，可通过[查询服务号列表](0812-query-service-number-list.md)接口获取。 |
 | media\_id | String | 否 | P16mHftLYX8iE | 消息卡片素材id。  **[!NOTE]**  当参数msg\_type为news\_card、image类型时，该参数为必填项。 |
 | is\_to\_all | Boolean | 是 | false | 是否群发给组织下所有人：   - **true**：是 - **false**：否 |
-| msg\_type | String | 是 | text | 消息类型：   - **text**：文本类型，文本内容填在text\_content字段中 - **news\_card**：消息卡片，可以通过[查询图文卡片列表](0824-query-message-card-list.md)接口获取media\_id - **image**：图片类型，可以通过[上传媒体文件](0644-upload-media-files.md)接口获media\_id - **markdown**：markdown消息，需要设置msg\_body中markdown对象的相关参数 - **action\_card**：action\_card卡片消息，需要设置msg\_body中action\_card对象的相关参数 - **single\_news\_card**：新样式的消息卡片，可通过[上传媒体文件](0644-upload-media-files.md)接口获取，只支持发送一个文章   **[!NOTE]**  当你使用 markdown 或 action\_card 类型时，推荐图片比例为 16:9。如果不使用该比例，则图片可能显示不完整。 |
+| msg\_type | String | 是 | text | 消息类型：   - **text**：文本类型，文本内容填在text\_content字段中 - **news\_card**：消息卡片，可以通过[查询图文卡片列表](0824-query-message-card-list.md)接口获取media\_id - **image**：图片类型，可以通过[上传媒体文件](0643-upload-media-files.md)接口获media\_id - **markdown**：markdown消息，需要设置msg\_body中markdown对象的相关参数 - **action\_card**：action\_card卡片消息，需要设置msg\_body中action\_card对象的相关参数 - **single\_news\_card**：新样式的消息卡片，可通过[上传媒体文件](0643-upload-media-files.md)接口获取，只支持发送一个文章   **[!NOTE]**  当你使用 markdown 或 action\_card 类型时，推荐图片比例为 16:9。如果不使用该比例，则图片可能显示不完整。 |
 | text\_content | String | 否 | hello | 文本内容，当msg\_type为text时有效。 |
 | uuid | String | 是 | 48566508-3f35 | 调用时填写随机生成的UUID，防止消息重复发送。 |
 | userid\_list | String | 否 | user1,user2 | 接收者的用户userid列表，列表最大长度1000。 |

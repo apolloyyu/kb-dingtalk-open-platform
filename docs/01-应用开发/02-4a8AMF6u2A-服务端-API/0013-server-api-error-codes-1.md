@@ -2172,8 +2172,8 @@ updated_at: "2026-11-27 18:11:57"
 | 34007 | 发送者不在会话中 | 发送者不在会话中。检查下发送者是否在会话id中。可通过[查询群成员](0747-query-group-members.md)接口查看。 |  |
 | 34008 | 图片不能为空 | 图片不能为空。如果发的是图片消息，检查下图片是否为空。 |  |
 | 34009 | 链接内容不能为空 | 链接内容不能为空。检查下messageUrl字段是否为空。 |  |
-| 34010 | 文件不能为空 | 文件不能为空。检查下media\_id字段是否为空。可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |  |
-| 34011 | 音频文件不能为空 | 音频文件不能为空。检查下media\_id字段是否为空。可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |  |
+| 34010 | 文件不能为空 | 文件不能为空。检查下media\_id字段是否为空。可通过[上传媒体文件](0643-upload-media-files.md)接口获取。 |  |
+| 34011 | 音频文件不能为空 | 音频文件不能为空。检查下media\_id字段是否为空。可通过[上传媒体文件](0643-upload-media-files.md)接口获取。 |  |
 | 34012 | 找不到发送者的企业 | 找不到发送者的企业。检查下发送者是否是真实的。可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |  |
 | 34013 | 找不到群会话对象 | 找不到群会话对象。检查下chatid是否真实存在。可通过[查询群信息](0736-obtain-a-group-session.md)接口查看。 |  |
 | 34014 | 会话消息的json结构无效或不完整 | 会话消息的json结构无效或不完整。检查下消息的json格式是否正确，json的key对应msgtype的value值。 |  |
@@ -2209,7 +2209,7 @@ updated_at: "2026-11-27 18:11:57"
 | 400056 | 回调访问设备失败 | 回调访问设备失败。无。 |  |
 | 400057 | 回调访问设备不存在 | 回调访问设备不存在。无。 |  |
 | 40006 | 不合法的文件大小 | 不合法的文件大小。检查下文件大小，image类型最大1MB，file类型最大10MB，voice类型最大2MB。 |  |
-| 40007 | 不合法的媒体文件id | 不合法的媒体文件id。检查下mediaId是否为空，是否真实存在。可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |  |
+| 40007 | 不合法的媒体文件id | 不合法的媒体文件id。检查下mediaId是否为空，是否真实存在。可通过[上传媒体文件](0643-upload-media-files.md)接口获取。 |  |
 | 40008 | 不合法的消息类型 | 不合法的消息类型。检查下msgtype是否为空，确保它在开放平台定义的几种类型里，msgtype请参考[消息通知类型](0772-message-types-and-data-format.md)。 |  |
 | 40009 | 不合法的部门id | 不合法的部门id。检查下部门id是否为空，是否为数字且大于0。可通过[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口查看。 |  |
 | 40010 | 不合法的父部门id | 不合法的父部门id。检查父部门id是否为一个数字。可通过[获取指定用户的所有父部门列表](0084-queries-the-list-of-all-parent-departments-of-a-user.md)或[获取指定部门的所有父部门列表](0083-query-the-list-of-all-parent-departments-of-a-department.md)接口获取。 |  |
@@ -2274,13 +2274,13 @@ updated_at: "2026-11-27 18:11:57"
 | 41003 | 缺少refresh\_token参数 | 缺少refresh\_token参数。检查下refresh\_token是否为空。 |  |
 | 41004 | 缺少secret参数 | 检查下secret参数是否为空。检查下secret参数是否为空。 |  |
 | 41005 | 缺少多媒体文件数据 | 缺少多媒体文件数据。无。 |  |
-| 41006 | 缺少media\_id参数 | 缺少media\_id参数。检查下media\_id参数是否为空。可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |  |
+| 41006 | 缺少media\_id参数 | 缺少media\_id参数。检查下media\_id参数是否为空。可通过[上传媒体文件](0643-upload-media-files.md)接口获取。 |  |
 | 41007 | 无效的ssocode | 无效的ssocode。sso的永久授权code无效，检查下是否为空，可参见[获取微应用后台免登的access\_token](1461-obtain-the-ssotoken-for-micro-application-background-logon-free.md)。 |  |
 | 41008 | 缺少oauth | 缺少oauth。无。 |  |
 | 41009 | 缺少UserID | 缺少UserID。检查下UserID是否为空。 |  |
 | 41010 | 缺少url | 缺少url。检查下url是否为空。 |  |
 | 41011 | 缺少agentid | 缺少agentid。检查下agentid是否为空。 |  |
-| 41012 | 缺少应用头像mediaid | 缺少应用头像mediaid。检查下mediaid是否为空。可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |  |
+| 41012 | 缺少应用头像mediaid | 缺少应用头像mediaid。检查下mediaid是否为空。可通过[上传媒体文件](0643-upload-media-files.md)接口获取。 |  |
 | 41013 | 缺少应用名字 | 缺少应用名字。检查应用名字是否为空。 |  |
 | 41014 | 缺少应用描述 | 缺少应用描述。检查应用描述是否为空。 |  |
 | 41015 | 缺少JSON参数 | 缺少JSON参数。检查JSON参数是否为空。 |  |
@@ -2346,7 +2346,7 @@ updated_at: "2026-11-27 18:11:57"
 | 43007 | 需要授权 | 需要授权。该接口需要access\_token才能调用。 |  |
 | 43008 | 参数需要multipart类型 | 参数需要multipart类型。检查提交参数中的ENCTYPE是否是multipart类型。 |  |
 | 43009 | post参数需要json类型 | post参数需要json类型。请检查post参数数据是否是json类型。 |  |
-| 44001 | 多媒体文件为空 | 多媒体文件为空。请检查多媒体文件数据是否为空。可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |  |
+| 44001 | 多媒体文件为空 | 多媒体文件为空。请检查多媒体文件数据是否为空。可通过[上传媒体文件](0643-upload-media-files.md)接口获取。 |  |
 | 44002 | POST的数据包为空 | POST的数据包为空。请检查POST的数据包是否为空。 |  |
 | 44003 | 图文消息内容为空 | 图文消息内容为空。请检查图文消息参数是否为空。 |  |
 | 44004 | 文本消息内容为空 | 文本消息内容为空。请检查文本消息参数是否为空 |  |

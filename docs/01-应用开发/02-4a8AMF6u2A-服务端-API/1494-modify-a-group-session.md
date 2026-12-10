@@ -57,7 +57,7 @@ updated_at: "2026-08-25 09:37:14"
 | del\_useridlist | String[] | 否 | ["userid1","userid2"] | 删除的成员列表，可通过[根据手机号查询用户](0062-query-users-by-phone-number.md)接口获取userId。 |
 | add\_extidlist | String[] | 否 | ["userid1","userid2"] | 添加的外部联系人成员列表。 |
 | del\_extidlist | String[] | 否 | ["userid1","userid2"] | 删除的外部联系人成员列表。 |
-| icon | String | 否 | @mediaId | 群头像的mediaId，可通过[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |
+| icon | String | 否 | @mediaId | 群头像的mediaId，可通过[上传媒体文件](0643-upload-media-files.md)接口获取media\_id参数值。 |
 | searchable | Number | 否 | 0 | 群是否可以被搜索。   - **0**（默认）：不可搜索 - **1**：可搜索 |
 | validationType | Number | 否 | 0 | 入群是否需要验证。   - **0**（默认）：不验证 - **1**：入群验证 |
 | mentionAllAuthority | Number | 否 | 0 | @all 使用范围。   - **0**（默认）：所有人可使用 - **1**：仅群主可@all |

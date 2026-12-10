@@ -66,7 +66,7 @@ updated_at: "2026-11-30 16:21:24"
 | init\_password | String | 否 | init\_password220 | 钉钉企业账号的初始密码，初始密码至少8个字符。  **[!NOTE]**   - 不能全是字母或者数字。 - 仅支持钉钉企业账号更新该字段，SSO企业账号暂不支持 - 建议不要携带手机号、邮箱、链接等联系信息，避免短信被运营商管控拦截。 |
 | send\_password\_to\_user | Boolean | 否 | false | 发送账密，默认值false：   - **false**：不发送 - **true**：发送   **[!NOTE]**   - 该参数为**true**时，`init_password`参数必填，否则不会发送。 - 发送时，会通过员工手机号发送短消息或个人邮箱发送电子邮件。 - 仅支持钉钉企业账号设置该字段，SSO企业账号暂不支持。 |
 | exclusive\_mobile | String | 否 | 150xxxxxxx | 企业账号手机号。 |
-| avatarMediaId | String | 否 | @lALPDfmVUw19YdrNA-jNA-g | 更新本组织企业账号时可指定头像MediaId，只支持jpg/png格式，可调用[上传媒体文件](0644-upload-media-files.md)接口获取。  **[!NOTE]**  支持自建企业账号和 SSO 企业账号 |
+| avatarMediaId | String | 否 | @lALPDfmVUw19YdrNA-jNA-g | 更新本组织企业账号时可指定头像MediaId，只支持jpg/png格式，可调用[上传媒体文件](0643-upload-media-files.md)接口获取。  **[!NOTE]**  支持自建企业账号和 SSO 企业账号 |
 | nickname | String | 否 | 昵称 | 企业账号的昵称。  **[!NOTE]**  支持自建企业账号和 SSO 企业账号 |
 | dept\_position\_list | DeptPosition[] | 否 |  | 部门内任职信息。 |
 | extension\_i18n | Json | 否 | {"爱好":  {"zh\_ CN":  "旅游",  "en\_ US":  "travel",  "aJP":"旅  行"} | 扩展属性的国际化值。 |

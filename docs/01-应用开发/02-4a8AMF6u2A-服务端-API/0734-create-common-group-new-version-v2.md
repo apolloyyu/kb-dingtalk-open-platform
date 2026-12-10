@@ -43,7 +43,7 @@ updated_at: "2026-09-17 09:36:40"
 | useridlist | Array of String | 是 | 用户的StaffId。 |
 | conversationTag | Long | 否 | 会话类型标记：   - **2**：内部群 |
 | extidlist | Array of String | 否 | 外部联系人 |
-| icon | String | 否 | 群头像，需要传递mediaId，可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |
+| icon | String | 否 | 群头像，需要传递mediaId，可通过[上传媒体文件](0643-upload-media-files.md)接口获取。 |
 | managementOptions | Object | 否 | 创建群其他属性 |
 | mentionAllAuthority | Integer | 否 | @all 使用范围。   - **0**（默认）：所有人可使用 - **1**：仅群主可@all |
 | showHistoryType | Integer | 否 | 新成员是否可查看100条历史消息，如果不传值，代表不可查看。   - **1**：可查看 - **0**：不可查看 |

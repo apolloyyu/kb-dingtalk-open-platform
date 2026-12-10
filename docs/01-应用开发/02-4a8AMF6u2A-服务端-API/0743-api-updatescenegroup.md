@@ -41,7 +41,7 @@ updated_at: "2026-06-10 18:24:31"
 | --- | --- | --- | --- |
 | open\_conversation\_id | String | 是 | 群ID，调用[创建场景群](0742-create-a-scene-group.md)接口获取open\_conversation\_id参数值。 |
 | title | String | 否 | 群名称，最长不超过30字符，建议长度在10字符以内。 |
-| icon | String | 否 | 群头像，通过[上传媒体文件](0644-upload-media-files.md)接口上传头像后获取mediaId。 |
+| icon | String | 否 | 群头像，通过[上传媒体文件](0643-upload-media-files.md)接口上传头像后获取mediaId。 |
 | owner\_user\_id | String | 否 | 群主userId。 |
 | owner\_union\_id | String | 否 | 群主unionId。 |
 | management\_options | Object | 否 | 属性配置。 |

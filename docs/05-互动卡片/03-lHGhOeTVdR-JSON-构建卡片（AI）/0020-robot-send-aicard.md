@@ -34,7 +34,7 @@ updated_at: "2026-10-29 11:52:27"
     > 若未添加权限点，接口会返回 `403 Forbidden.AccessDenied.AccessTokenPermissionDenied`，`requiredScopes`为 `["AICard.Instance.Write"]`。的错误提示。
 - **SDK准备**：下载钉钉服务端SDK，详情参见[服务端SDK下载](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0002-download-the-server-side-sdk.md)，支持Java/Python/Go等多语言。
 - **创建内部群**：创建一个钉钉内部群，并获取**群的** `openConversationId`，例如 `cidXXXX==`。
-- **机器人入群**：参考[配置企业机器人](../../01-应用开发/01-XOnnmGCTbn-开发指南/0078-configure-the-robot-application.md)完成机器人创建，并[添加机器人入群](../../01-应用开发/01-XOnnmGCTbn-开发指南/0079-add-robot-to-group.md)。
+- **机器人入群**：参考[配置企业机器人](../../01-应用开发/01-XOnnmGCTbn-开发指南/0081-configure-the-robot-application.md)完成机器人创建，并[添加机器人入群](../../01-应用开发/01-XOnnmGCTbn-开发指南/0078-add-robot-to-group.md)。
 - **获取应用AccessToken**：获取应用[Client ID](../../01-应用开发/01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#7d9825efaadw7)（原appKey）和[Client Secret](../../01-应用开发/01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#7d9825efaadw7)（原appSecret）参数，并执行以下命令获取应用AccessToken：
 
   ```

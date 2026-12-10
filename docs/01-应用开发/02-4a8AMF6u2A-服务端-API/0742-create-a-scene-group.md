@@ -38,7 +38,7 @@ updated_at: "2026-09-17 09:36:41"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | title | String | 是 | 群名称，最长不超过30字符，建议长度在10字符以内。 |
-| icon | String | 否 | 群头像，调用[上传媒体文件](0644-upload-media-files.md)接口上传头像后获取mediaId。 |
+| icon | String | 否 | 群头像，调用[上传媒体文件](0643-upload-media-files.md)接口上传头像后获取mediaId。 |
 | template\_id | String | 是 | 群模板ID，登录[开发者后台 > 开放能力 > 场景群 > 群模板](https://open-dev.dingtalk.com/fe/im?spm=ding_open_doc.document.0.0.704e5d03QQBnaX#/group/list)查看id。 |
 | owner\_user\_id | String | 是 | 群主userId。 |
 | user\_ids | Array of String | 否 | 群成员userId列表，一次性添加群成员userId列表最多100个。 |

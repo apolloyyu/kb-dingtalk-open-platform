@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:54"
 >
 > - 新老接口中的ID不兼容, 不支持混用。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[添加权限](0677-add-permissions-file.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[添加权限](0676-add-permissions-file.md)接口，已接入用户不受影响。
 
 ## **接口介绍**
 
@@ -72,7 +72,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 空间Id，调用[添加空间](0647-add-space.md)接口获取id参数值。 |
+| spaceId | String | 是 | 空间Id，调用[添加空间](0646-add-space.md)接口获取id参数值。 |
 | dentryId | String | 是 | 文件或者文件夹Id。  **[!NOTE]**  如果对整个空间授权，该参数值传0。 |
 
 ## Query参数

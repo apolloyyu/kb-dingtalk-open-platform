@@ -23,5 +23,5 @@
 | 正文与 docs/06-专属版客户端插件/02-sakFIe9HDV-Android-插件/0009-extension-points-overview.md 完全重复 | 2 | 0.00 |
 | 正文与 docs/07-数据资产/01-fIz0pQ6X4y-平台介绍/0013-basic-construction-teaching.md 完全重复 | 1 | 0.00 |
 | 正文与 docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0764-extendmodal-1.md 完全重复 | 1 | 0.00 |
-| 正文与 docs/01-应用开发/01-XOnnmGCTbn-开发指南/0046-group-chat-coolapp-access-robot-app.md 完全重复 | 1 | 0.00 |
+| 正文与 docs/01-应用开发/01-XOnnmGCTbn-开发指南/0045-group-chat-coolapp-access-robot-app.md 完全重复 | 1 | 0.00 |
 | 正文与 docs/07-数据资产/01-fIz0pQ6X4y-平台介绍/0012-interactive-large-screen-overview.md 完全重复 | 1 | 0.00 |

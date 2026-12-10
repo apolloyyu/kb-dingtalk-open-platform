@@ -48,7 +48,7 @@ updated_at: "2026-08-27 14:14:50"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| media\_id | String | 是 | @lATOCLhLfc46kUl8zlUmRlM | 音频的mediaId，调用[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。  **[!IMPORTANT]**  目前只接受 ogg 或 amr 格式的音频。 |
+| media\_id | String | 是 | @lATOCLhLfc46kUl8zlUmRlM | 音频的mediaId，调用[上传媒体文件](0643-upload-media-files.md)接口获取media\_id参数值。  **[!IMPORTANT]**  目前只接受 ogg 或 amr 格式的音频。 |
 
 ## 返回参数
 

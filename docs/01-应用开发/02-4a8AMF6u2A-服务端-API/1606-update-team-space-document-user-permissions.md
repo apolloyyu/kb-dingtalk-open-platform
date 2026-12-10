@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:51"
 >
 > - 新老接口中的ID不兼容, 不支持混用。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[修改权限](0679-modify-permissions-file.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[修改权限](0678-modify-permissions-file.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -63,7 +63,7 @@ Content-Type:application/json
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | workspaceId | String | 是 | 知识库ID，调用[新建知识库](1596-create-a-team-space.md)接口或者[查询用户有权限的知识库列表](1598-querying-the-list-of-user-team-spaces.md)接口获取的workspaceId字段值。 |
-| nodeId | String | 是 | 知识库文档ID，通过[创建知识库文档](0632-create-team-space-document.md)接口获取nodeId参数值。 |
+| nodeId | String | 是 | 知识库文档ID，通过[创建知识库文档](0631-create-team-space-document.md)接口获取nodeId参数值。 |
 
 ## Body参数
 

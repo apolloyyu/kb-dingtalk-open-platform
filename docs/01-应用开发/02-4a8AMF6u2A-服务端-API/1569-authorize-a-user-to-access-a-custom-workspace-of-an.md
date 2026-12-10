@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:16"
 >
 > - 浏览器可能会转义某些字符导致请求失败，调试时请使用curl或者代码模拟请求。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[添加权限](0677-add-permissions-file.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[添加权限](0676-add-permissions-file.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -46,7 +46,7 @@ updated_at: "2026-08-25 09:38:16"
 | --- | --- | --- | --- | --- |
 | access\_token | String | 是 | 6d1bxxxx | 调用该接口的应用凭证。   - 企业内部应用可通过[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)接口获取。 - 第三方企业应用可通过[服务商获取第三方应用授权企业的access\_token](1458-obtain-isvapp-token.md)接口获取。 |
 | agent\_id | String | 否 | 123 | 应用的AgentId。   - 企业内部应用可以在[开发者后台](https://open-dev.dingtalk.com/)的应用详情页获取。 - 第三方企业应用可以调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取。 |
-| domain | String | 是 | aa | 企业内部调用时传入，授权访问该domain的自定义空间，该值来自[添加空间](0647-add-space.md)接口参数。 |
+| domain | String | 是 | aa | 企业内部调用时传入，授权访问该domain的自定义空间，该值来自[添加空间](0646-add-space.md)接口参数。 |
 | type | String | 是 | add | 权限类型：   - **add**：上传 - **download**：下载 - **delete**：删除 |
 | userid | String | 是 | user123 | 授权的企业用户userid。 |
 | path | String | 否 | /test | 授权访问的路径，如授权访问所有文件传“/”。  例如授权访问/doc文件夹传“/doc/” ，需要使用utf-8 urlEncode。  **[!NOTE]**  type为add时必须传递。 |

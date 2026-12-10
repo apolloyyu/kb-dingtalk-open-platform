@@ -42,7 +42,7 @@ updated_at: "2026-06-03 11:44:57"
 | opUnionId | String | 是 | 操作人的unionId，该用户必须是拥有**应用管理权限**的管理员，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
 | name | String | 是 | 应用名称。 |
 | desc | String | 是 | 应用描述。 |
-| icon | String | 否 | 应用图标media，调用[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |
+| icon | String | 否 | 应用图标media，调用[上传媒体文件](0643-upload-media-files.md)接口获取media\_id参数值。 |
 | homepageLink | String | 否 | 应用首页地址。  **[!NOTE]**     - 当`developType`=0，即创建企业内部H5微应用，该参数必传。 - 当`developType`=1，即创建企业内部小程序，该参数无需透传。 |
 | pcHomepageLink | String | 否 | 应用PC端地址。 |
 | ompLink | String | 否 | 应用管理后台地址。 |

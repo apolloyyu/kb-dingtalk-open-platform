@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:38:27"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[获取文件上传信息](0670-obtain-file-upload-informations.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[获取文件上传信息](0669-obtain-file-upload-informations.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -52,7 +52,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 钉盘空间ID，调用[获取空间列表](0620-queries-a-space-list.md)接口获取spaceId参数值。 |
+| spaceId | String | 是 | 钉盘空间ID，调用[获取空间列表](0619-queries-a-space-list.md)接口获取spaceId参数值。 |
 | parentId | String | 是 | 父目录ID。  **[!NOTE]**  根目录时传**0**。 |
 
 ## Query参数

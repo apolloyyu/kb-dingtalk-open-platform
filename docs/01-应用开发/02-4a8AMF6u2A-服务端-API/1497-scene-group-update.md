@@ -52,7 +52,7 @@ updated_at: "2026-08-25 09:37:16"
 | open\_conversation\_id | String | 是 | cidt\*\*\*\*\*Xa4K10w== | 群ID，调用[创建群](1496-create-a-scene-group-v2.md)接口获取`open_conversation_id`参数值。 |
 | title | String | 否 | 测试群 | 群名称。  **[!NOTE]**  最长不超过30字符，建议长度在10字符以内。 |
 | owner\_user\_id | String | 否 | 072\*\*\*\*\* | 群主的userId。 |
-| icon | String | 否 | @lADOADma\*\*\*\*\*QKA | 群头像，格式为`mediaId`，调用[上传媒体文件](0644-upload-media-files.md)接口获取mediaId参数值。 |
+| icon | String | 否 | @lADOADma\*\*\*\*\*QKA | 群头像，格式为`mediaId`，调用[上传媒体文件](0643-upload-media-files.md)接口获取mediaId参数值。 |
 | mention\_all\_authority | Number | 否 | 0 | @all 权限（此参数非必填）：   - **0 (默认)**：所有人可@all - **1**：仅群主可@all |
 | show\_history\_type | Number | 否 | 0 | 新成员是否可查看聊天历史消息（此参数非必填）：   - **0 (默认)**：不可以 - **1**：可以 |
 | validation\_type | Number | 否 | 0 | 入群验证（此参数非必填）：   - **0 (默认)**：不需要验证 - **1**：入群验证 |

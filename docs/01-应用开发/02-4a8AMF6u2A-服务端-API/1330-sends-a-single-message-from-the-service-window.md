@@ -73,7 +73,7 @@ updated_at: "2026-06-04 19:12:01"
 | title | String | 是 | 使用独立跳转ActionCard样式时的按钮的标题，最长20个字符。 |
 | actionUrl | String | 是 | 使用独立跳转ActionCard样式时的跳转链接。 |
 | image | Object | 否 | 图片信息。 |
-| mediaId | String | 否 | 图片media\_id，可调用[上传媒体文件](0644-upload-media-files.md)接口获取。 |
+| mediaId | String | 否 | 图片media\_id，可调用[上传媒体文件](0643-upload-media-files.md)接口获取。 |
 | bizId | String | 否 | 可选参数，API调用方标识，仅用于定制调用方场景。 |
 | accountId | String | 否 | 服务窗账号id，[自建服务窗应用](1328-self-built-service-window-application.md)调用时不需要传此参数。  非自建服务窗应用需要传此参数，此参数可以通过[获取企业下服务窗列表](1331-queries-the-list-of-services-under-an-enterprise.md)接口获得。 |
 

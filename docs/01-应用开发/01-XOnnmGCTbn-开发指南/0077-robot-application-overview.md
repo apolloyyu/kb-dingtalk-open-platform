@@ -28,7 +28,7 @@ updated_at: "2026-06-30 09:01:07"
 
 | **类型** | **是否支持群聊** | **是否支持单聊** | **创建方式** |
 | --- | --- | --- | --- |
-| 企业机器人 | ✅（内部群） | ✅ | [配置企业机器人](0078-configure-the-robot-application.md) |
+| 企业机器人 | ✅（内部群） | ✅ | [配置企业机器人](0081-configure-the-robot-application.md) |
 | 第三方企业应用-机器人 | ✅（内部群） | ✅ | [第三方企业机器人](0082-third-party-enterprise-robots.md) |
 | 自定义机器人 | ✅（外部群&&内部群） | ❌ | [创建自定义机器人](0083-custom-bot-creation-and-installation.md) |
 | 群模板机器人 | ✅（内部群） | ❌ | [创建群模板机器人](0094-creation-and-installation-of-swarm-template-robots.md) |

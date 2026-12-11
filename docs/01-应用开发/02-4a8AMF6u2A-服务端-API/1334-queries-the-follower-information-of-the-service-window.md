@@ -33,14 +33,14 @@ updated_at: "2026-06-05 15:36:42"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | userId | String | 否 | 关注服务窗用户的userId，可调用[批量获取关注服务窗用户信息](1333-obtains-the-follower-information-from-the-service-window.md)获得userId参数值。  **[!NOTE]**     - 服务窗应用场景下，该参数必填，不能使用unionId。 - 非服务窗应用场景下，该参数和unionId任选其一。 |
-| unionId | String | 否 | 关注服务窗用户的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取获取。  **[!NOTE]**     - 服务窗应用场景下，该参数不传。 - 非服务窗应用场景下，该参数和unionId任选其一。 |
+| unionId | String | 否 | 关注服务窗用户的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取获取。  **[!NOTE]**     - 服务窗应用场景下，该参数不传。 - 非服务窗应用场景下，该参数和unionId任选其一。 |
 | accountId | String | 否 | 服务窗账号ID，通过[获取企业下服务窗列表](1331-queries-the-list-of-services-under-an-enterprise.md)接口获得。  **[!NOTE]**     - 服务窗应用场景下，该参数不传，否则会报错非法请求。 - 非服务窗应用场景下，该参数必填，否则会报错非法服务窗账号。 |
 
 ### 请求示例

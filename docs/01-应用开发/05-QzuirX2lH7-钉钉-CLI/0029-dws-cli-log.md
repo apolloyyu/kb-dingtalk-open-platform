@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "钉钉 CLI"
 breadcrumb: "更新日志"
 doc_id: "JqaPUpyWXl"
-updated_at: "2026-11-27 13:40:12"
+updated_at: "2026-12-11 10:58:37"
 ---
 
 > Source: https://open.dingtalk.com/document/development/dws-cli-log
 > Path: 应用开发 / 钉钉 CLI / 更新日志
-> Updated: 2026-11-27 13:40:12
+> Updated: 2026-12-11 10:58:37
 
 # 更新日志
 
@@ -40,6 +40,57 @@ dws upgrade --list
 - 钉钉 CLI 每周发布更新，开发者可扫描下方二维码加入"**dws 开源沟通群**"获取最新动态。
 
   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/6160536871/p1094200.png)
+
+## **2026-****12-10**
+
+### **更新说明**
+
+本周重点：**会议邀请事件**和**宜搭个人事件**可直接监听，并修复了**群聊引用消息解密**等问题；另有会议事件字段兼容性变更，升级前请确认。建议通过 `dws upgrade` 升级到最新版[v1.0.72](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/tag/v1.0.72)。
+
+### 新增功能
+
+#### **会议邀请可直接监听**
+
+会议邀请事件可以让程序实时收到发给当前用户的会议邀请，并直接拿到入会所需的信息，不用轮询日历。
+
+- 使用 `dws event +listen-meeting-invited` 订阅，等价于 `dws event consume user_meeting_invited --flatten`；
+- 监听结果包含会议 `room_id`、邀请时间 `invite_time`、可选的邀请人昵称 `inviter_nick_name`，以及 MeetingSDK 凭据 `sdk_app_id`、`sdk_app_uid`、`sdk_expire_time`、`sdk_token`；
+- `sdk_token` 属敏感凭证且默认输出：请直接把标准输出交给入会进程，不要落盘或转发；服务端未签发凭据时，整个 `sdk_*` 组不出现；
+- `corp_id` 可能为空，因为邀请也可能发给会议组织之外的成员；仅出现在日历里的邀请不会触发该事件；
+- 钉钉语音通话邀请仍使用 `user_voip_call_receive_invite`。
+
+#### **宜搭个人事件一次订阅**
+
+宜搭个人事件可以一次订阅审批任务、审批单和普通表单的 10 类事件，覆盖审批任务的创建、完成、转交，审批单的发起、抄送、完成，以及表单记录的创建、编辑、删除和评论。
+
+- 示例：`dws event +listen-yida --duration 10m`
+- 相关命令：`dws event list --category yida` 查看事件目录，`dws event schema` 查询字段，`dws event consume` 按事件码监听。
+
+### **体验优化**
+
+#### **其他体验优化**
+
+- **临时凭证可直接校验**
+
+  使用 `dws --token "$TOKEN" auth status` 可以在不写入本机配置的前提下验证临时凭证：验证通过返回已认证，并区分“认证被拒”“无法判断”和“未验证”三种情况；该命令不会保存或刷新临时凭证，适合 CI 和临时排查。
+- **单聊消息发送支持直接使用成员 ID**
+
+  `dws chat +messages-send --as user --user <成员ID>` 现在可以直接传普通成员 ID 发送单聊，不用先换成 openDingTalkId；原有 openDingTalkId 传参方式保留。
+
+#### **兼容性说明（行为变更）**
+
+- **会议参会人入会事件字段调整**
+
+  `user_meeting_member_joined` 的事件结果不再包含 `member.user_id` 和 `member.corp_id`，`member` 只保留必填的 `join_time` 和可选的 `nick_name`。会议所属组织请从顶层 `corp_id` 读取；需要识别入会成员时使用 `member.nick_name`。调整后，会议组织之外的成员入会也会正常投递，不再被丢弃。
+
+### **问题优化**
+
+- **群聊引用消息可正常解密**
+
+  快捷指令、智能读取和原生聊天命令在读取群聊时会解密被引用的消息；个别引用仍无法读取时按消息逐条报告，不影响其余内容返回。
+- **白板追加写入校验与上传错误提示**
+
+  白板追加内容时按已提交的修订校验，避免并发修改下写错位置；涉及 OSS 的错误会给出可读提示，遇到 403 时提示检查授权配置。
 
 ## **2026-****11-26**
 

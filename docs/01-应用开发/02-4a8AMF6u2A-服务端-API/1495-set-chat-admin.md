@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:37:15"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[批量设置企业群管理员](0738-batch-setup-group-administrator.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[批量设置企业群管理员](0740-batch-setup-group-administrator.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -50,7 +50,7 @@ updated_at: "2026-08-25 09:37:15"
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | chatid | String | 是 | chat14432xxxx | 群会话ID，可通过[创建群](1493-session-management-creates-groups.md)接口获取chatid参数值。 |
-| userids | String | 是 | userid1 | 群成员userId，可通过[根据手机号查询用户](0062-query-users-by-phone-number.md)接口获取userId参数值。 |
+| userids | String | 是 | userid1 | 群成员userId，可通过[根据手机号查询用户](0061-query-users-by-phone-number.md)接口获取userId参数值。 |
 | role | Number | 是 | 2 | - **2**：添加为管理员。 - **3**：删除该管理员。 |
 
 ## 返回参数

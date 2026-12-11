@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:37:14"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[更新群会话](0735-api-updategroup.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[更新群会话](0737-api-updategroup.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -51,13 +51,13 @@ updated_at: "2026-08-25 09:37:14"
 | --- | --- | --- | --- | --- |
 | chatid | String | 是 | chatxxxx | 群会话ID。   - 仅支持通过调用服务端[创建群](1493-session-management-creates-groups.md)接口获取的chatid参数值。 - 不支持通过调用前端JSAPI获取的chatid。 |
 | name | String | 否 | 全员群。 | 群名称，长度限制为1~20个字符。 |
-| owner | String | 否 | 04201724372xxxx | 群主的userId，可通过[根据手机号查询用户](0062-query-users-by-phone-number.md)接口获取userId。  **[!NOTE]**  该员工必须为会话**useridlist**的成员之一。 |
+| owner | String | 否 | 04201724372xxxx | 群主的userId，可通过[根据手机号查询用户](0061-query-users-by-phone-number.md)接口获取userId。  **[!NOTE]**  该员工必须为会话**useridlist**的成员之一。 |
 | ownerType | String | 否 | emp | 群主类型。   - **emp**：企业员工 - **ext**：外部联系人 |
-| add\_useridlist | String[] | 否 | ["userid1","userid2"] | 添加的群成员列表，每次最多支持40人，群人数上限为1000。  可通过[根据手机号查询用户](0062-query-users-by-phone-number.md)接口获取userId。 |
-| del\_useridlist | String[] | 否 | ["userid1","userid2"] | 删除的成员列表，可通过[根据手机号查询用户](0062-query-users-by-phone-number.md)接口获取userId。 |
+| add\_useridlist | String[] | 否 | ["userid1","userid2"] | 添加的群成员列表，每次最多支持40人，群人数上限为1000。  可通过[根据手机号查询用户](0061-query-users-by-phone-number.md)接口获取userId。 |
+| del\_useridlist | String[] | 否 | ["userid1","userid2"] | 删除的成员列表，可通过[根据手机号查询用户](0061-query-users-by-phone-number.md)接口获取userId。 |
 | add\_extidlist | String[] | 否 | ["userid1","userid2"] | 添加的外部联系人成员列表。 |
 | del\_extidlist | String[] | 否 | ["userid1","userid2"] | 删除的外部联系人成员列表。 |
-| icon | String | 否 | @mediaId | 群头像的mediaId，可通过[上传媒体文件](0643-upload-media-files.md)接口获取media\_id参数值。 |
+| icon | String | 否 | @mediaId | 群头像的mediaId，可通过[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |
 | searchable | Number | 否 | 0 | 群是否可以被搜索。   - **0**（默认）：不可搜索 - **1**：可搜索 |
 | validationType | Number | 否 | 0 | 入群是否需要验证。   - **0**（默认）：不验证 - **1**：入群验证 |
 | mentionAllAuthority | Number | 否 | 0 | @all 使用范围。   - **0**（默认）：所有人可使用 - **1**：仅群主可@all |

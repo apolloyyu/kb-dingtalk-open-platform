@@ -60,8 +60,8 @@ updated_at: "2026-08-04 09:07:31"
 **关键参数**：
 
 - `updateCardDataByKey`：设为`true`为增量更新，设为`false`，为全量覆盖（默认）。
-- 非 String 类型属性填写参考：：[API 卡片数据的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0786-instructions-for-filling-in-api-card-data.md)。
-- `userIdType` 字段填写参考：[卡片数据与参数配置-userIdType 字段的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0787-faq-card.md#8607bdd785avq)。
+- 非 String 类型属性填写参考：：[API 卡片数据的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0785-instructions-for-filling-in-api-card-data.md)。
+- `userIdType` 字段填写参考：[卡片数据与参数配置-userIdType 字段的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0786-faq-card.md#8607bdd785avq)。
 
 **代码实例**：
 
@@ -158,8 +158,8 @@ public class Sample {
 **关键参数**：
 
 - `updatePrivateDataByKey`：设为 `true` 为增量更新，`false` 为全量覆盖（默认）
-- 非 String 类型属性填写参考：：[API 卡片数据的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0786-instructions-for-filling-in-api-card-data.md)。
-- `userIdType` 字段填写参考：[卡片数据与参数配置-userIdType 字段的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0787-faq-card.md#8607bdd785avq)。
+- 非 String 类型属性填写参考：：[API 卡片数据的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0785-instructions-for-filling-in-api-card-data.md)。
+- `userIdType` 字段填写参考：[卡片数据与参数配置-userIdType 字段的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0786-faq-card.md#8607bdd785avq)。
 
 **代码实例**：
 
@@ -262,8 +262,8 @@ public class Sample {
 
 - `updateCardDataByKey`：控制公有数据更新方式。
 - `updatePrivateDataByKey`：控制私有数据更新方式。
-- 非 String 类型属性填写参考：：[API 卡片数据的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0786-instructions-for-filling-in-api-card-data.md)。
-- `userIdType` 字段填写参考：[卡片数据与参数配置-userIdType 字段的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0787-faq-card.md#8607bdd785avq)。
+- 非 String 类型属性填写参考：：[API 卡片数据的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0785-instructions-for-filling-in-api-card-data.md)。
+- `userIdType` 字段填写参考：[卡片数据与参数配置-userIdType 字段的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0786-faq-card.md#8607bdd785avq)。
 
 **代码实例**：
 

@@ -35,8 +35,8 @@ updated_at: "2026-07-22 16:25:11"
 
 ## 步骤一：获取access\_token
 
-- 企业内部应用可通过[获取企业内部应用的accessToken](../02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)接口获取。
-- 第三方企业应用可通过[获取第三方应用授权企业的accessToken](../02-4a8AMF6u2A-服务端-API/0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。
+- 企业内部应用可通过[获取企业内部应用的accessToken](../02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)接口获取。
+- 第三方企业应用可通过[获取第三方应用授权企业的accessToken](../02-4a8AMF6u2A-服务端-API/0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。
 
 > **[!IMPORTANT]**
 >

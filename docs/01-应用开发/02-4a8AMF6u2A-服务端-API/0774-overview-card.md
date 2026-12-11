@@ -105,12 +105,12 @@ updated_at: "2026-10-26 09:07:34"
 | [创建卡片](0777-interface-for-creating-a-card-instance.md) | 调用本接口创建卡片实例，可以设置卡片的基本数据、设置动态数据源、卡片所在场域等内容。 | 新版 |
 | [投放卡片](0778-delivery-card-interface.md) | 调用本接口实现多个指定场域的卡片投放。 | 新版 |
 | [更新卡片](0779-interactive-card-update-interface.md) | 调用本接口实现更新卡片。 | 新版 |
-| [创建并投放卡片](0780-create-and-deliver-cards.md) | 调用本接口，可以创建卡片实例，并将卡片投放至多个指定场域。 | 新版 |
-| [关闭吊顶卡片](0781-api-closetopcard.md) | 调用本接口可关闭通过卡片投放接口投放的吊顶卡片。 | 新版 |
-| [AI卡片流式更新](0782-api-streamingupdate.md) | 通过本接口持续更新的内容，在客户端会呈现一种打字机效果。 | 新版 |
-| [注册卡片回调地址](0783-register-card-callback-address.md) | 调用本接口注册卡片回调地址。 | 新版 |
-| [新增或者更新卡片的场域信息](0785-add-field-interface.md) | 调用本接口新增或者更新卡片实例的场域信息。 | 新版 |
-| [卡片平台模板复制](0784-api-copytemplate.md) | 调用本接口，根据模板ID复制模板。 | 新版 |
+| [创建并投放卡片](0787-create-and-deliver-cards.md) | 调用本接口，可以创建卡片实例，并将卡片投放至多个指定场域。 | 新版 |
+| [关闭吊顶卡片](0780-api-closetopcard.md) | 调用本接口可关闭通过卡片投放接口投放的吊顶卡片。 | 新版 |
+| [AI卡片流式更新](0781-api-streamingupdate.md) | 通过本接口持续更新的内容，在客户端会呈现一种打字机效果。 | 新版 |
+| [注册卡片回调地址](0782-register-card-callback-address.md) | 调用本接口注册卡片回调地址。 | 新版 |
+| [新增或者更新卡片的场域信息](0784-add-field-interface.md) | 调用本接口新增或者更新卡片实例的场域信息。 | 新版 |
+| [卡片平台模板复制](0783-api-copytemplate.md) | 调用本接口，根据模板ID复制模板。 | 新版 |
 
 ### **AI 卡片**
 

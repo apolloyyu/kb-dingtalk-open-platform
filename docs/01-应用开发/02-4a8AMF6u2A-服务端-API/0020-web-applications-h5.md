@@ -68,7 +68,7 @@ updated_at: "2026-09-10 14:32:59"
 
 - 需要[获取开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
 - 企业需要完成[产品方案商](../07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)入驻。
-- 创建[第三方企业应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
+- 创建[第三方企业应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
 - 参考[配置网页应用](../01-XOnnmGCTbn-开发指南/0032-configure-web-application.md)说明，完成**应用首页地址**和**PC端首页地址**的配置。
 
   > **[!NOTE]**
@@ -102,8 +102,8 @@ updated_at: "2026-09-10 14:32:59"
    ```
 3. 调用下方接口，获取应用访问凭证：
 
-   1. 企业内部应用：通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。
-   2. 第三方企业应用：通过调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。
+   1. 企业内部应用：通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。
+   2. 第三方企业应用：通过调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。
 4. 根据免登授权码 code 和 应用 AccessToken，调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口，获取免登用户信息，包括用户userId、用户unionId等信息。
 
 ## **体验示例（Demo）**

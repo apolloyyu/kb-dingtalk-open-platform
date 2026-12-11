@@ -25,7 +25,7 @@ updated_at: "2026-06-30 09:00:40"
 
 ## **操作步骤**
 
-1. 参考[应用创建与配置](0023-create-application.md)，创建一个企业内部应用。
+1. 参考[应用创建与配置](0007-create-application.md)，创建一个企业内部应用。
 2. 在应用详情页，单击**应用能力** > **添加应用能力**，选择网页应用。
 
    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0421872871/p973620.png)

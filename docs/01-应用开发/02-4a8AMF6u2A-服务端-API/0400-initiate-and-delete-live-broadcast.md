@@ -110,7 +110,7 @@ HR部门在培训系统中安排在线培训课程，但仍需在钉钉中手动
 
 在实施方案前，需满足以下条件：
 
-- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 - **权限要求**：拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `Live.Common.Write`（直播通用写权限）
@@ -124,7 +124,7 @@ HR部门在培训系统中安排在线培训课程，但仍需在钉钉中手动
 
 步骤二：申请接口权限，申请直播相关接口权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
 
 步骤四：调用直播相关API：
 
@@ -162,7 +162,7 @@ HR部门在培训系统中安排在线培训课程，但仍需在钉钉中手动
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public void getAccessToken() throws Exception {

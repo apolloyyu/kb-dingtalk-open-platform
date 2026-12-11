@@ -57,7 +57,7 @@ updated_at: "2026-08-27 14:19:26"
 | msg\_key | String | 是 | sampleLink | 消息类型。  链接消息类型为：sampleLink。 |
 | text | String | 是 | 消息内容测试 | 消息描述，建议500字符以内。 |
 | title | String | 是 | sampleLink消息测试 | 消息标题，建议100字符以内。 |
-| picUrl | String | 是 | @lADOADmaWMzazQKA | 图片media\_id，可通过[上传媒体文件](0643-upload-media-files.md)获取。 |
+| picUrl | String | 是 | @lADOADmaWMzazQKA | 图片media\_id，可通过[上传媒体文件](0644-upload-media-files.md)获取。 |
 | messageUrl | String | 是 | http://dingtalk.com | 消息点击链接地址，当发送消息为小程序时支持小程序跳转链接。 |
 
 ## markdown消息（sampleMarkdown）

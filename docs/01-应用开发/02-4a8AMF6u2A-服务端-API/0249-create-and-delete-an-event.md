@@ -105,7 +105,7 @@ updated_at: "2026-09-23 12:04:33"
 
 在实施方案前，需满足以下条件：
 
-- 应用准备：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+- 应用准备：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 - 权限要求：拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `Calendar.Event.Write`（日历应用中日程写权限）
@@ -119,14 +119,14 @@ updated_at: "2026-09-23 12:04:33"
 
 步骤二：申请接口权限，申请日程相关接口的权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)，调用接口时，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)，调用接口时，通过accessToken鉴权调用者身份。
 
 步骤四：调用服务端日程相关API：
 
-1. 调用服务端API-[创建日程](0254-create-schedule.md)接口，进行创建日程。获取日程`id`。
-2. 根据日程`id`，调用服务端API-[修改日程](0256-modify-event.md)接口，进行日程信息修改。
-3. 根据日程`id`，调用服务端API-[查询单个日程详情](0257-query-details-about-an-event.md)接口，获取日程详情信息。
-4. 根据日程`id`，调用服务端API-[删除日程](0255-delete-event.md)接口，删除创建的日程。
+1. 调用服务端API-[创建日程](0251-create-schedule.md)接口，进行创建日程。获取日程`id`。
+2. 根据日程`id`，调用服务端API-[修改日程](0253-modify-event.md)接口，进行日程信息修改。
+3. 根据日程`id`，调用服务端API-[查询单个日程详情](0254-query-details-about-an-event.md)接口，获取日程详情信息。
+4. 根据日程`id`，调用服务端API-[删除日程](0252-delete-event.md)接口，删除创建的日程。
 
 ## **实施步骤**
 
@@ -155,7 +155,7 @@ updated_at: "2026-09-23 12:04:33"
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public String getAccessToken() {
@@ -184,7 +184,7 @@ public String getAccessToken() {
 
 ### **步骤四：核心API调用**
 
-1. **创建日程**：调用服务端API-[创建日程](0254-create-schedule.md)接口，将自有系统的会议、任务等事件创建到钉钉日历，并获取日程`id`。
+1. **创建日程**：调用服务端API-[创建日程](0251-create-schedule.md)接口，将自有系统的会议、任务等事件创建到钉钉日历，并获取日程`id`。
 
    ```
    public void createCalendar() throws Exception {
@@ -295,7 +295,7 @@ public String getAccessToken() {
        }
    }
    ```
-2. **查询日程详情**：根据日程`id`，调用服务端API-[查询单个日程详情](0257-query-details-about-an-event.md)接口，获取指定日程的完整信息。
+2. **查询日程详情**：根据日程`id`，调用服务端API-[查询单个日程详情](0254-query-details-about-an-event.md)接口，获取指定日程的完整信息。
 
    ```
     public void calendarInfo() throws Exception {
@@ -326,7 +326,7 @@ public String getAccessToken() {
            }
        }
    ```
-3. **修改日程**：根据日程`id`，调用服务端API-[修改日程](0256-modify-event.md)接口，更新已有日程的时间、参与者、描述等信息。
+3. **修改日程**：根据日程`id`，调用服务端API-[修改日程](0253-modify-event.md)接口，更新已有日程的时间、参与者、描述等信息。
 
    ```
    public void  updateCalendar() throws Exception {
@@ -396,7 +396,7 @@ public String getAccessToken() {
            }
        }
    ```
-4. **删除日程**：根据日程`id`，调用服务端API-[删除日程](0255-delete-event.md)接口，移除不再需要的日程。
+4. **删除日程**：根据日程`id`，调用服务端API-[删除日程](0252-delete-event.md)接口，移除不再需要的日程。
 
    > **[!NOTE]**
    >

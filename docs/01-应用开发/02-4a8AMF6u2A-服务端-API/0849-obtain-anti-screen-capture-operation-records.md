@@ -44,7 +44,7 @@ updated_at: "2026-06-04 19:10:01"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 
@@ -56,7 +56,7 @@ updated_at: "2026-06-04 19:10:01"
 | endTime | Long | 否 | 结束时间，时间戳，单位毫秒。      默认当前时间。 |
 | pageSize | Integer | 是 | 分页大小。      最大值100。 |
 | pageNumber | Long | 是 | 起始页。      默认从1开始。 |
-| userId | String | 否 | 用户userId信息，可调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取userId。 |
+| userId | String | 否 | 用户userId信息，可调用[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取userId。 |
 
 ### 请求示例
 

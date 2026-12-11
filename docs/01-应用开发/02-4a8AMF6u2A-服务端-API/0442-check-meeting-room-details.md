@@ -31,7 +31,7 @@ updated_at: "2026-11-27 18:12:23"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
@@ -43,7 +43,7 @@ updated_at: "2026-11-27 18:12:23"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取获取。 |
+| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取获取。 |
 
 ### 请求示例
 
@@ -468,7 +468,7 @@ namespace AlibabaCloud.SDK.Sample
 | deviceUnionIds | Array of String | UnionId列表。 |
 | reservationAuthority | Object | roomStatus部分权限时，设置的会议室预定权限。 |
 | authorizedMembers | Array | 有权限的成员列表。 |
-| memberId | String | 成员的id，memberType设置   - **人员**：成员unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取 - **部门**：部门id，dept\_id，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
+| memberId | String | 成员的id，memberType设置   - **人员**：成员unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取 - **部门**：部门id，dept\_id，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 | memberType | String | 成员的类型，类型：   - **人员**：user - **部门**：dept |
 | memberName | String | 成员的名称：   - **人员**：人员昵称 - **部门**：部门名称 |
 | enableCycleReservation | Boolean | 会议室是否支持循环周期预定：   - **true**：是 - **false**：否 |

@@ -37,14 +37,14 @@ updated_at: "2026-06-01 16:10:32"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | agentId | Long | 是 | 授权企业安装三方应用时的agentId，可调用[获取企业开通应用后的授权信息](0044-obtains-the-authorization-information-after-the-enterprise-activates-the-application-1.md)接口获取agentId参数值。 |
-| userId | String | 是 | 授权企业管理员userId，可调用[获取管理员列表](0067-query-the-administrator-list.md)接口获取userid参数值。 |
+| userId | String | 是 | 授权企业管理员userId，可调用[获取管理员列表](0066-query-the-administrator-list.md)接口获取userid参数值。 |
 
 ### 请求示例
 

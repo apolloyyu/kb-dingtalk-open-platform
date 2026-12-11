@@ -33,15 +33,15 @@ updated_at: "2026-06-01 16:50:45"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| delUserIds | Array of String | 否 | 移除的员工userId列表，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| delUserIds | Array of String | 否 | 移除的员工userId列表，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | deviceIds | Array of String | 否 | 加密后的考勤机设备ID列表，字符串数组，可调用[查询考勤机信息](0225-query-attendance-machine-information.md)接口获取deviceId参数值。 |
-| addUserIds | Array of String | 否 | 新增的员工userId列表，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| addUserIds | Array of String | 否 | 新增的员工userId列表，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | devIds | Array of Long | 否 | 考勤机设备ID列表，Long数组，可调用[查询设备列表](0977-intelligent-hardware-list-query.md)接口获取device\_id参数值。 |
 | delDeptIds | Array of Long | 否 | 删除的部门id列表，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 | addDeptIds | Array of Long | 否 | 新增的部门id列表，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |

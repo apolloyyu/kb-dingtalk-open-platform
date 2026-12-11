@@ -41,7 +41,7 @@ updated_at: "2026-06-04 19:12:01"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -73,7 +73,7 @@ updated_at: "2026-06-04 19:12:01"
 | title | String | 是 | 使用独立跳转ActionCard样式时的按钮的标题，最长20个字符。 |
 | actionUrl | String | 是 | 使用独立跳转ActionCard样式时的跳转链接。 |
 | image | Object | 否 | 图片信息。 |
-| mediaId | String | 否 | 图片media\_id，可调用[上传媒体文件](0643-upload-media-files.md)接口获取。 |
+| mediaId | String | 否 | 图片media\_id，可调用[上传媒体文件](0644-upload-media-files.md)接口获取。 |
 | bizId | String | 否 | 可选参数，API调用方标识，仅用于定制调用方场景。 |
 | accountId | String | 否 | 服务窗账号id，[自建服务窗应用](1328-self-built-service-window-application.md)调用时不需要传此参数。  非自建服务窗应用需要传此参数，此参数可以通过[获取企业下服务窗列表](1331-queries-the-list-of-services-under-an-enterprise.md)接口获得。 |
 

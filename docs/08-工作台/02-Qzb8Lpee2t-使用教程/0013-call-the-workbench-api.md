@@ -117,8 +117,8 @@ API Token是由钉钉开放平台颁发，用来调用钉钉开放平台提供�
 1. 添加接口调用权限。应用创建后默认只开放登录和消息通知接口的调用权限，您需要根据开发需要，添加对应的接口使用权限。
 2. 获取应用的access\_token。access\_token相当于是身份凭证。调用接口时，通过access\_token来鉴权调用者身份。
 
-   - 企业内部应用请参考[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)。
-   - 第三方企业应用请参考[获取第三方应用授权企业的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)。
+   - 企业内部应用请参考[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)。
+   - 第三方企业应用请参考[获取第三方应用授权企业的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)。
 
      ![调用流程](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5025515361/p132205.png)
 

@@ -22,7 +22,7 @@ updated_at: "2026-09-23 11:54:14"
 
 接口调用步骤如下：
 
-步骤一：调用[获取文件上传信息](0669-obtain-file-upload-informations.md)接口，获取上传文件需要的信息。
+步骤一：调用[获取文件上传信息](0671-obtain-file-upload-informations.md)接口，获取上传文件需要的信息。
 
 步骤二：使用OSS的header加签方式上传文件，参考示例：
 
@@ -185,8 +185,8 @@ fs.createReadStream('/Users/dengxian.ldx/temp/test/a.txt').pipe(request(options)
 
 > **[!NOTE]**
 >
-> - 存储空间类型为USER时，空间拥有权限的用户都有操作权限，其他员工调用[添加权限](0676-add-permissions-file.md)接口进行授权。
-> - 存储空间类型为APP时，任何人操作都需要调用[添加权限](0676-add-permissions-file.md)接口进行授权。
+> - 存储空间类型为USER时，空间拥有权限的用户都有操作权限，其他员工调用[添加权限](0677-add-permissions-file.md)接口进行授权。
+> - 存储空间类型为APP时，任何人操作都需要调用[添加权限](0677-add-permissions-file.md)接口进行授权。
 
 ## 请求
 
@@ -203,25 +203,25 @@ fs.createReadStream('/Users/dengxian.ldx/temp/test/a.txt').pipe(request(options)
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| parentDentryUuid | String | 是 | 父节点dentryUuid，可调用[搜索文件](0615-search-for-files.md)或[获取 dentryUuid 信息](0666-api-getuuidbydentryid.md)接口，获取返回参数`dentryUuid`字段。    如果是空间根目录，填空间根目录的dentryUuid。 |
+| parentDentryUuid | String | 是 | 父节点dentryUuid，可调用[搜索文件](0616-search-for-files.md)或[获取 dentryUuid 信息](0667-api-getuuidbydentryid.md)接口，获取返回参数`dentryUuid`字段。    如果是空间根目录，填空间根目录的dentryUuid。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| uploadKey | String | 是 | 添加文件唯一标识，调用[获取文件上传信息](0669-obtain-file-upload-informations.md)接口获取uploadKey参数值。 |
+| uploadKey | String | 是 | 添加文件唯一标识，调用[获取文件上传信息](0671-obtain-file-upload-informations.md)接口获取uploadKey参数值。 |
 | name | String | 是 | 文件的名称，带后缀。命名有以下要求：   - 头尾不能包含空格，否则会自动去除 - 不能包含特殊字符，包括：制表符、\*、"、<、>、| - 不能以"."结尾 |
 | option | Object | 否 | 可选参数。 |
 | size | Long | 否 | 默认文件大小，单位:Byte。  **[!NOTE]**  如果此字段不为空，企业存储系统会校验文件实际大小是否和此字段是否一致，不一致会报错 |

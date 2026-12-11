@@ -33,16 +33,16 @@ updated_at: "2026-06-03 11:44:57"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| opUnionId | String | 是 | 操作人的unionId，该用户必须是拥有**应用管理权限**的管理员，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| opUnionId | String | 是 | 操作人的unionId，该用户必须是拥有**应用管理权限**的管理员，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | name | String | 是 | 应用名称。 |
 | desc | String | 是 | 应用描述。 |
-| icon | String | 否 | 应用图标media，调用[上传媒体文件](0643-upload-media-files.md)接口获取media\_id参数值。 |
+| icon | String | 否 | 应用图标media，调用[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |
 | homepageLink | String | 否 | 应用首页地址。  **[!NOTE]**     - 当`developType`=0，即创建企业内部H5微应用，该参数必传。 - 当`developType`=1，即创建企业内部小程序，该参数无需透传。 |
 | pcHomepageLink | String | 否 | 应用PC端地址。 |
 | ompLink | String | 否 | 应用管理后台地址。 |

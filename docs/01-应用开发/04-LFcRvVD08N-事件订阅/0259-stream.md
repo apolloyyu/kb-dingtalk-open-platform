@@ -22,7 +22,7 @@ Stream 模式是钉钉开放平台推荐使用的事件订阅方式，使用 Str
 
 1. 所在钉钉组织[入驻产品方案商](../07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)。
 2. 拥有所在钉钉组织的[开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-3. 拥有所在钉钉组织的[第三方企业应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+3. 拥有所在钉钉组织的[第三方企业应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 4. 拥有访问公网的运行环境。
 
 ## **订阅流程**

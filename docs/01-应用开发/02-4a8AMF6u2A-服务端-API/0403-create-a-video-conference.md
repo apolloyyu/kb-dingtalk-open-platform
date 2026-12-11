@@ -33,15 +33,15 @@ updated_at: "2026-06-02 09:18:05"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 会议发起人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| userId | String | 是 | 会议发起人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | confTitle | String | 是 | 预约会议标题。标题最大长度限制不允许超过50。超过50字符时会被截断。超过256字符时调用接口会失败。 |
-| inviteUserIds | Array of String | 否 | 邀请参会人员unionId列表，可调用[查询用户详情](0055-query-user-details.md)接口获取。    要求是会议发起人当前所在企业内的同事。 |
+| inviteUserIds | Array of String | 否 | 邀请参会人员unionId列表，可调用[查询用户详情](0075-query-user-details.md)接口获取。    要求是会议发起人当前所在企业内的同事。 |
 | inviteCaller | Boolean | 否 | 是否邀请主叫。   - true：邀请，默认值。 - false：不邀请 |
 
 ### 请求示例

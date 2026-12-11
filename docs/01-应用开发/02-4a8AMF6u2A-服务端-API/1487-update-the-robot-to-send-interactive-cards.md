@@ -67,7 +67,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Body参数
 
@@ -85,7 +85,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 描述 |
 | --- | --- | --- |
-| processQueryKey | String | 加密消息id，根据此id可查询消息已读状态和撤回消息，请参考[查询企业机器人群聊消息用户已读状态](0722-chatbot-queries-the-read-status-of-a-message.md)和[企业机器人撤回内部群消息](0725-enterprise-chatbot-withdraws-internal-group-messages.md)。 |
+| processQueryKey | String | 加密消息id，根据此id可查询消息已读状态和撤回消息，请参考[查询企业机器人群聊消息用户已读状态](0727-chatbot-queries-the-read-status-of-a-message.md)和[企业机器人撤回内部群消息](0730-enterprise-chatbot-withdraws-internal-group-messages.md)。 |
 
 ## 示例
 

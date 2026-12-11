@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:37:22"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[发送DING消息](0712-robot-sends-nail-message.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[发送DING消息](0717-robot-sends-nail-message.md)接口，已接入用户不受影响。
 
 ### 接口调用流程
 
@@ -65,7 +65,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ## Body参数
 

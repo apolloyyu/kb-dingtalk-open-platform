@@ -894,4 +894,4 @@ func main() {
 
 ## **相关文档**
 
-- [创建并投放卡片](0780-create-and-deliver-cards.md)
+- [创建并投放卡片](0787-create-and-deliver-cards.md)

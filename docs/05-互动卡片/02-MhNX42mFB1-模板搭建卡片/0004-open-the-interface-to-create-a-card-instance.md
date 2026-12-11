@@ -45,7 +45,7 @@ updated_at: "2026-08-04 09:07:22"
 目前可用的场域、以及如何配置和添加场域信息参见：
 
 - 通过服务端API-[创建卡片](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0777-interface-for-creating-a-card-instance.md)接口，实现场域的添加。
-- 通过服务端API-[新增或者更新卡片的场域信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0785-add-field-interface.md)接口，实现对场域信息的添加和更新操作，详情参见[开放接口投放卡片实例](0006-open-interface-card-delivery-instance.md)。
+- 通过服务端API-[新增或者更新卡片的场域信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0784-add-field-interface.md)接口，实现对场域信息的添加和更新操作，详情参见[开放接口投放卡片实例](0006-open-interface-card-delivery-instance.md)。
 
 ## **前置准备**
 
@@ -171,8 +171,8 @@ public class Sample {
 
 > **[!NOTE]**
 >
-> - 卡片非 String 类型属性的填写请参考：[API 卡片数据的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0786-instructions-for-filling-in-api-card-data.md)。
-> - `userIdType` 字段的填写请参考：[卡片数据与参数配置-userIdType 字段的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0787-faq-card.md#8607bdd785avq)。
+> - 卡片非 String 类型属性的填写请参考：[API 卡片数据的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0785-instructions-for-filling-in-api-card-data.md)。
+> - `userIdType` 字段的填写请参考：[卡片数据与参数配置-userIdType 字段的填写说明](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0786-faq-card.md#8607bdd785avq)。
 > - 总大小控制在100KB以内
 
 ## **步骤二：设置卡片的高级属性**

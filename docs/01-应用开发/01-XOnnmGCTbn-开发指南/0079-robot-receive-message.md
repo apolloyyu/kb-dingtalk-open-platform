@@ -24,7 +24,7 @@ updated_at: "2026-11-25 18:46:53"
 
 ## **前提条件**
 
-需要完成[应用创建与配置](0023-create-application.md)流程。
+需要完成[应用创建与配置](0007-create-application.md)流程。
 
 ## **操作步骤**
 
@@ -145,7 +145,7 @@ updated_at: "2026-11-25 18:46:53"
    | sessionWebhook | 当前会话的 Webhook 地址。 |
    | text | 文本消息：  - content：文本内容 |
    | robotCode | 机器人编码。 |
-   | msgtype | 消息类型，请参考[消息发送与接收类型](../02-4a8AMF6u2A-服务端-API/0699-robot-message-type.md)。 |
+   | msgtype | 消息类型，请参考[消息发送与接收类型](../02-4a8AMF6u2A-服务端-API/0708-robot-message-type.md)。 |
 
 ### **HTTP 模式**
 
@@ -217,7 +217,7 @@ updated_at: "2026-11-25 18:46:53"
    | isInAtList | 是否在@列表中。 |
    | sessionWebhook | 当前会话的 Webhook 地址。 |
    | content | 消息文本。 |
-   | msgtype | 消息类型，请参考[消息发送与接收类型](../02-4a8AMF6u2A-服务端-API/0699-robot-message-type.md)。 |
+   | msgtype | 消息类型，请参考[消息发送与接收类型](../02-4a8AMF6u2A-服务端-API/0708-robot-message-type.md)。 |
 
 ## **后续步骤**
 

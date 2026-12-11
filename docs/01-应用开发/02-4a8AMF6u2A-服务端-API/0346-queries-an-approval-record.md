@@ -33,7 +33,7 @@ updated_at: "2026-06-03 10:12:03"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 
@@ -41,7 +41,7 @@ updated_at: "2026-06-03 10:12:03"
 | --- | --- | --- | --- |
 | appType | String | 是 | 应用编码，获取方式可参考下图所示： |
 | systemToken | String | 是 | 应用密钥，获取方式可参考下图所示： |
-| userId | String | 是 | 用户的userId，，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户的userId，，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | language | String | 否 | 语言，取值：   - **zh\_CN**：中文（默认值） - **en\_US**：英文 |
 | processInstanceId | String | 是 | 流程实例ID，可调用[获取多个表单实例ID](0328-api-searchformdataidlist-v2.md)接口获取。 |
 | env | String | 否 | 调用的目标环境，国内填vpc，宜搭国际版填sgp\_vpc，不填时默认走国内vpc。 |

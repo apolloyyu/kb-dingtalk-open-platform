@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:13"
 >
 > - 浏览器可能会转义某些字符导致请求失败，调试时请使用curl或者代码模拟请求。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[以应用身份发送文件给指定用户](0642-sends-a-storage-file-to-a-specified-user.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[以应用身份发送文件给指定用户](0643-sends-a-storage-file-to-a-specified-user.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -51,7 +51,7 @@ updated_at: "2026-08-25 09:38:13"
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | file\_name | String | 是 | 文件.pdf | 文件名包含扩展名，需要utf-8 urlEncode。 |
-| media\_id | String | 是 | @123456 | 文件media\_id，调用[获取文件上传信息](0669-obtain-file-upload-informations.md)接口或者[提交文件](0670-submittal-file.md)接口获取。  **[!NOTE]**  参数需要utf-8 urlEncode处理。 |
+| media\_id | String | 是 | @123456 | 文件media\_id，调用[获取文件上传信息](0671-obtain-file-upload-informations.md)接口或者[提交文件](0670-submittal-file.md)接口获取。  **[!NOTE]**  参数需要utf-8 urlEncode处理。 |
 | userid | String | 是 | 123456 | 文件接收人的userid。 |
 | agent\_id | String | 是 | 123 | 文件发送者应用的AgentId。   - 企业内部应用可以在[开发者后台](https://open-dev.dingtalk.com/)的应用详情页获取。 - 第三方企业应用可以调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取。 |
 

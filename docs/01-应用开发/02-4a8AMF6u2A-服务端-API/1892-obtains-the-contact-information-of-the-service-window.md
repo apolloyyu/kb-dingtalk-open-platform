@@ -46,7 +46,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ## Path参数
 
@@ -61,7 +61,7 @@ Content-Type:application/json
 | corpName | String | 联系人主企业名称。 |
 | mobile | String | 联系人的手机号。 |
 | stateCode | String | 手机号国家码。 |
-| unionId | String | 联系人的unionId，可通过[查询用户详情](0055-query-user-details.md)接口获取。 |
+| unionId | String | 联系人的unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取。 |
 | authItems | Array of String | 已经授权的字段，包括手机号，主企业信息等。 |
 | userInfos | Array of String | 用户实例ID。 |
 

@@ -33,7 +33,7 @@ updated_at: "2026-06-03 10:11:52"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -47,7 +47,7 @@ updated_at: "2026-06-03 10:11:52"
 | language | String | 否 | 语言，取值：   - zh\_CN：中文（默认值） - en\_US：英文 |
 | remark | String | 是 | 审批意见。 |
 | processInstanceId | String | 是 | 实例ID，调用[获取多个表单实例ID](0328-api-searchformdataidlist-v2.md)接口获取。 |
-| userId | String | 是 | 用户的userid，可调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户的userid，可调用[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | taskId | Long | 是 | 任务ID，可通过[获取实例ID列表](0314-api-getinstanceidlist-v2.md)接口获取返回值中的taskId。 |
 | digitalSignUrl | String | 否 | 电子签名地址。审批人生成过电子签名后，可在签名展示页的接口返回值中查询到电子签名的url。 |
 

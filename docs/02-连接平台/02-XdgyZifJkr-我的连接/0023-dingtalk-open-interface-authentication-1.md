@@ -23,7 +23,7 @@ updated_at: "2026-07-27 17:25:50"
 ## **准备工作**
 
 1. 拥有所在钉钉组织开发者后台的[成为钉钉开发者](../../01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-2. 拥有一个所在钉钉组织开发者后台的[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+2. 拥有一个所在钉钉组织开发者后台的[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 3. 拥有一个所在钉钉组织连接平台的[创建连接器](0010-create-connector.md)。
 
 ## **鉴权示例**

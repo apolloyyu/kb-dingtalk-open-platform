@@ -74,7 +74,7 @@ updated_at: "2026-08-04 09:07:29"
 
 ### **注册回调地址**
 
-调用[注册卡片回调地址](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0783-register-card-callback-address.md)接口，注册动态数据源的回调地址。
+调用[注册卡片回调地址](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0782-register-card-callback-address.md)接口，注册动态数据源的回调地址。
 
 回调模式选择：
 
@@ -524,7 +524,7 @@ content：这是JSONString格式，解析后为如下样式：
 
 #### HTTP 模式安全校验
 
-如[注册卡片回调地址](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0783-register-card-callback-address.md)时提供了"卡片数据回调 apiSecret"，钉钉会在请求 Header 中包含签名：
+如[注册卡片回调地址](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0782-register-card-callback-address.md)时提供了"卡片数据回调 apiSecret"，钉钉会在请求 Header 中包含签名：
 
 • `x-ddpaas-signature-timestamp`：签名时间戳
 

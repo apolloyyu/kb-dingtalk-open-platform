@@ -24,8 +24,8 @@ updated_at: "2026-11-27 18:14:33"
 
 | **API** | **接口说明** |
 | --- | --- |
-| [获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md) | 调用本接口获取access\_token，调用服务端API获取应用资源时，需要通过access\_token来鉴权调用者身份进行授权。 |
-| [获取第三方个人应用的access\_token](0034-obtain-personal-application.md) | 调用本接口获取第三方个人应用的access\_token。 |
+| [获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md) | 调用本接口获取access\_token，调用服务端API获取应用资源时，需要通过access\_token来鉴权调用者身份进行授权。 |
+| [获取第三方个人应用的access\_token](0032-obtain-personal-application.md) | 调用本接口获取第三方个人应用的access\_token。 |
 | [获取用户token](0031-obtain-user-token.md) | 调用本接口获取用户token。 |
 | [获取jsapiTicket](0038-create-a-jsapi-ticket.md) | 当开发H5微应用时，需要先通过本接口获取jsapi\_ticket，然后再生成鉴权签名，最后调用dd.config完成鉴权。 |
 | [获取微应用后台免登的accessToken](0024-obtain-the-access-token-of-the-micro-application-background-without-log-on.md) | 调用本接口获取微应用后台免登的access\_token。获取的access\_token即ssotoken只在应用管理后台免登场景中使用。 |
@@ -46,24 +46,24 @@ updated_at: "2026-11-27 18:14:33"
 | **API** | **接口说明** |
 | --- | --- |
 | [创建用户](0054-user-information-creation.md) | 调用本接口创建新用户。 |
-| [更新用户信息](0056-user-information-update.md) | 调用本接口更新指定的用户信息。 |
-| [查询用户详情](0055-query-user-details.md) | 调用本接口获取指定用户的详细信息。 |
-| [删除用户](0057-delete-a-user.md) | 调用本接口根据用户的userid删除指定用户。 |
-| [获取部门用户基础信息](0065-queries-the-simple-information-of-a-department-user.md) | 调用本接口获取指定部门的用户基础信息。 |
-| [获取部门用户详情](0061-queries-the-complete-information-of-a-department-user.md) | 调用本接口获取指定部门中的用户详细信息。 |
-| [获取部门用户userid列表](0064-query-the-list-of-department-userids.md) | 调用本接口获取指定部门的userid列表。 |
-| [获取员工人数](0058-user-management-acquires-number-employees.md) | 调用本接口获取员工人数。 |
-| [获取未登录钉钉的员工列表](0066-queries-the-inactive-users-or-active-users-under-an-enterprise.md) | 调用本接口查询指定日期内未登录钉钉的企业员工列表。 |
-| [根据手机号查询用户](0062-query-users-by-phone-number.md) | 调用本接口根据手机号获取专属账号用户的userId。 |
-| [根据unionid获取用户userid](0063-query-a-user-by-the-union-id.md) | 调用本接口根据unionid获取用户的userid。 |
-| [获取管理员列表](0067-query-the-administrator-list.md) | 调用本接口查询管理员列表。 |
-| [获取管理员通讯录权限范围](0069-query-permissions-of-the-administrator-address-book.md) | 调用本接口获取管理员通讯录权限范围。 |
-| [查询离职记录列表](0072-query-the-details-of-employees-who-have-left-office.md) | 调用本接口查询企业离职记录列表，包含离职员工的离职日期、手机号码和退出企业方式等信息。 |
-| [设置高管模式](0070-update-executive-settings.md) | 调用本接口设置员工的高管模式。 |
-| [获取用户高管模式设置](0071-get-user-executive-mode-settings.md) | 调用本接口获取用户高管模式设置。 |
-| [删除用户属性可见性设置](0075-delete-enterprise-employee-attribute-field-visibility-settings.md) | 调用本接口删除企业员工属性字段可见性设置。 |
-| [获取用户属性可见性设置](0074-pull-hidden-property-field-for-enterprise-employees.md) | 调用本接口获取用户属性可见性设置。 |
-| [设置用户属性可见性](0073-add-or-update-the-hidden-settings-of-the-employee-property.md) | 调用本接口设置用户属性可见性。 |
+| [更新用户信息](0055-user-information-update.md) | 调用本接口更新指定的用户信息。 |
+| [查询用户详情](0075-query-user-details.md) | 调用本接口获取指定用户的详细信息。 |
+| [删除用户](0056-delete-a-user.md) | 调用本接口根据用户的userid删除指定用户。 |
+| [获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md) | 调用本接口获取指定部门的用户基础信息。 |
+| [获取部门用户详情](0060-queries-the-complete-information-of-a-department-user.md) | 调用本接口获取指定部门中的用户详细信息。 |
+| [获取部门用户userid列表](0063-query-the-list-of-department-userids.md) | 调用本接口获取指定部门的userid列表。 |
+| [获取员工人数](0057-user-management-acquires-number-employees.md) | 调用本接口获取员工人数。 |
+| [获取未登录钉钉的员工列表](0065-queries-the-inactive-users-or-active-users-under-an-enterprise.md) | 调用本接口查询指定日期内未登录钉钉的企业员工列表。 |
+| [根据手机号查询用户](0061-query-users-by-phone-number.md) | 调用本接口根据手机号获取专属账号用户的userId。 |
+| [根据unionid获取用户userid](0062-query-a-user-by-the-union-id.md) | 调用本接口根据unionid获取用户的userid。 |
+| [获取管理员列表](0066-query-the-administrator-list.md) | 调用本接口查询管理员列表。 |
+| [获取管理员通讯录权限范围](0068-query-permissions-of-the-administrator-address-book.md) | 调用本接口获取管理员通讯录权限范围。 |
+| [查询离职记录列表](0071-query-the-details-of-employees-who-have-left-office.md) | 调用本接口查询企业离职记录列表，包含离职员工的离职日期、手机号码和退出企业方式等信息。 |
+| [设置高管模式](0069-update-executive-settings.md) | 调用本接口设置员工的高管模式。 |
+| [获取用户高管模式设置](0070-get-user-executive-mode-settings.md) | 调用本接口获取用户高管模式设置。 |
+| [删除用户属性可见性设置](0074-delete-enterprise-employee-attribute-field-visibility-settings.md) | 调用本接口删除企业员工属性字段可见性设置。 |
+| [获取用户属性可见性设置](0073-pull-hidden-property-field-for-enterprise-employees.md) | 调用本接口获取用户属性可见性设置。 |
+| [设置用户属性可见性](0072-add-or-update-the-hidden-settings-of-the-employee-property.md) | 调用本接口设置用户属性可见性。 |
 | [获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md) | 调用本接口获取企业用户通讯录中的个人信息。 |
 
 #### **部门管理**

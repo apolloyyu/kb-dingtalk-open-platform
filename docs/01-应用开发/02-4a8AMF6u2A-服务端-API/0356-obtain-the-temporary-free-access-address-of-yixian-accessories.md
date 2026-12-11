@@ -33,7 +33,7 @@ updated_at: "2026-06-02 11:32:15"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
@@ -46,7 +46,7 @@ updated_at: "2026-06-02 11:32:15"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | systemToken | String | 是 | 应用密钥，可在宜搭的应用设置中获取，如下图所示：  image |
-| userId | String | 是 | 用户的userid，可调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户的userid，可调用[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | language | String | 否 | 语言，取值：   - **zh\_CN**：中文（默认值） - **en\_US**：英文 |
 | fileUrl | String | 是 | 宜搭附件地址。 |
 | timeout | Long | 否 | 临时地址失效时间，单位毫秒。  例如：60000表示有效期一分钟。   - 最大值: 86400000 , 即24小时。 - 不填则默认60000，即1分钟 - 填0或者负数无效。 |

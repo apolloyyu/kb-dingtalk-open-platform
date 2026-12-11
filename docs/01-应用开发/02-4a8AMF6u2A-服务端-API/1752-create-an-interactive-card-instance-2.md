@@ -21,7 +21,7 @@ updated_at: "2026-08-27 14:06:59"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[创建并开启互动卡片吊顶](0757-send-group-helper-message.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[创建并开启互动卡片吊顶](0759-send-group-helper-message.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -77,14 +77,14 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Body参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| cardTemplateId | String | 是 | 卡片模板ID，可通过[管理消息模板](0763-manage-message-templates.md)获得。 |
-| openConversationId | String | 否 | 接收卡片的群的openConversationId，可调用[创建群](1496-create-a-scene-group-v2.md)接口获取。 |
+| cardTemplateId | String | 是 | 卡片模板ID，可通过[管理消息模板](0765-manage-message-templates.md)获得。 |
+| openConversationId | String | 否 | 接收卡片的群的openConversationId，可调用[创建群](1499-create-a-scene-group-v2.md)接口获取。 |
 | receiverUserIdList | Array of String | 否 | 接收人userId。 |
 | outTrackId | String | 是 | 唯一标识一张卡片的外部ID。  **[!NOTE]**  卡片幂等ID，可用于更新或重复发送同一卡片到多个群会话。 |
 | robotCode | String | 否 | 机器人编码（群模板机器人）。  **[!NOTE]**  **robotCode**和**chatBotId**二选一必填。 |
@@ -99,7 +99,7 @@ Content-Type:application/json
 | cardMediaIdParamMap | Map<String, String> | 否 | 卡片模板内容替换参数，多媒体类型。 |
 | chatBotId | String | 否 | 机器人编码（群模板机器人）。  **[!NOTE]**  **robotCode**和**chatBotId**二选一必填。 |
 | userIdType | Integer | 否 | 用户ID类型：   - **1**：userid模式（默认） - **2**：unionId模式   **[!NOTE]**  对应**receiverUserIdList**、**privateData**字段关于用户userid的值填写方式。 |
-| pullStrategy | Boolean | 否 | 是否开启卡片纯拉模式：（默认不开启卡片纯拉模式）   - **true**：开启卡片纯拉模式 - **false**：不开启卡片纯拉模式   **[!NOTE]**  纯拉模式，请参考[实现置顶卡片纯拉模式](0733-pure-pull-mode-process-guide.md)。 |
+| pullStrategy | Boolean | 否 | 是否开启卡片纯拉模式：（默认不开启卡片纯拉模式）   - **true**：开启卡片纯拉模式 - **false**：不开启卡片纯拉模式   **[!NOTE]**  纯拉模式，请参考[实现置顶卡片纯拉模式](0699-pure-pull-mode-process-guide.md)。 |
 
 ## 返回参数
 

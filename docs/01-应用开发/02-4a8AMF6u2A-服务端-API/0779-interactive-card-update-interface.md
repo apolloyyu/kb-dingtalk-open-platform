@@ -33,7 +33,7 @@ updated_at: "2026-06-04 10:49:19"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -41,14 +41,14 @@ updated_at: "2026-06-04 10:49:19"
 | --- | --- | --- | --- |
 | outTrackId | String | 是 | 外部卡片实例Id。  **[!NOTE]**    由开发者自己生成并作为入参传递给钉钉的，钉钉只在对应使用到outTrackId的场景，帮助开发者对TrackId进行记录。 |
 | cardData | Object | 否 | 卡片数据，示例：   ``` "cardData": {     "cardParamMap": {         "title": "设计中心周会",         "date": "3月24日 周五 18:00-17:00",         "location": "湖畔 大梅沙",         "image1": "mediaIdXXXXX1",         "image2": "mediaIdXXXXX2"     } } ``` |
-| cardParamMap | Map<String, String> | 否 | 卡片模板内容替换参数：   - key：参数名（最长不超过100B） - value: 参数值（最长不超过1KB）   **[!NOTE]**     - 属性字段只支持 String 类型，非 String 类型的属性填写请参考文档：[API 卡片数据的填写说明](0786-instructions-for-filling-in-api-card-data.md)。 - 务必确保属性值的类型与卡片搭建器中所配置的变量类型相匹配，否则可能出现属性不生效，或者在移动端无法显示等问题。 |
+| cardParamMap | Map<String, String> | 否 | 卡片模板内容替换参数：   - key：参数名（最长不超过100B） - value: 参数值（最长不超过1KB）   **[!NOTE]**     - 属性字段只支持 String 类型，非 String 类型的属性填写请参考文档：[API 卡片数据的填写说明](0785-instructions-for-filling-in-api-card-data.md)。 - 务必确保属性值的类型与卡片搭建器中所配置的变量类型相匹配，否则可能出现属性不生效，或者在移动端无法显示等问题。 |
 | privateData | Map<String, Object> | 否 | 用户的私有数据：   - key：userId - value：用户私有数据   示例：   ``` "privateData": {     "manager1234": {         "cardParamMap": {             "attendee": "小明、小王",              "image1": "mediaIdXXXXX1"         }     } } ``` |
 |  | Object | 否 | 私有用户userId信息。 |
-| cardParamMap | Map<String, String> | 否 | 卡片模板内容替换参数：   - key：参数名（最长不超过100B） - value: 参数值（最长不超过1KB）   **[!NOTE]**     - 属性字段只支持 String 类型，非 String 类型的属性填写请参考文档：[API 卡片数据的填写说明](0786-instructions-for-filling-in-api-card-data.md)。 - 务必确保属性值的类型与卡片搭建器中所配置的变量类型相匹配，否则可能出现属性不生效，或者在移动端无法显示等问题。 |
+| cardParamMap | Map<String, String> | 否 | 卡片模板内容替换参数：   - key：参数名（最长不超过100B） - value: 参数值（最长不超过1KB）   **[!NOTE]**     - 属性字段只支持 String 类型，非 String 类型的属性填写请参考文档：[API 卡片数据的填写说明](0785-instructions-for-filling-in-api-card-data.md)。 - 务必确保属性值的类型与卡片搭建器中所配置的变量类型相匹配，否则可能出现属性不生效，或者在移动端无法显示等问题。 |
 | cardUpdateOptions | Object | 否 | 卡片更新选项。 |
 | updateCardDataByKey | Boolean | 否 | 更新 cardData 数据的方式：   - **true**：按 key 更新 cardData 数据 - **false**：覆盖更新 cardData 数据   **[!NOTE]**    不填默认覆盖更新。 |
 | updatePrivateDataByKey | Boolean | 否 | 更新 privateData 数据的方式：   - **true**：按 key 更新 privateData 数据 - **false**：覆盖更新 privateData 数据   **[!NOTE]**    不填默认覆盖更新。 |
-| userIdType | Integer | 否 | 用户id类型：   - **1**（默认）：userid模式 - **2**：unionId模式   **[!NOTE]**    `userIdType` 字段的填写请参考：[userIdType 字段的填写说明](0787-faq-card.md#8cad7f90a8mzg)。 |
+| userIdType | Integer | 否 | 用户id类型：   - **1**（默认）：userid模式 - **2**：unionId模式   **[!NOTE]**    `userIdType` 字段的填写请参考：[userIdType 字段的填写说明](0786-faq-card.md#8cad7f90a8mzg)。 |
 
 ### 请求示例
 

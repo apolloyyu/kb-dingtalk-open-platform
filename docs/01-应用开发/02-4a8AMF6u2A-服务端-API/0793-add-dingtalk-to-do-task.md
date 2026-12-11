@@ -39,19 +39,19 @@ updated_at: "2026-11-17 17:35:02"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，授权后使用返回的**authCode** ，通过调用[获取用户token](0031-obtain-user-token.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，授权后使用返回的**authCode** ，通过调用[获取用户token](0031-obtain-user-token.md)接口获取。 |
 
 ### 路径参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 当前访问资源所归属用户的unionId，和创建者的unionId保持一致，通过[查询用户详情](0055-query-user-details.md)获取。 |
+| unionId | String | 是 | 当前访问资源所归属用户的unionId，和创建者的unionId保持一致，通过[查询用户详情](0075-query-user-details.md)获取。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 否 | 当前操作者用户的unionId，可调用[查询用户详情](0055-query-user-details.md)获取。 |
+| operatorId | String | 否 | 当前操作者用户的unionId，可调用[查询用户详情](0075-query-user-details.md)获取。 |
 
 ### 请求体
 
@@ -59,11 +59,11 @@ updated_at: "2026-11-17 17:35:02"
 | --- | --- | --- | --- |
 | sourceId | String | 否 | 业务系统侧的唯一标识ID，即业务ID。     - 创建个人待办时，该字段无需传入。 - 创建第三方待办时，业务系统侧的唯一标识任务ID作为sourceId，保证**一个待办任务对应一个sourceId**。 |
 | subject | String | 是 | 待办标题，最大长度1024。 |
-| creatorId | String | 否 | 创建者的unionId，可调用[查询用户详情](0055-query-user-details.md)获取。 |
+| creatorId | String | 否 | 创建者的unionId，可调用[查询用户详情](0075-query-user-details.md)获取。 |
 | description | String | 否 | 待办备注描述，最大长度4096。       - 创建第三方待办时，该字段无需传入，不会正常展示。 |
 | dueTime | Long | 否 | 截止时间，Unix时间戳，单位毫秒。 |
-| executorIds | Array of String | 否 | 执行者的unionId，可调用[查询用户详情](0055-query-user-details.md)获取，建议不超过100人。 |
-| participantIds | Array of String | 否 | 参与者的unionId，可调用[查询用户详情](0055-query-user-details.md)获取，建议不超过100人。 |
+| executorIds | Array of String | 否 | 执行者的unionId，可调用[查询用户详情](0075-query-user-details.md)获取，建议不超过100人。 |
+| participantIds | Array of String | 否 | 参与者的unionId，可调用[查询用户详情](0075-query-user-details.md)获取，建议不超过100人。 |
 | detailUrl | Object | 否 | 详情页url跳转地址。     - 创建个人待办时，该字段无需传入。 - 创建第三方待办时，需传入自身应用详情页链接。 |
 | appUrl | String | 否 | APP端详情页url跳转地址，该字段长度限制为1024个字节。   - 创建个人待办时，该字段无需传入。 - 创建第三方待办时，需传入自身应用详情页链接。     如果创建第三方待办时配置了DING通知能力，appUrl需要支持以dingtalk协议打开。 |
 | pcUrl | String | 否 | PC端详情页url跳转地址，该字段长度限制为1024个字节。     - 创建个人待办时，该字段无需传入。 - 创建第三方待办时，需传入自身应用详情页链接。 |

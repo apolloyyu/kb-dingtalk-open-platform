@@ -33,7 +33,7 @@ updated_at: "2026-06-04 19:09:59"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -41,7 +41,7 @@ updated_at: "2026-06-04 19:09:59"
 | --- | --- | --- | --- |
 | fileId | String | 是 | 钉盘文件ID。可以调用JSAPI获取：[唤起钉盘选择器](../03-Ogu5SlPY4t-客户端-JSAPI/0330-jsapi-choose-ding-talk-dir.md)。 |
 | spaceId | String | 是 | 钉盘空间ID，可以调用JSAPI获取：[唤起钉盘选择器](../03-Ogu5SlPY4t-客户端-JSAPI/0330-jsapi-choose-ding-talk-dir.md)。 |
-| operatorUnionId | String | 是 | 操作人的unionId，可通过以下两种方式获取：   - 可以调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取。 - 可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| operatorUnionId | String | 是 | 操作人的unionId，可通过以下两种方式获取：   - 可以调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取。 - 可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | operateType | String | 否 | 操作类型，取值：   - **1**：添加 - **2**：修改 |
 
 ### 请求示例

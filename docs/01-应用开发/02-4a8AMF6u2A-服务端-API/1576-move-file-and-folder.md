@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:38:23"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[移动文件或文件夹](0651-move-a-file-or-folder.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[移动文件或文件夹](0652-move-a-file-or-folder.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -53,14 +53,14 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Path参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 钉盘空间ID，调用[获取空间列表](0619-queries-a-space-list.md)接口获取spaceId参数值。 |
-| fileId | String | 是 | 文件ID，调用[获取文件或文件夹列表](0660-get-a-list-of-files-or-folders.md)接口获取fileId参数值。 |
+| spaceId | String | 是 | 钉盘空间ID，调用[获取空间列表](0620-queries-a-space-list.md)接口获取spaceId参数值。 |
+| fileId | String | 是 | 文件ID，调用[获取文件或文件夹列表](0661-get-a-list-of-files-or-folders.md)接口获取fileId参数值。 |
 
 ## Body参数
 
@@ -69,7 +69,7 @@ Content-Type:application/json
 | targetSpaceId | String | 是 | 目标空间ID。 |
 | targetParentId | String | 否 | 目标父目录ID。 |
 | addConflictPolicy | String | 否 | 文件名称冲突策略，取值：   - **autoRename**：自动重命名 - **overwrite**：覆写 - **returnExisting**：返回已存在文件 - **returnError**：报错 |
-| unionId | String | 是 | 用户unionId，调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
 
 ## 返回参数
 

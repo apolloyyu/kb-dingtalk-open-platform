@@ -23,7 +23,7 @@ updated_at: "2026-08-25 09:36:31"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版 [获取第三方企业应用的suiteAccessToken](0035-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版 [获取第三方企业应用的suiteAccessToken](0033-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md)接口，已接入用户不受影响。
 
 该suite\_access\_token主要用于获取第三方企业应用的信息，在调用以下接口时会使用第三方企业应用的suite\_access\_token：
 

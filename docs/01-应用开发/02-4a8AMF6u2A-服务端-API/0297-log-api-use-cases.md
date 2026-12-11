@@ -114,7 +114,7 @@ updated_at: "2026-09-23 12:04:39"
 
 在实施方案前，需满足以下条件：
 
-- 应用准备：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+- 应用准备：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 - 权限要求：拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `qyapi_report_query`（日志查询权限）
@@ -170,7 +170,7 @@ d. 调用获取日志阅读情况接口，查看日志的已读人数、评论�
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public String getAccessToken() {

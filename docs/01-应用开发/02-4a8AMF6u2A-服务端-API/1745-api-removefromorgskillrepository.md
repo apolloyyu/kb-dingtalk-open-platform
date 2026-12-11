@@ -45,14 +45,14 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ## Query参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | actionId | String | 是 | 技能唯一标识符。 |
-| operatorUnionId | String | 是 | 操作者用户 ID（Union ID）,可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| operatorUnionId | String | 是 | 操作者用户 ID（Union ID）,可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 
 ## 返回参数
 

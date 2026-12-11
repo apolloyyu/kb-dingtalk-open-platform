@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:38:30"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[还原回收项](0685-restore-recycle-items.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[还原回收项](0686-restore-recycle-items.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -52,7 +52,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Body参数
 
@@ -60,7 +60,7 @@ Content-Type:application/json
 | --- | --- | --- | --- |
 | recycleItemIdList | Array of Long | 是 | 回收站记录ID，可调用[查询回收站文件（夹）列表](1583-obtain-the-recycle-bin-folder-list.md)接口获取recycleItemId参数值。 |
 | recycleType | String | 是 | 回收站类型。   - **org**：企业 - **personal**：私人 |
-| unionId | String | 是 | 用户unionId，调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
 
 ## 示例
 

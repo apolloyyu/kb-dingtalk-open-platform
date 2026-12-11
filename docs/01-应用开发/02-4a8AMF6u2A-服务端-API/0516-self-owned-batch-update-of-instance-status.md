@@ -57,7 +57,7 @@ updated_at: "2026-11-27 18:12:47"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -68,7 +68,7 @@ updated_at: "2026-11-27 18:12:47"
 | status | String | 是 | 实例状态。   - **COMPLETED**：结束审批流 - **TERMINATED**：终止审批流 |
 | result | String | 是 | 实例结果。   - 实例状态是**COMPLETED**，必须设置代表以下含义。    - **agree**：同意   - **refuse**：拒绝 - 实例状态为**TERMINATED**，必须设置代表含义，result取值agree和refuse均代表撤销审批流。 |
 | notifiers | Array | 否 | 抄送人userId列表，最大值30。 |
-| userId | String | 是 | 抄送人userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 抄送人userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 
 ### 请求示例
 

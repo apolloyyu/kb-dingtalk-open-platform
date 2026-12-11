@@ -106,7 +106,7 @@ updated_at: "2026-09-23 12:04:35"
 
 在实施方案前，需满足以下条件：
 
-- 应用准备：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+- 应用准备：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 - 权限要求：拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `Calendar.Event.Write`（日程写权限）
@@ -120,15 +120,15 @@ updated_at: "2026-09-23 12:04:35"
 
 步骤二：申请接口权限，申请日程相关接口的权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)，调用接口时，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)，调用接口时，通过accessToken鉴权调用者身份。
 
 步骤四：调用服务端日程相关API。
 
-1. 调用服务端API-[创建日程](0254-create-schedule.md)接口，进行创建日程，获取日程`id`。
-2. 根据日程`id`，调用服务端API-[添加日程参与者](0260-add-schedule-participant.md)接口，进行日程参与者的添加操作。
-3. 根据日程`id`，调用服务端API-[获取日程参与者](0263-get-the-participants-of-a-schedule.md)接口，获取日程参与人的信息。
-4. 根据日程`id`，调用服务端API-[设置日程响应邀请状态](0262-configure-response-status.md)接口，进行日程参与者响应的邀请状态。
-5. 根据日程`id`，调用服务端API-[删除日程参与者](0261-delete-schedule-participant.md)接口，进行日程参与者的删除操作。
+1. 调用服务端API-[创建日程](0251-create-schedule.md)接口，进行创建日程，获取日程`id`。
+2. 根据日程`id`，调用服务端API-[添加日程参与者](0274-add-schedule-participant.md)接口，进行日程参与者的添加操作。
+3. 根据日程`id`，调用服务端API-[获取日程参与者](0277-get-the-participants-of-a-schedule.md)接口，获取日程参与人的信息。
+4. 根据日程`id`，调用服务端API-[设置日程响应邀请状态](0276-configure-response-status.md)接口，进行日程参与者响应的邀请状态。
+5. 根据日程`id`，调用服务端API-[删除日程参与者](0275-delete-schedule-participant.md)接口，进行日程参与者的删除操作。
 
 ## **实施步骤**
 
@@ -157,7 +157,7 @@ updated_at: "2026-09-23 12:04:35"
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public String getAccessToken() {
@@ -186,7 +186,7 @@ public String getAccessToken() {
 
 ### **步骤四：核心API调用**
 
-1. **创建日程**：调用服务端API-[创建日程](0254-create-schedule.md)接口，将自有系统的会议、任务等事件创建到钉钉日历，并获取日程`id`。
+1. **创建日程**：调用服务端API-[创建日程](0251-create-schedule.md)接口，将自有系统的会议、任务等事件创建到钉钉日历，并获取日程`id`。
 
    ```
    public void createCalendar() throws Exception {
@@ -297,7 +297,7 @@ public String getAccessToken() {
        }
    }
    ```
-2. **添加日程参与者**：根据日程`id`，调用服务端API-[添加日程参与者](0260-add-schedule-participant.md)接口，进行日程参与者的添加操作。
+2. **添加日程参与者**：根据日程`id`，调用服务端API-[添加日程参与者](0274-add-schedule-participant.md)接口，进行日程参与者的添加操作。
 
    ```
    public void addCalendarParticipants() throws Exception {
@@ -337,7 +337,7 @@ public String getAccessToken() {
            }
        }
    ```
-3. **获取日程参与者**：根据日程`id`，调用服务端API-[获取日程参与者](0263-get-the-participants-of-a-schedule.md)接口，获取日程参与人的信息。
+3. **获取日程参与者**：根据日程`id`，调用服务端API-[获取日程参与者](0277-get-the-participants-of-a-schedule.md)接口，获取日程参与人的信息。
 
    ```
    public void getCalendarParticipants() throws Exception {
@@ -368,7 +368,7 @@ public String getAccessToken() {
            }
        }
    ```
-4. **设置日程响应邀请状态**：根据日程`id`，调用服务端API-[设置日程响应邀请状态](0262-configure-response-status.md)接口，进行日程参与者响应的邀请状态。
+4. **设置日程响应邀请状态**：根据日程`id`，调用服务端API-[设置日程响应邀请状态](0276-configure-response-status.md)接口，进行日程参与者响应的邀请状态。
 
    ```
    public void setCalendarResponseStatus() throws Exception {
@@ -405,7 +405,7 @@ public String getAccessToken() {
    - `calendarId`（Path参数）：日历ID，统一为`primary`
    - `eventId`（Path参数）：日程ID
    - `responseStatus`：**重点参数**，响应状态取值：`accepted`（已接受）、`declined`（已拒绝）、`tentative`（暂定）、`needsAction`（未操作，默认状态）
-5. 删除日程参与者：根据日程`id`，调用服务端API-[删除日程参与者](0261-delete-schedule-participant.md)接口，进行日程参与者的删除操作。
+5. 删除日程参与者：根据日程`id`，调用服务端API-[删除日程参与者](0275-delete-schedule-participant.md)接口，进行日程参与者的删除操作。
 
    ```
    public void deleteCalendarParticipants() throws Exception {

@@ -45,7 +45,7 @@ updated_at: "2026-06-02 12:08:32"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
@@ -57,7 +57,7 @@ updated_at: "2026-06-02 12:08:32"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 否 | 用户unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 否 | 用户unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
 | startTime | Long | 否 | 开始时间的千分之一秒，单位毫秒。  **[!NOTE]**    例如，该参数值传2000，表示从录制开始的第2秒开始查询。 |
 | direction | String | 否 | 查询方式：   - **0**：表示此次查询按照时间由小到大的顺序进行，默认方式。 - **1**：表示此次查询按照时间由大到小的顺序进行。 |
 | maxResults | Long | 否 | 单词查询条数，最大2000。 |

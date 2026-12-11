@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:42"
 >
 > - 新老接口中的ID不兼容, 不支持混用。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[新建知识库](0621-new-knowledge-base.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[新建知识库](0628-new-knowledge-base.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -53,7 +53,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Body参数
 
@@ -61,7 +61,7 @@ Content-Type:application/json
 | --- | --- | --- | --- |
 | name | String | 是 | 知识库名称。 |
 | description | String | 否 | 知识库描述。 |
-| operatorId | String | 是 | 发起添加权限操作用户的unionId，调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。 |
+| operatorId | String | 是 | 发起添加权限操作用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
 
 ## 返回参数
 

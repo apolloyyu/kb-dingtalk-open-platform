@@ -37,7 +37,7 @@ updated_at: "2026-07-30 10:01:50"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 用户的unionId，可通过[查询用户详情](0055-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 用户的unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取。 |
 | cardTypeId | String | 是 | 待办卡片类型ID，可通过[创建待办卡片类型配置](0799-add-todo-cardtype-configuration.md)接口获取。 |
 
 ### **请求示例**

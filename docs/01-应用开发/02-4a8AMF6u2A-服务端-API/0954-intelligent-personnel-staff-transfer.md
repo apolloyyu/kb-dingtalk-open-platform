@@ -22,7 +22,7 @@ updated_at: "2026-07-14 09:22:32"
 
 调用本接口前，需要对智能人事产品进行升级。智能人事升级职位管理功能后，需注意：
 
-- 调用通讯录[更新用户信息v1](1467-update-user-details.md)接口和[更新用户信息v2](0056-user-information-update.md)接口更新员工部门或者员工职位时，接口会出现报错，报错信息如下图所示：
+- 调用通讯录[更新用户信息v1](1467-update-user-details.md)接口和[更新用户信息v2](0055-user-information-update.md)接口更新员工部门或者员工职位时，接口会出现报错，报错信息如下图所示：
 
   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0512993871/p1087123.png)
 - 如果需要更新员工部门或者员工职位，请参考使用[智能人事员工调岗](#)接口。
@@ -42,7 +42,7 @@ updated_at: "2026-07-14 09:22:32"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 

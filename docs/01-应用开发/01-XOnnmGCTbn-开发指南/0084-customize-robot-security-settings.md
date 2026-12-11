@@ -117,4 +117,4 @@ updated_at: "2026-12-04 09:40:53"
 ## **相关文档**
 
 - [自定义机器人发送群聊消息](../02-4a8AMF6u2A-服务端-API/0702-custom-bot-to-send-group-chat-messages.md)
-- [自定义机器人发送群消息 OpenAPI](../02-4a8AMF6u2A-服务端-API/0717-custom-robots-send-group-messages.md)
+- [自定义机器人发送群消息 OpenAPI](../02-4a8AMF6u2A-服务端-API/0722-custom-robots-send-group-messages.md)

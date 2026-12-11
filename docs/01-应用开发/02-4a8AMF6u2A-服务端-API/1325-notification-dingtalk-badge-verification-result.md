@@ -33,7 +33,7 @@ updated_at: "2026-06-04 19:11:55"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -42,7 +42,7 @@ updated_at: "2026-06-04 19:11:55"
 | payCode | String | 是 | 码值，接入方硬件设备扫描钉工牌二维码获取的码值。 |
 | corpId | String | 是 | 企业corpId。可在[钉钉开发者后台](https://open-dev.dingtalk.com/#/)首页查看。 |
 | userCorpRelationType | String | 是 | 用户和企业的关系类型，用于区分内部员工，外部联系人，无关系普通用户。   - **INTERNAL\_STAFF**：企业内部员工 - **EXTERNAL\_CONTACT**：外部联系人 - **NO\_RELATION**：普通用户与组织无关 |
-| userIdentity | String | 是 | 用户身份标识。取值和userCorpRelationType参数值有关。   - 如果是企业内部用户，通过[获取部门用户详情](0061-queries-the-complete-information-of-a-department-user.md)接口传用户的userId。 - 如果是外部联系人通过[获取外部联系人列表](0099-obtain-the-external-contact-list.md)接口传外部联系人的userid。 - 如果是无关系用户需传入用户手机号，手机号需带有国家码，例如86-xxxxxxxxxxx。 |
+| userIdentity | String | 是 | 用户身份标识。取值和userCorpRelationType参数值有关。   - 如果是企业内部用户，通过[获取部门用户详情](0060-queries-the-complete-information-of-a-department-user.md)接口传用户的userId。 - 如果是外部联系人通过[获取外部联系人列表](0099-obtain-the-external-contact-list.md)接口传外部联系人的userid。 - 如果是无关系用户需传入用户手机号，手机号需带有国家码，例如86-xxxxxxxxxxx。 |
 | verifyTime | String | 是 | 验证时间。 |
 | verifyResult | Boolean | 是 | 验证结果。 |
 | verifyLocation | String | 否 | 验证地点。 |

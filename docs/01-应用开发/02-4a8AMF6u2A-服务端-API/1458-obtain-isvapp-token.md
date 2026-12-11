@@ -23,7 +23,7 @@ updated_at: "2026-08-25 09:36:30"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版 [获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版 [获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口，已接入用户不受影响。
 
 在使用access\_token时，请注意：
 

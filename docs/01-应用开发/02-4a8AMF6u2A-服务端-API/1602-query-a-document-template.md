@@ -45,13 +45,13 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Query参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作用户的unionId，调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 操作用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | templateType | String | 是 | 模板类型，支持以下值：   - **public\_template**：推荐模板 - **user\_template**：个人模板 - **team\_template**：知识库模板 |
 | workspaceId | String | 否 | 知识库ID，调用[新建知识库](1596-create-a-team-space.md)接口或者[查询用户有权限的知识库列表](1598-querying-the-list-of-user-team-spaces.md)接口获取的workspaceId字段值。  **[!NOTE]**  当参数`templateType=team_template`，该参数必传。 |
 | nextToken | String | 否 | 分页游标。   - 如果是首次调用，该参数不传。 - 如果是非首次调用，该参数传上次调用时返回的nextToken。 |

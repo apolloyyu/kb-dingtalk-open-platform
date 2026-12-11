@@ -60,7 +60,7 @@ updated_at: "2026-03-06 09:17:32"
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | msgtype | String | 是 | image | 消息类型。  图片消息类型为：image。 |
-| media\_id | String | 是 | @lADOADmaWMzazQKA | 媒体文件mediaid，调用[上传媒体文件](0643-upload-media-files.md)接口获取mediaId参数值。建议宽600像素 x 400像素，宽高比3 : 2。 |
+| media\_id | String | 是 | @lADOADmaWMzazQKA | 媒体文件mediaid，调用[上传媒体文件](0644-upload-media-files.md)接口获取mediaId参数值。建议宽600像素 x 400像素，宽高比3 : 2。 |
 
 **消息样例：**
 
@@ -83,7 +83,7 @@ updated_at: "2026-03-06 09:17:32"
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | msgtype | String | 是 | voice | 消息类型。  语音消息类型为：voice。 |
-| media\_id | String | 是 | @lADOADmaWMzazQKA | 媒体文件ID，调用[上传媒体文件](0643-upload-media-files.md)接口获取。 |
+| media\_id | String | 是 | @lADOADmaWMzazQKA | 媒体文件ID，调用[上传媒体文件](0644-upload-media-files.md)接口获取。 |
 | duration | String | 是 | 50 | 正整数，小于60，表示音频时长。 |
 
 **消息样例：**
@@ -106,7 +106,7 @@ updated_at: "2026-03-06 09:17:32"
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | msgtype | String | 是 | file | 消息类型。  文件消息类型为：file。 |
-| media\_id | String | 是 | @lADOADmaWMzazQKA | 媒体文件ID，引用的媒体文件最大10MB，可调用[上传媒体文件](0643-upload-media-files.md)接口获取。 |
+| media\_id | String | 是 | @lADOADmaWMzazQKA | 媒体文件ID，引用的媒体文件最大10MB，可调用[上传媒体文件](0644-upload-media-files.md)接口获取。 |
 
 **消息样例：**
 
@@ -132,7 +132,7 @@ updated_at: "2026-03-06 09:17:32"
 | --- | --- | --- | --- | --- |
 | msgtype | String | 是 | link | 消息类型。  链接消息类型为：link。 |
 | link.messageUrl | String | 是 | http://dingtalk.com | 消息点击链接地址，当发送消息为小程序时支持小程序跳转链接，请参考[消息链接说明](0773-message-link-description.md)。 |
-| link.picUrl | String | 是 | @lADOADmaWMzazQKA | 调用[上传媒体文件](0643-upload-media-files.md)接口获取。 |
+| link.picUrl | String | 是 | @lADOADmaWMzazQKA | 调用[上传媒体文件](0644-upload-media-files.md)接口获取。 |
 | link.title | String | 是 | link消息测试 | 消息标题，建议100字符以内。 |
 | link.text | String | 是 | 消息内容测试 | 消息描述，建议500字符以内。 |
 
@@ -219,7 +219,7 @@ updated_at: "2026-03-06 09:17:32"
 | oa.body.rich.num | String | 否 | 15.6 | 单行富文本信息的数目。 |
 | oa.body.rich.unit | String | 否 | 元 | 单行富文本信息的单位。 |
 | oa.body.content | String | 否 | 大段文本 | 消息体的内容，最多显示3行。 |
-| oa.body.image | String | 否 | @lADOADmaWMzazQKA | 消息体中的图片，支持图片资源@mediaId，通过调用[上传媒体文件](0643-upload-media-files.md)接口获取，建议宽600像素 x 400像素，宽高比3 : 2。 |
+| oa.body.image | String | 否 | @lADOADmaWMzazQKA | 消息体中的图片，支持图片资源@mediaId，通过调用[上传媒体文件](0644-upload-media-files.md)接口获取，建议宽600像素 x 400像素，宽高比3 : 2。 |
 | oa.body.file\_count | String | 否 | 3 | 自定义的附件数目。此数字仅供显示，钉钉不作验证。 |
 | oa.body.author | String | 否 | 李四 | 自定义的作者名字。 |
 
@@ -279,7 +279,7 @@ updated_at: "2026-03-06 09:17:32"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| msgtype | String | 是 | markdown | 消息类型，通过调用[上传媒体文件](0643-upload-media-files.md)接口获取，Markdown类型为：markdown。 |
+| msgtype | String | 是 | markdown | 消息类型，通过调用[上传媒体文件](0644-upload-media-files.md)接口获取，Markdown类型为：markdown。 |
 | title | String | 是 | 测试标题 | 首屏会话透出的展示内容。iShot2022-07-14_09 |
 | text | String | 是 | 测试内容 | markdown格式的消息，最大不超过5000字符。 |
 
@@ -335,7 +335,7 @@ updated_at: "2026-03-06 09:17:32"
 | action\_card.markdown | String | 是 | 支持markdown格式的正文内容 | 消息内容，支持markdown，语法参考标准markdown语法。建议1000个字符以内。 |
 | action\_card.title | String | 否 | 测试标题 | 透出到会话列表和通知的文案。222 |
 | action\_card.single\_title | String | 否 | 查看详情 | 使用整体跳转ActionCard样式时的标题。必须与single\_url同时设置，最长20个字符。  **[!NOTE]**  如果是整体跳转的ActionCard样式，则**single\_title**和**single\_url**必须设置。 |
-| action\_card.single\_url | String | 否 | https://open.dingtalk.com | 消息点击链接地址，调用[上传媒体文件](0643-upload-media-files.md)接口获取，当发送消息为小程序时支持小程序跳转链接，最长500个字符。 |
+| action\_card.single\_url | String | 否 | https://open.dingtalk.com | 消息点击链接地址，调用[上传媒体文件](0644-upload-media-files.md)接口获取，当发送消息为小程序时支持小程序跳转链接，最长500个字符。 |
 | action\_card.btn\_orientation | String | 否 | 0 | 使用独立跳转ActionCard样式时的按钮排列方式：   - **0**：竖直排列 - **1**：横向排列  必须与btn\_json\_list同时设置。 |
 | action\_card.btn\_json\_list | JSONArray | 否 |  | 使用独立跳转ActionCard样式时的按钮列表；必须与btn\_orientation同时设置，且长度不超过1000字符。  **[!NOTE]**  如果是独立跳转的ActionCard样式，则btn\_json\_list和btn\_orientation必须设置。 |
 | action\_card.btn\_json\_list.title | String | 否 | 两个按钮 | 使用独立跳转ActionCard样式时的按钮的标题，最长20个字符。 |

@@ -43,7 +43,7 @@ updated_at: "2026-07-20 09:21:43"
 
 1. 创建并配置应用。
 
-   在开始开发前，需要先创建并配置钉钉应用。钉钉支持创建小程序和H5微应用，推荐使用小程序。详情请参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+   在开始开发前，需要先创建并配置钉钉应用。钉钉支持创建小程序和H5微应用，推荐使用小程序。详情请参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 2. 实现应用免登。
 
    1. 推送suiteTicket，推送方式请参考[配置事件推送方式](../04-LFcRvVD08N-事件订阅/0003-configure-stream-push.md)文档说明。
@@ -81,7 +81,7 @@ updated_at: "2026-07-20 09:21:43"
           });
         });
         ```
-   4. 获取企业凭证，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取企业的凭证access\_token。
+   4. 获取企业凭证，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取企业的凭证access\_token。
    5. 获取用户信息，调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取用户信息。
 3. 集成教育相关接口。
 
@@ -162,7 +162,7 @@ updated_at: "2026-07-20 09:21:43"
    3. 定制服务商需要将自己的corpid提供给企业，作为授权的唯一凭证。
 2. 企业创建并配置应用。
 
-   在开始开发前，需要先创建并配置钉钉应用。钉钉支持创建小程序和H5微应用，推荐使用小程序。详情请参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+   在开始开发前，需要先创建并配置钉钉应用。钉钉支持创建小程序和H5微应用，推荐使用小程序。详情请参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 3. 企业授权定制服务商，完整配置请参考[产品方案商定制服务合作流程](../07-TjCzIgfQs3-平台服务/0001-cooperation-process-of-customized-services-from-product-solution-providers.md)。
 
    1. 选择要授权开发的定制服务商。

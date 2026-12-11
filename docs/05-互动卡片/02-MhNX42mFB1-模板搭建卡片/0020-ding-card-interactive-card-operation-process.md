@@ -40,13 +40,13 @@ updated_at: "2026-08-07 14:53:22"
 
 本流程适用于**企业内部应用**开发者，用于通过机器人能力在群聊或单聊中发送和更新互动卡片消息。整体流程如下：
 
-步骤一：登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+步骤一：登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 
 步骤二：获取AppKey和AppSecret。
 
 步骤三：在权限管理中申请机器人相关接口权限。
 
-步骤四：调用[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)接口获取企业内部应用的`accessToken`。
+步骤四：调用[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)接口获取企业内部应用的`accessToken`。
 
 步骤五：登录[互动卡片普通版搭建平台](https://card.dingtalk.com/card-builder)，搭建卡片模板。
 
@@ -61,7 +61,7 @@ updated_at: "2026-08-07 14:53:22"
 >
 > 如果已有企业内部应用，可跳过此步骤。
 
-1. 登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-create-application.md)。![创建企业内部应用](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5648614561/p444437.png)
+1. 登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0007-create-application.md)。![创建企业内部应用](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5648614561/p444437.png)
 2. 填写应用的基本信息，然后单击**确定创建**。
 
    - 应用类型：选择H5微应用。
@@ -79,7 +79,7 @@ updated_at: "2026-08-07 14:53:22"
 
 ## 步骤四：获取企业内部应用的accessToken
 
-根据步骤二中的AppKey和AppSecret，根据[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)接口获取应用访问凭证。
+根据步骤二中的AppKey和AppSecret，根据[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)接口获取应用访问凭证。
 
 ## 步骤五：选择Ding Card互动卡片
 

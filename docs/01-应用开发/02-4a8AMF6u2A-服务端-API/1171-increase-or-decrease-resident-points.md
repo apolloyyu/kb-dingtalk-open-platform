@@ -33,7 +33,7 @@ updated_at: "2026-06-03 15:02:46"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 
@@ -41,7 +41,7 @@ updated_at: "2026-06-03 15:02:46"
 | --- | --- | --- | --- |
 | isCircle | Boolean | 是 | 是否查询全员圈积分规则，取值：   - **true**：是 - **false**：否（默认值）   **[!NOTE]**  取值为false时，查询积分管理积分规则。 |
 | uuid | String | 是 | 加减积分的唯一幂等标志，由调用方自己生成。 |
-| userId | String | 是 | 用户userid，可通过调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过调用[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | ruleCode | String | 否 | 规则代码。可以为空。  **[!NOTE]**    如果不为空的话，**score**值使用**ruleCode**对应的**score**增加分数。 |
 | ruleName | String | 是 | 规则名字。 |
 | actionTime | Long | 否 | 增加积分的时间戳，单位毫秒。  **[!NOTE]**    如果不传使用系统当前毫秒数。 |

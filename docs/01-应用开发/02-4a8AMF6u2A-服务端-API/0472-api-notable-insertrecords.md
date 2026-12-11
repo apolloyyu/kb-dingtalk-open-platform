@@ -31,7 +31,7 @@ updated_at: "2026-08-19 09:07:50"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 路径参数
 
@@ -44,7 +44,7 @@ updated_at: "2026-08-19 09:07:50"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作人的unionId，可通过以下两种方式获取：   - 调用[查询用户详情](0055-query-user-details.md)接口获取。 - 调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取。 |
+| operatorId | String | 是 | 操作人的unionId，可通过以下两种方式获取：   - 调用[查询用户详情](0075-query-user-details.md)接口获取。 - 调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取。 |
 | clientToken | String | 否 | 格式为标准的 UUID v4，用于操作幂等性控制。   - 值为空：发起新的请求 - 值非空：幂等更新，相同值的重复请求不会重复执行 |
 
 ### 请求体

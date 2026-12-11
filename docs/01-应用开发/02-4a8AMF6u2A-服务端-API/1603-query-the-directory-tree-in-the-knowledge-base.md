@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:48"
 >
 > - 新老接口中的ID不兼容, 不支持混用。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[获取节点列表](0635-get-node-list.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[获取节点列表](0636-get-node-list.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -47,7 +47,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Path参数
 
@@ -60,7 +60,7 @@ Content-Type:application/json
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | dentryId | String | 否 | 知识库节点ID。   - 首次调用本接口，该参数不传，可获取指定知识库的一级节点ID。 - 非首次调用本接口，可传该参数，用于获取知识库下指定节点下的子节点ID。 |
-| operatorId | String | 是 | 当前操作用户的unionId，调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 当前操作用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | nextToken | String | 否 | 分页游标。   - 如果是首次调用，该参数不传。 - 如果是非首次调用，该参数传上次调用时返回的nextToken。 |
 | maxResults | Integer | 是 | 每页条目数，最大500。 |
 
@@ -71,7 +71,7 @@ Content-Type:application/json
 | hasMore | Boolean | 是否还有更多数据。   - **true**：是 - **false**：否 |
 | nextToken | String | 分页游标。 |
 | children | Array | 子节点列表。 |
-| DentryModel | DentryModel | 节点信息，参考[通用数据格式-DentryVO](0638-common-data-structure.md#DentryVO)。 |
+| DentryModel | DentryModel | 节点信息，参考[通用数据格式-DentryVO](0639-common-data-structure.md#DentryVO)。 |
 
 ## 示例
 

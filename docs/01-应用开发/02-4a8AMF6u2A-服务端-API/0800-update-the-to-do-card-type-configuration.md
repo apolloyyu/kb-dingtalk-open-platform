@@ -37,21 +37,21 @@ updated_at: "2026-07-30 10:01:51"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 用户的unionId，可通过[查询用户详情](0055-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 用户的unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取。 |
 | cardTypeId | String | 是 | 待办卡片类型ID，可通过调用[根据id获取待办卡片类型配置](0801-queries-the-to-do-card-type-configuration-details.md)接口获取。 |
 
 ### **查询参数**
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 否 | 当前操作者unionId，可通过[查询用户详情](0055-query-user-details.md)接口获取。 |
+| operatorId | String | 否 | 当前操作者unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取。 |
 
 ### **请求体**
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | cardType | Integer | 否 | 卡片类型，取值。   - **1**：标准卡片 - **2**：自定义卡片 |
-| icon | String | 否 | 卡片类型图标，用于在待办列表展示。图片资源的mediaId可通过[上传媒体文件](0643-upload-media-files.md)接口获取。  **[!NOTE]**    图标要求如下：   - 尺寸：24px \* 24px - 圆角：6px - 大小：小于500k |
+| icon | String | 否 | 卡片类型图标，用于在待办列表展示。图片资源的mediaId可通过[上传媒体文件](0644-upload-media-files.md)接口获取。  **[!NOTE]**    图标要求如下：   - 尺寸：24px \* 24px - 圆角：6px - 大小：小于500k |
 | description | String | 否 | 待办卡片类型描述。 |
 | pcDetailUrlOpenMode | String | 否 | 详情页链接在PC端的打开方式，取值。   - **PC\_SLIDE**：PC端侧边栏打开 - **PC\_BROWSER**：浏览器打开 |
 | contentFieldList | Array | 否 | 内容区表单自定义字段配置。 |

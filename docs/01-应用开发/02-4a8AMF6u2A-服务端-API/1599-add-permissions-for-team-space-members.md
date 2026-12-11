@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:44"
 >
 > - 新老接口中的ID不兼容, 不支持混用。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[添加权限](0676-add-permissions-file.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[添加权限](0677-add-permissions-file.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -56,7 +56,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Path参数
 
@@ -68,9 +68,9 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 发起添加权限操作用户的unionId，调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 发起添加权限操作用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | members | Array | 是 | 被操作用户组。  **[!NOTE]**  可一次操作多个用户，最大数量限制50，超过数量限制会直接报错。 |
-| memberId | String | 是 | 被添加的文档成员。   - memberType如果是**USER**，该参数值传员工的unionId，调用[查询用户详情](0055-query-user-details.md)接口获取。 - memberType如果是**DEPT**，该参数值是传部门ID，调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 |
+| memberId | String | 是 | 被添加的文档成员。   - memberType如果是**USER**，该参数值传员工的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 - memberType如果是**DEPT**，该参数值是传部门ID，调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 |
 | memberType | String | 是 | 用户类型，取值：   - **USER**：用户 - **DEPT**：部门 |
 | roleType | String | 是 | 用户权限，取值：   - **ONLY\_VIEWER**：只读 - **VIEWER**：可查看和下载 - **EDITOR**：可编辑 |
 

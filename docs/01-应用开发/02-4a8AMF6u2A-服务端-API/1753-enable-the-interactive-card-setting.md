@@ -21,7 +21,7 @@ updated_at: "2026-08-27 14:07:10"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[创建并开启互动卡片吊顶](0757-send-group-helper-message.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[创建并开启互动卡片吊顶](0759-send-group-helper-message.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -57,14 +57,14 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Body参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | conversationType | Integer | 否 | 会话类型：   - **0**：单聊 - **1**：群聊   **[!NOTE]**  - 单聊包括用户与用户之间的单聊，用户与机器人之间的单聊。 - 此值若为空，则默认会话类型为群聊。 |
-| openConversationId | String | 否 | 群的openConversationId，可调用[创建群](1496-create-a-scene-group-v2.md)接口获取。  **[!NOTE]**  会话类型为群聊时需要传入此值。 |
+| openConversationId | String | 否 | 群的openConversationId，可调用[创建群](1499-create-a-scene-group-v2.md)接口获取。  **[!NOTE]**  会话类型为群聊时需要传入此值。 |
 | receiverUserIdList | Array of String | 否 | 可接收人userId，最多可传100个userId。  **[!NOTE]**  - 会话类型为单聊：    - 用户与用户之间的单聊，需要传入双方用户的userId。   - 用户与机器人之间的单聊，需要传入用户的userId。 - 会话类型为群聊:    - 不传入此值，则默认吊顶对群内所有人可见。   - 传入用户userId，则吊顶仅对userId对应用户可见。 |
 | robotCode | String | 否 | 机器人编码。 |
 | outTrackId | String | 是 | 唯一标识一张卡片的外部ID。  **[!NOTE]**  卡片幂等ID，可用于更新或重复发送同一卡片到多个群会话。 |

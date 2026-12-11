@@ -44,8 +44,8 @@ updated_at: "2026-11-17 17:35:03"
 | subject | String | 是 | 待办标题，最大长度1024字节。 |
 | description | String | 否 | 待办备注，最大长度4096字节。 |
 | dueTime | Long | 否 | 截止时间，Unix时间戳，单位毫秒。 |
-| executorIds | Array of String | 是 | 执行者列表，需传用户的unionId，通过[查询用户详情](0055-query-user-details.md)获取，最大数量100。 |
-| participantIds | Array of String | 否 | 参与者列表，需传用户的unionId，通过[查询用户详情](0055-query-user-details.md)获取，最大长度100。 |
+| executorIds | Array of String | 是 | 执行者列表，需传用户的unionId，通过[查询用户详情](0075-query-user-details.md)获取，最大数量100。 |
+| participantIds | Array of String | 否 | 参与者列表，需传用户的unionId，通过[查询用户详情](0075-query-user-details.md)获取，最大长度100。 |
 | notifyConfigs | Object | 否 | 通知提醒设置。 |
 | dingNotify | String | 否 | 是否发送钉钉弹框通知：   - 1：发送待办弹窗通知 |
 | reminderTimeStamp | Long | 否 | 待办任务的提醒时间，Unix时间戳，单位毫秒。要求必须大于当前时间，推荐设置为早于待办截止时间的5～10分钟。 |

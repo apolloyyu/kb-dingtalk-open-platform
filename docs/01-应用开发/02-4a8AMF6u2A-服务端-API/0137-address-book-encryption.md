@@ -254,9 +254,9 @@ $userName=USER_ID$
 
 | API名称 | 说明 | 申请权限路径 |
 | --- | --- | --- |
-| [搜索用户userId](0059-address-book-search-user-id.md) | 根据名字或拼音搜索出对应的userid。 | 在开发者后台 -> 打开需申请权限的应用 -> 申请**搜索企业通讯录的权限**。iShot2022-08-30 10 |
+| [搜索用户userId](0058-address-book-search-user-id.md) | 根据名字或拼音搜索出对应的userid。 | 在开发者后台 -> 打开需申请权限的应用 -> 申请**搜索企业通讯录的权限**。iShot2022-08-30 10 |
 | [搜索部门ID](0079-address-book-search-department-id.md) | 根据名字或拼音搜索出对应的部门id。 | 在开发者后台 -> 打开需申请权限的应用 -> 申请**搜索企业通讯录的权限**。iShot2022-08-30 10 |
-| [通讯录userId排序](0060-address-book-userid-sorting.md) | 根据姓名拼音升序或者降序排列。 | 在开发者后台 -> 打开需申请权限的应用 -> 申请**成员信息读权限**。iShot2022-08-30 10 |
+| [通讯录userId排序](0059-address-book-userid-sorting.md) | 根据姓名拼音升序或者降序排列。 | 在开发者后台 -> 打开需申请权限的应用 -> 申请**成员信息读权限**。iShot2022-08-30 10 |
 
 ### 通讯录转译相关API
 

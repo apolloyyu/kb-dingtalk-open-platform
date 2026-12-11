@@ -33,7 +33,7 @@ updated_at: "2026-06-02 09:10:50"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
@@ -45,7 +45,7 @@ updated_at: "2026-06-02 09:10:50"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。  **[!NOTE]**  只有当用户是会议主持人时，才有权限开启云录制。 |
+| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。  **[!NOTE]**  只有当用户是会议主持人时，才有权限开启云录制。 |
 | smallWindowPosition | String | 否 | 小窗位置，取值：   - **relative\_right**：分离右侧 - **float\_right**：悬浮右侧 - **float\_bottom**：悬浮底部 |
 | mode | String | 否 | 布局，取值：   - **grid**：宫格模式 - **speech**：演讲者模式 - **full\_screen**：全屏模式 |
 

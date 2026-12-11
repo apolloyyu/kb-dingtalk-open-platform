@@ -5,13 +5,13 @@ namespace: "development"
 slug: "the-application-robot-in-the-enterprise-sends-a-single-chat"
 group: "应用开发"
 tab: "服务端 API"
-breadcrumb: "即时通信 > 机器人 > 使用教程 > 企业机器人发送单聊消息"
+breadcrumb: "即时通信 > 使用教程 > 机器人 > 企业机器人发送单聊消息"
 doc_id: "00qwY23Yye"
 updated_at: "2026-07-14 09:21:54"
 ---
 
 > Source: https://open.dingtalk.com/document/development/the-application-robot-in-the-enterprise-sends-a-single-chat
-> Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 使用教程 > 企业机器人发送单聊消息
+> Path: 应用开发 / 服务端 API / 即时通信 > 使用教程 > 机器人 > 企业机器人发送单聊消息
 > Updated: 2026-07-14 09:21:54
 
 # 企业机器人发送单聊消息
@@ -20,7 +20,7 @@ updated_at: "2026-07-14 09:21:54"
 
 ## **明确需求**
 
-在正式开发之前，你可以提前了解，本文档将帮助你在 Stream 模式下，当你与机器人进行单独聊天时，你可以发送消息给机器人，接着通过调用 [批量发送人与机器人会话中机器人消息](0714-chatbots-send-one-on-one-chat-messages-in-batches.md)接口，使机器人回复你的消息。你可以尝试运行“快速体验”提供的示例 demo。这将帮助你对企业机器人的使用有一个直观的体验。
+在正式开发之前，你可以提前了解，本文档将帮助你在 Stream 模式下，当你与机器人进行单独聊天时，你可以发送消息给机器人，接着通过调用 [批量发送人与机器人会话中机器人消息](0719-chatbots-send-one-on-one-chat-messages-in-batches.md)接口，使机器人回复你的消息。你可以尝试运行“快速体验”提供的示例 demo。这将帮助你对企业机器人的使用有一个直观的体验。
 
 ## **前提条件**
 
@@ -45,7 +45,7 @@ updated_at: "2026-07-14 09:21:54"
 
    | **类型** | **说明** |
    | --- | --- |
-   | Java | 1. 修改 application.properties 配置文件的参数：  - app.appKey：应用的 Client ID，详情参考 [Client ID](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#section-pje-9wf-l7c)。 - app.appSecret：应用的 Client Secret，详情参考[Client Secret](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#section-pje-9wf-l7c)。 - robot.code：机器人的编码，详情参考[机器人ID](0698-development-robot-overview.md)。 2. 启动 Application.java 文件。  3. 在单聊会话中发送消息给机器人，例如：“你好”。  image.png  此时，你可以看到机器人发送的消息内容。​ |
+   | Java | 1. 修改 application.properties 配置文件的参数：  - app.appKey：应用的 Client ID，详情参考 [Client ID](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#section-pje-9wf-l7c)。 - app.appSecret：应用的 Client Secret，详情参考[Client Secret](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#section-pje-9wf-l7c)。 - robot.code：机器人的编码，详情参考[机器人ID](0707-development-robot-overview.md)。 2. 启动 Application.java 文件。  3. 在单聊会话中发送消息给机器人，例如：“你好”。  image.png  此时，你可以看到机器人发送的消息内容。​ |
    | Python | 1. 引入依赖：`pip install alibabacloud-dingtalk dingtalk-stream`。  2. 在当前文件目录下输入启动命令：`python3 send_robot_private_message.py --client_id="your app client id" --client_secret="your app client secret" --robot_code="your robot code"`。  注意替换 client\_id、client\_secret 和 robot\_code，参数如何获取请参考 Java 中的说明。  3. 在单聊会话中发送消息给机器人，例如：“你好”。 |
 
 ## **操作步骤**
@@ -201,8 +201,8 @@ updated_at: "2026-07-14 09:21:54"
 ## **相关文档**
 
 - [机器人接收消息](../01-XOnnmGCTbn-开发指南/0079-robot-receive-message.md)
-- [消息发送与接收类型](0699-robot-message-type.md)
+- [消息发送与接收类型](0708-robot-message-type.md)
 - [配置 Stream 推送（推荐）](../04-LFcRvVD08N-事件订阅/0003-configure-stream-push.md#151be9e66238j)
-- [批量发送人与机器人会话中机器人消息](0714-chatbots-send-one-on-one-chat-messages-in-batches.md)
+- [批量发送人与机器人会话中机器人消息](0719-chatbots-send-one-on-one-chat-messages-in-batches.md)
 
 > 如果企业机器人发送消息的消息类型无法满足你的需求，你可以参考[互动卡片](0774-overview-card.md)。

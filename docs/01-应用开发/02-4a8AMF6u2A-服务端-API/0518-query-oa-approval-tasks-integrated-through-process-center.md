@@ -36,13 +36,13 @@ updated_at: "2026-11-27 18:12:50"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 任务执行人的用户userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 任务执行人的用户userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | pageSize | Integer | 是 | 分页大小，从1开始，最大值40。 |
 | pageNumber | Integer | 是 | 页码，从1开始。 |
 | createBefore | Long | 否 | 查询的时间起点。    该时间距离当前时间不能超过一年。 |

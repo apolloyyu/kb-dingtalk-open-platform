@@ -33,7 +33,7 @@ updated_at: "2026-06-03 09:07:34"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -54,7 +54,7 @@ updated_at: "2026-06-03 09:07:34"
 | orderEndTime | Long | 否 | 项目订购结束时间戳，单位毫秒。 |
 | orderInfo | String | 否 | 订单信息。  **[!NOTE]**    该参数值，开发者自定义。 |
 | extend | String | 否 | 扩展字段。  **[!NOTE]**    该参数值，开发者自定义。例如：`{\"creator\":\"001\"}` |
-| creatorUnionId | String | 是 | 创建人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| creatorUnionId | String | 是 | 创建人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | location | String | 否 | 经纬度，格式为：经度,维度。 |
 
 ### 请求示例

@@ -31,13 +31,13 @@ updated_at: "2026-11-27 18:12:24"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | blacklistUnionId | String | 是 | 黑名单用户的unionId。 |
 | startTime | Long | 是 | 封禁开始时间，毫秒级UTC时间戳。 |
 | endTime | Long | 否 | 封禁结束时间，毫秒级UTC时间戳。不传表示永久封禁。 |

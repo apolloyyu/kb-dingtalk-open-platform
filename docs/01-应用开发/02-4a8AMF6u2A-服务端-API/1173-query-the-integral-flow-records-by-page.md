@@ -33,14 +33,14 @@ updated_at: "2026-06-03 09:07:33"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | isCircle | Boolean | 是 | 是否查询全员圈积分记录，否则查询积分管理积分记录，取值：   - **true**：是 - **false**：否（默认值） |
-| userId | String | 否 | 用户userid，可通过调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。  **[!NOTE]**    如果不传表示查询组织内所有用户的流水数据。 |
+| userId | String | 否 | 用户userid，可通过调用[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。  **[!NOTE]**    如果不传表示查询组织内所有用户的流水数据。 |
 | nextToken | Long | 是 | 分页游标，第一次请求传0，后续取值是上一次调用此API返回的nextToken参数。 |
 | maxResults | Integer | 是 | 本次读取的最大数据记录数量，最大值20。 |
 | startTime | Long | 否 | 起始时间Unix时间戳，单位毫秒。 |

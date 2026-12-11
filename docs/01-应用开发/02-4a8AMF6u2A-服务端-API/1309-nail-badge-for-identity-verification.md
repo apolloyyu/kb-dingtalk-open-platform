@@ -24,13 +24,13 @@ updated_at: "2026-07-20 09:21:56"
 
 ## 流程简介
 
-前提条件：完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)的流程。
+前提条件：完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)的流程。
 
 步骤一：获取应用凭证信息，获取应用 Client ID 和 Client Secret。
 
 步骤二：申请接口权限，申请钉工牌相关接口权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
 
 步骤四：调用服务端钉工牌相关API。
 
@@ -40,7 +40,7 @@ updated_at: "2026-07-20 09:21:56"
 
 ## **前提条件**
 
-完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)的流程。
+完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)的流程。
 
 ## **步骤一：获取应用凭证**
 
@@ -53,7 +53,7 @@ updated_at: "2026-07-20 09:21:56"
 
 ## 步骤三：获取应用访问凭证accessToken
 
-根据步骤一中的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
  public void getAccessToken() throws Exception {

@@ -23,7 +23,7 @@ updated_at: "2026-05-19 19:46:14"
 ## 准备工作
 
 1. 拥有所在钉钉组织开发者后台的[开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-2. 已经创建了一个[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+2. 已经创建了一个[企业内部应用](../../01-应用开发/01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 
 ## **预期效果**
 

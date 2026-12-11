@@ -31,7 +31,7 @@ updated_at: "2026-07-08 14:13:51"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用本接口的访问凭证，通过调用[获取第三方企业应用的suiteAccessToken](0035-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用本接口的访问凭证，通过调用[获取第三方企业应用的suiteAccessToken](0033-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md)接口获取。 |
 
 ### 路径参数
 

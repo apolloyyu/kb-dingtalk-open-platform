@@ -5,13 +5,13 @@ namespace: "development"
 slug: "custom-bot-to-send-group-chat-messages"
 group: "应用开发"
 tab: "服务端 API"
-breadcrumb: "即时通信 > 机器人 > 使用教程 > 自定义机器人发送群聊消息"
+breadcrumb: "即时通信 > 使用教程 > 机器人 > 自定义机器人发送群聊消息"
 doc_id: "kYnuQHsRz9"
 updated_at: "2026-07-14 09:21:53"
 ---
 
 > Source: https://open.dingtalk.com/document/development/custom-bot-to-send-group-chat-messages
-> Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 使用教程 > 自定义机器人发送群聊消息
+> Path: 应用开发 / 服务端 API / 即时通信 > 使用教程 > 机器人 > 自定义机器人发送群聊消息
 > Updated: 2026-07-14 09:21:53
 
 # 自定义机器人发送群聊消息
@@ -20,7 +20,7 @@ updated_at: "2026-07-14 09:21:53"
 
 ## 明确需求
 
-在正式开发之前，你可以提前了解，本文档将帮助你使用自定义机器人 Webhook 对应的 [自定义机器人发送群消息](0717-custom-robots-send-group-messages.md)接口发送群聊消息。它将以加签的方式来演示自定义机器人的使用。为了帮助你快速上手，您可以尝试运行“快速体验”提供的示例 demo。这将帮助你对自定义机器人的使用有一个直观的体验。
+在正式开发之前，你可以提前了解，本文档将帮助你使用自定义机器人 Webhook 对应的 [自定义机器人发送群消息](0722-custom-robots-send-group-messages.md)接口发送群聊消息。它将以加签的方式来演示自定义机器人的使用。为了帮助你快速上手，您可以尝试运行“快速体验”提供的示例 demo。这将帮助你对自定义机器人的使用有一个直观的体验。
 
 ## 前提条件
 
@@ -157,5 +157,5 @@ updated_at: "2026-07-14 09:21:53"
 ## **相关文档**
 
 - [自定义机器人安全设置](../01-XOnnmGCTbn-开发指南/0084-customize-robot-security-settings.md)
-- [消息发送与接收类型](0699-robot-message-type.md)
-- [自定义机器人发送群消息](0717-custom-robots-send-group-messages.md)
+- [消息发送与接收类型](0708-robot-message-type.md)
+- [自定义机器人发送群消息](0722-custom-robots-send-group-messages.md)

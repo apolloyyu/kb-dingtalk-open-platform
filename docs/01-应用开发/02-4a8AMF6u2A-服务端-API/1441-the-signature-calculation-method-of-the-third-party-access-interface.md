@@ -20,7 +20,7 @@ updated_at: "2026-07-21 09:26:30"
 
 ## **使用场景**
 
-本签名方法适用于 **第三方企业应用**（ISV 应用），第三方在调用[获取定制应用的accessToken](0037-obtain-the-access-token-of-the-third-party-application-authorization-enterprise.md)接口获取access\_token，或调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取授权企业信息时，钉钉会对请求进行签名验证，用以提升安全水位。
+本签名方法适用于 **第三方企业应用**（ISV 应用），第三方在调用[获取定制应用的accessToken](0035-obtain-the-access-token-of-the-third-party-application-authorization-enterprise.md)接口获取access\_token，或调用[获取企业授权信息](0041-obtains-the-basic-information-of-an-enterprise.md)接口获取授权企业信息时，钉钉会对请求进行签名验证，用以提升安全水位。
 
 > **[!NOTE]**
 >

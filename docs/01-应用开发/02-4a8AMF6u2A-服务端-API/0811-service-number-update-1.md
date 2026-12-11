@@ -39,10 +39,10 @@ updated_at: "2026-06-01 09:15:30"
 | --- | --- | --- | --- | --- |
 | unionid | String | 是 | vfdiPCiSeSXdoiE | 服务号的unionid，可通过[查询服务号列表](0812-query-service-number-list.md)接口获取。 |
 | name | String | 否 | 钉三多 | 服务号名称。 |
-| avatar\_media\_id | String | 否 | @lALPBbCc1XuaP\_rNAljNAlg | 头像图片mediaId，可以通过[上传媒体文件](0643-upload-media-files.md)接口上传图片获取mediaId。 |
+| avatar\_media\_id | String | 否 | @lALPBbCc1XuaP\_rNAljNAlg | 头像图片mediaId，可以通过[上传媒体文件](0644-upload-media-files.md)接口上传图片获取mediaId。 |
 | brief | String | 否 | 互动服务窗 | 机器人管理列表中的简介，最多60个字符。 |
 | desc | String | 否 | 我是钉三多 | 机器人主页中的服务号功能简介，最多200个字符。 |
-| preview\_media\_id | String | 否 | @lALPBbCc1XuaP\_rNAljNAlg | 机器人主页中，消息预览图片的mediaId，可以通过[上传媒体文件](0643-upload-media-files.md)接口上传图片获取mediaId。 |
+| preview\_media\_id | String | 否 | @lALPBbCc1XuaP\_rNAljNAlg | 机器人主页中，消息预览图片的mediaId，可以通过[上传媒体文件](0644-upload-media-files.md)接口上传图片获取mediaId。 |
 | status | String | 否 | normal | 状态：   - **normal**：正常 - **disabled**：删除   **[!IMPORTANT]**  当status设置为disabled时，就代表永久的删除当前服务号。 |
 
 ### **请求示例**

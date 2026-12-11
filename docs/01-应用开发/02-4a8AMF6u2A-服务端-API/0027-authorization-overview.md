@@ -61,9 +61,9 @@ updated_at: "2026-01-22 21:24:00"
 | 授权凭证 | 应用场景 | 获取方式 |
 | --- | --- | --- |
 | 用户accessToken | 需要登录用户授权的应用。 | [获取用户token](0031-obtain-user-token.md) |
-| 企业内部应用accessToken | 企业内部应用调用服务端API获取应用资源。 | [获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md) |
-| 第三方企业应用accessToken | 第三方企业应用或定制应用调用服务端API获取应用资源。 | [获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md) |
-| 第三方企业应用suiteAccessToken | 获取第三方企业应用的信息。 | [获取第三方企业应用的suiteAccessToken](0035-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md) |
+| 企业内部应用accessToken | 企业内部应用调用服务端API获取应用资源。 | [获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md) |
+| 第三方企业应用accessToken | 第三方企业应用或定制应用调用服务端API获取应用资源。 | [获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md) |
+| 第三方企业应用suiteAccessToken | 获取第三方企业应用的信息。 | [获取第三方企业应用的suiteAccessToken](0033-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md) |
 
 ## 如何使用访问凭证accessToken
 

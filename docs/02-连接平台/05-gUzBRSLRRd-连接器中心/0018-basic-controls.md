@@ -274,7 +274,7 @@ updated_at: "2026-11-19 11:40:21"
 
 > **[!NOTE]**
 >
-> 获取数据的内容包含spaceId、fileName、fileSize、fileType、fileId等信息，根据所得信息调用钉盘服务端API，详情参考[获取文件下载信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0673-obtains-the-download-information-about-a-file.md)。
+> 获取数据的内容包含spaceId、fileName、fileSize、fileType、fileId等信息，根据所得信息调用钉盘服务端API，详情参考[获取文件下载信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0672-obtains-the-download-information-about-a-file.md)。
 
 获取的数据填充到控件，审批不支持解析。
 

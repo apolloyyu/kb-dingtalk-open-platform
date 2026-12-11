@@ -167,7 +167,7 @@ updated_at: "2026-11-25 18:45:49"
 - 已与钉钉商务签约并完成资源包付款（当前不支持线上购买）。
 - 拥有钉钉企业管理员或开发者权限，可参考[获取开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
 - 提前获取[企业 CorpId](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#91c2ae57b23p9)（在钉钉开发者平台右侧面板可查看）。
-- 已经完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)的流程。
+- 已经完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)的流程。
 
 ### **流程简介**
 
@@ -181,7 +181,7 @@ updated_at: "2026-11-25 18:45:49"
 
 步骤三：申请接口权限，申请视听智能服务`Dvi.Audio.Analysis.Read`权限点，如何申请请参考[添加接口调用权限](0005-add-api-permission.md)。
 
-步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
+步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
 
 步骤五：调用离线 ASR 识别服务，消耗对应的资源包额度，进入**【开放能力】-【视听智能服务】**进行查看与管理。
 

@@ -36,7 +36,7 @@ updated_at: "2026-07-14 09:22:31"
 >
 > 智能人事升级职位管理功能后，需注意以下：
 >
-> 调用通讯录[更新用户信息v1](1467-update-user-details.md)接口和[更新用户信息v2](0056-user-information-update.md)接口更新员工部门或者员工职位时，接口会出现报错。如果需要更新员工部门或者员工职位，请参考使用[智能人事员工调岗](0954-intelligent-personnel-staff-transfer.md)接口。
+> 调用通讯录[更新用户信息v1](1467-update-user-details.md)接口和[更新用户信息v2](0055-user-information-update.md)接口更新员工部门或者员工职位时，接口会出现报错。如果需要更新员工部门或者员工职位，请参考使用[智能人事员工调岗](0954-intelligent-personnel-staff-transfer.md)接口。
 
 ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1512993871/p1087125.png)
 
@@ -55,7 +55,7 @@ updated_at: "2026-07-14 09:22:31"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 

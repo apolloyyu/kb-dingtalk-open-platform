@@ -33,7 +33,7 @@ updated_at: "2026-06-04 19:08:58"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -41,7 +41,7 @@ updated_at: "2026-06-04 19:08:58"
 | --- | --- | --- | --- |
 | appType | String | 是 | 应用编码，获取方式如下图所示： |
 | systemToken | String | 是 | 应用密钥，获取方式如下图所示： |
-| userId | String | 是 | 用户userid，可通过[查询用户详情](0055-query-user-details.md)或[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | language | String | 否 | 语言。取值：   - **zh\_CN**：中文（默认值） - **en\_US**：英文 |
 | formUuid | String | 是 | 表单的页面编码，获取方式如下图所示： |
 | searchFieldJson | String | 否 | 根据表单内组件值查询，示例值如下：   ``` {     "textField_jcr0069m": "danhang",     "textareaField_jcr0069n": "duohang",     "numberField_jcr0069o": [         "1",         "10"     ],     "radioField_jcr0069p": "选项一",     "selectField_jcr0069q": "选项一",     "checkboxField_jcr0069r": [         "选项二"     ],     "multiSelectField_jcr0069s": [         "选项二",         "选项三"     ],     "dateField_jcr0069t": [         1514736000000,         1517414399000     ],     "cascadeDate_jcr0069u": [         [             1514736000000,             1517414399000         ],         [             1514736000000,             1517414399000         ]     ],     "employeeField_jcr0069x": [         "xxxxx"     ],     "citySelectField_jcr0069y": [         "110000",         "110100",         "110101"     ],     "departmentField_jcr0069z": 1123456,     "cascadeSelectField_jcr006a0": [         "part",         "part_b"     ],     "tableField_jcr006a1": "明细数据" } ``` |

@@ -62,7 +62,7 @@ updated_at: "2026-08-03 09:13:56"
 1. 确认使用场景，明确目标接口是否属于组织授权。
 2. 在开发者后台申请对应的 OpenAPI 权限点，例如`qyapi_hrm_read_user`。
 3. 集成统一授权 JS SDK，调用`openAuth`唤起授权弹窗，需企业管理员确认。
-4. 授权完成后，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口，获取应用级`access_token`。
+4. 授权完成后，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口，获取应用级`access_token`。
 5. 使用`access_token`调用 [获取离职员工列表](0947-obtain-the-list-of-employees-who-have-left.md)接口，获取授权企业离职员工的 userId 列表。
 
 ### **接入步骤**
@@ -127,7 +127,7 @@ openAuth({
 
 #### **步骤三：****授权码兑换用户委托的访问凭证**
 
-授权组织管理员授权完成后，可直接调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口，获取应用访问凭证。
+授权组织管理员授权完成后，可直接调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口，获取应用访问凭证。
 
 #### **步骤四：获取离职员工列表**
 
@@ -234,7 +234,7 @@ openAuth({
 
 1. 确保应用为第三方企业应用，且已有授权组织。
 
-   > 测试阶段可通过添加体验组织进行测试，详情参考[（可选）测试应用](../01-XOnnmGCTbn-开发指南/0017-test-dingtalk-app.md)。
+   > 测试阶段可通过添加体验组织进行测试，详情参考[（可选）测试应用](../01-XOnnmGCTbn-开发指南/0018-test-dingtalk-app.md)。
 2. 设置应用首页地址和 PC 端首页地址为：`http://localhost:3000/`。
 
    > 本示例运行在本地，采用 http://localhost:3000/。

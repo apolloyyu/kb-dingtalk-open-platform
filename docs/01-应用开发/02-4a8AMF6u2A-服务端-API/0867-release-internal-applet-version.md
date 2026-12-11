@@ -37,7 +37,7 @@ updated_at: "2026-06-04 19:10:07"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 路径参数
 
@@ -50,7 +50,7 @@ updated_at: "2026-06-04 19:10:07"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | appVersionId | Long | 是 | 小程序版本id，用于唯一标识小程序版本信息，可调用[获取企业内部小程序的版本列表](0869-get-the-version-list-of-the-enterprise-internal-applet.md)接口，获取返回参数中 `appVersionId` 字段值。 |
-| opUnionId | String | 是 | 操作人的unionId，该用户必须是拥有**应用管理权限**的管理员，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| opUnionId | String | 是 | 操作人的unionId，该用户必须是拥有**应用管理权限**的管理员，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | publishType | String | 否 | 小程序发布类型，取值：   - **online**：发布线上版本 - **experience**：发布体验版本 |
 | miniAppOnPc | Boolean | 否 | 是否支持PC端打开小程序，取值：   - **false**：只发布移动端 - **true**：既发布移动端又发布PC端       体验版本发布目前默认只支持移动端发布 |
 

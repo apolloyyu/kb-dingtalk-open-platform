@@ -31,7 +31,7 @@ updated_at: "2026-06-15 10:42:22"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -43,7 +43,7 @@ updated_at: "2026-06-15 10:42:22"
 | appType | String | 是 | 应用编码，获取方式可参考下图所示： |
 | formDataJson | String | 是 | 用于更新或新增表单实例的数据，格式参考[创建或更新表单数据格式](0371-instructions-for-creating-or-updating-form-data-format.md)。 |
 | systemToken | String | 是 | 应用密钥，获取方式可参考下图所示： |
-| userId | String | 是 | 用户的userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户的userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | useAlias | Boolean | 否 | 是否使用组件别名；开启之后searchCondition、formDataJson可传入组件别名进行使用； |
 | env | String | 否 | 调用的目标环境，国内填vpc，宜搭国际版填sgp\_vpc，不填时默认走国内vpc。 |
 

@@ -75,7 +75,7 @@ updated_at: "2026-07-02 10:34:59"
 
 #### **调用接口获取Token**
 
-1. 访问[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口，通过右侧的**API调试**按钮打开[服务端调试工具](../06-JDICnQyZLF-开发工具/0005-api-explorer.md)。
+1. 访问[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口，通过右侧的**API调试**按钮打开[服务端调试工具](../06-JDICnQyZLF-开发工具/0005-api-explorer.md)。
 2. 在调试工具中，替换`appkey（参数值替换为提前获取的Client ID）`和`appSecret（参数值替换为提前获取的Client Secret）`的值，并点击**发起调试**按钮。
 
    > **[!IMPORTANT]**
@@ -127,7 +127,7 @@ updated_at: "2026-07-02 10:34:59"
 
 ### **普通权限API**
 
-获取用户详情需要通过调用[查询用户详情](0055-query-user-details.md)接口，获取方式可直接使用钉钉SDK或通过HTTP方式直接获取，可根据实际需求进行选择。
+获取用户详情需要通过调用[查询用户详情](0075-query-user-details.md)接口，获取方式可直接使用钉钉SDK或通过HTTP方式直接获取，可根据实际需求进行选择。
 
 #### **方式一：使用钉钉SDK（推荐）**
 

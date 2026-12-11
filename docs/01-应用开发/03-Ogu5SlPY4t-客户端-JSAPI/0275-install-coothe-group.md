@@ -102,7 +102,7 @@ installCoolAppToGroup({
 
 ## 相关链接
 
-酷应用接入流程更多详情请参考文档[酷应用介绍](../01-XOnnmGCTbn-开发指南/0076-coolapp-overview.md)。
+酷应用接入流程更多详情请参考文档[酷应用介绍](../01-XOnnmGCTbn-开发指南/0044-coolapp-overview.md)。
 
 ## **常见问题**
 

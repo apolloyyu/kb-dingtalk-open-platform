@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:37:13"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[创建群会话](0734-create-common-group-new-version-v2.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[创建群会话](0736-create-common-group-new-version-v2.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -50,8 +50,8 @@ updated_at: "2026-08-25 09:37:13"
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | name | String | 是 | 全员群 | 群名称，长度限制为1~20个字符。 |
-| owner | String | 是 | manager4220 | 群主的userId，可通过[根据手机号查询用户](0062-query-users-by-phone-number.md)接口获取userid参数值。  **[!NOTE]**  该员工必须为会话**useridlist**的成员之一。 |
-| useridlist | String[] | 是 | ["userid1","userid2"] | 群成员列表，每次最多支持40人，群人数上限为1000。  可通过[根据手机号查询用户](0062-query-users-by-phone-number.md)接口获取userid参数值。 |
+| owner | String | 是 | manager4220 | 群主的userId，可通过[根据手机号查询用户](0061-query-users-by-phone-number.md)接口获取userid参数值。  **[!NOTE]**  该员工必须为会话**useridlist**的成员之一。 |
+| useridlist | String[] | 是 | ["userid1","userid2"] | 群成员列表，每次最多支持40人，群人数上限为1000。  可通过[根据手机号查询用户](0061-query-users-by-phone-number.md)接口获取userid参数值。 |
 | showHistoryType | Number | 否 | 1 | 新成员是否可查看100条历史消息：   - **1**：可查看 - **0**：不可查看  **[!NOTE]**  如果不传值，代表不可查看。 |
 | searchable | Number | 否 | 0 | 群是否可以被搜索：   - **0**（默认）：不可搜索 - **1**：可搜索 |
 | validationType | Number | 否 | 0 | 入群是否需要验证：   - **0**（默认）：不验证 - **1**：入群验证 |
@@ -135,6 +135,6 @@ System.out.println(rsp.getBody());
 | 49013 | 群主不能为空 | 请填上群主的userid |
 | 49010 | 群成员不能为空 | 请填入群成员 |
 | 49011 | 群成员长度超限 | 请减少群成员 |
-| 1002 | 组织建群超出上限 | 建议使用会话2.0建群API，API地址：[创建群](1496-create-a-scene-group-v2.md)。 |
+| 1002 | 组织建群超出上限 | 建议使用会话2.0建群API，API地址：[创建群](1499-create-a-scene-group-v2.md)。 |
 | -1 | 系统繁忙 | 请稍后重试 |
 |  |  |  |

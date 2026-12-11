@@ -33,7 +33,7 @@ updated_at: "2026-06-03 10:11:57"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -43,7 +43,7 @@ updated_at: "2026-06-03 10:11:57"
 | appType | String | 是 | 宜搭应用编码，该参数从宜搭应用中获取。 |
 | systemToken | String | 是 | 宜搭应用密钥，该参数从宜搭应用中获取。 |
 | formInstanceIdList | Array of String | 否 | 宜搭表单实例Id，调用[获取实例ID列表](0314-api-getinstanceidlist-v2.md)接口或者[获取多个表单实例ID](0328-api-searchformdataidlist-v2.md)接口获取。 |
-| userId | String | 是 | 用户userid，可通过[查询用户详情](0055-query-user-details.md)或[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 
 ### 请求示例
 

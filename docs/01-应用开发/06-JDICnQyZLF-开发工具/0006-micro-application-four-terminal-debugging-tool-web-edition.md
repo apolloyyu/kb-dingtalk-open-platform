@@ -78,7 +78,7 @@ initDingH5RemoteDebug();
 
 #### 线上调试步骤
 
-1. 登录开发者后台，[创建应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+1. 登录开发者后台，[创建应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 2. 单击**应用能力** > **添加应用能力**，选择**网页应用**。
 3. 添加完成后，单击**应用能力** > **网页应用** > **去调试**，即可进入调试平台。也可以直接点击[调试平台链接](https://open-dev.dingtalk.com/fe/api-tools#/debug/h5)进入。
 

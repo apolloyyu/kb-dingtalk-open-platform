@@ -23,8 +23,8 @@ updated_at: "2026-08-25 09:38:21"
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
 > - 未接入的开发者建议使用以下新版接口，已接入用户不受影响：
 >
->   - **添加文件**：使用[获取文件上传信息](0669-obtain-file-upload-informations.md)和[提交文件](0670-submittal-file.md)接口。
->   - **添加文件夹**：使用[添加文件夹](0648-add-folder.md)接口。
+>   - **添加文件**：使用[获取文件上传信息](0671-obtain-file-upload-informations.md)和[提交文件](0670-submittal-file.md)接口。
+>   - **添加文件夹**：使用[添加文件夹](0649-add-folder.md)接口。
 
 ## 权限
 
@@ -58,13 +58,13 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Path参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 钉盘空间ID，可调用[获取空间信息](0647-get-space-information.md)接口获取spaceId参数值。 |
+| spaceId | String | 是 | 钉盘空间ID，可调用[获取空间信息](0648-get-space-information.md)接口获取spaceId参数值。 |
 
 ## Body参数
 
@@ -73,9 +73,9 @@ Content-Type:application/json
 | parentId | String | 否 | 父目录ID。  **[!NOTE]**  根目录时传**0**。 |
 | fileType | String | 是 | 文件类型。   - **file**：文件 - **folder**：文件夹 |
 | fileName | String | 是 | 文件名。 |
-| mediaId | String | 否 | 对应OSS Object Key，可调用[获取文件上传信息](0669-obtain-file-upload-informations.md)接口获取。  **[!NOTE]**   - 当**fileType**值为**file**文件时，此参数必填。 - 当**fileType**值为**folder**文件夹时，此参数可不填。 |
+| mediaId | String | 否 | 对应OSS Object Key，可调用[获取文件上传信息](0671-obtain-file-upload-informations.md)接口获取。  **[!NOTE]**   - 当**fileType**值为**file**文件时，此参数必填。 - 当**fileType**值为**folder**文件夹时，此参数可不填。 |
 | addConflictPolicy | String | 否 | 文件名称冲突策略，取值：   - **autoRename**：自动重命名 - **overwrite**：覆写 - **returnExisting**：返回已存在文件 - **returnError**：报错   **[!NOTE]**  第三方企业应用，不支持**overwrite**。 |
-| unionId | String | 是 | 用户unionId，调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
 
 ## 返回参数
 

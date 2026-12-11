@@ -31,27 +31,27 @@ updated_at: "2026-11-17 17:35:07"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 当前访问的资源所归属用户的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 当前访问的资源所归属用户的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | taskId | String | 是 | 待办ID。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 否 | 当前操作者的用户的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| operatorId | String | 否 | 当前操作者的用户的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| executorStatusList | Array | 否 | 执行者状态列表，id需传用户的unionId，调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值，最大数量1000。 |
-| id | String | 否 | 执行者的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| executorStatusList | Array | 否 | 执行者状态列表，id需传用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值，最大数量1000。 |
+| id | String | 否 | 执行者的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | isDone | Boolean | 否 | 执行者完成状态。 |
 
 ### 请求示例

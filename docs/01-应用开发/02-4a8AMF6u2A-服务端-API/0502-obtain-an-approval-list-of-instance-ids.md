@@ -50,7 +50,7 @@ updated_at: "2026-06-03 10:12:29"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 
@@ -61,7 +61,7 @@ updated_at: "2026-06-03 10:12:29"
 | endTime | Long | 否 | 审批实例结束时间，Unix时间戳，单位毫秒。    例如，获取审批单发起时间在2020.4.10-2020.4.14之间，该值传2020.4.14 23:59:59对应的时间戳1586879999000。 |
 | nextToken | Long | 是 | 分页游标。   - 如果是首次调用，该参数传0。 - 如果是非首次调用，该参数传上次调用时返回的nextToken。 |
 | maxResults | Long | 是 | 分页参数，每页大小，最多传20。 |
-| userIds | Array of String | 否 | 发起人userId列表，最大列表长度为10，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userIds | Array of String | 否 | 发起人userId列表，最大列表长度为10，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | statuses | Array of String | 否 | 流程实例状态：   - **RUNNING**：审批中 - **TERMINATED**：已撤销 - **COMPLETED**：审批完成     未传值代表查询所有状态的实例ID列表。 |
 
 ### 请求示例

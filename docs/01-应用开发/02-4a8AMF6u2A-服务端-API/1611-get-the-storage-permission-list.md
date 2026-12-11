@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:58"
 >
 > - 新老接口中的ID不兼容, 不支持混用。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[获取权限列表](0679-get-permission-list.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[获取权限列表](0680-get-permission-list.md)接口，已接入用户不受影响。
 
 例如，在对某个存储空间执行查询操作之前，需要先判断当前用户是否拥有对应的权限。
 调用本接口可查询某个存储空间内的权限列表。
@@ -65,20 +65,20 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Path参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 空间Id，调用[添加空间](0646-add-space.md)接口获取id参数值。  **[!NOTE]**  如果空间类型为APP时，当前操作人只能查看本人在该空间内的权限，不能查看全部的权限。 |
-| dentryId | String | 是 | 文件或文件夹Id，调用[获取文件或文件夹列表](0660-get-a-list-of-files-or-folders.md)接口获取id参数值。  **[!NOTE]**  该参数值传0时，获取的是空间根目录的权限列表信息。 |
+| spaceId | String | 是 | 空间Id，调用[添加空间](0647-add-space.md)接口获取id参数值。  **[!NOTE]**  如果空间类型为APP时，当前操作人只能查看本人在该空间内的权限，不能查看全部的权限。 |
+| dentryId | String | 是 | 文件或文件夹Id，调用[获取文件或文件夹列表](0661-get-a-list-of-files-or-folders.md)接口获取id参数值。  **[!NOTE]**  该参数值传0时，获取的是空间根目录的权限列表信息。 |
 
 ## Query参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 操作者的unionId，调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 操作者的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 
 ## Body参数
 

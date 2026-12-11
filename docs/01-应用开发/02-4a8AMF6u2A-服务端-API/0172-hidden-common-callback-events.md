@@ -129,7 +129,7 @@ updated_at: "2026-11-06 11:34:15"
 1. 调用服务端API-[查询是否启用智能统计报表](0223-determine-whether-to-enable-attendance-intelligent-report.md)接口，来校验当前企业是否开启了智能统计报表。
 2. 调用服务端API-[获取通讯录权限范围](0052-obtain-corpsecret-authorization-scope.md)接口，获取授权通讯录信息。
 3. 调用服务端API-[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口，获取部门列表ID值。
-4. 通过部门列表ID，调用服务端API-[获取部门用户基础信息](0065-queries-the-simple-information-of-a-department-user.md)接口，获取部门的用户userid。
+4. 通过部门列表ID，调用服务端API-[获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md)接口，获取部门的用户userid。
 5. 调用服务端API-[获取考勤报表列定义](0222-queries-the-enterprise-attendance-report-column.md)接口，获取考勤报表中的报表列名和报表列ID。
 6. 通过报表列ID，调用服务端API-[获取考勤报表列值](0221-queries-the-column-value-of-the-attendance-report.md)接口，获取钉钉智能考勤报表的列值数据。
 7. 将考勤报表列定义和列值插入到本地数据库相应的数据库表即可完成钉钉考勤数据的抽取。
@@ -249,7 +249,7 @@ public void getAccessToken() throws ApiException {
    - `dept_id`：部门ID。
    - `name`：部门名称。
    - `parent_id`：父部门ID。
-4. **获取部门用户基础信息**：调用服务端API-[获取部门用户基础信息](0065-queries-the-simple-information-of-a-department-user.md)接口，根据部门ID获取部门下的用户userid列表，用于后续按用户查询考勤数据。
+4. **获取部门用户基础信息**：调用服务端API-[获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md)接口，根据部门ID获取部门下的用户userid列表，用于后续按用户查询考勤数据。
 
    ```
    public void getListSimple() throws ApiException {

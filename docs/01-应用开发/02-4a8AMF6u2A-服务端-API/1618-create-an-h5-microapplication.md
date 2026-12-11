@@ -49,7 +49,7 @@ updated_at: "2026-11-27 18:14:50"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| appIcon | String | 是 | @lADPDfmVQafoVxxxx | H5微应用的图标。  需要调用[上传媒体文件](0643-upload-media-files.md)将图标上传到钉钉服务器后获取到的mediaId。 |
+| appIcon | String | 是 | @lADPDfmVQafoVxxxx | H5微应用的图标。  需要调用[上传媒体文件](0644-upload-media-files.md)将图标上传到钉钉服务器后获取到的mediaId。 |
 | appDesc | String | 是 | 钉钉H5微应用 | H5微应用的描述。 |
 | homepageUrl | String | 是 | https://www.dingtalk.com | H5微应用的移动端主页，必须以http开头或https开头。 |
 | pcHomepageUrl | String | 否 | https://www.dingtalk.com | H5微应用的PC端主页，必须以http开头或https开头，如果不为空则必须与homepageUrl的域名一致。 |

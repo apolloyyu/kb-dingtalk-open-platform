@@ -31,7 +31,7 @@ updated_at: "2026-06-15 10:44:10"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### **查询参数**
 
@@ -50,7 +50,7 @@ updated_at: "2026-06-15 10:44:10"
 | modifiedFromTimeGMT | String | 否 | 修改时间起始值，格式yyyy-MM-dd，比如2021-09-10。 |
 | language | String | 否 | 语言，取值：   - zh\_CN：中文（默认值） - en\_US：英文 |
 | searchFieldJson | String | 否 | 根据表单内组件值查询。 |
-| userId | String | 是 | 用户userid，可通过[查询用户详情](0055-query-user-details.md)或[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | instanceStatus | String | 否 | 实例状态：   - **RUNNING**：运行中 - **TERMINATED**：已终止 - **COMPLETED**：已完成 - **ERROR**：异常 |
 | approvedResult | String | 否 | 流程审批结果：   - **agree**：同意 - **disagree**：拒绝 |
 | appType | String | 是 | 应用编码，获取方式如下图所示： |

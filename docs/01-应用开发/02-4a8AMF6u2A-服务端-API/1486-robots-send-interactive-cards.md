@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:37:05"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[创建并投放卡片](0780-create-and-deliver-cards.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[创建并投放卡片](0787-create-and-deliver-cards.md)接口，已接入用户不受影响。
 
 ### 接口功能介绍
 
@@ -77,17 +77,17 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Body参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | cardTemplateId | String | 是 | 卡片搭建平台模板ID，固定值填写为`StandardCard`。 |
-| openConversationId | String | 否 | 接收卡片的加密群ID，特指多人群会话（非单聊）。  **[!NOTE]**   - 基于群模板创建的群，请参考[创建群](1496-create-a-scene-group-v2.md)。 - 安装群聊酷应用的群，请参考[酷应用](../01-XOnnmGCTbn-开发指南/0076-coolapp-overview.md)。   `openConversationId`和`singleChatReceiver` 二选一必填。 |
+| openConversationId | String | 否 | 接收卡片的加密群ID，特指多人群会话（非单聊）。  **[!NOTE]**   - 基于群模板创建的群，请参考[创建群](1499-create-a-scene-group-v2.md)。 - 安装群聊酷应用的群，请参考[酷应用](../01-XOnnmGCTbn-开发指南/0044-coolapp-overview.md)。   `openConversationId`和`singleChatReceiver` 二选一必填。 |
 | singleChatReceiver | String | 否 | 单聊会话接收者json串。  **[!NOTE]**  `openConversationId`和`singleChatReceiver` 二选一必填。 |
 | cardBizId | String | 是 | 唯一标识一张卡片的外部ID，卡片幂等ID，可用于更新或重复发送同一卡片到多个群会话。  **[!NOTE]**   - 不超过100字符，建议64字符以内。 - 若使用新的 `cardTemplateId` 或 `cardData` 等参数，则需要生成一个全新的 outTrackId，否则更改不会生效。 |
-| robotCode | String | 是 | 机器人的编码，参见[机器人名词表-robotCode](0698-development-robot-overview.md)内容，获取`robotCode`。 |
+| robotCode | String | 是 | 机器人的编码，参见[机器人名词表-robotCode](0707-development-robot-overview.md)内容，获取`robotCode`。 |
 | callbackUrl | String | 否 | 可控制卡片回调的URL，不填则无需回调。 |
 | cardData | String | 是 | 卡片模板文本内容参数，卡片json结构体。 |
 | userIdPrivateDataMap | String | 否 | 卡片模板userId差异用户参数，json结构体。 |
@@ -97,7 +97,7 @@ Content-Type:application/json
 | atAll | Boolean | 否 | 是否@所有人。 |
 | receiverListJson | String | 否 | 消息仅部分人可见的接收人列表。  **[!NOTE]**    为空时则群所有人可见。  JSON格式：   ``` [     {         "userId": "userId0001"     },     {         "unionId": "unionId001"     } ] ``` |
 | cardPropertyJson | String | 否 | 卡片特殊属性json字符串。 |
-| pullStrategy | Boolean | 否 | 是否开启卡片纯拉模式：   - true：开启卡片纯拉模式 - false：不开启卡片纯拉模式   **[!NOTE]**  纯拉模式，参见[实现置顶卡片纯拉模式](0733-pure-pull-mode-process-guide.md)。 |
+| pullStrategy | Boolean | 否 | 是否开启卡片纯拉模式：   - true：开启卡片纯拉模式 - false：不开启卡片纯拉模式   **[!NOTE]**  纯拉模式，参见[实现置顶卡片纯拉模式](0699-pure-pull-mode-process-guide.md)。 |
 
 ## 返回参数
 

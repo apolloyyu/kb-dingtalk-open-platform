@@ -74,7 +74,7 @@ updated_at: "2026-06-03 10:12:22"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -82,7 +82,7 @@ updated_at: "2026-06-03 10:12:22"
 | --- | --- | --- | --- |
 | processCode | String | 是 | 审批流的唯一码，调用[创建或更新审批表单模板](0492-create-an-approval-form-template.md)接口或[OA审批概述-名词解释](0477-workflow-overview.md)获取。 |
 | deptId | Integer | 是 | 即将发起审批单的员工所在部门ID，可通过[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 |
-| userId | String | 是 | 即将发起审批单的员工userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 即将发起审批单的员工userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | formComponentValues | Array | 是 | 表单控件数据列表，最多长度150。 |
 | id | String | 否 | 控件id。 |
 | bizAlias | String | 否 | 控件别名。 |

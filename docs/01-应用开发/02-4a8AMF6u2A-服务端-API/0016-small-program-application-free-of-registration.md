@@ -69,8 +69,8 @@ updated_at: "2026-09-10 14:32:56"
 ### **前置条件**
 
 1. 成为[钉钉开发者](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
-2. 创建[钉钉企业应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
-3. 完成[添加小程序应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)能力。
+2. 创建[钉钉企业应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)，获取应用凭证信息 Client ID 和 Client Secret。
+3. 完成[添加小程序应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)能力。
 
 ### **代码实现**
 
@@ -89,7 +89,7 @@ updated_at: "2026-09-10 14:32:56"
      complete: () => {},
    });
    ```
-2. 调用[获取应用的 Access Token](0036-api-gettoken.md)接口，获取应用级别的访问凭证。
+2. 调用[获取应用的 Access Token](0034-api-gettoken.md)接口，获取应用级别的访问凭证。
 3. 根据免登授权码`code`和应用级`access_token`，调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口，获取当前用户的`userId`和`unionId`等身份信息。
 
 > **[!NOTE]**

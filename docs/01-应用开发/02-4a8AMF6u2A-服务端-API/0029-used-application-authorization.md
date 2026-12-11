@@ -26,4 +26,4 @@ updated_at: "2026-01-22 20:44:05"
 
 ## 步骤二：获取应用的访问凭证
 
-调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口或[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口生成accessToken。
+调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口或[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口生成accessToken。

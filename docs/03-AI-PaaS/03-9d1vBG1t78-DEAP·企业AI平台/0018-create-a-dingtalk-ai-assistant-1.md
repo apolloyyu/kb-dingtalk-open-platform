@@ -38,7 +38,7 @@ updated_at: "2026-11-03 14:57:17"
 | **名称** | **类型** | **是否必填** | **描述** |
 | --- | --- | --- | --- |
 | input | string | 是 | 用户输入文本，大小限制1w个字符。 |
-| union\_id | string | 是 | 调用用户的unionId，可通过[查询用户详情](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0055-query-user-details.md)接口获取。 |
+| union\_id | string | 是 | 调用用户的unionId，可通过[查询用户详情](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0075-query-user-details.md)接口获取。 |
 | assistant\_id | string | 是 | AI助理（智能体）的唯一标识符，需要开启调用授权，详见 [调用授权](0017-configuration-memory-1.md)。 |
 | thread\_id | string | 否 | 当指定线程ID，将开启多轮对话，否则将开启新会话。线程ID从上一次对话中的ID获取。 |
 | attachments | array | 否 | 提供文件、图片等附件信息，将作为上下文信息传递给智能体处理。 |

@@ -33,7 +33,7 @@ updated_at: "2026-06-03 10:11:42"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 
@@ -44,7 +44,7 @@ updated_at: "2026-06-03 10:11:42"
 | formTypes | String | 否 | 表单类型。   - **receipt**：普通单据表单 - **process**：流程表单      - 不传时两种表单均返回。 - 如需查询多种类型，可用英文逗号分隔。 |
 | pageSize | Integer | 否 | 每页条目数，默认值100，最大值100。 |
 | pageNumber | Integer | 否 | 页码，不传默认为1。 |
-| userId | String | 是 | 操作人userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 操作人userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 
 ### 请求示例
 

@@ -33,7 +33,7 @@ updated_at: "2026-06-04 19:11:22"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 
@@ -45,7 +45,7 @@ updated_at: "2026-06-04 19:11:22"
 | isAtAll | Boolean | 否 | 是否 at所有人：   - **true**：是 - **false**：否 |
 | atMobiles | Array of String | 否 | 被@人的手机号列表。 |
 | atDingtalkIds | Array of String | 否 | 被@人的dingtalkId列表。 |
-| atUnionIds | Array of String | 否 | 被@人的unionId列表，可通过[查询用户详情](0055-query-user-details.md)接口获取用户unionId值。 |
+| atUnionIds | Array of String | 否 | 被@人的unionId列表，可通过[查询用户详情](0075-query-user-details.md)接口获取用户unionId值。 |
 | receiverMobiles | Array of String | 否 | 接收者的手机号列表。 |
 | receiverDingtalkIds | Array of String | 否 | 接收者的dingtalkId列表。 |
 | receiverUnionIds | Array of String | 否 | 接收者unionId列表。 |

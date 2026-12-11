@@ -20,7 +20,7 @@ updated_at: "2026-08-25 09:37:19"
 
 > **[!IMPORTANT]**
 >
-> - 为提升接口的使用体验，当前接口计划升级，重新开放时间请[开放概览](0762-message-corpconversation-overview.md#section-rtj-q87-8ea)。
+> - 为提升接口的使用体验，当前接口计划升级，重新开放时间请[开放概览](0764-message-corpconversation-overview.md#section-rtj-q87-8ea)。
 > - 不再支持新应用接入，已接入用户不受影响。
 
 发送消息到企业群会话是指可以调用接口创建企业群会话，会以**企业名义**向企业群会话里推送消息。目前钉钉群共有5类，发送消息到企业群支持的钉钉群类型如下：

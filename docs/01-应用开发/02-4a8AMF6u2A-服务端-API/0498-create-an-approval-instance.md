@@ -88,16 +88,16 @@ updated_at: "2026-11-27 18:12:36"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | bizDetailPageUrl | String | 否 | 第三方审批系统中审批单详情页地址，用于满足三方业务自研页面 + OA审批官方工作流集成的复杂业务场景诉求。最大长度1024字符。     - 指定bizDetailPageUrl功能为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享功能，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景。[查看全部专享OpenAPI](1452-description-of-new-oa-approval-premium-exclusive-openapi-and-solutions.md#a56c9869e4v0i) - 若指定了bizDetailPageUrl，在钉钉OA审批、钉钉待办、消息卡片等入口点击跳转时，将会直接跳转对应业务系统详情页地址。 |
-| originatorUserId | String | 是 | 审批发起人的userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| originatorUserId | String | 是 | 审批发起人的userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | processCode | String | 是 | 审批流的唯一码。process\_code在审批模板编辑页面的URL中获取。 |
-| deptId | Long | 否 | 审批发起人所在的部门ID。     - 若approvers已传值时（即直接指定审批人列表），则deptId不需填写。 - 若approvers未传值时（即不直接指定审批人列表），则deptId需必填，可通过[查询用户详情](0055-query-user-details.md)接口获取返回的部门ID，若为根部门ID需填-1。 |
+| deptId | Long | 否 | 审批发起人所在的部门ID。     - 若approvers已传值时（即直接指定审批人列表），则deptId不需填写。 - 若approvers未传值时（即不直接指定审批人列表），则deptId需必填，可通过[查询用户详情](0075-query-user-details.md)接口获取返回的部门ID，若为根部门ID需填-1。 |
 | microappAgentId | Long | 否 | 应用标识AgentId，详情参见[AgentId](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md#ef841f7f37kba)。 |
 | approvers | Array | 否 | 不使用审批流模板时，直接指定的审批人列表，最大列表长度：20。    指定审批单的执行流程，会覆盖审批单在OA后台设置的默认流程。 |
 | actionType | String | 否 | 审批类型，取值：   - **AND**：会签 - **OR**：或签 - **NONE**：单人审批 |
@@ -106,7 +106,7 @@ updated_at: "2026-11-27 18:12:36"
 | ccPosition | String | 否 | 抄送时间点，取值：   - **START**：开始时抄送 - **FINISH**：结束时抄送 - **START\_FINISH**：开始和结束时都抄送 |
 | targetSelectActioners | Array | 否 | 使用审批流模板时，流程预测结果中节点规则上必填的自选操作人列表，最大列表长度：20。    使用OA后台设置的默认流程，并且流程中有审批人自选节点，该参数必填。 |
 | actionerKey | String | 否 | 自选节点的规则key，可调用[获取审批单流程中的节点信息](0494-approval-process-prediction.md)接口获取actorKey参数值。 |
-| actionerUserIds | Array of String | 否 | 操作人 userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| actionerUserIds | Array of String | 否 | 操作人 userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 | formComponentValues | Array | 是 | 表单控件列表，详情请参考[FormComponentValues 参数说明](0478-oa-formcomponent-message.md#9bcb6b14dbz03)，最大列表长度：150。 |
 | id | String | 否 | 控件id。 |
 | bizAlias | String | 否 | 控件别名。 |

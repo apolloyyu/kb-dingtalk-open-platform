@@ -21,11 +21,11 @@ updated_at: "2026-11-27 18:14:48"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[获取文件下载信息](0673-obtains-the-download-information-about-a-file.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[获取文件下载信息](0672-obtains-the-download-information-about-a-file.md)接口，已接入用户不受影响。
 
 ## 操作步骤
 
-1. 调用[获取文件上传信息](0669-obtain-file-upload-informations.md)接口，获取文件上传临时凭证。
+1. 调用[获取文件上传信息](0671-obtain-file-upload-informations.md)接口，获取文件上传临时凭证。
 2. 根据返回的文件上传凭证，上传文件到钉盘空间。
 
    Java

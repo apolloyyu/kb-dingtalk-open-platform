@@ -101,7 +101,7 @@ updated_at: "2026-10-16 09:23:13"
 
 ### **前置条件**
 
-- **应用准备：** 完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)的流程。
+- **应用准备：** 完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)的流程。
 - **权限要求：** 操作者为企业管理员，具备在开发者后台进行配置的权限，并申请以下接口权限：
 
   - `qyapi_get_microapp_list`（获取应用列表权限）
@@ -115,7 +115,7 @@ updated_at: "2026-10-16 09:23:13"
 
 步骤二：申请接口权限，申请应用管理相关接口的权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)，通过accessToken鉴权调用者身份。
 
 步骤四：应用查询操作：
 
@@ -157,7 +157,7 @@ updated_at: "2026-10-16 09:23:13"
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public void getAccessToken() throws Exception {

@@ -31,7 +31,7 @@ updated_at: "2026-11-30 14:43:19"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 路径参数
 
@@ -43,10 +43,10 @@ updated_at: "2026-11-30 14:43:19"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| opUnionId | String | 是 | 操作更新的员工unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取unionid参数值。      操作更新的员工必须有该应用的管理权限，否则会出现**没有操作应用的权限**的错误。 应用管理权限查看路径：管理员登录[钉钉管理后台](https://oa.dingtalk.com) **> 安全与权限 > 权限管理 > 管理组查看**。 |
+| opUnionId | String | 是 | 操作更新的员工unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。      操作更新的员工必须有该应用的管理权限，否则会出现**没有操作应用的权限**的错误。 应用管理权限查看路径：管理员登录[钉钉管理后台](https://oa.dingtalk.com) **> 安全与权限 > 权限管理 > 管理组查看**。 |
 | name | String | 否 | 应用名称，名称可以由中文、数字以及字母组成，长度范围要求2-20个字符。 |
 | desc | String | 否 | 应用描述，最大长度200个字符。 |
-| icon | String | 否 | 应用图标，可调用[上传媒体文件](0643-upload-media-files.md)接口获取media\_id参数值。 |
+| icon | String | 否 | 应用图标，可调用[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |
 | homepageLink | String | 否 | 应用首页地址，请输入http或https开头的网址链接。  例如：`https://www.dingtalk.com`。 |
 | pcHomepageLink | String | 否 | 应用PC端地址，请输入http或https开头的链接。  例如：`https://www.dingtalk.com`。 |
 | ompLink | String | 否 | 应用管理后台地址，输入http或https开头的链接。  例如：`https://www.dingtalk.com`。 |

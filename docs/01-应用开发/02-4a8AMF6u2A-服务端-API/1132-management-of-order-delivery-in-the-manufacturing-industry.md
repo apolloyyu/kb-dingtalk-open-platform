@@ -101,7 +101,7 @@ updated_at: "2026-10-16 09:23:19"
 
 在实施方案前，需满足以下条件：
 
-- **应用准备**：已完成钉钉开发者账号注册并实现[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+- **应用准备**：已完成钉钉开发者账号注册并实现[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 - **权限要求：**已在钉钉开发者后台为应用添加以下接口权限：
 
   - `qyapi_get_department_member` （通讯录部门成员读权限）
@@ -116,11 +116,11 @@ updated_at: "2026-10-16 09:23:19"
 
 步骤二：申请接口权限。查找“金智CRM”、“通讯录管理”，申请相应的权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
 
 步骤四：订单交付流程 API：
 
-1. 调用服务端API-[获取部门用户基础信息](0065-queries-the-simple-information-of-a-department-user.md)接口，获取用户`userId`。
+1. 调用服务端API-[获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md)接口，获取用户`userId`。
 2. 根据用户`userId`，调用服务端API-[新增/更新客户资料](1133-add-or-edit-customer-profile.md)接口，进行客户信息的新增和编辑。
 3. 调用服务端API-[新增或更新产品信息](1141-add-or-edit-product-information.md)接口，进行产品信息的新增和编辑。
 4. 调用服务端API-[新增或更新合同订单](1136-add-or-edit-contract-orders.md)接口，进行合同订单的新增和编辑。
@@ -161,7 +161,7 @@ updated_at: "2026-10-16 09:23:19"
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public void getAccessToken() throws Exception {
@@ -190,7 +190,7 @@ public void getAccessToken() throws Exception {
 > - 调用的API新增的数据会返回msgid参数。
 > - 每个数据表单的dataType为固定值，详情请参考具体API示例。
 
-1. 调用服务端API-[获取部门用户基础信息](0065-queries-the-simple-information-of-a-department-user.md)接口，获取用户`userId`。
+1. 调用服务端API-[获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md)接口，获取用户`userId`。
 
    ```
    public void  getUserListsimple() throws ApiException {

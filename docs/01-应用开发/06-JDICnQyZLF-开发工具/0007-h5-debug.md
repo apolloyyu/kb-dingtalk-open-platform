@@ -48,7 +48,7 @@ updated_at: "2026-09-15 09:35:31"
 > **[!IMPORTANT]**
 >
 > 1. 开发者只能调试自己创建的应用。
-> 2. 开发者已[添加应用能力](../01-XOnnmGCTbn-开发指南/0023-create-application.md#e052f533e1kd3)。
+> 2. 开发者已[添加应用能力](../01-XOnnmGCTbn-开发指南/0007-create-application.md#e052f533e1kd3)。
 
 1. 登录[开发者后台](https://open-dev.dingtalk.com/)，单击目标应用。
 2. 单击**基础信息** > **成员管理** > **添加角色**，将开发者添加为开发者角色。

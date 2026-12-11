@@ -55,17 +55,17 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ## Body参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorUnionId | String | 是 | 操作者用户 ID（Union ID），可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| operatorUnionId | String | 是 | 操作者用户 ID（Union ID），可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | name | String | 是 | AI 助理的名称。 |
 | description | String | 是 | AI 助理的描述。 |
 | instructions | String | 是 | 角色设定。 |
-| icon | String | 是 | 助理头像，采用钉钉多媒体文件标识符 Media ID 表示，调用[上传媒体文件](0643-upload-media-files.md)接口获取钉钉多媒体文件标识符 Media ID参数值。 |
+| icon | String | 是 | 助理头像，采用钉钉多媒体文件标识符 Media ID 表示，调用[上传媒体文件](0644-upload-media-files.md)接口获取钉钉多媒体文件标识符 Media ID参数值。 |
 | welcomeContent | String | 是 | 欢迎语。 |
 | recommendPrompts | Array of String | 否 | 推荐问法。 |
 

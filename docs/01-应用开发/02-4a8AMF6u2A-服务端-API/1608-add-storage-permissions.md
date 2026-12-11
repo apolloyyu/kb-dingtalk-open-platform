@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:38:54"
 >
 > - 新老接口中的ID不兼容, 不支持混用。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[添加权限](0676-add-permissions-file.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[添加权限](0677-add-permissions-file.md)接口，已接入用户不受影响。
 
 ## **接口介绍**
 
@@ -66,20 +66,20 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用可通过[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用可通过[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ## Path参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| spaceId | String | 是 | 空间Id，调用[添加空间](0646-add-space.md)接口获取id参数值。 |
+| spaceId | String | 是 | 空间Id，调用[添加空间](0647-add-space.md)接口获取id参数值。 |
 | dentryId | String | 是 | 文件或者文件夹Id。  **[!NOTE]**  如果对整个空间授权，该参数值传0。 |
 
 ## Query参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 操作用户的unionId，调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 操作用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 
 ## Body参数
 
@@ -88,7 +88,7 @@ Content-Type:application/json
 | roleId | String | 是 | 权限角色Id。   - **OWNER**：拥有者 - **MANAGER**：管理者 - **EDITOR**：编辑者 - **DOWNLOADER**：下载者 - **READER**：查看者 |
 | members | Array | 是 | 权限成员列表，最大值30。 |
 | type | String | 是 | 权限成员类型：   - **ORG**：企业 - **DEPT**：部门 - **TAG**：自定义tag - **CONVERSATION**：会话 - **USER**：用户 |
-| id | String | 是 | 权限成员id。   - 如果type参数值为**ORG**，该参数值传企业**corpId**。 - 如果type参数值为**DEPT**，该参数值传部门**deptId**，调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 - 如果type参数值为**TAG**，该参数值传**tag名称**。 - 如果type参数值为**CONVERSATION**，该参数值传会话**openConversationId**：    - 通过[创建群](1493-session-management-creates-groups.md)接口获取openConversationId参数值。   - 通过[创建群](1496-create-a-scene-group-v2.md)接口获取open\_conversation\_id参数值。 - 如果type参数值为**USER**，该参数传用户**unionId**，调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| id | String | 是 | 权限成员id。   - 如果type参数值为**ORG**，该参数值传企业**corpId**。 - 如果type参数值为**DEPT**，该参数值传部门**deptId**，调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 - 如果type参数值为**TAG**，该参数值传**tag名称**。 - 如果type参数值为**CONVERSATION**，该参数值传会话**openConversationId**：    - 通过[创建群](1493-session-management-creates-groups.md)接口获取openConversationId参数值。   - 通过[创建群](1499-create-a-scene-group-v2.md)接口获取open\_conversation\_id参数值。 - 如果type参数值为**USER**，该参数传用户**unionId**，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | corpId | String | 否 | 权限归属的企业corpId。   - type为DEPT或TAG时，该参数必填。 - type为USER时，该参数选填。   **[!NOTE]**  传入该参数，表示对应type下的员工在离职时，会自动清理权限。 |
 | option | Object | 否 | 可选参数。 |
 | duration | Long | 否 | 授权有效时长，单位秒，仅支持APP空间类型。   - 被添加权限的空间类型为**APP**时，该字段有效，最大3600。 - 被添加权限的空间类型为**USER**时，该字段无效，默认永久有效。 |

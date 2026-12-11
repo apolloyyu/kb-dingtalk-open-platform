@@ -20,13 +20,13 @@ updated_at: "2026-07-20 09:21:53"
 
 ## **流程简介**
 
-步骤一：登录[开发者后台](https://open-dev.dingtalk.com/#/)，点击应用开发-企业内部开发，根据[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)文档，创建企业内部应用。
+步骤一：登录[开发者后台](https://open-dev.dingtalk.com/#/)，点击应用开发-企业内部开发，根据[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)文档，创建企业内部应用。
 
 步骤二：单击基础信息 > 应用信息，获取应用AppKey和AppSecret。
 
 步骤三：根据[添加接口调用权限](0005-add-api-permission.md)文档，搜索“项目”，申请项目管理的接口权限。
 
-步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
+步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
 
 步骤五：调用项目管理相关API：
 
@@ -56,11 +56,11 @@ updated_at: "2026-07-20 09:21:53"
 >
 > 如果已有企业内部应用，可直接使用已有应用，可忽略此步骤。
 
-1. 登录[开发者后台](https://open-dev.dingtalk.com/#/)， 创建[企业内部应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+1. 登录[开发者后台](https://open-dev.dingtalk.com/#/)， 创建[企业内部应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 
    ![1](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1799054871/p527245.png)
 2. 填写应用的基本信息，然后单击**确定创建**。
-3. 创建成功后，添加**网页应用**，如何添加可参考[添加应用能力](../01-XOnnmGCTbn-开发指南/0023-create-application.md#e052f533e1kd3)。
+3. 创建成功后，添加**网页应用**，如何添加可参考[添加应用能力](../01-XOnnmGCTbn-开发指南/0007-create-application.md#e052f533e1kd3)。
 
 ## 步骤二：获取AppKey和AppSecret
 
@@ -80,7 +80,7 @@ updated_at: "2026-07-20 09:21:53"
 >
 > 服务端API差异详情参见[新版API VS 旧版API](0002-download-the-server-side-sdk.md#section-8lr-id4-rbz)。以下接口均使用服务端API接口，SDK下载详情参见[服务端SDK下载](0002-download-the-server-side-sdk.md)。
 
-根据步骤二中的AppKey和AppSecret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤二中的AppKey和AppSecret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
  public void getAccessToken() throws Exception {

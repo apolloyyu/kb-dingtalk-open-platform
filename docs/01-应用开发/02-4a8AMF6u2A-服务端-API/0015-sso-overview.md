@@ -44,9 +44,9 @@ updated_at: "2026-11-27 18:12:00"
 | 步骤 | 说明 |
 | --- | --- |
 | 步骤一：获取免登授权码。 | PC端暂不支持小程序开发，如果要开发PC端应用，需使用**微应用开发**方式。 |
-| 步骤二：获取access\_token。 | 调用接口[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。 |
+| 步骤二：获取access\_token。 | 调用接口[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。 |
 | 步骤三：获取用户userid。 | 调用接口[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)获取用户的userid。 |
-| 步骤四：获取用户详情。 | 调用接口[查询用户详情](0055-query-user-details.md)获取用户详情信息。 |
+| 步骤四：获取用户详情。 | 调用接口[查询用户详情](0075-query-user-details.md)获取用户详情信息。 |
 
 ## 第三方企业应用免登
 
@@ -55,9 +55,9 @@ updated_at: "2026-11-27 18:12:00"
 | 步骤 | 说明 |
 | --- | --- |
 | 步骤一：获取免登授权码 | PC端暂不支持小程序开发，如果要开发PC端应用，需使用**微应用开发**方式。 |
-| 步骤二：获取access\_token | 调用接口[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)。 |
+| 步骤二：获取access\_token | 调用接口[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)。 |
 | 步骤三：获取用户userid。 | 调用接口[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)获取用户的userid。 |
-| 步骤四：获取用户详情。 | 调用接口[查询用户详情](0055-query-user-details.md)获取用户详情信息。 |
+| 步骤四：获取用户详情。 | 调用接口[查询用户详情](0075-query-user-details.md)获取用户详情信息。 |
 
 ## 应用管理后台免登
 

@@ -33,7 +33,7 @@ updated_at: "2026-06-03 10:11:51"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -47,7 +47,7 @@ updated_at: "2026-06-03 10:11:51"
 | ignoreEmpty | Boolean | 否 | 是否忽略空值：   - **true**：忽略 - **false**：不忽略 |
 | updateFormDataJsonMap | Map | 是 | 用于更新表单实例的数据，格式为json字符串，能解析成Map结构，解析得到的Map的键为表单实例id，值为表单实例更新值，详情参考[创建或更新表单数据格式说明](0371-instructions-for-creating-or-updating-form-data-format.md)。 |
 | useLatestFormSchemaVersion | Boolean | 否 | 是否使用最新的表单schema版本。   - **true**：是 - **false**（默认值）：否 |
-| userId | String | 是 | 用户userid，可通过[查询用户详情](0055-query-user-details.md)或[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
 
 ### 请求示例
 

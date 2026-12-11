@@ -30,7 +30,7 @@ updated_at: "2026-07-20 09:21:34"
 
 ## 流程简介
 
-步骤一：登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+步骤一：登录[开发者后台](https://open-dev.dingtalk.com/#/)，创建[企业内部应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 
 步骤二：获取AppKey和AppSecret（用于后续换取组织级access\_token，此凭证需严格保密，切勿泄露至前端或客户端代码中）。
 
@@ -42,11 +42,11 @@ updated_at: "2026-07-20 09:21:34"
 
 ## 步骤一：创建企业内部应用
 
-1. 登录[开发者后台](https://open-dev.dingtalk.com/#/)， 创建[企业内部应用](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+1. 登录[开发者后台](https://open-dev.dingtalk.com/#/)， 创建[企业内部应用](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 
    ![1](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1799054871/p527245.png)
 2. 填写应用的基本信息，然后单击**确定创建**。
-3. 创建成功后，添加**网页应用**，如何添加可参考[添加应用能力](../01-XOnnmGCTbn-开发指南/0023-create-application.md#e052f533e1kd3)。
+3. 创建成功后，添加**网页应用**，如何添加可参考[添加应用能力](../01-XOnnmGCTbn-开发指南/0007-create-application.md#e052f533e1kd3)。
 
 ## 步骤二：获取AppKey和AppSecret
 

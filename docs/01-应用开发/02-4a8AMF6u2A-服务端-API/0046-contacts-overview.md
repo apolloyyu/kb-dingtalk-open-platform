@@ -72,27 +72,27 @@ updated_at: "2026-10-19 09:11:14"
 | API | API说明 | API 版本 |
 | --- | --- | --- |
 | [创建用户](0054-user-information-creation.md) | 创建新用户。 | 旧版 |
-| [更新用户信息](0056-user-information-update.md) | 更新指定的用户信息。 | 旧版 |
-| [删除用户](0057-delete-a-user.md) | 根据用户的userid删除指定用户。 | 旧版 |
-| [查询用户详情](0055-query-user-details.md) | 获取指定用户的详细信息。 | 旧版 |
-| [获取部门用户基础信息](0065-queries-the-simple-information-of-a-department-user.md) | 获取指定部门的用户基础信息。 | 旧版 |
-| [获取部门用户userid列表](0064-query-the-list-of-department-userids.md) | 获取指定部门的userid列表。 | 旧版 |
-| [获取部门用户详情](0061-queries-the-complete-information-of-a-department-user.md) | 获取指定部门中的用户详细信息。 | 旧版 |
-| [获取员工人数](0058-user-management-acquires-number-employees.md) | 获取员工人数。 | 旧版 |
-| [获取未登录钉钉的员工列表](0066-queries-the-inactive-users-or-active-users-under-an-enterprise.md) | 查询指定日期内未登录钉钉的企业员工列表。 | 旧版 |
-| [根据手机号查询用户](0062-query-users-by-phone-number.md) | 根据手机号获取用户的userId。 | 旧版 |
-| [根据unionid获取用户userid](0063-query-a-user-by-the-union-id.md) | 根据unionid获取用户的userid。 | 旧版 |
-| [获取管理员列表](0067-query-the-administrator-list.md) | 查询管理员列表。 | 旧版 |
-| [获取管理员通讯录权限范围](0069-query-permissions-of-the-administrator-address-book.md) | 获取管理员通讯录权限范围。 | 旧版 |
-| [获取管理员的应用管理权限](0068-obtains-the-administrator-s-microapplication-management-permission.md) | 获取管理员的应用管理权限。 | 旧版 |
-| [查询离职记录列表](0072-query-the-details-of-employees-who-have-left-office.md) | 查询企业离职记录列表。 | 新版 |
-| [设置高管模式](0070-update-executive-settings.md) | 设置员工的高管模式。 | 新版 |
-| [获取用户高管模式设置](0071-get-user-executive-mode-settings.md) | 获取用户高管模式的设置详情。 | 新版 |
-| [删除用户属性可见性设置](0075-delete-enterprise-employee-attribute-field-visibility-settings.md) | 删除企业员工属性字段可见性设置。 | 新版 |
-| [获取用户属性可见性设置](0074-pull-hidden-property-field-for-enterprise-employees.md) | 获取企业员工属性字段隐藏设置。 | 新版 |
-| [设置用户属性可见性](0073-add-or-update-the-hidden-settings-of-the-employee-property.md) | 新增或更新企业员工属性字段隐藏设置。 | 新版 |
-| [搜索用户userId](0059-address-book-search-user-id.md) | 根据用户名称搜索用户userId。 | 新版 |
-| [通讯录userId排序](0060-address-book-userid-sorting.md) | 根据用户姓名拼音进行userId排序。 | 新版 |
+| [更新用户信息](0055-user-information-update.md) | 更新指定的用户信息。 | 旧版 |
+| [删除用户](0056-delete-a-user.md) | 根据用户的userid删除指定用户。 | 旧版 |
+| [查询用户详情](0075-query-user-details.md) | 获取指定用户的详细信息。 | 旧版 |
+| [获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md) | 获取指定部门的用户基础信息。 | 旧版 |
+| [获取部门用户userid列表](0063-query-the-list-of-department-userids.md) | 获取指定部门的userid列表。 | 旧版 |
+| [获取部门用户详情](0060-queries-the-complete-information-of-a-department-user.md) | 获取指定部门中的用户详细信息。 | 旧版 |
+| [获取员工人数](0057-user-management-acquires-number-employees.md) | 获取员工人数。 | 旧版 |
+| [获取未登录钉钉的员工列表](0065-queries-the-inactive-users-or-active-users-under-an-enterprise.md) | 查询指定日期内未登录钉钉的企业员工列表。 | 旧版 |
+| [根据手机号查询用户](0061-query-users-by-phone-number.md) | 根据手机号获取用户的userId。 | 旧版 |
+| [根据unionid获取用户userid](0062-query-a-user-by-the-union-id.md) | 根据unionid获取用户的userid。 | 旧版 |
+| [获取管理员列表](0066-query-the-administrator-list.md) | 查询管理员列表。 | 旧版 |
+| [获取管理员通讯录权限范围](0068-query-permissions-of-the-administrator-address-book.md) | 获取管理员通讯录权限范围。 | 旧版 |
+| [获取管理员的应用管理权限](0067-obtains-the-administrator-s-microapplication-management-permission.md) | 获取管理员的应用管理权限。 | 旧版 |
+| [查询离职记录列表](0071-query-the-details-of-employees-who-have-left-office.md) | 查询企业离职记录列表。 | 新版 |
+| [设置高管模式](0069-update-executive-settings.md) | 设置员工的高管模式。 | 新版 |
+| [获取用户高管模式设置](0070-get-user-executive-mode-settings.md) | 获取用户高管模式的设置详情。 | 新版 |
+| [删除用户属性可见性设置](0074-delete-enterprise-employee-attribute-field-visibility-settings.md) | 删除企业员工属性字段可见性设置。 | 新版 |
+| [获取用户属性可见性设置](0073-pull-hidden-property-field-for-enterprise-employees.md) | 获取企业员工属性字段隐藏设置。 | 新版 |
+| [设置用户属性可见性](0072-add-or-update-the-hidden-settings-of-the-employee-property.md) | 新增或更新企业员工属性字段隐藏设置。 | 新版 |
+| [搜索用户userId](0058-address-book-search-user-id.md) | 根据用户名称搜索用户userId。 | 新版 |
+| [通讯录userId排序](0059-address-book-userid-sorting.md) | 根据用户姓名拼音进行userId排序。 | 新版 |
 
 #### **部门管理**
 
@@ -248,7 +248,7 @@ updated_at: "2026-10-19 09:11:14"
 
 用户在当前钉钉开放平台账号范围内的唯一标识，同一个钉钉开放平台账号可以包含多个开放应用，同时也包含ISV的套件应用及企业应用。
 
-unionId可通过调用[查询用户详情](0055-query-user-details.md)接口获取。
+unionId可通过调用[查询用户详情](0075-query-user-details.md)接口获取。
 
 ### 角色组和角色
 

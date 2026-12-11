@@ -33,7 +33,7 @@ updated_at: "2026-07-14 09:22:13"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
@@ -43,12 +43,12 @@ updated_at: "2026-07-14 09:22:13"
 | cardTemplateId | String | 是 | 卡片内容模板ID，可通过登录[开发者后台 > 卡片平台](https://open-dev.dingtalk.com/fe/card)获取。  image |
 | outTrackId | String | 是 | 外部卡片实例Id。       - 开发者自己生成并作为入参传递给钉钉的，钉钉只在对应使用到 outTrackId 的场景，帮助开发者对TrackId进行记录 - 一个 outTrackId 唯一标识一张卡片，如果需要使用新的 cardTemplateId 或 cardData 等参数创建一张新的卡片，需要设置全新的 outTrackId，否则更改不会生效。 |
 | callbackType | String | 否 | 卡片回调的类型：   - STREAM：stream模式 - HTTP：http模式       注意参数均为大写。    详情参见[卡片互动-事件回调](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0007-event-callback-card.md)文档。 |
-| callbackRouteKey | String | 否 | 卡片回调HTTP模式时的路由 Key，用于查询注册的 callbackUrl，可通过调用服务端API-[注册卡片回调地址](0783-register-card-callback-address.md)接口，根据填写的`callbackRouteKey`入参字段获取。 |
+| callbackRouteKey | String | 否 | 卡片回调HTTP模式时的路由 Key，用于查询注册的 callbackUrl，可通过调用服务端API-[注册卡片回调地址](0782-register-card-callback-address.md)接口，根据填写的`callbackRouteKey`入参字段获取。 |
 | cardData | Object | 是 | 卡片数据，示例：   ``` "cardData": {     "cardParamMap": {       "intParam": "1",				   // 整数类型属性       "floatParam": "1.2.3",	                   // 浮点类型属性       "trueParam": "true",		           // 布尔类型属性，对应 TRUE       "falseParam": "false"			   // 布尔类型属性，对应 FALSE     } } ``` |
-| cardParamMap | Map<String, String> | 否 | 卡片模板内容替换参数：   - key：参数名（最长不超过100B） - value: 参数值（最长不超过1KB）        - 属性字段只支持 String 类型，非 String 类型的属性填写请参考文档：[API 卡片数据的填写说明](0786-instructions-for-filling-in-api-card-data.md)。 - 务必确保属性值的类型与卡片搭建器中所配置的变量类型相匹配，否则可能出现属性不生效，或者在移动端无法显示等问题。 |
+| cardParamMap | Map<String, String> | 否 | 卡片模板内容替换参数：   - key：参数名（最长不超过100B） - value: 参数值（最长不超过1KB）        - 属性字段只支持 String 类型，非 String 类型的属性填写请参考文档：[API 卡片数据的填写说明](0785-instructions-for-filling-in-api-card-data.md)。 - 务必确保属性值的类型与卡片搭建器中所配置的变量类型相匹配，否则可能出现属性不生效，或者在移动端无法显示等问题。 |
 | privateData | Map<String, Object> | 否 | 用户的私有数据：   - key：用户userId信息 - value：用户私有数据   示例：   ``` "privateData": {     "manager1234": {         "cardParamMap": {             "attendee": "小明、小王",             "image1": "mediaIdXXXXX1"         }     } } ``` |
 |  | Object | 否 | 私有数据用户userId。 |
-| cardParamMap | Map<String, String> | 否 | 卡片模板内容替换参数：   - key：参数名（最长不超过100B） - value: 参数值（最长不超过1KB）        - cardParamMap 中的属性字段只支持 String 类型，非 String 类型的属性填写请参考文档：[API 卡片数据的填写说明](0786-instructions-for-filling-in-api-card-data.md)。 - 务必确保属性值的类型与卡片搭建器中所配置的变量类型相匹配，否则可能出现属性不生效，或者在移动端无法显示等问题。 |
+| cardParamMap | Map<String, String> | 否 | 卡片模板内容替换参数：   - key：参数名（最长不超过100B） - value: 参数值（最长不超过1KB）        - cardParamMap 中的属性字段只支持 String 类型，非 String 类型的属性填写请参考文档：[API 卡片数据的填写说明](0785-instructions-for-filling-in-api-card-data.md)。 - 务必确保属性值的类型与卡片搭建器中所配置的变量类型相匹配，否则可能出现属性不生效，或者在移动端无法显示等问题。 |
 | openDynamicDataConfig | Object | 否 | 动态数据源配置。 |
 | dynamicDataSourceConfigs | Array | 否 | 动态数据源配置列表。 |
 | dynamicDataSourceId | String | 否 | 数据源的唯一 ID, 调用方指定。      使用动态数据源功能时该参数字段必填。 |
@@ -57,7 +57,7 @@ updated_at: "2026-07-14 09:22:13"
 | pullStrategy | String | 否 | 拉取策略，可选值：   - **NONE**：不拉取，无动态数据 - **INTERVAL**：间隔拉取 - **ONCE**：只拉取一次       使用动态数据源功能时该参数字段必填。 |
 | interval | Integer | 否 | 拉取的间隔时间。       - 只在将`pullStrategy`设置为**INTERVAL**的时候生效。 - 最小拉取间隔时间3s。 |
 | timeUnit | String | 否 | 拉取的间隔时间的单位， 可选值：   - **SECONDS**：秒 - **MINUTES**：分钟 - **HOURS**：小时 - **DAYS**：天       只在将`pullStrategy`设置为**INTERVAL**的时候生效。 |
-| imSingleOpenSpaceModel | Object | 否 | IM单聊酷应用场域信息，具体表现如下：  image      单聊酷应用详情参考[接入单聊酷应用](../01-XOnnmGCTbn-开发指南/0062-configuration-private-chat-quick-entry.md)。 |
+| imSingleOpenSpaceModel | Object | 否 | IM单聊酷应用场域信息，具体表现如下：  image      单聊酷应用详情参考[接入单聊酷应用](../01-XOnnmGCTbn-开发指南/0063-configuration-private-chat-quick-entry.md)。 |
 | supportForward | Boolean | 否 | 是否支持转发, 默认 false。 |
 | lastMessageI18n | Map<String, String> | 否 | 支持国际化的LastMessage，目前支持的语言枚举值：   - **ZH\_CN**：简体中文 - **ZH\_TW**：繁体中文: - **EN\_US**：英文 - **JA\_JP**：日语 - **VI\_VN**：越南语 - **TH\_TH**: 泰语       key为语言枚举值，value为lastMessage内容。    示例：   ``` {"ZH_CN":"卡片", "EN_US" : "card"} ``` |
 | searchSupport | Object | 否 | 支持卡片消息可被搜索字段。 |
@@ -92,7 +92,7 @@ updated_at: "2026-07-14 09:22:13"
 | topOpenSpaceModel | Object | 否 | 吊顶场域信息。 |
 | spaceType | String | 否 | 吊顶场域属性，通过增加spaeType使卡片支持吊顶场域。       - 吊顶对应spaceType为**ONE\_BOX**。 - 若使用`topOpenSpaceModel`对象，则该字段必填。 |
 | cardAtUserIds | Array of String | 否 | 被@人的userId列表:         - 设置此字段，可以实现在卡片中@人的效果； - 同时需要在卡片的 markdown 内容中添加：`<a atId=example_user_id> 用户昵称<a>` ；     示例：比如卡片模板中的一个 markdown 变量名为 markdown\_content，则卡片变量需要设置为：   ``` {     "cardParamMap": {         "markdown_content": "这是一段测@人高亮文字: <a atId=example_user_id_1>小明 </a> <a atId=example_user_id_2>小红 </a>"     } } ``` |
-| userIdType | Integer | 否 | 用户id类型：   - **1**（默认）：userId模式 - **2**：unionId模式       `userIdType` 字段的填写请参考：[userIdType 字段的填写说明](0787-faq-card.md#8cad7f90a8mzg)。 |
+| userIdType | Integer | 否 | 用户id类型：   - **1**（默认）：userId模式 - **2**：unionId模式       `userIdType` 字段的填写请参考：[userIdType 字段的填写说明](0786-faq-card.md#8cad7f90a8mzg)。 |
 
 ### 请求示例
 

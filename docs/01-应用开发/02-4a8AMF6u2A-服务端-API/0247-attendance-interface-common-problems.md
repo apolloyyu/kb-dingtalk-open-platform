@@ -51,14 +51,14 @@ updated_at: "2026-11-05 15:15:47"
 
   答：调用[获取打卡结果](0199-open-attendance-clock-in-data.md)时，接口返回的信息为空，请依次确认以下情况：
 
-  - 检查接口参数userId值是否正确，使用获取打卡接口接口的accessToken值调用[查询用户详情](0055-query-user-details.md)接口，如果接口返回“userId不存在”，说明userId值不正确。
+  - 检查接口参数userId值是否正确，使用获取打卡接口接口的accessToken值调用[查询用户详情](0075-query-user-details.md)接口，如果接口返回“userId不存在”，说明userId值不正确。
   - 检查isI18n参数，如果是国内企业，isI18n参数必须传false，如果传了true获取不到考勤信息。
   - 检查userIdList参数的格式是否正确。
 - **调用获取打卡详情接口，返回空{"errcode":0,"errmsg":"ok","recordresult":[]}**
 
   答：调用[获取打卡详情](0200-attendance-clock-in-record-is-open.md)时，接口返回的信息为空，请依次确认以下情况：
 
-  - 检查接口参数userId值是否正确，使用获取打卡接口接口的accessToken值调用[查询用户详情](0055-query-user-details.md)接口，如果接口返回“userId不存在”，说明userId值不正确。
+  - 检查接口参数userId值是否正确，使用获取打卡接口接口的accessToken值调用[查询用户详情](0075-query-user-details.md)接口，如果接口返回“userId不存在”，说明userId值不正确。
   - 检查checkDateFrom参数，如果用户打卡时间点是09:00，调用接口时参数传10:00，获取不到信息。
   - 检查isI18n参数，如果是国内企业，isI18n参数必须传false，如果传了true获取不到考勤信息。
   - 检查userIdList参数的格式是否正确。
@@ -137,4 +137,4 @@ updated_at: "2026-11-05 15:15:47"
   }
   ```
 
-  解决方案：检查接口参数userId值是否正确，使用获取打卡接口接口的accessToken值调用[查询用户详情](0055-query-user-details.md)接口，如果接口返回“userId不存在”，说明userId值不正确。
+  解决方案：检查接口参数userId值是否正确，使用获取打卡接口接口的accessToken值调用[查询用户详情](0075-query-user-details.md)接口，如果接口返回“userId不存在”，说明userId值不正确。

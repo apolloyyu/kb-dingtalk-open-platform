@@ -31,13 +31,13 @@ updated_at: "2026-11-27 18:12:30"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，可调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，可调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 否 | 操作人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
+| unionId | String | 否 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
 | roomId | String | 否 | 会议室ID，可调用[查询会议室列表](0441-check-the-meeting-room-list.md)接口获取。 |
 | controlBody | String | 否 | 中控信令。      该参数请联系对应的客户经理获取。 |
 

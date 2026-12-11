@@ -62,7 +62,7 @@ updated_at: "2026-07-22 16:55:12"
 
 用户跨应用统一标识，同一用户在同一个开放平台账号下的所有应用中拥有相同的UnionId，用于跨应用数据打通。
 
-**查看路径**：通过用户的userId调用[查询用户详情](../02-4a8AMF6u2A-服务端-API/0055-query-user-details.md)接口获取`unionid`参数值。
+**查看路径**：通过用户的userId调用[查询用户详情](../02-4a8AMF6u2A-服务端-API/0075-query-user-details.md)接口获取`unionid`参数值。
 
 ### **Unified App ID**
 
@@ -120,8 +120,8 @@ updated_at: "2026-07-22 16:55:12"
 - **注意**：有效期通常为 7200 秒（2小时），有效期内重复获取会自动续期。
 - **获取：**
 
-  - 企业内部应用，通过[获取企业内部应用的accessToken](../02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)接口获取access\_token。
-  - 第三方企业应用，通过[获取第三方应用授权企业的accessToken](../02-4a8AMF6u2A-服务端-API/0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取access\_token。
+  - 企业内部应用，通过[获取企业内部应用的accessToken](../02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)接口获取access\_token。
+  - 第三方企业应用，通过[获取第三方应用授权企业的accessToken](../02-4a8AMF6u2A-服务端-API/0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取access\_token。
 - **差异：**
 
   - 企业内部应用的 `access_token` 具备该应用所申请的所有权限。

@@ -40,7 +40,7 @@ updated_at: "2026-06-04 19:10:03"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 路径参数
 
@@ -52,7 +52,7 @@ updated_at: "2026-06-04 19:10:03"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| opUnionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。      操作删除的员工必须满足是以下两种身份之一，才可以成功删除应用，否则接口会报错**不合法的agentId**。   - 该应用所在企业的创建者。 - 该应用的创建人。 |
+| opUnionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。      操作删除的员工必须满足是以下两种身份之一，才可以成功删除应用，否则接口会报错**不合法的agentId**。   - 该应用所在企业的创建者。 - 该应用的创建人。 |
 
 ### 请求示例
 

@@ -100,7 +100,7 @@ updated_at: "2026-09-23 12:04:32"
 
 在实施方案前，需满足以下条件：
 
-- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0023-create-application.md)。
+- **应用准备**：完成企业内部应用的创建与配置，参考[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)。
 - **权限要求**：拥有钉钉企业管理员或子管理员权限，并申请以下接口权限：
 
   - `qyapi_get_department_member`（通讯录部门成员读权限）
@@ -118,7 +118,7 @@ updated_at: "2026-09-23 12:04:32"
 
 步骤四：调用通讯录、考勤相关API：
 
-1. 调用通讯录服务端API-[获取部门用户详情](0061-queries-the-complete-information-of-a-department-user.md)接口，获取企业员工在钉钉组织架构中的userId值信息。
+1. 调用通讯录服务端API-[获取部门用户详情](0060-queries-the-complete-information-of-a-department-user.md)接口，获取企业员工在钉钉组织架构中的userId值信息。
 2. 调用考勤服务端API-[上传打卡记录](0201-upload-punch-records.md)接口，将企业自有系统的员工考勤打卡日期、时间等信息上传到钉钉考勤应用。实现同步考勤。
 
 ## **实施步骤**
@@ -170,7 +170,7 @@ public void getAccessToken() throws ApiException {
 
 ### 步骤四：核心API调用
 
-1. **获取部门用户详情**：调用通讯录服务端API-[获取部门用户详情](0061-queries-the-complete-information-of-a-department-user.md)接口，获取企业员工在钉钉组织架构中的userId值信息。
+1. **获取部门用户详情**：调用通讯录服务端API-[获取部门用户详情](0060-queries-the-complete-information-of-a-department-user.md)接口，获取企业员工在钉钉组织架构中的userId值信息。
 
    ```
    public void deptInfo() throws ApiException {

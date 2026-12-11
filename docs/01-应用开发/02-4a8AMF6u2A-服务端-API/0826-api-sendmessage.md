@@ -40,7 +40,7 @@ updated_at: "2026-06-04 19:09:55"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，企业内部应用调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，企业内部应用调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 
@@ -48,7 +48,7 @@ updated_at: "2026-06-04 19:09:55"
 | --- | --- | --- | --- |
 | unionid | String | 否 | 服务号的unionid，可通过[查询服务号列表](0812-query-service-number-list.md)接口获取。 |
 | is\_to\_all | Boolean | 否 | 是否群发给组织下所有人：   - **true**：是 - **false**：否 |
-| msg\_type | String | 否 | msg\_type, 消息类型，支持如下消息类型：   - **text**：文本类型，此时文本内容填在text\_content字段中 - **news\_card**：消息卡片，可以通过[查询图文卡片列表接口](0824-query-message-card-list.md)获取media\_id - **image**：图片类型，图片类型，可以通过[上传媒体文件](0643-upload-media-files.md)接口获得media\_id - **markdown**：markdown消息，需要设置msg\_body中markdown对象的相关参数 - **single\_news\_card**：新样式的消息卡片，可以通过[查询图文卡片列表接口](0824-query-message-card-list.md)获取media\_id，只支持发送一个文章 - **link**：链接消息，以新样式的消息卡片发送，卡片点击后跳转到指定链接，需要设置msg\_body中link对象的相关参数       当你使用 markdown 或 action\_card 类型时，推荐图片比例为 16:9。如果不使用该比例，则图片可能显示不完整。 |
+| msg\_type | String | 否 | msg\_type, 消息类型，支持如下消息类型：   - **text**：文本类型，此时文本内容填在text\_content字段中 - **news\_card**：消息卡片，可以通过[查询图文卡片列表接口](0824-query-message-card-list.md)获取media\_id - **image**：图片类型，图片类型，可以通过[上传媒体文件](0644-upload-media-files.md)接口获得media\_id - **markdown**：markdown消息，需要设置msg\_body中markdown对象的相关参数 - **single\_news\_card**：新样式的消息卡片，可以通过[查询图文卡片列表接口](0824-query-message-card-list.md)获取media\_id，只支持发送一个文章 - **link**：链接消息，以新样式的消息卡片发送，卡片点击后跳转到指定链接，需要设置msg\_body中link对象的相关参数       当你使用 markdown 或 action\_card 类型时，推荐图片比例为 16:9。如果不使用该比例，则图片可能显示不完整。 |
 | uuid | String | 否 | 调用时填写随机生成的UUID，防止消息重复发送。 |
 | text\_content | String | 否 | 文本内容，当msg\_type为text时有效。 |
 | is\_preview | Boolean | 否 | 是否预览推送，预览推送只会发给单个用户，并且内容链接24小时后可能会失效。      取值为true时，userid\_list不能为空。 |

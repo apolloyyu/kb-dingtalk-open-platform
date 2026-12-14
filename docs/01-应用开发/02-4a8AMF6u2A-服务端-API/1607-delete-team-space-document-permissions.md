@@ -68,9 +68,9 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 发起删除权限操作用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 发起删除权限操作用户的unionId，调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | members | Array | 是 | 被操作用户组。  **[!NOTE]**  可一次操作多个用户，最大数量限制50，超过数量限制会直接报错。 |
-| memberId | String | 是 | 被删除的文档成员。   - memberType如果是**USER**，该参数值传员工的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 - memberType如果是**DEPT**，该参数值是传部门ID，调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 |
+| memberId | String | 是 | 被删除的文档成员。   - memberType如果是**USER**，该参数值传员工的unionId，调用[查询用户详情](0056-query-user-details.md)接口获取。 - memberType如果是**DEPT**，该参数值是传部门ID，调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 |
 | memberType | String | 是 | 用户类型，取值：   - **USER**：用户 - **DEPT**：部门 |
 
 ## 示例

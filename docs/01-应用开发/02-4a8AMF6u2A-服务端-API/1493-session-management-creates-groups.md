@@ -50,8 +50,8 @@ updated_at: "2026-08-25 09:37:13"
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | name | String | 是 | 全员群 | 群名称，长度限制为1~20个字符。 |
-| owner | String | 是 | manager4220 | 群主的userId，可通过[根据手机号查询用户](0061-query-users-by-phone-number.md)接口获取userid参数值。  **[!NOTE]**  该员工必须为会话**useridlist**的成员之一。 |
-| useridlist | String[] | 是 | ["userid1","userid2"] | 群成员列表，每次最多支持40人，群人数上限为1000。  可通过[根据手机号查询用户](0061-query-users-by-phone-number.md)接口获取userid参数值。 |
+| owner | String | 是 | manager4220 | 群主的userId，可通过[根据手机号查询用户](0066-query-users-by-phone-number.md)接口获取userid参数值。  **[!NOTE]**  该员工必须为会话**useridlist**的成员之一。 |
+| useridlist | String[] | 是 | ["userid1","userid2"] | 群成员列表，每次最多支持40人，群人数上限为1000。  可通过[根据手机号查询用户](0066-query-users-by-phone-number.md)接口获取userid参数值。 |
 | showHistoryType | Number | 否 | 1 | 新成员是否可查看100条历史消息：   - **1**：可查看 - **0**：不可查看  **[!NOTE]**  如果不传值，代表不可查看。 |
 | searchable | Number | 否 | 0 | 群是否可以被搜索：   - **0**（默认）：不可搜索 - **1**：可搜索 |
 | validationType | Number | 否 | 0 | 入群是否需要验证：   - **0**（默认）：不验证 - **1**：入群验证 |

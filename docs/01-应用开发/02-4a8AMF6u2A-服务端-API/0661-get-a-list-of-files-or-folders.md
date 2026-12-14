@@ -51,7 +51,7 @@ updated_at: "2026-06-02 18:49:01"
 | orderBy | String | 否 | 排序字段。   - **MODIFIED\_TIME**：最后修改时间，默认值 - **CREATE\_TIME**：创建时间 - **NAME**：名称 - **SIZE**：大小 |
 | order | String | 否 | 排序规则。   - **ASC**：升序 - **DESC**：降序，默认值 |
 | withThumbnail | Boolean | 否 | 是否获取文件缩略图临时链接。按需获取，会影响接口耗时。   - true：获取 - false：不获取，默认值 |
-| unionId | String | 是 | 操作者的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 操作者的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

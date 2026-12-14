@@ -45,7 +45,7 @@ updated_at: "2026-06-02 09:18:04"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 员工在当前开发者企业账号范围内的唯一标识，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 员工在当前开发者企业账号范围内的唯一标识，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ### 请求示例
 

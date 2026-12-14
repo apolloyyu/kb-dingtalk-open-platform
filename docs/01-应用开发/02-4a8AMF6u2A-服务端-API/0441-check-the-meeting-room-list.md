@@ -39,7 +39,7 @@ updated_at: "2026-11-27 18:12:22"
 | --- | --- | --- | --- |
 | nextToken | Long | 否 | 分页游标。   - 如果是首次调用，该参数不传。 - 如果是非首次调用，该参数传上传调用时返回的nextToken。 |
 | maxResults | Integer | 否 | 请求分页大小，默认值20，最大值100。 |
-| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取获取。 |
+| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取获取。 |
 
 ### 请求示例
 

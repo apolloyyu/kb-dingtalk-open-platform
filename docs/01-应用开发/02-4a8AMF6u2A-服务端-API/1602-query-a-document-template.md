@@ -51,7 +51,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 操作用户的unionId，调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | templateType | String | 是 | 模板类型，支持以下值：   - **public\_template**：推荐模板 - **user\_template**：个人模板 - **team\_template**：知识库模板 |
 | workspaceId | String | 否 | 知识库ID，调用[新建知识库](1596-create-a-team-space.md)接口或者[查询用户有权限的知识库列表](1598-querying-the-list-of-user-team-spaces.md)接口获取的workspaceId字段值。  **[!NOTE]**  当参数`templateType=team_template`，该参数必传。 |
 | nextToken | String | 否 | 分页游标。   - 如果是首次调用，该参数不传。 - 如果是非首次调用，该参数传上次调用时返回的nextToken。 |

@@ -52,7 +52,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 | recycleType | String | 是 | 回收站类型。   - **org**：企业 - **personal**：私人 |
 | nextToken | String | 否 | 分页游标。 |
 | maxResults | Integer | 是 | 分页大小。 |

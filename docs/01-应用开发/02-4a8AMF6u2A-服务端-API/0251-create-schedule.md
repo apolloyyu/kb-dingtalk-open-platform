@@ -43,7 +43,7 @@ updated_at: "2026-11-27 18:12:11"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 日程组织者的unionId。   - 企业内部应用和第三方企业应用，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 - 第三方个人应用，调用[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取unionId参数值。 |
+| userId | String | 是 | 日程组织者的unionId。   - 企业内部应用和第三方企业应用，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 - 第三方个人应用，调用[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取unionId参数值。 |
 | calendarId | String | 是 | 日程所属的日历ID，统一为**primary**，表示用户的主日历。 |
 
 ### 请求体
@@ -74,7 +74,7 @@ updated_at: "2026-11-27 18:12:11"
 | endDate | String | 否 | 循环结束时间。    **endDate**和**numberOfOccurrences**不可同时设定。 |
 | numberOfOccurrences | Integer | 否 | 循环次数。    **endDate**和**numberOfOccurrences**不可同时设定。 |
 | attendees | Array | 否 | 日程参与人列表，最多支持500个参与人。 |
-| id | String | 否 | 用户的unionId。   - 企业内部应用和第三方企业应用，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 - 第三方个人应用，调用[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取unionId参数值。 |
+| id | String | 否 | 用户的unionId。   - 企业内部应用和第三方企业应用，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 - 第三方个人应用，调用[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取unionId参数值。 |
 | isOptional | Boolean | 否 | 是否为可选参与人。   - **true**：是 - **false**：不是 |
 | location | Object | 否 | 日程地点。 |
 | displayName | String | 否 | 日程地点的名称。 |

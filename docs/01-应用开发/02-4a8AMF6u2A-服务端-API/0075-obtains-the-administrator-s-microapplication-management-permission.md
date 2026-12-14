@@ -23,7 +23,7 @@ updated_at: "2026-06-08 09:28:42"
 在调用该接口前，请确保：
 
 - 应用必须是产品方案商所开发。可在[**钉钉开发者后台**](https://open-dev.dingtalk.com/#/appMgr/provider/eapp/53642/1) **> 第三方企业应用**的应用详情页获取AppId。
-- 在调用该接口前，可以调用[获取管理员列表](0066-query-the-administrator-list.md)接口获取当前企业下的管理员ID。
+- 在调用该接口前，可以调用[获取管理员列表](0061-query-the-administrator-list.md)接口获取当前企业下的管理员ID。
 
 ## **请求**
 
@@ -40,7 +40,7 @@ updated_at: "2026-06-08 09:28:42"
 | --- | --- | --- | --- | --- |
 | access\_token | String | 是 | 6d1bxxxx | 调用该接口的应用凭证，通过[获取第三方企业的access\_token](1458-obtain-isvapp-token.md)接口获取。 |
 | appId | Number | 是 | 2000121xxxx | 应用ID。可在[**钉钉开发者后台**](https://open-dev.dingtalk.com/#/appMgr/provider/eapp/53642/1) **> 第三方企业应用**的应用详情页获取AppID。 |
-| userId | String | 是 | 2000121xxxx | 要查询的管理员员工ID，可调用[获取管理员列表](0066-query-the-administrator-list.md)接口获取userid参数值。 |
+| userId | String | 是 | 2000121xxxx | 要查询的管理员员工ID，可调用[获取管理员列表](0061-query-the-administrator-list.md)接口获取userid参数值。 |
 
 ### **请求示例**
 

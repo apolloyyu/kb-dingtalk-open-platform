@@ -41,7 +41,7 @@ updated_at: "2026-06-04 19:09:42"
 | --- | --- | --- | --- |
 | recycleBinScope | String | 是 | 回收站范围类型。   - **ORG**：企业 |
 | scopeId | String | 是 | 回收站范围Id。 如果recycleBinScope只为ORG，该参数值传corpId。 |
-| unionId | String | 是 | 操作者unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 操作者unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

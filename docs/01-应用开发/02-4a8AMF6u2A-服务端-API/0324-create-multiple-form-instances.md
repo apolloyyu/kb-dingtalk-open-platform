@@ -45,7 +45,7 @@ updated_at: "2026-06-03 10:12:02"
 | asynchronousExecution | Boolean | 否 | 是否需要宜搭服务端异步执行该任务。   - **true**：允许。 - **false**：不允许。 |
 | systemToken | String | 是 | 应用密钥，获取方式可参考下图所示： |
 | keepRunningAfterException | Boolean | 否 | 批量保存多条数据异常时，是否跳过异常继续保存下一条数据。   - **true**：跳过 - **false**：不跳过     当noExecuteExpression为false时此参数才生效。 |
-| userId | String | 是 | 用户userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userId，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | formDataJsonList | Array of String | 是 | 表单实例数据，格式参考[创建或更新表单数据格式说明](0371-instructions-for-creating-or-updating-form-data-format.md)。 |
 | env | String | 否 | 调用的目标环境，国内填vpc，宜搭国际版填sgp\_vpc，不填时默认走国内vpc。 |
 

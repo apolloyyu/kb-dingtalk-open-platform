@@ -82,7 +82,7 @@ updated_at: "2026-06-03 10:12:22"
 | --- | --- | --- | --- |
 | processCode | String | 是 | 审批流的唯一码，调用[创建或更新审批表单模板](0492-create-an-approval-form-template.md)接口或[OA审批概述-名词解释](0477-workflow-overview.md)获取。 |
 | deptId | Integer | 是 | 即将发起审批单的员工所在部门ID，可通过[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 |
-| userId | String | 是 | 即将发起审批单的员工userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 即将发起审批单的员工userId，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | formComponentValues | Array | 是 | 表单控件数据列表，最多长度150。 |
 | id | String | 否 | 控件id。 |
 | bizAlias | String | 否 | 控件别名。 |

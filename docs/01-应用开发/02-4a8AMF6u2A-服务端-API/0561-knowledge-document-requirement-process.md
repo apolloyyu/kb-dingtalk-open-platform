@@ -133,7 +133,7 @@ Teambition钉钉项目是一款集项目、任务管理于一体的数字化协�
 步骤五：调用服务端文档相关API。
 
 1. 接入免登后，通过accessToken和免登码调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口，获取当前登录用户的`userid`、`unionid`和`name`。
-2. 通过accessToken，调用[获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md)接口，获取指定部门的用户基础信息。
+2. 通过accessToken，调用[获取部门用户基础信息](0068-queries-the-simple-information-of-a-department-user.md)接口，获取指定部门的用户基础信息。
 3. 通过accessToken和操作人`unionid`，调用[新建知识库](0628-new-knowledge-base.md)接口，创建一个新的知识库空间，并`workspaceId`知识库id。
 4. 通过accessToken和操作人`unionid`，调用[获取知识库列表](0624-get-knowledge-base-list.md)接口，查询用户有权限的知识库列表。
 5. 通过`workspaceId`和操作人`unionid`，在知识库内创建文档或者文件夹，并获取`dentryUuid`（文件Uuid）、`docKey`（文档id）。
@@ -242,7 +242,7 @@ public void getAccessToken() throws Exception {
    - `userid`：用户userid。
    - `unionid`：用户unionid。
    - `name`：用户姓名。
-2. **获取部门用户信息**：通过accessToken，调用[获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md)接口，获取指定部门的用户基础信息。
+2. **获取部门用户信息**：通过accessToken，调用[获取部门用户基础信息](0068-queries-the-simple-information-of-a-department-user.md)接口，获取指定部门的用户基础信息。
 
    ```
    public void getOapiUserListsimple() throws Exception{
@@ -625,7 +625,7 @@ public void getAccessToken() throws Exception {
   新建知识库是创建一个顶层知识库空间，返回`workspaceId`；创建知识库文档是在已有知识库内创建具体的文档或文件夹，返回`nodeId`和`dentryUuid`。
 - **Q2：如何获取用户的unionId？**
 
-  企业内部应用可通过[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。
+  企业内部应用可通过[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。
 - **Q3：添加文档权限时dentryUuid从哪里获取？**
 
   调用创建知识库文档接口时，返回参数中包含`dentryUuid`字段，将其作为添加权限接口的路径参数传入。

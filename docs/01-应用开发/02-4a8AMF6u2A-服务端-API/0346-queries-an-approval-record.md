@@ -41,7 +41,7 @@ updated_at: "2026-06-03 10:12:03"
 | --- | --- | --- | --- |
 | appType | String | 是 | 应用编码，获取方式可参考下图所示： |
 | systemToken | String | 是 | 应用密钥，获取方式可参考下图所示： |
-| userId | String | 是 | 用户的userId，，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户的userId，，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | language | String | 否 | 语言，取值：   - **zh\_CN**：中文（默认值） - **en\_US**：英文 |
 | processInstanceId | String | 是 | 流程实例ID，可调用[获取多个表单实例ID](0328-api-searchformdataidlist-v2.md)接口获取。 |
 | env | String | 否 | 调用的目标环境，国内填vpc，宜搭国际版填sgp\_vpc，不填时默认走国内vpc。 |

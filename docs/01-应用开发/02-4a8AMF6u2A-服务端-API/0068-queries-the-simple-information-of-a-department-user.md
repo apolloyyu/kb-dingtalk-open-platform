@@ -20,7 +20,7 @@ updated_at: "2026-06-08 09:28:33"
 
 ## **接口调用说明**
 
-- 本接口只支持获取员工的userId和name两个字段信息，如需获取部门下员工详情信息，请参考[获取部门用户详情](0060-queries-the-complete-information-of-a-department-user.md)。
+- 本接口只支持获取员工的userId和name两个字段信息，如需获取部门下员工详情信息，请参考[获取部门用户详情](0064-queries-the-complete-information-of-a-department-user.md)。
 - 本接口只支持获取当前部门内的员工基础信息，子部门内员工信息获取不到。
 
 ## **请求**

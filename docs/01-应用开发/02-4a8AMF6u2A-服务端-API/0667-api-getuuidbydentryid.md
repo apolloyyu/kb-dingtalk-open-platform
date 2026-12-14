@@ -46,7 +46,7 @@ updated_at: "2026-06-02 18:49:02"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | spaceId | String | 是 | 空间 ID。 |
-| operatorId | String | 是 | 操作人 unionId，调用[查询用户详情](0075-query-user-details.md)接口获取 unionid 参数值。 |
+| operatorId | String | 是 | 操作人 unionId，调用[查询用户详情](0056-query-user-details.md)接口获取 unionid 参数值。 |
 
 ### 请求示例
 

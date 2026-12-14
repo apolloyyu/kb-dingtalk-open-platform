@@ -37,14 +37,14 @@ updated_at: "2026-11-17 17:35:05"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 当前访问资源所归属用户的unionId，需要操作者的unionId保持一致，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 当前访问资源所归属用户的unionId，需要操作者的unionId保持一致，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 | taskId | String | 是 | 待办ID。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 否 | 当前操作者的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| operatorId | String | 否 | 当前操作者的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ### 请求体
 
@@ -54,8 +54,8 @@ updated_at: "2026-11-17 17:35:05"
 | description | String | 否 | 待办描述，最大长度4096。 |
 | dueTime | Long | 否 | 截止时间，Unix时间戳，单位毫秒。 |
 | done | Boolean | 否 | 完成状态。   - **true**：已完成 - **false**：未完成 |
-| executorIds | Array of String | 否 | 执行者的unionId列表，可调用[查询用户详情](0075-query-user-details.md)接口获取，最大数量1000。 |
-| participantIds | Array of String | 否 | 参与者的unionId列表，可调用[查询用户详情](0075-query-user-details.md)接口获取，最大数量1000。 |
+| executorIds | Array of String | 否 | 执行者的unionId列表，可调用[查询用户详情](0056-query-user-details.md)接口获取，最大数量1000。 |
+| participantIds | Array of String | 否 | 参与者的unionId列表，可调用[查询用户详情](0056-query-user-details.md)接口获取，最大数量1000。 |
 | contentFieldList | Array | 否 | 内容区表单字段配置。 |
 | fieldKey | String | 否 | 字段唯一标识。 |
 | fieldValue | String | 否 | 字段值。 |

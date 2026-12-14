@@ -40,7 +40,7 @@ updated_at: "2026-06-04 19:09:25"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | name | String | 是 | 空间名称（不能为空）。 |
-| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

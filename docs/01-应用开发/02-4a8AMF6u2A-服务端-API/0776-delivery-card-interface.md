@@ -71,7 +71,7 @@ updated_at: "2026-06-04 19:12:21"
 | gmtTimeLine | Long | 否 | 协作场域下的排序时间。    若使用`coFeedOpenDeliverModel`对象，则该字段必填。 |
 | docOpenDeliverModel | Object | 否 | 文档投放参数（废弃） |
 | userId | String | 否 | 员工userId信息。    若使用`docOpenDeliverModel`对象，则该字段必填。 |
-| userIdType | Integer | 否 | 用户id类型：   - **1**（默认）：userId模式 - **2**：unionId模式     `userIdType` 字段的填写请参考：[userIdType 字段的填写说明](0786-faq-card.md#8cad7f90a8mzg)。 |
+| userIdType | Integer | 否 | 用户id类型：   - **1**（默认）：userId模式 - **2**：unionId模式     `userIdType` 字段的填写请参考：[userIdType 字段的填写说明](0787-faq-card.md#8cad7f90a8mzg)。 |
 
 ### 请求示例
 

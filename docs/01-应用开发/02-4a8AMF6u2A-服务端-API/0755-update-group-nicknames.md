@@ -44,7 +44,7 @@ updated_at: "2026-08-14 09:42:00"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | openConversationId | String | 是 | 群ID，可调用[创建群](1499-create-a-scene-group-v2.md)接口获取`open_conversation_id`参数值。 |
-| userId | String | 是 | 用户的userid，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户的userid，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | groupNick | String | 是 | 用户群昵称，最长不超过30字符，建议长度在10字符以内。 |
 
 ### 请求示例

@@ -44,7 +44,7 @@ updated_at: "2026-06-15 11:27:05"
 | systemToken | String | 是 | 宜搭应用密钥，该参数从宜搭应用中获取。 |
 | modifiedFromTimeGMT | String | 否 | 修改开始时间，格式yyyy-MM-dd HH:mm:ss。 |
 | pageSize | Integer | 否 | 每页最大条目数，最大值100。 |
-| userId | String | 是 | 用户userid，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过[查询用户详情](0056-query-user-details.md)或[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | appType | String | 是 | 宜搭应用编码，该参数从宜搭应用中获取。 |
 | orderConfigJson | String | 否 | 排序规则，详情参考[搜索结果排序](0371-instructions-for-creating-or-updating-form-data-format.md#7be08f6f76tk0)。 |
 | originatorId | String | 否 | 表单提交人的userId。 |

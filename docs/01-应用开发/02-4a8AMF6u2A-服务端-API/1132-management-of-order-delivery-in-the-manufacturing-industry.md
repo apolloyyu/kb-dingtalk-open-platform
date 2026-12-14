@@ -120,7 +120,7 @@ updated_at: "2026-10-16 09:23:19"
 
 步骤四：订单交付流程 API：
 
-1. 调用服务端API-[获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md)接口，获取用户`userId`。
+1. 调用服务端API-[获取部门用户基础信息](0068-queries-the-simple-information-of-a-department-user.md)接口，获取用户`userId`。
 2. 根据用户`userId`，调用服务端API-[新增/更新客户资料](1133-add-or-edit-customer-profile.md)接口，进行客户信息的新增和编辑。
 3. 调用服务端API-[新增或更新产品信息](1141-add-or-edit-product-information.md)接口，进行产品信息的新增和编辑。
 4. 调用服务端API-[新增或更新合同订单](1136-add-or-edit-contract-orders.md)接口，进行合同订单的新增和编辑。
@@ -190,7 +190,7 @@ public void getAccessToken() throws Exception {
 > - 调用的API新增的数据会返回msgid参数。
 > - 每个数据表单的dataType为固定值，详情请参考具体API示例。
 
-1. 调用服务端API-[获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md)接口，获取用户`userId`。
+1. 调用服务端API-[获取部门用户基础信息](0068-queries-the-simple-information-of-a-department-user.md)接口，获取用户`userId`。
 
    ```
    public void  getUserListsimple() throws ApiException {

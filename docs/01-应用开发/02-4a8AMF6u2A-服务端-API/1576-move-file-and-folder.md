@@ -69,7 +69,7 @@ Content-Type:application/json
 | targetSpaceId | String | 是 | 目标空间ID。 |
 | targetParentId | String | 否 | 目标父目录ID。 |
 | addConflictPolicy | String | 否 | 文件名称冲突策略，取值：   - **autoRename**：自动重命名 - **overwrite**：覆写 - **returnExisting**：返回已存在文件 - **returnError**：报错 |
-| unionId | String | 是 | 用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ## 返回参数
 

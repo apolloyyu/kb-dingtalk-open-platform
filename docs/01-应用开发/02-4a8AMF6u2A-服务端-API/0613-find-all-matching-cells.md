@@ -44,7 +44,7 @@ updated_at: "2026-11-27 18:13:37"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作人的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。  若操作人无权限，接口会报错 `The operator has no permission`。 |
+| operatorId | String | 是 | 操作人的unionId，调用[查询用户详情](0056-query-user-details.md)接口获取。  若操作人无权限，接口会报错 `The operator has no permission`。 |
 | select | String | 否 | 筛选要返回的字段，该参数不传则返回所有字段。   - 如select=a1Notation，该接口只返回a1Notation字段。 - 返回多个字段时，使用逗号分隔，例如select=a1Notation,values，该接口只返回a1Notation和values字段。       建议指定此参数以提高性能，并避免后续增加返回值时造成API超时。 |
 
 ### 请求体

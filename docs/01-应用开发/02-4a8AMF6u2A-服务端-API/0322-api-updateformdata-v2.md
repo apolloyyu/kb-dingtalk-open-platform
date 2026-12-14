@@ -39,7 +39,7 @@ updated_at: "2026-06-15 10:44:17"
 | --- | --- | --- | --- |
 | appType | String | 否 | 应用编码，获取方式如下图所示： |
 | systemToken | String | 是 | 应用密钥，获取方式如下图所示： |
-| userId | String | 是 | 用户userid，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过[查询用户详情](0056-query-user-details.md)或[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | language | String | 否 | 语言，取值：   - **zh\_CN**：中文（默认值） - **en\_US**：英文 |
 | formInstanceId | String | 是 | 流程实例ID，调用[保存表单数据](0320-api-saveformdata-v2.md)接口获取。 |
 | useLatestVersion | Boolean | 否 | 使用最新的表单版本进行更新 |

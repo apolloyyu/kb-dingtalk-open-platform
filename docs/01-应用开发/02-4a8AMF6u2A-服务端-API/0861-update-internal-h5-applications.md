@@ -43,7 +43,7 @@ updated_at: "2026-11-30 14:43:19"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| opUnionId | String | 是 | 操作更新的员工unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。      操作更新的员工必须有该应用的管理权限，否则会出现**没有操作应用的权限**的错误。 应用管理权限查看路径：管理员登录[钉钉管理后台](https://oa.dingtalk.com) **> 安全与权限 > 权限管理 > 管理组查看**。 |
+| opUnionId | String | 是 | 操作更新的员工unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。      操作更新的员工必须有该应用的管理权限，否则会出现**没有操作应用的权限**的错误。 应用管理权限查看路径：管理员登录[钉钉管理后台](https://oa.dingtalk.com) **> 安全与权限 > 权限管理 > 管理组查看**。 |
 | name | String | 否 | 应用名称，名称可以由中文、数字以及字母组成，长度范围要求2-20个字符。 |
 | desc | String | 否 | 应用描述，最大长度200个字符。 |
 | icon | String | 否 | 应用图标，可调用[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |

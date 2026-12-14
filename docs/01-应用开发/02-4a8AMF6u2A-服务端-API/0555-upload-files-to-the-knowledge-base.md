@@ -44,7 +44,7 @@ updated_at: "2026-03-27 19:05:57"
 
   - 调用[获取我的文档知识库信息](0627-get-my-documents.md)接口，取返回结果`workspace`下的`rootNodeId`字段值；
   - 调用[获取知识库列表](0624-get-knowledge-base-list.md)接口，取返回结果`workspaces`下的`rootNodeId`字段值。
-- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。
+- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。
 - `protocol`（Body）：固定填 `HEADER_SIGNATURE`。
 - `option.preCheckParam.name`（Body）：文件名（含后缀），不能包含特殊字符（`*`、`"`、`<`、`>`、`|`），不能以`.` 结尾。
 
@@ -181,7 +181,7 @@ OSS 上传完成后，调用接口 `POST /v2.0/storage/spaces/files/{parentDentr
 **关键入参：**
 
 - `parentDentryUuid`（Path）：与第一步保持一致。
-- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。
+- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。
 - `uploadKey`（Body）：第一步返回的 uploadKey，用于关联本次上传。
 - `name`（Body）：文件名称（含后缀）。
 - `option.conflictStrategy`（Body）：文件名冲突策略，可选`AUTO_RENAME`（默认，自动重命名）/`OVERWRITE`（覆盖）

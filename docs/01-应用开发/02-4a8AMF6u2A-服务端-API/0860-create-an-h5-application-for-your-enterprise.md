@@ -39,7 +39,7 @@ updated_at: "2026-06-03 11:44:57"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| opUnionId | String | 是 | 操作人的unionId，该用户必须是拥有**应用管理权限**的管理员，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| opUnionId | String | 是 | 操作人的unionId，该用户必须是拥有**应用管理权限**的管理员，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | name | String | 是 | 应用名称。 |
 | desc | String | 是 | 应用描述。 |
 | icon | String | 否 | 应用图标media，调用[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |

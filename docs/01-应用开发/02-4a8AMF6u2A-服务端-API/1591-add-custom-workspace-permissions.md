@@ -70,7 +70,7 @@ Content-Type:application/json
 | userId | String | 是 | 被授予权限的员工userid。 |
 | fileIds | Array of String | 是 | 授权访问的文件ID列表，最多允许传入的文件ID数目为50。  **[!NOTE]**  授权访问所有文件时传**0**，权限默认是继承的。 |
 | duration | Long | 是 | 权限有效时间，有效范围为1~3600秒。 |
-| unionId | String | 是 | 用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ## 示例
 

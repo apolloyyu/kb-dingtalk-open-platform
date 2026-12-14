@@ -40,7 +40,7 @@ updated_at: "2026-06-15 10:53:00"
 | updateSubTableDataJson | String | 是 | 用于更新子表单实例的数据，输入为数组格式：   - **key**：组件标识，宜搭表单编辑页面，高级设置中查看。 - **value**：组件内的值。 |
 | systemToken | String | 是 | 宜搭应用密钥。 |
 | formInstanceId | String | 是 | 表单实例id。 |
-| userId | String | 是 | 用户的userId，可调用[获取部门用户基础信息](0064-queries-the-simple-information-of-a-department-user.md)接口获取用户userId。 |
+| userId | String | 是 | 用户的userId，可调用[获取部门用户基础信息](0068-queries-the-simple-information-of-a-department-user.md)接口获取用户userId。 |
 | appType | String | 是 | 宜搭应用唯一标识。 |
 | useLatestFormSchemaVersion | Boolean | 否 | 是否使用最新的表单版本。  **[!NOTE]**    默认为不使用 |
 | tableFieldId | String | 是 | 子表ID。 |

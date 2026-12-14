@@ -45,7 +45,7 @@ updated_at: "2026-06-02 09:10:46"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 | mediaId | String | 是 | 媒体文件ID，可调用[查询会议录制的详情信息](0430-query-recording-information.md)接口获取mediaId参数值。 |
 | regionId | String | 是 | 地域ID，可调用[查询会议录制的详情信息](0430-query-recording-information.md)接口获取regionId参数值。 |
 

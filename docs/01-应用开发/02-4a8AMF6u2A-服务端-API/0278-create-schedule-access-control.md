@@ -39,7 +39,7 @@ updated_at: "2026-06-02 09:24:54"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 日程组织者的unionId。   - 企业内部应用，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 - 第三方个人应用，通过[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取unionId参数值。 |
+| userId | String | 是 | 日程组织者的unionId。   - 企业内部应用，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 - 第三方个人应用，通过[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取unionId参数值。 |
 | calendarId | String | 是 | 日程所属的日历ID，统一为primary，表示用户的主日历。 |
 
 ### 请求体

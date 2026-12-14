@@ -46,7 +46,7 @@ updated_at: "2026-06-15 10:44:11"
 | --- | --- | --- | --- |
 | appType | String | 是 | 应用编码，获取方式可参考下图所示： |
 | systemToken | String | 是 | 应用密钥，获取方式可参考下图所示： |
-| userId | String | 是 | 用户的userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户的userId，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | language | String | 否 | 语言，取值：   - **zh\_CN**：中文（默认值） - **en\_US**：英文 |
 | formUuid | String | 是 | 页面编码，获取方式可参考下图所示： |
 | searchFieldJson | String | 否 | 查询过滤条件，支持2种模式的过滤规则。  模式1：根据组件值模糊匹配，示例：{"textField\_jcr0069m":"danhang","selectField\_jcr0069q":"K"}  模式2: 采用数据管理的查询过滤条件，匹配功能更强大，示例：[{"key":"currentNodeName","value":"步凡","type":"TEXT","operator":"like","componentName":"TextField”}]，详情参考  [条件搜索传参格式说明](https://www.yuque.com/yida/support/agb8im#2036e57b1c463d3e0226a067ee923eef_h3_32)。 |

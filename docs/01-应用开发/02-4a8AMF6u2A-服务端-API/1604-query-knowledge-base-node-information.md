@@ -60,7 +60,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作人unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 操作人unionId，调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | includeSpace | Boolean | 否 | 是否查询知识库信息，默认不查询。   - **true**：查询 - **false**：不查询   **[!NOTE]**  如果该参数指定为true，返回结果会包含space字段，表示当前知识库的基础信息。 |
 
 ## 返回参数

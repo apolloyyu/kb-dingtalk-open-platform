@@ -39,9 +39,9 @@ updated_at: "2026-06-05 13:49:04"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| openConversationId | String | 是 | 会话ID，需要与[人与人会话中机器人发送普通消息](0720-the-robot-sends-ordinary-messages-in-a-person-to-person-conversation.md)接口或[创建并投放卡片](0787-create-and-deliver-cards.md)接口使用的openConversationId保持一致。 |
+| openConversationId | String | 是 | 会话ID，需要与[人与人会话中机器人发送普通消息](0720-the-robot-sends-ordinary-messages-in-a-person-to-person-conversation.md)接口或[创建并投放卡片](0779-create-and-deliver-cards.md)接口使用的openConversationId保持一致。 |
 | robotCode | String | 是 | 机器人的编码，可参考[机器人 ID](https://open.dingtalk.com/document/development/robot-overview)。  需要与[人与人会话中机器人发送普通消息](0720-the-robot-sends-ordinary-messages-in-a-person-to-person-conversation.md)接口使用的robotCode保持一致。 |
-| processQueryKeys | Array of String | 是 | 消息id。   - 企业内部应用，可通过[创建并投放卡片](0787-create-and-deliver-cards.md)接口或[人与人会话中机器人发送普通消息](0720-the-robot-sends-ordinary-messages-in-a-person-to-person-conversation.md)接口，获取`processQueryKey`参数值。 |
+| processQueryKeys | Array of String | 是 | 消息id。   - 企业内部应用，可通过[创建并投放卡片](0779-create-and-deliver-cards.md)接口或[人与人会话中机器人发送普通消息](0720-the-robot-sends-ordinary-messages-in-a-person-to-person-conversation.md)接口，获取`processQueryKey`参数值。 |
 
 ### 请求示例
 

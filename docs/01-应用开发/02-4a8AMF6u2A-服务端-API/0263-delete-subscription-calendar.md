@@ -44,7 +44,7 @@ updated_at: "2026-06-02 09:25:10"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 日历创建者的unionId。   - 企业内部应用和第三方企业应用，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 - 第三方个人应用，调用[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取unionId参数值。 |
+| userId | String | 是 | 日历创建者的unionId。   - 企业内部应用和第三方企业应用，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 - 第三方个人应用，调用[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取unionId参数值。 |
 | calendarId | String | 是 | 订阅日历id，可调用[创建订阅日历](0260-create-subscription-calendar.md)接口获取calendarId参数值。 |
 
 ### 请求示例

@@ -54,7 +54,7 @@ updated_at: "2026-06-03 09:07:34"
 | orderEndTime | Long | 否 | 项目订购结束时间戳，单位毫秒。 |
 | orderInfo | String | 否 | 订单信息。  **[!NOTE]**    该参数值，开发者自定义。 |
 | extend | String | 否 | 扩展字段。  **[!NOTE]**    该参数值，开发者自定义。例如：`{\"creator\":\"001\"}` |
-| creatorUnionId | String | 是 | 创建人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| creatorUnionId | String | 是 | 创建人的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | location | String | 否 | 经纬度，格式为：经度,维度。 |
 
 ### 请求示例

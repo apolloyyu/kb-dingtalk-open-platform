@@ -37,14 +37,14 @@ updated_at: "2026-07-30 10:01:51"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 用户的unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 用户的unionId，可通过[查询用户详情](0056-query-user-details.md)接口获取。 |
 | cardTypeId | String | 是 | 待办卡片类型ID，可通过调用[根据id获取待办卡片类型配置](0801-queries-the-to-do-card-type-configuration-details.md)接口获取。 |
 
 ### **查询参数**
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 否 | 当前操作者unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 否 | 当前操作者unionId，可通过[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### **请求体**
 

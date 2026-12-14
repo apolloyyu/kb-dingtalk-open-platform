@@ -43,7 +43,7 @@ updated_at: "2026-06-02 09:18:10"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| settingId | Long | 是 | 设置的ID，可通过[设置用户属性可见性](0072-add-or-update-the-hidden-settings-of-the-employee-property.md)接口获取id参数值。 |
+| settingId | Long | 是 | 设置的ID，可通过[设置用户属性可见性](0065-add-or-update-the-hidden-settings-of-the-employee-property.md)接口获取id参数值。 |
 
 ### 请求示例
 

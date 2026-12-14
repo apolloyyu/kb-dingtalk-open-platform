@@ -240,7 +240,7 @@ biz\_data数据如下：
 | biz\_id | 员工的userid。 |
 | biz\_data | 数据为Json格式。 |
 
-biz\_data数据为如下两种Json格式，企业增加或修改员工，字段值来自于[查询用户详情](../02-4a8AMF6u2A-服务端-API/0075-query-user-details.md)接口 。
+biz\_data数据为如下两种Json格式，企业增加或修改员工，字段值来自于[查询用户详情](../02-4a8AMF6u2A-服务端-API/0056-query-user-details.md)接口 。
 
 - 增加企业员工：
 

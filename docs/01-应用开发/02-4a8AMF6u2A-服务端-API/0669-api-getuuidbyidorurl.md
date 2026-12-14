@@ -38,7 +38,7 @@ updated_at: "2026-09-10 19:22:41"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | idOrUrl | String | 是 | 文档标识，支持以下形态：   - 钉钉文档docKey，如文档编辑URL（alidocs.dingtalk.com/document/edit）中docKey参数的值。 - 钉盘dentryKey，如文件URL中dentryKey参数的值。 - 知识库workspaceKey，如知识库相关接口返回的workspaceKey。 - 钉钉文档/钉盘/知识库链接URL，直接传入完整URL。   **[!NOTE]**  纯数字ID（如dentryId）不支持。 |
-| operatorId | String | 是 | 操作人unionId，通过[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 操作人unionId，通过[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### **请求示例**
 

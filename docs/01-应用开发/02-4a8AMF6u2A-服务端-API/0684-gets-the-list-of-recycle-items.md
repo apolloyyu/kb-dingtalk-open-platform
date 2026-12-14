@@ -47,7 +47,7 @@ updated_at: "2026-06-04 19:09:43"
 | --- | --- | --- | --- |
 | nextToken | String | 否 | 分页游标。   - 如果是首次调用，该参数不传。 - 如果是非首次调用，该参数传上次调用时返回的nextToken。 |
 | maxResults | Integer | 否 | 每页最大条目数，默认值50，最大值50。 |
-| unionId | String | 是 | 操作者unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 操作者unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

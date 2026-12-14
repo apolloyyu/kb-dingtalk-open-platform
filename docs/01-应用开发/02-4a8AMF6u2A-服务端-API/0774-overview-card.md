@@ -102,15 +102,15 @@ updated_at: "2026-10-26 09:07:34"
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [创建卡片](0777-interface-for-creating-a-card-instance.md) | 调用本接口创建卡片实例，可以设置卡片的基本数据、设置动态数据源、卡片所在场域等内容。 | 新版 |
-| [投放卡片](0778-delivery-card-interface.md) | 调用本接口实现多个指定场域的卡片投放。 | 新版 |
-| [更新卡片](0779-interactive-card-update-interface.md) | 调用本接口实现更新卡片。 | 新版 |
-| [创建并投放卡片](0787-create-and-deliver-cards.md) | 调用本接口，可以创建卡片实例，并将卡片投放至多个指定场域。 | 新版 |
-| [关闭吊顶卡片](0780-api-closetopcard.md) | 调用本接口可关闭通过卡片投放接口投放的吊顶卡片。 | 新版 |
-| [AI卡片流式更新](0781-api-streamingupdate.md) | 通过本接口持续更新的内容，在客户端会呈现一种打字机效果。 | 新版 |
-| [注册卡片回调地址](0782-register-card-callback-address.md) | 调用本接口注册卡片回调地址。 | 新版 |
-| [新增或者更新卡片的场域信息](0784-add-field-interface.md) | 调用本接口新增或者更新卡片实例的场域信息。 | 新版 |
-| [卡片平台模板复制](0783-api-copytemplate.md) | 调用本接口，根据模板ID复制模板。 | 新版 |
+| [创建卡片](0775-interface-for-creating-a-card-instance.md) | 调用本接口创建卡片实例，可以设置卡片的基本数据、设置动态数据源、卡片所在场域等内容。 | 新版 |
+| [投放卡片](0776-delivery-card-interface.md) | 调用本接口实现多个指定场域的卡片投放。 | 新版 |
+| [更新卡片](0777-interactive-card-update-interface.md) | 调用本接口实现更新卡片。 | 新版 |
+| [创建并投放卡片](0779-create-and-deliver-cards.md) | 调用本接口，可以创建卡片实例，并将卡片投放至多个指定场域。 | 新版 |
+| [关闭吊顶卡片](0778-api-closetopcard.md) | 调用本接口可关闭通过卡片投放接口投放的吊顶卡片。 | 新版 |
+| [AI卡片流式更新](0780-api-streamingupdate.md) | 通过本接口持续更新的内容，在客户端会呈现一种打字机效果。 | 新版 |
+| [注册卡片回调地址](0781-register-card-callback-address.md) | 调用本接口注册卡片回调地址。 | 新版 |
+| [新增或者更新卡片的场域信息](0783-add-field-interface.md) | 调用本接口新增或者更新卡片实例的场域信息。 | 新版 |
+| [卡片平台模板复制](0782-api-copytemplate.md) | 调用本接口，根据模板ID复制模板。 | 新版 |
 
 ### **AI 卡片**
 
@@ -132,9 +132,9 @@ updated_at: "2026-10-26 09:07:34"
 | 互动卡片 | 一种即时交互、多人协同，数据驱动的轻量卡片 | 无 |
 | 搭建平台 | 卡片提供的低代码搭建平台，通过该平台可进行卡片的模板搭建、管理，卡片实例创建以及投放操作 | [卡片搭建平台](https://open-dev.dingtalk.com/fe/card) |
 | 卡片模板 | 通过搭建平台创建的卡片模板样式，一个模板包含了一组卡片的布局、组件、变量的集合 | [普通卡片模板](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0001-card-template-building-and-publishing.md) |
-| 卡片实例化 | 通过模板和模板中每个变量对应的数据做映射绑定，生成的产物即为卡片实例，基于卡片实例可以做后续的行为，例如绑定动态数据源，卡片投放，卡片数据更新，多端多人互动交互，事件回调等操作 | - [卡片平台创建卡片实例](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0003-create-a-card-instance-from-the-card-platform.md) - [开放接口创建卡片实例](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0004-open-the-interface-to-create-a-card-instance.md) - [创建卡片](0777-interface-for-creating-a-card-instance.md) |
-| 卡片投放 | 通过搭建平台或者卡片提供的开放接口将卡片实例面向钉钉的开放场域进行投递发送行为，例如在钉钉群聊场域中发送一个卡片消息，面向协作场域中投递一个待办的卡片 | - [卡片平台投放卡片实例](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0005-card-delivery-instance-for-card-platform.md) - [开放接口投放卡片实例](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0006-open-interface-card-delivery-instance.md) - [投放卡片](0778-delivery-card-interface.md) |
-| 卡片更新 | 通过卡片提供的开放接口更新已经投放的卡片上的数据。 | [更新卡片](0779-interactive-card-update-interface.md) |
+| 卡片实例化 | 通过模板和模板中每个变量对应的数据做映射绑定，生成的产物即为卡片实例，基于卡片实例可以做后续的行为，例如绑定动态数据源，卡片投放，卡片数据更新，多端多人互动交互，事件回调等操作 | - [卡片平台创建卡片实例](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0003-create-a-card-instance-from-the-card-platform.md) - [开放接口创建卡片实例](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0004-open-the-interface-to-create-a-card-instance.md) - [创建卡片](0775-interface-for-creating-a-card-instance.md) |
+| 卡片投放 | 通过搭建平台或者卡片提供的开放接口将卡片实例面向钉钉的开放场域进行投递发送行为，例如在钉钉群聊场域中发送一个卡片消息，面向协作场域中投递一个待办的卡片 | - [卡片平台投放卡片实例](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0005-card-delivery-instance-for-card-platform.md) - [开放接口投放卡片实例](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0006-open-interface-card-delivery-instance.md) - [投放卡片](0776-delivery-card-interface.md) |
+| 卡片更新 | 通过卡片提供的开放接口更新已经投放的卡片上的数据。 | [更新卡片](0777-interactive-card-update-interface.md) |
 | 事件回调 | 通过卡片提供的开放接口注册回调地址，当卡片发生互动行为或者需要回源到业务拉取数据时，通过注册的回调地址请求到业务服务，进行相应的动作 | [事件回调](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0007-event-callback-card.md) |
 | 动态数据源 | 卡片提供的一种渲染时业务数据同步策略，当业务卡片在用户端上上屏时，通过卡片绑定的动态数据源配置，实时发起动态数据请求到业务侧做数据拉取，将业务返回的数据同步渲染到卡片对应的动态数据源字段，增强业务数据到卡片渲染的及时性，实现千人千面的卡片数据展示效果 | [动态数据源](../../05-互动卡片/02-MhNX42mFB1-模板搭建卡片/0008-dynamic-data-source.md) |
 | 卡片鉴权 | 基于酷应用创建的卡片支持酷应用鉴权，当卡片实例化过程中开启鉴权，在用户端侧卡片数据获取渲染之前可以做酷应用的可用性有效性的鉴权，如果卡片对应的酷应用已下架或已退订，卡片的实例将无法获取以及后续操作 | image |

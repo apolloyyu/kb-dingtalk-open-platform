@@ -39,7 +39,7 @@ updated_at: "2026-06-05 15:32:42"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 用户userId，可通过调用[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userId，可通过调用[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 
 ### 请求示例
 

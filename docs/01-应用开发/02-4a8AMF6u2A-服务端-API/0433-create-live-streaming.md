@@ -39,7 +39,7 @@ updated_at: "2026-06-01 14:35:23"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 发起直播的主播unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 发起直播的主播unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 | title | String | 是 | 直播标题。 |
 | introduction | String | 否 | 直播简介。 |
 | preStartTime | Long | 是 | 预计开播时间戳，单位毫秒。  **[!NOTE]**    该字段值需要大于当前的时间戳。 |

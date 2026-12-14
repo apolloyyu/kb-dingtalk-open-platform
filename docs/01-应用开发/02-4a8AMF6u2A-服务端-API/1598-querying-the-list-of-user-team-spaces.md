@@ -53,7 +53,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 被获取信息的用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。  例如：需要查询小钉拥有权限的知识库列表，该参数传小钉的unionId。 |
+| operatorId | String | 是 | 被获取信息的用户unionId，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。  例如：需要查询小钉拥有权限的知识库列表，该参数传小钉的unionId。 |
 | includeRecent | Boolean | 否 | 是否查询最近访问的文档列表。   - **true**：查询。 - **false**：不查询。 |
 
 ## 返回参数

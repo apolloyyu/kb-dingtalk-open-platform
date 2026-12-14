@@ -60,7 +60,7 @@ Content-Type:application/json
 | --- | --- | --- | --- |
 | recycleItemIdList | Array of Long | 是 | 回收站记录ID，可调用[查询回收站文件（夹）列表](1583-obtain-the-recycle-bin-folder-list.md)接口获取recycleItemId参数值。 |
 | recycleType | String | 是 | 回收站类型。   - **org**：企业 - **personal**：私人 |
-| unionId | String | 是 | 用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ## 示例
 

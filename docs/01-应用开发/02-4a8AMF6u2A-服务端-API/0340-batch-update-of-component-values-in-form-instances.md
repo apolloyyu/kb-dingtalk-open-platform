@@ -48,7 +48,7 @@ updated_at: "2026-06-03 10:11:49"
 | useLatestFormSchemaVersion | Boolean | 否 | 是否使用最新的表单schema版本。   - **true**：是 - **false**（默认值）：否 |
 | asynchronousExecution | Boolean | 否 | 是否需要宜搭服务端异步执行该任务。   - **true**：需要 - **false**：不需要 |
 | formInstanceIdList | Array of String | 是 | 表单实例Id，调用[获取实例ID列表](0314-api-getinstanceidlist-v2.md)接口或者[获取多个表单实例ID](0328-api-searchformdataidlist-v2.md)接口获取。 |
-| userId | String | 是 | 用户userid，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过[查询用户详情](0056-query-user-details.md)或[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | env | String | 否 | 调用的目标环境，国内填vpc，宜搭国际版填sgp\_vpc，不填时默认走国内vpc。 |
 
 ### 请求示例

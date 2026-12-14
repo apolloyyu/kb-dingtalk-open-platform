@@ -50,7 +50,7 @@ updated_at: "2026-06-15 10:44:10"
 | modifiedFromTimeGMT | String | 否 | 修改时间起始值，格式yyyy-MM-dd，比如2021-09-10。 |
 | language | String | 否 | 语言，取值：   - zh\_CN：中文（默认值） - en\_US：英文 |
 | searchFieldJson | String | 否 | 根据表单内组件值查询。 |
-| userId | String | 是 | 用户userid，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过[查询用户详情](0056-query-user-details.md)或[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | instanceStatus | String | 否 | 实例状态：   - **RUNNING**：运行中 - **TERMINATED**：已终止 - **COMPLETED**：已完成 - **ERROR**：异常 |
 | approvedResult | String | 否 | 流程审批结果：   - **agree**：同意 - **disagree**：拒绝 |
 | appType | String | 是 | 应用编码，获取方式如下图所示： |

@@ -37,7 +37,7 @@ updated_at: "2026-11-30 17:41:29"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| outTrackId | String | 是 | 外部卡片实例Id，与[创建卡片](0777-interface-for-creating-a-card-instance.md)/[创建并投放卡片](0787-create-and-deliver-cards.md)中的 outTrackId 保持一致。也可在对应模板的**卡片实例管理**中获取：  image |
+| outTrackId | String | 是 | 外部卡片实例Id，与[创建卡片](0775-interface-for-creating-a-card-instance.md)/[创建并投放卡片](0779-create-and-deliver-cards.md)中的 outTrackId 保持一致。也可在对应模板的**卡片实例管理**中获取：  image |
 | guid | String | 是 | 请求调用的唯一标志，系统内部用于幂等判断。 |
 | key | String | 是 | 需要进行流式更新的变量。 |
 | content | String | 是 | 此更新的流式内容。     - 由于 markdown 需要服务端进行格式转换，必须要保证是全量的内容及markdown 语法的完整性。 - 内容 size 单次不要超过 1 K，总大小建议不要超过 3 K。 |

@@ -37,21 +37,21 @@ updated_at: "2026-11-17 17:35:07"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 当前访问的资源所归属用户的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 当前访问的资源所归属用户的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | taskId | String | 是 | 待办ID。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 否 | 当前操作者的用户的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 否 | 当前操作者的用户的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| executorStatusList | Array | 否 | 执行者状态列表，id需传用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值，最大数量1000。 |
-| id | String | 否 | 执行者的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| executorStatusList | Array | 否 | 执行者状态列表，id需传用户的unionId，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值，最大数量1000。 |
+| id | String | 否 | 执行者的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | isDone | Boolean | 否 | 执行者完成状态。 |
 
 ### 请求示例

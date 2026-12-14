@@ -67,7 +67,7 @@ updated_at: "2026-11-25 18:46:49"
 1. 获取单应用机器人RobotCode。
 
    ![图片](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0521872871/p435248.png)
-2. 调用服务端API-[创建并投放卡片](../02-4a8AMF6u2A-服务端-API/0787-create-and-deliver-cards.md)，实现互动卡片的发送。
+2. 调用服务端API-[创建并投放卡片](../02-4a8AMF6u2A-服务端-API/0779-create-and-deliver-cards.md)，实现互动卡片的发送。
 
    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/2250174871/p497652.png)
 

@@ -39,9 +39,9 @@ updated_at: "2026-06-02 09:18:05"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 会议发起人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| userId | String | 是 | 会议发起人的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | confTitle | String | 是 | 预约会议标题。标题最大长度限制不允许超过50。超过50字符时会被截断。超过256字符时调用接口会失败。 |
-| inviteUserIds | Array of String | 否 | 邀请参会人员unionId列表，可调用[查询用户详情](0075-query-user-details.md)接口获取。    要求是会议发起人当前所在企业内的同事。 |
+| inviteUserIds | Array of String | 否 | 邀请参会人员unionId列表，可调用[查询用户详情](0056-query-user-details.md)接口获取。    要求是会议发起人当前所在企业内的同事。 |
 | inviteCaller | Boolean | 否 | 是否邀请主叫。   - true：邀请，默认值。 - false：不邀请 |
 
 ### 请求示例

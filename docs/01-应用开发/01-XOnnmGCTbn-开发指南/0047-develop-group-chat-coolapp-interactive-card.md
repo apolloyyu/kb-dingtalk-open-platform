@@ -53,14 +53,14 @@ updated_at: "2026-08-07 14:52:46"
 1. 获取群应用机器人RobotCode。
 
    ![图片](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0521872871/p435248.png)
-2. 调用服务端API-[创建并投放卡片](../02-4a8AMF6u2A-服务端-API/0787-create-and-deliver-cards.md)，实现互动卡片的发送。
+2. 调用服务端API-[创建并投放卡片](../02-4a8AMF6u2A-服务端-API/0779-create-and-deliver-cards.md)，实现互动卡片的发送。
 
    ![发送新版卡片](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0521872871/p446741.png)
 
 ## 互动卡片高级版发送消息
 
 1. 获取群应用机器人RobotCode。![1](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0521872871/p435566.png)
-2. 调用服务端API-[创建并投放卡片](../02-4a8AMF6u2A-服务端-API/0787-create-and-deliver-cards.md)，实现互动卡片的发送。![2](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0521872871/p435568.png)
+2. 调用服务端API-[创建并投放卡片](../02-4a8AMF6u2A-服务端-API/0779-create-and-deliver-cards.md)，实现互动卡片的发送。![2](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0521872871/p435568.png)
 
 ## 互动卡片高级版发送吊顶卡片
 

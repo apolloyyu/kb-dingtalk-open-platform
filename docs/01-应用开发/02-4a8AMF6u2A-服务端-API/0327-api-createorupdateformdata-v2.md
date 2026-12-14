@@ -43,7 +43,7 @@ updated_at: "2026-06-15 10:42:22"
 | appType | String | 是 | 应用编码，获取方式可参考下图所示： |
 | formDataJson | String | 是 | 用于更新或新增表单实例的数据，格式参考[创建或更新表单数据格式](0371-instructions-for-creating-or-updating-form-data-format.md)。 |
 | systemToken | String | 是 | 应用密钥，获取方式可参考下图所示： |
-| userId | String | 是 | 用户的userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户的userId，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | useAlias | Boolean | 否 | 是否使用组件别名；开启之后searchCondition、formDataJson可传入组件别名进行使用； |
 | env | String | 否 | 调用的目标环境，国内填vpc，宜搭国际版填sgp\_vpc，不填时默认走国内vpc。 |
 

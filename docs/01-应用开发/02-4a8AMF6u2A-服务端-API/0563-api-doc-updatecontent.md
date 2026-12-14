@@ -37,7 +37,7 @@ updated_at: "2026-06-15 10:34:49"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 用户unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| operatorId | String | 是 | 用户unionId，可通过[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ### 路径参数
 

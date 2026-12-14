@@ -45,7 +45,7 @@ updated_at: "2026-06-02 09:10:48"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。    只有当用户是会议主持人时，才有权限关闭云录制。 |
+| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。    只有当用户是会议主持人时，才有权限关闭云录制。 |
 
 ### 请求示例
 

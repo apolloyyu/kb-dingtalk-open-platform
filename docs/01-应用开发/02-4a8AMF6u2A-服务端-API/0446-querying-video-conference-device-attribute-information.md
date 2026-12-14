@@ -41,7 +41,7 @@ updated_at: "2026-11-27 18:12:28"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorUnionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorUnionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | deviceId | String | 否 | 需要查询的设备ID，该参数从订阅[设备绑定会议室变更](../04-LFcRvVD08N-事件订阅/0084-event-open-meeting-room-device-bind-change.md)事件中获取。 |
 | deviceUnionId | String | 否 | 需要查询的设备unionId，该参数从订阅[设备绑定会议室变更](../04-LFcRvVD08N-事件订阅/0084-event-open-meeting-room-device-bind-change.md)事件中获取。 |
 

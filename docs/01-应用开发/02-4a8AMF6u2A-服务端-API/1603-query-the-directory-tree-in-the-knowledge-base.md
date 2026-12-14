@@ -60,7 +60,7 @@ Content-Type:application/json
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | dentryId | String | 否 | 知识库节点ID。   - 首次调用本接口，该参数不传，可获取指定知识库的一级节点ID。 - 非首次调用本接口，可传该参数，用于获取知识库下指定节点下的子节点ID。 |
-| operatorId | String | 是 | 当前操作用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 当前操作用户的unionId，调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | nextToken | String | 否 | 分页游标。   - 如果是首次调用，该参数不传。 - 如果是非首次调用，该参数传上次调用时返回的nextToken。 |
 | maxResults | Integer | 是 | 每页条目数，最大500。 |
 

@@ -37,7 +37,7 @@ updated_at: "2026-10-20 15:09:40"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| targetId | String | 是 | 客户的unionId，只能通过以下方式获取：   - 企业内部应用，调用[查询用户详情](0075-query-user-details.md)接口获取。 - 第三方企业应用，通过[钉钉统一授权套件](0007-function-description.md)获取。 |
+| targetId | String | 是 | 客户的unionId，只能通过以下方式获取：   - 企业内部应用，调用[查询用户详情](0056-query-user-details.md)接口获取。 - 第三方企业应用，通过[钉钉统一授权套件](0007-function-description.md)获取。 |
 
 ### 查询参数
 

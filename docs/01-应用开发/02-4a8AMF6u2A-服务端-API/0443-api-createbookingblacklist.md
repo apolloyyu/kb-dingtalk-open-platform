@@ -37,7 +37,7 @@ updated_at: "2026-11-27 18:12:24"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | blacklistUnionId | String | 是 | 黑名单用户的unionId。 |
 | startTime | Long | 是 | 封禁开始时间，毫秒级UTC时间戳。 |
 | endTime | Long | 否 | 封禁结束时间，毫秒级UTC时间戳。不传表示永久封禁。 |

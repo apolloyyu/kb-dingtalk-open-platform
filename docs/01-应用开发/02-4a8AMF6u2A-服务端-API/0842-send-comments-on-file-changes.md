@@ -41,7 +41,7 @@ updated_at: "2026-06-04 19:09:59"
 | --- | --- | --- | --- |
 | fileId | String | 是 | 钉盘文件ID。可以调用JSAPI获取：[唤起钉盘选择器](../03-Ogu5SlPY4t-客户端-JSAPI/0330-jsapi-choose-ding-talk-dir.md)。 |
 | spaceId | String | 是 | 钉盘空间ID，可以调用JSAPI获取：[唤起钉盘选择器](../03-Ogu5SlPY4t-客户端-JSAPI/0330-jsapi-choose-ding-talk-dir.md)。 |
-| operatorUnionId | String | 是 | 操作人的unionId，可通过以下两种方式获取：   - 可以调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取。 - 可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorUnionId | String | 是 | 操作人的unionId，可通过以下两种方式获取：   - 可以调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取。 - 可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | operateType | String | 否 | 操作类型，取值：   - **1**：添加 - **2**：修改 |
 
 ### 请求示例

@@ -45,7 +45,7 @@ updated_at: "2026-06-02 09:10:50"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。  **[!NOTE]**  只有当用户是会议主持人时，才有权限开启云录制。 |
+| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。  **[!NOTE]**  只有当用户是会议主持人时，才有权限开启云录制。 |
 | smallWindowPosition | String | 否 | 小窗位置，取值：   - **relative\_right**：分离右侧 - **float\_right**：悬浮右侧 - **float\_bottom**：悬浮底部 |
 | mode | String | 否 | 布局，取值：   - **grid**：宫格模式 - **speech**：演讲者模式 - **full\_screen**：全屏模式 |
 

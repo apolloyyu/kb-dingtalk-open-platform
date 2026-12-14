@@ -28,7 +28,7 @@ updated_at: "2026-07-14 09:29:44"
 
   此接口只适用于已经建立会话的单聊助手，即第一次开启吊顶前，需要先使用机器人给用户发送单聊消息，以建立单聊助手会话。
 
-  调用[创建并投放卡片](0787-create-and-deliver-cards.md)接口或[批量发送人与机器人会话中机器人消息](0719-chatbots-send-one-on-one-chat-messages-in-batches.md)接口。
+  调用[创建并投放卡片](0779-create-and-deliver-cards.md)接口或[批量发送人与机器人会话中机器人消息](0719-chatbots-send-one-on-one-chat-messages-in-batches.md)接口。
 
 ## 请求
 
@@ -51,11 +51,11 @@ updated_at: "2026-07-14 09:29:44"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| outTrackId | String | 是 | 卡片的外部ID，最大长度64，与[创建卡片](0777-interface-for-creating-a-card-instance.md)/[创建并投放卡片](0787-create-and-deliver-cards.md)中的 outTrackId 保持一致。也可在对应模板的**卡片实例管理**中获取：  image |
+| outTrackId | String | 是 | 卡片的外部ID，最大长度64，与[创建卡片](0775-interface-for-creating-a-card-instance.md)/[创建并投放卡片](0779-create-and-deliver-cards.md)中的 outTrackId 保持一致。也可在对应模板的**卡片实例管理**中获取：  image |
 | conversationType | Integer | 是 | 会话类型：   - **1**：群聊 - **2**：单聊助手 |
 | openConversationId | String | 否 | 会话id：   - **群聊**（此参数必传）：    - 基于群模板创建的群，调用[创建场景群](0744-create-a-scene-group.md)接口获取`open_conversation_id`参数值。   - 安装群聊酷应用的群，通过[感知群变化（事件订阅）](../01-XOnnmGCTbn-开发指南/0060-group-chat-coolapp-event.md)获取回调参数`OpenConversationId`参数值。 - **单聊助手**：不传入此参数。 |
-| userId | String | 否 | 用户userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)或[查询用户详情](0075-query-user-details.md)接口获取。   - 当会话类型为单聊助手时，userId和unionId二选一必填。 - 其他会话类型，不需要传入此参数。 |
-| unoinId | String | 否 | 用户unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取。   - 当会话类型为单聊助手时，userId和unionId二选一必填。 - 其他会话类型，不需要传入此参数。 |
+| userId | String | 否 | 用户userId，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)或[查询用户详情](0056-query-user-details.md)接口获取。   - 当会话类型为单聊助手时，userId和unionId二选一必填。 - 其他会话类型，不需要传入此参数。 |
+| unoinId | String | 否 | 用户unionId，可通过[查询用户详情](0056-query-user-details.md)接口获取。   - 当会话类型为单聊助手时，userId和unionId二选一必填。 - 其他会话类型，不需要传入此参数。 |
 | robotCode | String | 否 | 机器人编码：   - **单聊助手**（此参数必填）：    - 企业内部开发-机器人应用的AppKey值。   - 企业内部应用机器人。   - 第三方企业应用机器人 - 其他会话类型，不需要传入此参数 |
 | coolAppCode | String | 否 | 酷应用编码：   - **群聊**：    - 基于群模板创建的群，不需要传入此参数。   - 安装群聊酷应用的群，**必须**传入此参数。 - **单聊助手**：不需传入此参数。 |
 | groupTemplateId | String | 否 | 群模板id：   - **群聊**：    - 基于群模板创建的群，**必须**传入此参数。   - 安装群聊酷应用的群，不需要传入此参数。 - 其他会话类型，不需传入此参数。 |

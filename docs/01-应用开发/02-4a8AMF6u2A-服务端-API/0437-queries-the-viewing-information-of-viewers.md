@@ -53,7 +53,7 @@ updated_at: "2026-06-02 12:14:34"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | liveId | String | 是 | 直播ID，可调用[创建直播](0433-create-live-streaming.md)接口获取。 |
-| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 用户unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | pageNumber | Integer | 否 | 分页起始位置，从0开始。 |
 | pageSize | Integer | 是 | 分页大小，每页大小不超过200。 |
 

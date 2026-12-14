@@ -41,7 +41,7 @@ updated_at: "2026-11-27 18:14:09"
 | maxResults | Integer | 否 | 分页大小，默认值30。    最大值30。 |
 | orderBy | String | 否 | 排序方式，枚举值:   - **VIEW\_TIME\_DESC**：查看时间倒序 - **CREATE\_TIME\_DESC**：创建时间倒序 - **MODIFIED\_TIME\_DESC**：修改时间倒序 |
 | withPermissionRole | Boolean | 否 | 是否同时查询权限：   - true：查询 - false：不查询     默认值false。 |
-| operatorId | String | 是 | 操作人unionId，可通过调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 操作人unionId，可通过调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

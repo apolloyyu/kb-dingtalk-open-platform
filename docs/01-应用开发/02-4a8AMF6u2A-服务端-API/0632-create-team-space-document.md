@@ -47,7 +47,7 @@ updated_at: "2026-06-03 10:13:09"
 | --- | --- | --- | --- |
 | name | String | 是 | 文档名称。 |
 | docType | String | 是 | 文档类型，取值：   - **DOC**：文字 - **WORKBOOK**：表格 - **MIND**：脑图 - **FOLDER**：文件夹 |
-| operatorId | String | 是 | 用户的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 是 | 用户的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | parentNodeId | String | 否 | 父节点Id，调用[获取节点列表](0636-get-node-list.md)接口获取DentryModel参数值。如果不传，默认在根目录创建。      父节点可以是文件夹，也可以是普通的文档。 |
 | templateId | String | 否 | 文档模板id。 |
 | templateType | String | 否 | 文档模板类型，支持以下值：   - **public\_template**：推荐模板 - **team\_template**：团队模板 - **user\_template**：个人模板 |

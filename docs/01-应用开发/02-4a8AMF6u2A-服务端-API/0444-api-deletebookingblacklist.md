@@ -38,7 +38,7 @@ updated_at: "2026-11-27 18:12:25"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | blacklistUnionIds | Array of String | 否 | 黑名单用户id，个数不能超过100。 |
-| unionId | String | 否 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 否 | 操作人的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

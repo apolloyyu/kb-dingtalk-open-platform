@@ -47,7 +47,7 @@ updated_at: "2026-06-02 18:48:58"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | toRecycleBin | Boolean | 否 | 删除后，是否备份到回收站：   - **true**：是 - **false**：否，默认值   **[!NOTE]**    目前仅支持[新建空间](0618-new-space.md)接口创建的云盘空间内的文件和文件夹支持备份到回收站。 |
-| unionId | String | 是 | 操作者unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 操作者unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ### 请求示例
 

@@ -429,8 +429,8 @@ updated_at: "2026-11-11 17:26:43"
 
   `operatorId`是操作人的`unionId`，获取步骤如下：
 
-  1. **通过手机号获取 userId**：调用[根据手机号查询用户](0061-query-users-by-phone-number.md)接口。
-  2. **通过 userId 获取 unionId**：调用[查询用户详情](0075-query-user-details.md)接口，返回的`unionId`即为`operatorId`。
+  1. **通过手机号获取 userId**：调用[根据手机号查询用户](0066-query-users-by-phone-number.md)接口。
+  2. **通过 userId 获取 unionId**：调用[查询用户详情](0056-query-user-details.md)接口，返回的`unionId`即为`operatorId`。
 
      > **[!IMPORTANT]**
      >

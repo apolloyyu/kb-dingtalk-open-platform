@@ -61,7 +61,7 @@ Content-Type:application/json
 | corpName | String | 联系人主企业名称。 |
 | mobile | String | 联系人的手机号。 |
 | stateCode | String | 手机号国家码。 |
-| unionId | String | 联系人的unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 联系人的unionId，可通过[查询用户详情](0056-query-user-details.md)接口获取。 |
 | authItems | Array of String | 已经授权的字段，包括手机号，主企业信息等。 |
 | userInfos | Array of String | 用户实例ID。 |
 

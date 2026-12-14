@@ -39,7 +39,7 @@ updated_at: "2026-06-03 10:12:11"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 操作人的unionId， 可调用[查询用户详情](0075-query-user-details.md)接口获取获取。 |
+| unionId | String | 是 | 操作人的unionId， 可调用[查询用户详情](0056-query-user-details.md)接口获取获取。 |
 | groupName | String | 否 | 修改后的分组名称。 |
 | groupId | Long | 是 | 分组ID，可调用[查询会议室分组列表](0452-query-meeting-rooms-groups.md)接口获取。 |
 

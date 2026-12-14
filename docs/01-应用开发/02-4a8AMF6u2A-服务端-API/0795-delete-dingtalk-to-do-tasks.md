@@ -37,14 +37,14 @@ updated_at: "2026-11-17 17:35:04"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 当前访问资源所归属用户的unionId，和操作者的unionId保持一致，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 当前访问资源所归属用户的unionId，和操作者的unionId保持一致，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | taskId | String | 是 | 待办ID。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 否 | 当前操作者的用户的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorId | String | 否 | 当前操作者的用户的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

@@ -39,7 +39,7 @@ updated_at: "2026-06-02 09:18:08"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 日程创建者的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| userId | String | 是 | 日程创建者的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | calendarId | String | 是 | 日程所属的日历ID，统一为primary，表示用户的主日历。 |
 | eventId | String | 是 | 日程ID，调用[查询日程列表](0255-query-an-event-list.md)接口获取id参数值。 |
 

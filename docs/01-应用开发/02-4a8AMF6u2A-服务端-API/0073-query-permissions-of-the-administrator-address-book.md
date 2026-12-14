@@ -37,7 +37,7 @@ updated_at: "2026-06-08 09:28:41"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| userid | String | 是 | manger123 | 管理员的userid，可调用[获取管理员列表](0066-query-the-administrator-list.md)接口获取当前企业下的管理员ID。 |
+| userid | String | 是 | manger123 | 管理员的userid，可调用[获取管理员列表](0061-query-the-administrator-list.md)接口获取当前企业下的管理员ID。 |
 
 ### **请求示例**
 

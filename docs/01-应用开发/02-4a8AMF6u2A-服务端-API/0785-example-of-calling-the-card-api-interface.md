@@ -20,7 +20,7 @@ updated_at: "2025-09-23 19:18:11"
 
 ## **创建并投放卡片（发送卡片）接口调用示例**
 
-下面是三个常用场域的创建并投放卡片（发送卡片）接口调用传参示例，示例中花括号的内容需要替换成真实的数据，比如 access\_token、卡片模板 id、用户 userId、群聊 openConversationId 等。[创建卡片](0777-interface-for-creating-a-card-instance.md)和[投放卡片](0778-delivery-card-interface.md)接口的传参也可参考该示例。
+下面是三个常用场域的创建并投放卡片（发送卡片）接口调用传参示例，示例中花括号的内容需要替换成真实的数据，比如 access\_token、卡片模板 id、用户 userId、群聊 openConversationId 等。[创建卡片](0775-interface-for-creating-a-card-instance.md)和[投放卡片](0776-delivery-card-interface.md)接口的传参也可参考该示例。
 
 ### **场域类型：****IM机器人单聊**
 
@@ -894,4 +894,4 @@ func main() {
 
 ## **相关文档**
 
-- [创建并投放卡片](0787-create-and-deliver-cards.md)
+- [创建并投放卡片](0779-create-and-deliver-cards.md)

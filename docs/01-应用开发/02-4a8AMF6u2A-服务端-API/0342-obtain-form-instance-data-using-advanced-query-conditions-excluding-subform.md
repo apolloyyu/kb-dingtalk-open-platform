@@ -44,10 +44,10 @@ updated_at: "2026-11-27 18:12:16"
 | systemToken | String | 是 | 应用密钥，获取方式可参考下图所示： |
 | modifiedFromTimeGMT | String | 否 | 表单实例修改开始时间。 |
 | pageSize | Integer | 否 | 每页条目数，最大值100。 |
-| userId | String | 是 | 用户userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userId，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | appType | String | 是 | 应用编码，获取方式可参考下图所示： |
 | orderConfigJson | String | 否 | 排序规则，详情参考[搜索结果排序](0371-instructions-for-creating-or-updating-form-data-format.md#7be08f6f76tk0)。 |
-| originatorId | String | 否 | 表单实例提交人的userId，可通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| originatorId | String | 否 | 表单实例提交人的userId，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | createToTimeGMT | String | 否 | 表单实例创建截止时间。 |
 | createFromTimeGMT | String | 否 | 表单实例创建开始时间。 |
 

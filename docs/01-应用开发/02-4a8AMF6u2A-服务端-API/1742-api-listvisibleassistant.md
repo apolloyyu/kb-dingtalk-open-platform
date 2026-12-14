@@ -51,7 +51,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 操作者用户 ID（Union ID），可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 是 | 操作者用户 ID（Union ID），可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | cursor | Long | 否 | 分页查询的游标，下一次游标值通过该接口的响应中 nextCursor 参数确定。 |
 | pageSize | Integer | 是 | 每页的元素个数。 |
 | name | String | 否 | 名称。 |

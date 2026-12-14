@@ -39,7 +39,7 @@ updated_at: "2026-06-15 10:44:13"
 | --- | --- | --- | --- |
 | appType | String | 是 | 应用编码，获取方式如下图所示： |
 | systemToken | String | 是 | 应用密钥，获取方式如下图所示： |
-| userId | String | 是 | 用户userid，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过[查询用户详情](0056-query-user-details.md)或[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | language | String | 否 | 语言，取值：   - **zh\_CN**：中文（默认值） - **en\_US**：英文 |
 | formUuid | String | 是 | 表单的页面编码，获取方式如下图所示： |
 | formDataJson | String | 是 | 表单数据，示例：`"{\"textField_jcpm6agt\": \"单行\",\"employeeField_jcos0sar\": [\"workno\"]}"`   - **key**：流程组件标识，宜搭表单编辑页面，高级设置中查看。 - **value**：流程组件内的值。 |

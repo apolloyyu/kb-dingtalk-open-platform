@@ -46,7 +46,7 @@ updated_at: "2026-06-03 10:13:09"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 发起删除请求的用户用户的unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| operatorId | String | 是 | 发起删除请求的用户用户的unionId，可通过[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ### 请求示例
 

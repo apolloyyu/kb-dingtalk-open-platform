@@ -45,7 +45,7 @@ updated_at: "2026-11-25 17:26:36"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 日程组织者的unionId。   - 企业内部应用或第三方企业应用，通过[查询用户详情](0075-query-user-details.md)接口获取。 - 第三方个人应用，通过[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取。 |
+| userId | String | 是 | 日程组织者的unionId。   - 企业内部应用或第三方企业应用，通过[查询用户详情](0056-query-user-details.md)接口获取。 - 第三方个人应用，通过[获取用户通讯录个人信息](0053-dingtalk-retrieve-user-information.md)接口获取。 |
 | calendarId | String | 是 | 日程所属的日历ID，统一为primary，表示用户的主日历。 |
 | eventId | String | 是 | 日程ID，可调用[查询日程列表](0255-query-an-event-list.md)接口获取id参数值。 |
 

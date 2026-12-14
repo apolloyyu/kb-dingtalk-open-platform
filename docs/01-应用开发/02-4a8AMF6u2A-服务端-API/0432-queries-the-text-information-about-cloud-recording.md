@@ -57,7 +57,7 @@ updated_at: "2026-06-02 12:08:32"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 否 | 用户unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 否 | 用户unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 | startTime | Long | 否 | 开始时间的千分之一秒，单位毫秒。  **[!NOTE]**    例如，该参数值传2000，表示从录制开始的第2秒开始查询。 |
 | direction | String | 否 | 查询方式：   - **0**：表示此次查询按照时间由小到大的顺序进行，默认方式。 - **1**：表示此次查询按照时间由大到小的顺序进行。 |
 | maxResults | Long | 否 | 单词查询条数，最大2000。 |

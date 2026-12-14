@@ -126,9 +126,9 @@ updated_at: "2026-09-23 12:04:19"
 
    - 如果员工添加到根部门，接口参数传1即可。本示例采用添加员工至根部门。
    - 如果员工添加到某个部门下，先调用[获取子部门ID列表](0082-obtain-the-list-of-sub-department-ids.md)接口获取部门ID，作为创建用户接口的部门参数。
-2. 根据用户`userid`信息，调用服务端API-[查询用户详情](0075-query-user-details.md)接口，获取用户详细信息。
-3. 根据用户`userid`信息，调用服务端API-[更新用户信息](0055-user-information-update.md)接口，实现更新用户信息。
-4. 根据用户`userid`信息，调用服务端API-[删除用户](0056-delete-a-user.md)接口，实现删除用户信息。
+2. 根据用户`userid`信息，调用服务端API-[查询用户详情](0056-query-user-details.md)接口，获取用户详细信息。
+3. 根据用户`userid`信息，调用服务端API-[更新用户信息](0057-user-information-update.md)接口，实现更新用户信息。
+4. 根据用户`userid`信息，调用服务端API-[删除用户](0055-delete-a-user.md)接口，实现删除用户信息。
 
 ## **实施步骤**
 
@@ -249,7 +249,7 @@ public void departmentListSubId() throws ApiException {
 
 **接口说明**：
 
-根据用户`userid`[查询用户详情](0075-query-user-details.md)，用于数据同步后的校验或业务系统读取：
+根据用户`userid`[查询用户详情](0056-query-user-details.md)，用于数据同步后的校验或业务系统读取：
 
 ```
 public void userInfo() throws ApiException {
@@ -264,7 +264,7 @@ public void userInfo() throws ApiException {
 
 > **[!NOTE]**
 >
-> 部分字段的返回受权限限制，请参考[查询用户详情](0075-query-user-details.md)的返回字段说明。
+> 部分字段的返回受权限限制，请参考[查询用户详情](0056-query-user-details.md)的返回字段说明。
 
 **典型应用**：
 
@@ -276,7 +276,7 @@ public void userInfo() throws ApiException {
 
 **接口说明**：
 
-根据用户`userid`，[更新用户信息](0055-user-information-update.md)：
+根据用户`userid`，[更新用户信息](0057-user-information-update.md)：
 
 ```
 public void userModify() throws ApiException {
@@ -325,7 +325,7 @@ public void userModify() throws ApiException {
 
 #### **删除用户（离职处理）**
 
-根据用户`userid`从企业通讯录中[删除用户](0056-delete-a-user.md)：
+根据用户`userid`从企业通讯录中[删除用户](0055-delete-a-user.md)：
 
 ```
 public void userDelete() throws ApiException {

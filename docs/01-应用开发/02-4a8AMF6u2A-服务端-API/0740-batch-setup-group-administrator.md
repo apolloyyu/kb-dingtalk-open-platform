@@ -38,7 +38,7 @@ updated_at: "2026-06-15 10:56:53"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | openConversationId | String | 是 | 开放群ID。可以调用[创建群会话](0736-create-common-group-new-version-v2.md)接口获取openConversationId参数值。 |
-| userIds | Array of String | 是 | 企业员工userid列表。可以调用[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取userid\_list参数值。 |
+| userIds | Array of String | 是 | 企业员工userid列表。可以调用[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取userid\_list参数值。 |
 | role | Integer | 是 | 设置类型，取值：   - **2**：添加为管理员 - **3**：删除该管理员 |
 
 ### 请求示例

@@ -45,7 +45,7 @@ updated_at: "2026-06-05 13:37:43"
 | --- | --- | --- | --- |
 | robotCode | String | 是 | 发DING消息的机器人ID，需填写创建企业内部应用机器人后获取的[机器人 ID](0707-development-robot-overview.md#447ec33014hrl)（robotCode）。 |
 | remindType | Integer | 是 | DING消息类型：   - **1**：应用内DING - **2**：短信DING - **3**：电话DING      - 短信 DING 和电话 DING 需要单独购买权益包。本接口在没有购买短信 DING 和电话 DING的情况下，仅支持发送应用内 DING。 - 可登录[钉钉管理后台](https://oa.dingtalk.com/)，单击左侧导航栏增值服务 > 产品专区进行购买。 |
-| receiverUserIdList | Array of String | 是 | 接收人userId列表，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。   - 应用内DING消息，每次接收人不能超过200个。 - 短信DING和电话DING，每次接收人不能超过20个。 |
+| receiverUserIdList | Array of String | 是 | 接收人userId列表，可通过[查询用户详情](0056-query-user-details.md)或[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。   - 应用内DING消息，每次接收人不能超过200个。 - 短信DING和电话DING，每次接收人不能超过20个。 |
 | content | String | 是 | DING消息内容。 |
 | callVoice | String | 否 | 电话音色，非电话DING该字段无效，目前支持的音色枚举值：   ``` - Standard_Female_Voice - Cantonese_Female_Voice - Gentine_Female_Voice - Overbearing_Female_Voice - Lovely_Girl_Voice - Standard_Male_Voice ```   若为空为标准女性音色。 |
 

@@ -61,7 +61,7 @@ Content-Type:application/json
 | --- | --- | --- | --- |
 | name | String | 是 | 知识库名称。 |
 | description | String | 否 | 知识库描述。 |
-| operatorId | String | 是 | 发起添加权限操作用户的unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| operatorId | String | 是 | 发起添加权限操作用户的unionId，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ## 返回参数
 

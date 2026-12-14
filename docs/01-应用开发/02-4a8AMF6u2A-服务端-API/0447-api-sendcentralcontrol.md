@@ -37,7 +37,7 @@ updated_at: "2026-11-27 18:12:30"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 否 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| unionId | String | 否 | 操作人的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | roomId | String | 否 | 会议室ID，可调用[查询会议室列表](0441-check-the-meeting-room-list.md)接口获取。 |
 | controlBody | String | 否 | 中控信令。      该参数请联系对应的客户经理获取。 |
 

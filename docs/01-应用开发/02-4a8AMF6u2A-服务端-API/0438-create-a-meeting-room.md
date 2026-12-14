@@ -37,7 +37,7 @@ updated_at: "2026-11-27 18:12:17"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取 |
+| unionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取 |
 | roomName | String | 是 | 会议室名称。 |
 | roomCapacity | Integer | 否 | 会议室可容纳人数，目前无最大值限制。 |
 | roomPicture | String | 否 | 会议室图片。 |
@@ -50,7 +50,7 @@ updated_at: "2026-11-27 18:12:17"
 | groupId | Long | 否 | 分组ID，可调用[查询会议室分组列表](0452-query-meeting-rooms-groups.md)接口获取。 |
 | reservationAuthority | Object | 否 | roomStatus部分权限时，设置的会议室预定权限。 |
 | authorizedMembers | Array | 否 | 有权限的成员列表。 |
-| memberId | String | 否 | 成员的id，memberType设置   - **人员**：成员unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 - **部门**：部门id，dept\_id，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 |
+| memberId | String | 否 | 成员的id，memberType设置   - **人员**：成员unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 - **部门**：部门id，dept\_id，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取。 |
 | memberType | String | 否 | 成员的类型，类型：   - **人员**：user - **部门**：dept |
 | memberName | String | 否 | 成员的名称：   - **人员**：人员昵称 - **部门**：部门名称 |
 | enableCycleReservation | Boolean | 否 | 会议室是否支持循环周期预定:   - **true**：是 - **false**：否 |

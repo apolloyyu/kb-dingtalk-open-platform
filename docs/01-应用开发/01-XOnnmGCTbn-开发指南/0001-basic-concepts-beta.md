@@ -62,7 +62,7 @@ updated_at: "2026-07-22 16:55:12"
 
 用户跨应用统一标识，同一用户在同一个开放平台账号下的所有应用中拥有相同的UnionId，用于跨应用数据打通。
 
-**查看路径**：通过用户的userId调用[查询用户详情](../02-4a8AMF6u2A-服务端-API/0075-query-user-details.md)接口获取`unionid`参数值。
+**查看路径**：通过用户的userId调用[查询用户详情](../02-4a8AMF6u2A-服务端-API/0056-query-user-details.md)接口获取`unionid`参数值。
 
 ### **Unified App ID**
 

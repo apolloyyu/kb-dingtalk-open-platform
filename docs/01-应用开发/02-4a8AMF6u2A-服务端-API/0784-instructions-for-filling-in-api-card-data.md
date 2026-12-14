@@ -20,7 +20,7 @@ updated_at: "2026-06-15 16:46:46"
 
 ## **前言**
 
-[创建卡片](0777-interface-for-creating-a-card-instance.md)、[创建并投放卡片](0787-create-and-deliver-cards.md)、[更新卡片](0779-interactive-card-update-interface.md)三个接口都是使用 `Map<String, String>` 来传递卡片数据的，其中 Key 为参数名、Value 为参数值。本文介绍了当参数值的类型为 String 和非 String 时填写说明。
+[创建卡片](0775-interface-for-creating-a-card-instance.md)、[创建并投放卡片](0779-create-and-deliver-cards.md)、[更新卡片](0777-interactive-card-update-interface.md)三个接口都是使用 `Map<String, String>` 来传递卡片数据的，其中 Key 为参数名、Value 为参数值。本文介绍了当参数值的类型为 String 和非 String 时填写说明。
 
 ## **卡片 String 类型参数的填写说明**
 

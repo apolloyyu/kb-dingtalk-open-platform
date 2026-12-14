@@ -58,7 +58,7 @@ updated_at: "2026-04-08 20:23:06"
 1. 调用[获取知识库列表](0624-get-knowledge-base-list.md)接口，从返回结果中获取目标知识库的`rootNodeId`字段，即知识库根节点的`dentryUuid`。
 2. 获取成员 ID：
 
-   - 添加**用户**：调用[查询用户详情](0075-query-user-details.md)接口获取`userId`，或通过[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)批量获取；
+   - 添加**用户**：调用[查询用户详情](0056-query-user-details.md)接口获取`userId`，或通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)批量获取；
    - 添加**部门**：调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取`deptId`；
    - 添加**群会话**：使用群的`chatId`。
 3. 调用[添加权限](0677-add-permissions-file.md)接口，根据业务需要选择合适的角色（如协作编辑选 **EDITOR**，只读访问选 **READER**），将成员加入知识库。

@@ -56,7 +56,7 @@ updated_at: "2026-06-04 19:10:41"
 | contactList | Array | 否 | 词条相关的联系人列表，每次调用最多传10个。 |
 | userId | String | 否 | 联系人的userId。 |
 | nickName | String | 否 | 联系人的昵称。 |
-| avatarMediaId | String | 否 | 联系人的头像地址，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| avatarMediaId | String | 否 | 联系人的头像地址，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

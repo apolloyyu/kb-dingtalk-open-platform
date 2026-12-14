@@ -52,7 +52,7 @@ updated_at: "2026-11-27 18:13:18"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作人的unionId，通过[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)或[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| operatorId | String | 是 | 操作人的unionId，通过[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)或[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ### 请求体
 

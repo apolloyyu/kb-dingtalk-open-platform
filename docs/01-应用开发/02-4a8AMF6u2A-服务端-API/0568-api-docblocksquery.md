@@ -52,7 +52,7 @@ updated_at: "2026-06-04 19:09:01"
 | startIndex | Integer | 否 | 起始位置，为大于等于 0 的整数，表示从文档下第`startIndex`个块元素开始。 |
 | endIndex | Integer | 否 | 终止位置，为大于等于 0 的整数，表示查询到第`endIndex`个块元素为止。 |
 | blockType | String | 否 | 指定块元素类型，详情参考[块元素数据结构](0573-block-data-structure.md)。 |
-| operatorId | String | 是 | 用户unionId，可通过[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| operatorId | String | 是 | 用户unionId，可通过[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ### 请求示例
 

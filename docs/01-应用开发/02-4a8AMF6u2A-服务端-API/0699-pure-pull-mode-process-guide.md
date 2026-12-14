@@ -66,7 +66,7 @@ updated_at: "2026-08-07 14:50:56"
 
 ## 步骤二：注册互动卡片回调地址
 
-卡片纯拉模式需调用接口[注册卡片回调地址](0782-register-card-callback-address.md)，获取参数**callbackRouteKey**。
+卡片纯拉模式需调用接口[注册卡片回调地址](0781-register-card-callback-address.md)，获取参数**callbackRouteKey**。
 
 ## 步骤三：创建并开启互动卡片置顶
 

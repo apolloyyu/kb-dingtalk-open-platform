@@ -41,7 +41,7 @@ updated_at: "2026-06-03 15:02:46"
 | --- | --- | --- | --- |
 | isCircle | Boolean | 是 | 是否查询全员圈积分规则，取值：   - **true**：是 - **false**：否（默认值）   **[!NOTE]**  取值为false时，查询积分管理积分规则。 |
 | uuid | String | 是 | 加减积分的唯一幂等标志，由调用方自己生成。 |
-| userId | String | 是 | 用户userid，可通过调用[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 是 | 用户userid，可通过调用[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | ruleCode | String | 否 | 规则代码。可以为空。  **[!NOTE]**    如果不为空的话，**score**值使用**ruleCode**对应的**score**增加分数。 |
 | ruleName | String | 是 | 规则名字。 |
 | actionTime | Long | 否 | 增加积分的时间戳，单位毫秒。  **[!NOTE]**    如果不传使用系统当前毫秒数。 |

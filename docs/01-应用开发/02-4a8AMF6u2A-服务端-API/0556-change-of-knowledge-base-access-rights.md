@@ -67,7 +67,7 @@ updated_at: "2026-04-08 20:23:51"
 **需要传入：**
 
 - `dentryUuid`（Path）：目标文件/文件夹的唯一标识，通过[搜索文件](0616-search-for-files.md)接口获取；
-- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取；
+- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取；
 - `roleId`（Body）：要授予的权限角色，如 **EDITOR**；
 - `members`（Body）：要授权的成员列表，每个成员需指定 `type`（成员类型）和 `id`（成员 ID）。
 
@@ -107,7 +107,7 @@ Content-Type: application/json
 **需要传入：**
 
 - `dentryUuid`（Path）：目标文件/文件夹的唯一标识，通过[搜索文件](0616-search-for-files.md)接口获取；
-- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取；
+- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取；
 - `roleId`（Body）：修改后的目标权限角色（如从**EDITOR**改为**READER**）；
 - `members`（Body）：要修改权限的成员列表。
 
@@ -142,7 +142,7 @@ Content-Type: application/json
 **需要传入：**
 
 - `dentryUuid`（Path）：目标文件/文件夹的唯一标识，通过[搜索文件](0616-search-for-files.md)接口获取；
-- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取；
+- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取；
 - `roleId`（Body）：要删除的权限角色（必须与成员当前实际持有的角色一致）；
 - `members`（Body）：要删除权限的成员列表。
 
@@ -183,7 +183,7 @@ Content-Type: application/json
 **需要传入：**
 
 - `dentryUuid`（Path）：目标文件/文件夹的唯一标识，通过[搜索文件](0616-search-for-files.md)接口获取；
-- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取；
+- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取；
 - `inheritance`（Body）：继承模式**PASS\_ON**或**BREAK**。
 
 **HTTP示例**：
@@ -211,7 +211,7 @@ Content-Type: application/json
 **需要传入：**
 
 - `dentryUuid`（Path）：目标文件/文件夹的唯一标识，通过[搜索文件](0616-search-for-files.md)接口获取；
-- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0075-query-user-details.md)接口获取；
+- `unionId`（Query）：操作者的 unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取；
 
 **HTTP示例**：
 
@@ -227,19 +227,19 @@ Content-Type: application/json
 ### 场景一：给某用户添加文件编辑权限
 
 1. 通过[搜索文件](0616-search-for-files.md)接口，获取目标文件的 `dentryUuid`；
-2. 通过[查询用户详情](0075-query-user-details.md)接口，获取目标用户的`userId`和操作者的`unionId`
+2. 通过[查询用户详情](0056-query-user-details.md)接口，获取目标用户的`userId`和操作者的`unionId`
 3. 调用[添加权限](0677-add-permissions-file.md)接口，`roleId = "EDITOR"`，`members[0].type = "USER"`，`members[0].id = 目标用户 userId`。
 
 ### 场景二：将某用户的权限从编辑者降级为只读
 
 1. 通过[搜索文件](0616-search-for-files.md)接口，获取目标文件的 `dentryUuid`；
-2. 通过[查询用户详情](0075-query-user-details.md)接口，获取目标用户的`userId`；
+2. 通过[查询用户详情](0056-query-user-details.md)接口，获取目标用户的`userId`；
 3. 调用[修改权限](0679-modify-permissions-file.md)接口，`roleId = "READER"`，`members`指定目标用户。
 
 ### 场景三：移除某用户对文件的所有权限
 
 1. 通过[搜索文件](0616-search-for-files.md)接口，获取目标文件的 `dentryUuid`；
-2. 通过[查询用户详情](0075-query-user-details.md)接口，获取目标用户的`userId`；
+2. 通过[查询用户详情](0056-query-user-details.md)接口，获取目标用户的`userId`；
 3. 调用[删除权限](0678-delete-permissions-file.md)接口，`roleId` 填写该用户当前持有的权限角色，`members` 指定目标用户。
 
 ### 场景四：为某个子文件夹设置独立权限（不继承父目录）

@@ -45,7 +45,7 @@ updated_at: "2026-06-04 19:11:56"
 | status | String | 否 | 码状态，取值：   - **OPEN**：开启 - **CLOSED**：关闭 - **INVALID**：失效 |
 | corpId | String | 是 | 企业corpId。可在[钉钉开发者后台](https://open-dev.dingtalk.com/#/)首页查看。 |
 | userCorpRelationType | String | 是 | 用户和企业的关系类型，用于区分内部员工，外部联系人，无关系普通用户。   - **INTERNAL\_STAFF**：企业内部员工 - **EXTERNAL\_CONTACT**：外部联系人 - **NO\_RELATION**：普通用户与组织无关 |
-| userIdentity | String | 是 | 用户身份标识。取值和userCorpRelationType参数值有关。   - 如果是企业内部用户，通过[获取部门用户详情](0060-queries-the-complete-information-of-a-department-user.md)接口传用户的userId。 - 如果是外部联系人通过[获取外部联系人列表](0099-obtain-the-external-contact-list.md)接口传外部联系人的userid。 - 如果是无关系用户需传入用户手机号，手机号需带有国家码，例如86-xxxxxxxxxxx。 |
+| userIdentity | String | 是 | 用户身份标识。取值和userCorpRelationType参数值有关。   - 如果是企业内部用户，通过[获取部门用户详情](0064-queries-the-complete-information-of-a-department-user.md)接口传用户的userId。 - 如果是外部联系人通过[获取外部联系人列表](0099-obtain-the-external-contact-list.md)接口传外部联系人的userid。 - 如果是无关系用户需传入用户手机号，手机号需带有国家码，例如86-xxxxxxxxxxx。 |
 | gmtExpired | String | 是 | 临时码过期时间。  格式：yyyy-MM-dd HH:mm:ss。 |
 | availableTimes | Array | 是 | 有效时间列表，对于连续时间段，只需传入一个对象即可。      过期时间必须晚于最晚结束时间。 |
 | gmtStart | String | 是 | 开始时间。  格式：yyyy-MM-dd HH:mm:ss。 |

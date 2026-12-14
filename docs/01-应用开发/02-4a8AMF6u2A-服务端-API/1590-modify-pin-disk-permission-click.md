@@ -74,7 +74,7 @@ Content-Type:application/json
 | corpId | String | 是 | 企业的CorpId。 |
 | memberType | String | 是 | 成员类型。   - **org**：企业 - **department**：部门 - **conversation**：群 - **user**：用户 |
 | memberId | String | 是 | 成员ID。   - 当**memberType**为**org**时，取值为**corpId** - 当**memberType**为**department**时，取值为**deptId** - 当**memberType**为**conversation**时，取值为**chatId** - 当**memberType**为**user**时，取值为**staffId** |
-| unionId | String | 是 | 用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ## 示例
 

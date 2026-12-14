@@ -49,7 +49,7 @@ updated_at: "2026-06-02 18:38:02"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorId | String | 是 | 操作人的unionId，可通过调用[查询用户详情](0075-query-user-details.md)接口或[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取。 |
+| operatorId | String | 是 | 操作人的unionId，可通过调用[查询用户详情](0056-query-user-details.md)接口或[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取。 |
 
 ### 请求体
 

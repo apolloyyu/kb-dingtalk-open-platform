@@ -56,7 +56,7 @@ updated_at: "2026-06-04 19:10:01"
 | endTime | Long | 否 | 结束时间，时间戳，单位毫秒。      默认当前时间。 |
 | pageSize | Integer | 是 | 分页大小。      最大值100。 |
 | pageNumber | Long | 是 | 起始页。      默认从1开始。 |
-| userId | String | 否 | 用户userId信息，可调用[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取userId。 |
+| userId | String | 否 | 用户userId信息，可调用[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取userId。 |
 
 ### 请求示例
 

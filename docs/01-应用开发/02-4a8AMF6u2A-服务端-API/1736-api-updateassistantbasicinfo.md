@@ -63,7 +63,7 @@ Content-Type:application/json
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorUnionId | String | 是 | 操作者用户 ID（Union ID），可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| operatorUnionId | String | 是 | 操作者用户 ID（Union ID），可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 | assistantId | String | 是 | AI 助理的唯一标识符。 |
 | name | String | 否 | AI 助理的名称。 |
 | description | String | 否 | AI 助理的描述。 |

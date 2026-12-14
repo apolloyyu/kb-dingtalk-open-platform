@@ -43,7 +43,7 @@ updated_at: "2026-09-10 14:33:12"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 用户userId，可调用[查询用户详情](0075-query-user-details.md)接口获取。 |
+| userId | String | 是 | 用户userId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
 
 ### 请求示例
 

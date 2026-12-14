@@ -44,7 +44,7 @@ updated_at: "2026-07-14 09:29:36"
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | robotCode | String | 是 | 机器人的编码，该参数必须使用企业内部应用机器人的robotCode，详情参考[机器人 ID](0707-development-robot-overview.md#447ec33014hrl)。 |
-| userIds | Array of String | 是 | 接收消息的用户userId列表，每次最多传20个，可通过[查询用户详情](0075-query-user-details.md)或[获取部门用户userid列表](0063-query-the-list-of-department-userids.md)接口获取。 |
+| userIds | Array of String | 是 | 接收消息的用户userId列表，每次最多传20个，可通过[查询用户详情](0056-query-user-details.md)或[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | msgKey | String | 是 | 消息模板key，详情参考[消息发送与接收类型](0708-robot-message-type.md)。 |
 | msgParam | String | 是 | 消息模板参数，消息模板参数，详情参考[消息发送与接收类型](0708-robot-message-type.md)。 |
 

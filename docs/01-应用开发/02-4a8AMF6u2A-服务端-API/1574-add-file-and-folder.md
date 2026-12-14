@@ -75,7 +75,7 @@ Content-Type:application/json
 | fileName | String | 是 | 文件名。 |
 | mediaId | String | 否 | 对应OSS Object Key，可调用[获取文件上传信息](0671-obtain-file-upload-informations.md)接口获取。  **[!NOTE]**   - 当**fileType**值为**file**文件时，此参数必填。 - 当**fileType**值为**folder**文件夹时，此参数可不填。 |
 | addConflictPolicy | String | 否 | 文件名称冲突策略，取值：   - **autoRename**：自动重命名 - **overwrite**：覆写 - **returnExisting**：返回已存在文件 - **returnError**：报错   **[!NOTE]**  第三方企业应用，不支持**overwrite**。 |
-| unionId | String | 是 | 用户unionId，调用[查询用户详情](0075-query-user-details.md)接口获取unionid参数值。 |
+| unionId | String | 是 | 用户unionId，调用[查询用户详情](0056-query-user-details.md)接口获取unionid参数值。 |
 
 ## 返回参数
 

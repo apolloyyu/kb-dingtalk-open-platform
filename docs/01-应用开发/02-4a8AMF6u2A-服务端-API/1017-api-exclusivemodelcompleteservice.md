@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "模型服务 > 大模型推理服务（文生文模型）"
 doc_id: "7h1JMtQnLk"
-updated_at: "2026-06-03 09:16:29"
+updated_at: "2026-12-15 10:57:13"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-exclusivemodelcompleteservice
 > Path: 应用开发 / 服务端 API / 模型服务 > 大模型推理服务（文生文模型）
-> Updated: 2026-06-03 09:16:29
+> Updated: 2026-12-15 10:57:13
 
 # 大模型推理服务（文生文模型）
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-03 09:16:29"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/aiPaaS/ai/complete |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-AIPaaS.Model.Read-大模型读权限 |
+| 权限要求 | permission-AIPaaS.Model.Read-【敏感】大模型读权限 |
 
 ### 请求头
 
@@ -43,11 +41,11 @@ updated_at: "2026-06-03 09:16:29"
 | messages | Array | 是 | 消息数组信息。 |
 | role | String | 是 | 角色信息：   - system：系统参数 - user：用户参数 |
 | content | String | 是 | prompt 信息。 |
-| temperature | double | 否 | 采样温度 (temperature)，用于控制模型生成文本的多样性。  **[!NOTE]**     - **temperature** 越高，生成的文本越多样； - **temperature** 越低，生成的文本越确定。 - **取值范围**: [0, 2) - **注意**: temperature 与 top\_p 均可以控制生成文本的多样性，因此建议您只设置其中一个值。 |
-| top\_p | double | 否 | 核采样的概率阈值，用于控制模型生成文本的多样性。`top_p` 值越高，生成的文本越多样化；反之，生成的文本则更加确定。取值范围为：( (0, 1.0] )。  **[!NOTE]**    由于 `temperature` 与 `top_p` 均可用于控制生成文本的多样性，建议您在使用时仅设置其中一个参数。 |
-| max\_tokens | Integer | 否 | 请求返回的最大 Token 数， `max_tokens` 的设置不会影响大模型的生成过程，但如果模型生成的 Token 数超过了设定的 `max_tokens`，本次请求将返回截断后的内容。  **[!NOTE]**     - **默认值**: 模型的最大输出长度 - **最大值**: 模型的最大输出长度 - 请根据具体需求合理设置 `max_tokens` 的值，以达到预期效果。 |
-| enable\_search | Boolean | 否 | 用于控制模型在生成文本时是否使用互联网搜索：  **[!NOTE]**     - `true`：启用互联网搜索。模型会在生成文本时参考搜索结果，但最终是否使用这些结果取决于模型的内部逻辑。若模型不具备搜索能力，建议优化提示词（Prompt）。 - `false`（默认）：禁用互联网搜索。 - 启用互联网搜索功能可能会增加 Token 的消耗。如果您通过 Python SDK 调用来设置此参数，可以通过 `extra_body` 进行配置。配置示例如下：     ```   extra_body = {"enable_search": True}   ``` |
-| stream | Boolean | 否 | 控制是否启用流式输出回复：   - true：是 - false：否   默认为：false；  **[!NOTE]**     - `false` :   模型生成完所有内容后一次性返回结果。 - `true` :   边生成边输出，即每生成一部分内容就立即输出一个片段（chunk）。您需要实时地逐个读取这些片段以获得完整的结果。 |
+| temperature | double | 否 | 采样温度 (temperature)，用于控制模型生成文本的多样性。       - **temperature** 越高，生成的文本越多样； - **temperature** 越低，生成的文本越确定。 - **取值范围**: [0, 2) - **注意**: temperature 与 top\_p 均可以控制生成文本的多样性，因此建议您只设置其中一个值。 |
+| top\_p | double | 否 | 核采样的概率阈值，用于控制模型生成文本的多样性。`top_p` 值越高，生成的文本越多样化；反之，生成的文本则更加确定。取值范围为：( (0, 1.0] )。      由于 `temperature` 与 `top_p` 均可用于控制生成文本的多样性，建议您在使用时仅设置其中一个参数。 |
+| max\_tokens | Integer | 否 | 请求返回的最大 Token 数， `max_tokens` 的设置不会影响大模型的生成过程，但如果模型生成的 Token 数超过了设定的 `max_tokens`，本次请求将返回截断后的内容。       - **默认值**: 模型的最大输出长度 - **最大值**: 模型的最大输出长度 - 请根据具体需求合理设置 `max_tokens` 的值，以达到预期效果。 |
+| enable\_search | Boolean | 否 | 用于控制模型在生成文本时是否使用互联网搜索：       - `true`：启用互联网搜索。模型会在生成文本时参考搜索结果，但最终是否使用这些结果取决于模型的内部逻辑。若模型不具备搜索能力，建议优化提示词（Prompt）。 - `false`（默认）：禁用互联网搜索。 - 启用互联网搜索功能可能会增加 Token 的消耗。如果您通过 Python SDK 调用来设置此参数，可以通过 `extra_body` 进行配置。配置示例如下：     ```   extra_body = {"enable_search": True}   ``` |
+| stream | Boolean | 否 | 控制是否启用流式输出回复：   - true：是 - false：否   默认为：false；       - `false` :   模型生成完所有内容后一次性返回结果。 - `true` :   边生成边输出，即每生成一部分内容就立即输出一个片段（chunk）。您需要实时地逐个读取这些片段以获得完整的结果。 |
 
 ### 请求示例
 

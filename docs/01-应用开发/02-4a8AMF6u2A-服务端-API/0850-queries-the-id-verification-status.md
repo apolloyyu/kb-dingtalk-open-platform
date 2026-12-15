@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "专属钉钉 > 查询实人认证状态"
 doc_id: "hLhTovXZJz"
-updated_at: "2026-06-02 19:19:55"
+updated_at: "2026-12-15 10:56:31"
 ---
 
 > Source: https://open.dingtalk.com/document/development/queries-the-id-verification-status
 > Path: 应用开发 / 服务端 API / 专属钉钉 > 查询实人认证状态
-> Updated: 2026-06-02 19:19:55
+> Updated: 2026-12-15 10:56:31
 
 # 查询实人认证状态
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-02 19:19:55"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/exclusive/persons/identificationStates/query |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-Custom.Ding.RealPeople.Recognize-专属钉钉实人认证权限 |
+| 权限要求 | permission-Custom.Ding.RealPeople.Recognize-【敏感】专属钉钉实人认证权限 |
 
 ### 请求头
 

@@ -28,4 +28,4 @@ permissions: qyapi_dingtalk_attendance_manage
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/change-intelligent-attendance-machine-staff
-updated_at: 2026-06-01 16:50:45
+updated_at: 2026-12-15 10:56:00

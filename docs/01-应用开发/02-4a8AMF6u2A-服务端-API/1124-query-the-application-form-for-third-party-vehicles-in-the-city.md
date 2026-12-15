@@ -7,27 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > 阿里商旅 > 市内用车申请 > 查询市内用车申请单"
 doc_id: "PLQcEvXTMi"
-updated_at: "2026-06-02 19:54:25"
+updated_at: "2026-12-15 10:56:51"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-the-application-form-for-third-party-vehicles-in-the-city
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > 阿里商旅 > 市内用车申请 > 查询市内用车申请单
-> Updated: 2026-06-02 19:54:25
+> Updated: 2026-12-15 10:56:51
 
 # 查询市内用车申请单
 
-通过此接口查询企业员工提交的市内用车审批申请单，支持按创建时间、员工ID、第三方审批单ID等条件进行筛选。
+通过此接口，查询企业员工提交的市内用车审批申请单，支持按创建时间、员工ID、第三方审批单ID等条件进行筛选。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/alitrip/cityCarApprovals |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_ali\_business\_trip-阿里商旅专用权限点 |
+| 权限要求 | permission-qyapi\_ali\_business\_trip-阿里商旅专用权限 |
 
 ### 请求头
 

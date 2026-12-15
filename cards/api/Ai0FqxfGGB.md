@@ -7,7 +7,7 @@ method: POST
 endpoint: https://oapi.dingtalk.com/attendance/list
 api_version: v1-oapi
 app_types: 企业内部应用, 第三方企业应用
-permissions: qyapi_attendance_isv_query_result, qyapi_get_attendance_data
+permissions: qyapi_base
 
 ## Request headers
 - none
@@ -36,4 +36,4 @@ permissions: qyapi_attendance_isv_query_result, qyapi_get_attendance_data
 - 表示获取考勤数据的条数，最大值50。
 
 source_url: https://open.dingtalk.com/document/development/open-attendance-clock-in-data
-updated_at: 2026-11-09 18:14:12
+updated_at: 2026-12-15 10:55:59

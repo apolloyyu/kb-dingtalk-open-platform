@@ -29,4 +29,4 @@ permissions: Esign.Common.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/gets-the-file-details
-updated_at: 2026-06-23 18:15:59
+updated_at: 2026-12-15 10:56:58

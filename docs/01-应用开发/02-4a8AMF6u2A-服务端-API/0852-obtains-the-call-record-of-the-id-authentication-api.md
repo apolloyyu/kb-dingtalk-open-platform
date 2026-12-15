@@ -7,27 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "专属钉钉 > 获取实人认证接口调用记录"
 doc_id: "3x85wf2166"
-updated_at: "2026-06-02 19:19:57"
+updated_at: "2026-12-15 10:56:32"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtains-the-call-record-of-the-id-authentication-api
 > Path: 应用开发 / 服务端 API / 专属钉钉 > 获取实人认证接口调用记录
-> Updated: 2026-06-02 19:19:57
+> Updated: 2026-12-15 10:56:32
 
 # 获取实人认证接口调用记录
 
-用于获取实人认证接口调用记录。调用时通过 POST 请求提交 fromTime、toTime、agentId、userIds、nextToken、maxResults 等业务字段。
+调用本接口，用于获取实人认证接口调用记录。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/exclusive/persons/identificationRecords/query |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-Custom.Ding.RealPeople.Recognize-专属钉钉实人认证权限 |
+| 权限要求 | permission-Custom.Ding.RealPeople.Recognize-【敏感】专属钉钉实人认证权限 |
 
 ### 请求头
 

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "钉钉应用 > 应用管理 > 删除企业内部应用"
 doc_id: "UCcY4sty4M"
-updated_at: "2026-06-04 19:10:03"
+updated_at: "2026-12-15 10:56:35"
 ---
 
 > Source: https://open.dingtalk.com/document/development/delete-an-internal-h5-application
 > Path: 应用开发 / 服务端 API / 钉钉应用 > 应用管理 > 删除企业内部应用
-> Updated: 2026-06-04 19:10:03
+> Updated: 2026-12-15 10:56:35
 
 # 删除企业内部应用
 
@@ -27,14 +27,12 @@ updated_at: "2026-06-04 19:10:03"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/microApp/apps/{agentId} |
 | HTTP Method | DELETE |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-qyapi\_microapp\_manage-管理微应用的权限 |
+| 权限要求 | permission-qyapi\_microapp\_manage-微应用管理权限 |
 
 ### 请求头
 

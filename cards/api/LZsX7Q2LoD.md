@@ -32,4 +32,4 @@ permissions: Premium.Workflow.ReadWrite.All
 - - 单个组织在同一个应用内最多支持创建10个分组。
 
 source_url: https://open.dingtalk.com/document/development/api-premiuminsertorupdatedir
-updated_at: 2026-06-03 10:12:58
+updated_at: 2026-12-15 10:56:11

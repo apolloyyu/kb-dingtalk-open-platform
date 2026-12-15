@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 机器人 > 发送普通消息 > 人与人会话中机器人发送普通消息"
 doc_id: "njGIKh1vi0"
-updated_at: "2026-07-14 09:29:37"
+updated_at: "2026-12-15 10:56:20"
 ---
 
 > Source: https://open.dingtalk.com/document/development/the-robot-sends-ordinary-messages-in-a-person-to-person-conversation
 > Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 发送普通消息 > 人与人会话中机器人发送普通消息
-> Updated: 2026-07-14 09:29:37
+> Updated: 2026-12-15 10:56:20
 
 # 人与人会话中机器人发送普通消息
 
@@ -24,14 +24,12 @@ updated_at: "2026-07-14 09:29:37"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/robot/privateChatMessages/send |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_robot\_sendmsg-企业内机器人发送消息权限 |
+| 权限要求 | permission-qyapi\_robot\_sendmsg-企业内机器人发消息权限 |
 
 ### 请求头
 

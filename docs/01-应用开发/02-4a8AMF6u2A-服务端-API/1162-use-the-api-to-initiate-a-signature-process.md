@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 创建签署流程"
 doc_id: "e1pu2hEE5y"
-updated_at: "2026-11-27 18:14:23"
+updated_at: "2026-12-15 10:56:59"
 ---
 
 > Source: https://open.dingtalk.com/document/development/use-the-api-to-initiate-a-signature-process
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 创建签署流程
-> Updated: 2026-11-27 18:14:23
+> Updated: 2026-12-15 10:56:59
 
 # 创建签署流程
 
@@ -25,7 +25,7 @@ updated_at: "2026-11-27 18:14:23"
 | HTTP URL | https://api.dingtalk.com/v2.0/esign/process/startAtOnce |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-Esign.Common.ReadWrite-E签宝数据管理权限 |
+| 权限要求 | permission-Esign.Common.ReadWrite-e签宝数据管理权限 |
 
 ### 请求头
 

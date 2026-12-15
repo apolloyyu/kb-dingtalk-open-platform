@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "智能填表 > 获取填表实例列表"
 doc_id: "fhOx86py27"
-updated_at: "2026-06-04 19:10:38"
+updated_at: "2026-12-15 10:56:39"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-the-table-filling-instance-list-data
 > Path: 应用开发 / 服务端 API / 智能填表 > 获取填表实例列表
-> Updated: 2026-06-04 19:10:38
+> Updated: 2026-12-15 10:56:39
 
 # 获取填表实例列表
 
@@ -25,14 +25,12 @@ updated_at: "2026-06-04 19:10:38"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/swform/forms/{formCode}/instances |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_swapp\_collection\_read-智能填表数据读取权限 |
+| 权限要求 | permission-qyapi\_swapp\_collection\_read-智能填表数据读权限 |
 
 ### 请求头
 

@@ -35,4 +35,4 @@ permissions: Carbon.Common.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/third-party-applications-write-daily-organizational-carbon-data-details-1
-updated_at: 2026-06-05 15:15:10
+updated_at: 2026-12-15 10:57:18

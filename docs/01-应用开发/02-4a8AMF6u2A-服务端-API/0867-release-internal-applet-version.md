@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "钉钉应用 > 版本管理 > 发布企业内部小程序版本"
 doc_id: "6fsp57hl7j"
-updated_at: "2026-06-04 19:10:07"
+updated_at: "2026-12-15 10:56:35"
 ---
 
 > Source: https://open.dingtalk.com/document/development/release-internal-applet-version
 > Path: 应用开发 / 服务端 API / 钉钉应用 > 版本管理 > 发布企业内部小程序版本
-> Updated: 2026-06-04 19:10:07
+> Updated: 2026-12-15 10:56:35
 
 # 发布企业内部小程序版本
 
-通过本接口，管理员可灵活发布小程序的不同版本类型，支持线上版本和体验版本的发布，并可选择是否支持PC端访问，实现小程序版本的全生命周期管理。
-
-## **接口调用说明**
-
-只有企业内部小程序才能调用该接口获取数据，且当前小程序存在对应的版本信息。
+通过本接口，管理员可灵活发布小程序的不同版本类型，支持线上版本和体验版本的发布，并可选择是否支持PC端访问，实现小程序版本的全生命周期管理。只有企业内部小程序才能调用该接口获取数据，且当前小程序存在对应的版本信息。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/microApp/innerMiniApps/{agentId}/versions/publish |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-qyapi\_microapp\_manage-管理微应用的权限 |
+| 权限要求 | permission-qyapi\_microapp\_manage-微应用管理权限 |
 
 ### 请求头
 

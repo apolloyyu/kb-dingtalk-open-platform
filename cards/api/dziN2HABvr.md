@@ -30,4 +30,4 @@ permissions: ServiceGroup.Group.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/upgraded-the-cloud-customer-service-group-to-the-dingtalk-intelligent
-updated_at: 2026-06-03 09:11:05
+updated_at: 2026-12-15 10:57:09

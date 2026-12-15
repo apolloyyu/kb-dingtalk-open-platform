@@ -7,20 +7,16 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取流程任务的所有合同列表"
 doc_id: "DAQOo4r9F8"
-updated_at: "2026-11-27 18:14:28"
+updated_at: "2026-12-15 10:57:03"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-a-list-of-all-contracts-for-the-process-task
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取流程任务的所有合同列表
-> Updated: 2026-11-27 18:14:28
+> Updated: 2026-12-15 10:57:03
 
 # 获取流程任务的所有合同列表
 
-获取流程任务的所有合同列表，收到签署完成消息后查询。
-
-## 接口调用说明
-
-文件签署完成后，将推送消息给ISV，此时可通过任务ID获取文件列表，ISV可在应用内展示合同列表给用户，并提供文件查看/下载。
+获取流程任务的所有合同列表，收到签署完成消息后查询。文件签署完成后，将推送消息给ISV，此时可通过任务ID获取文件列表，ISV可在应用内展示合同列表给用户，并提供文件查看/下载。
 
 ## 请求
 
@@ -29,7 +25,7 @@ updated_at: "2026-11-27 18:14:28"
 | HTTP URL | https://api.dingtalk.com/v2.0/esign/flowTasks/{taskId}/docs |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Esign.Common.ReadWrite-E签宝数据管理权限 |
+| 权限要求 | permission-Esign.Common.ReadWrite-e签宝数据管理权限 |
 
 ### 请求头
 

@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "智能人事 > 花名册 > 新增或删除花名册选项类型字段的选项"
 doc_id: "EVHoKB1Chw"
-updated_at: "2026-06-04 19:10:24"
+updated_at: "2026-12-15 10:56:38"
 ---
 
 > Source: https://open.dingtalk.com/document/development/intelligent-personnel-roster-field-option-modification
 > Path: 应用开发 / 服务端 API / 智能人事 > 花名册 > 新增或删除花名册选项类型字段的选项
-> Updated: 2026-06-04 19:10:24
+> Updated: 2026-12-15 10:56:38
 
 # 新增或删除花名册选项类型字段的选项
 
-调用本接口，新增或删除智能人事花名册选项类型字段的选项。
-
-## **接口调用说明**
-
-本接口不支持操作系统字段，例如：性别。
+调用本接口，新增或删除智能人事花名册选项类型字段的选项，本接口不支持操作系统字段，例如：性别。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/hrm/rosters/meta/fields/options |
 | HTTP Method | PUT |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_hrm\_manager-钉钉HRM数据管理权限 |
+| 权限要求 | permission-qyapi\_hrm\_manager-智能人事数据管理权限 |
 
 ### 请求头
 

@@ -32,4 +32,4 @@ permissions: Medical.ContactExt.Write
 - 字段展示名称最大长度256字符。
 
 source_url: https://open.dingtalk.com/document/development/personnel-extension-property-error
-updated_at: 2026-06-04 19:11:18
+updated_at: 2026-12-15 10:57:04

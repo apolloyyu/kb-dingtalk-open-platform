@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 服务群 > 更换服务群所在的群分组"
 doc_id: "UnMHc8jGkU"
-updated_at: "2026-06-04 19:11:24"
+updated_at: "2026-12-15 10:57:07"
 ---
 
 > Source: https://open.dingtalk.com/document/development/modify-a-service-group
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 服务群 > 更换服务群所在的群分组
-> Updated: 2026-06-04 19:11:24
+> Updated: 2026-12-15 10:57:07
 
 # 更换服务群所在的群分组
 
-调用本接口，更换服务群所在的群分组。
-
-## 接口调用说明
-
-内部群只能更换到内部服务群组，外部群只能更换到外部服务群组。例如，服务群A当前所在分组为**内部服务群组**，更换服务群A所在的分组时，只能更换到另一个**内部服务群组**内。
+调用本接口，更换服务群所在的群分组。内部群只能更换到内部服务群组，外部群只能更换到外部服务群组。例如，服务群A当前所在分组为**内部服务群组**，更换服务群A所在的分组时，只能更换到另一个**内部服务群组**内。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/serviceGroup/groups/configurations |
 | HTTP Method | PUT |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群读写权限 |
+| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群管理权限 |
 
 ### 请求头
 

@@ -33,4 +33,4 @@ permissions: qyapi_customer_service_ticket_write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/create-a-self-service-ticket
-updated_at: 2026-06-04 19:10:45
+updated_at: 2026-12-15 10:56:42

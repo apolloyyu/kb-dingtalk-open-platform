@@ -32,4 +32,4 @@ permissions: ServiceGroup.Message.Send
 - 消息内容是否含有链接。 - **false**：当btns只有1个按钮，移动端点击消息卡片的任意内容将只会跳转到按钮的链接。 - **true**：无论btns多少，内容中的链接与按钮链接互不影响。
 
 source_url: https://open.dingtalk.com/document/development/service-group-message-sending-interface
-updated_at: 2026-06-04 19:11:22
+updated_at: 2026-12-15 10:57:05

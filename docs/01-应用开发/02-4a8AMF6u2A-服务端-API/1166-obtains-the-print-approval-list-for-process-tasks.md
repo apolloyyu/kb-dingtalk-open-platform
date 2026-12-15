@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取流程任务用印审批列表"
 doc_id: "Wy6EaQrCBr"
-updated_at: "2026-11-27 18:14:26"
+updated_at: "2026-12-15 10:57:02"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtains-the-print-approval-list-for-process-tasks
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取流程任务用印审批列表
-> Updated: 2026-11-27 18:14:26
+> Updated: 2026-12-15 10:57:02
 
 # 获取流程任务用印审批列表
 
@@ -25,7 +25,7 @@ updated_at: "2026-11-27 18:14:26"
 | HTTP URL | https://api.dingtalk.com/v2.0/esign/approvals/{taskId} |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Esign.Common.ReadWrite-E签宝数据管理权限 |
+| 权限要求 | permission-Esign.Common.ReadWrite-e签宝数据管理权限 |
 
 ### 请求头
 

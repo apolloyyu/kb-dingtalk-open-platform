@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 高级版专享接口 > 官方 OA 审批 > 审批任务 > 查询审批中心用户已处理任务列表"
 doc_id: "wAH1jujbyf"
-updated_at: "2026-06-03 10:12:54"
+updated_at: "2026-12-15 10:56:09"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-premiumgetdonetasks
 > Path: 应用开发 / 服务端 API / OA 审批 > 高级版专享接口 > 官方 OA 审批 > 审批任务 > 查询审批中心用户已处理任务列表
-> Updated: 2026-06-03 10:12:54
+> Updated: 2026-12-15 10:56:09
 
 # 查询审批中心用户已处理任务列表
 
@@ -24,14 +24,12 @@ updated_at: "2026-06-03 10:12:54"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/premium/processCentres/doneTasks |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限 |
+| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限（OA高级版专享） |
 
 ### 请求头
 

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 部门管理 > 搜索部门ID"
 doc_id: "7o2IbLavWP"
-updated_at: "2026-06-01 16:07:06"
+updated_at: "2026-12-15 10:55:55"
 ---
 
 > Source: https://open.dingtalk.com/document/development/address-book-search-department-id
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 部门管理 > 搜索部门ID
-> Updated: 2026-06-01 16:07:06
+> Updated: 2026-12-15 10:55:55
 
 # 搜索部门ID
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-01 16:07:06"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/departments/search |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_addresslist\_search-搜索企业通讯录的权限 |
+| 权限要求 | permission-qyapi\_addresslist\_search-企业通讯录搜索权限 |
 
 ### 请求头
 

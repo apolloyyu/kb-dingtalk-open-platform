@@ -7,16 +7,16 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "专属钉钉 > 互动服务窗 > 消息群发 > 消息群发"
 doc_id: "xlEvnGhHPD"
-updated_at: "2026-06-04 19:09:55"
+updated_at: "2026-12-15 10:56:29"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-sendmessage
 > Path: 应用开发 / 服务端 API / 专属钉钉 > 互动服务窗 > 消息群发 > 消息群发
-> Updated: 2026-06-04 19:09:55
+> Updated: 2026-12-15 10:56:29
 
 # 消息群发
 
-调用本接口群发消息。
+调用本接口，群发消息。
 
 ## 接口调用说明
 
@@ -27,14 +27,12 @@ updated_at: "2026-06-04 19:09:55"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/exclusive/follow/message/send |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-qyapi\_service\_account\_message-企业内部服务号消息权限 |
+| 权限要求 | permission-qyapi\_service\_account\_message-服务号消息管理权限 |
 
 ### 请求头
 

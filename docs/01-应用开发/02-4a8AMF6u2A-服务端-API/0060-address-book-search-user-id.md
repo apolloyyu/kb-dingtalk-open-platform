@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 用户管理 > 搜索用户userId"
 doc_id: "6WLlTUpfus"
-updated_at: "2026-06-01 15:38:10"
+updated_at: "2026-12-15 10:55:54"
 ---
 
 > Source: https://open.dingtalk.com/document/development/address-book-search-user-id
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 用户管理 > 搜索用户userId
-> Updated: 2026-06-01 15:38:10
+> Updated: 2026-12-15 10:55:54
 
 # 搜索用户userId
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-01 15:38:10"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/users/search |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_addresslist\_search-搜索企业通讯录的权限 |
+| 权限要求 | permission-qyapi\_addresslist\_search-企业通讯录搜索权限 |
 
 ### 请求头
 
@@ -42,7 +40,7 @@ updated_at: "2026-06-01 15:38:10"
 | queryWord | String | 是 | 用户名称、名称拼音或英文名称。 |
 | offset | Integer | 是 | 分页页码。 |
 | size | Integer | 是 | 分页大小。 |
-| fullMatchField | Integer | 否 | 是否精确匹配。   - **1**：精确匹配用户名称。   **[!NOTE]**    该参数不传，默认模糊匹配用户名称。 |
+| fullMatchField | Integer | 否 | 是否精确匹配。   - **1**：精确匹配用户名称。       该参数不传，默认模糊匹配用户名称。 |
 
 ### 请求示例
 

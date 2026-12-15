@@ -30,4 +30,4 @@ permissions: Custom.Ding.Face.Recognize
 - 每页最大条目数，最大50。
 
 source_url: https://open.dingtalk.com/document/development/you-can-call-this-operation-to-query-the-call-records
-updated_at: 2026-06-02 19:19:57
+updated_at: 2026-12-15 10:56:32

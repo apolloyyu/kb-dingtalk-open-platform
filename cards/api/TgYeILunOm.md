@@ -29,4 +29,4 @@ permissions: qyapi_robot_sendmsg
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/query-the-read-list-of-robot-messages-in-person-to-person-conversations
-updated_at: 2026-06-05 13:57:16
+updated_at: 2026-12-15 10:56:24

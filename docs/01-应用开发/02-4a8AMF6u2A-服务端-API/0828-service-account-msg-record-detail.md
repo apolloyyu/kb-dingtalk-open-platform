@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "专属钉钉 > 互动服务窗 > 消息群发 > 查询群发消息详情"
 doc_id: "Ca3kQ6QT6y"
-updated_at: "2026-06-02 19:13:04"
+updated_at: "2026-12-15 10:56:30"
 ---
 
 > Source: https://open.dingtalk.com/document/development/service-account-msg-record-detail
 > Path: 应用开发 / 服务端 API / 专属钉钉 > 互动服务窗 > 消息群发 > 查询群发消息详情
-> Updated: 2026-06-02 19:13:04
+> Updated: 2026-12-15 10:56:30
 
 # 查询群发消息详情
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-02 19:13:04"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/exclusive/follow/message/getMsgRecordDetail |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-qyapi\_service\_account\_message-企业内部服务号消息权限 |
+| 权限要求 | permission-qyapi\_service\_account\_message-服务号消息管理权限 |
 
 ### 请求头
 

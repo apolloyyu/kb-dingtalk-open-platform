@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 云盘（原钉盘） > 新建空间"
 doc_id: "yivAgLdjsL"
-updated_at: "2026-06-04 19:09:25"
+updated_at: "2026-12-15 10:56:15"
 ---
 
 > Source: https://open.dingtalk.com/document/development/new-space
 > Path: 应用开发 / 服务端 API / 文档/文件 > 云盘（原钉盘） > 新建空间
-> Updated: 2026-06-04 19:09:25
+> Updated: 2026-12-15 10:56:15
 
 # 新建空间
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:09:25"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/drive/spaces |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Drive.Space.Write-钉盘应用盘空间写权限 |
+| 权限要求 | permission-Drive.Space.Write-钉盘应用中盘空间写权限 |
 
 ### 请求头
 

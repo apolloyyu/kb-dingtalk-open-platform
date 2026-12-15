@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 企业账号 > 企业账号修改钉钉号"
 doc_id: "9VI0AepSKW"
-updated_at: "2026-06-04 14:29:35"
+updated_at: "2026-12-15 10:55:55"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-changedingtalkid
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 企业账号 > 企业账号修改钉钉号
-> Updated: 2026-06-04 14:29:35
+> Updated: 2026-12-15 10:55:55
 
 # 企业账号修改钉钉号
 
-调用本接口，修改企业账号钉钉号。
-
-## 接口调用说明
-
-每个账号修改钉钉号后，一年内不能再次修改。
+调用本接口，修改企业账号钉钉号。每个账号修改钉钉号后，一年内不能再次修改。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/orgAccounts/dingTalkIds/change |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-qyapi\_manage\_addresslist-维护通讯录的接口访问权限 |
+| 权限要求 | permission-qyapi\_manage\_addresslist-通讯录数据管理权限 |
 
 ### 请求头
 

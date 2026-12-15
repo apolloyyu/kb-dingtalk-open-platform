@@ -28,4 +28,4 @@ permissions: qyapi_ali_business_trip
 - 分页参数，每页数据量。默认值100，最大值500。
 
 source_url: https://open.dingtalk.com/document/development/ticket-settlement-bookkeeping-query-interface
-updated_at: 2026-06-02 19:57:41
+updated_at: 2026-12-15 10:56:54

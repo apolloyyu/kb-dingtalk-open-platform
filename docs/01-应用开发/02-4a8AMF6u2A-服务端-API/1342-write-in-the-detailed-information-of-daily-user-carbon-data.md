@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "更多开放 > 钉钉碳中和 > 写入每日用户碳数据明细信息"
 doc_id: "Tm83JqBQNd"
-updated_at: "2026-06-03 09:34:07"
+updated_at: "2026-12-15 10:57:17"
 ---
 
 > Source: https://open.dingtalk.com/document/development/write-in-the-detailed-information-of-daily-user-carbon-data
 > Path: 应用开发 / 服务端 API / 更多开放 > 钉钉碳中和 > 写入每日用户碳数据明细信息
-> Updated: 2026-06-03 09:34:07
+> Updated: 2026-12-15 10:57:17
 
 # 写入每日用户碳数据明细信息
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-03 09:34:07"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/carbon/userDetails/write |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-第三方企业应用 |
-| 权限要求 | permission-Carbon.Common.Read-调用企业API基础权限 |
+| 权限要求 | permission-Carbon.Common.Read-碳中和基础数据读权限 |
 
 ### 请求头
 

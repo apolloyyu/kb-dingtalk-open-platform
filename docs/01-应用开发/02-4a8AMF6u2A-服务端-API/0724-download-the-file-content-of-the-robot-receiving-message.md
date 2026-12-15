@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 机器人 > 消息接收 > 下载机器人接收消息的文件内容"
 doc_id: "RFt9sbk5s9"
-updated_at: "2026-06-05 13:41:57"
+updated_at: "2026-12-15 10:56:23"
 ---
 
 > Source: https://open.dingtalk.com/document/development/download-the-file-content-of-the-robot-receiving-message
 > Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 消息接收 > 下载机器人接收消息的文件内容
-> Updated: 2026-06-05 13:41:57
+> Updated: 2026-12-15 10:56:23
 
 # 下载机器人接收消息的文件内容
 
@@ -32,14 +32,12 @@ updated_at: "2026-06-05 13:41:57"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/robot/messageFiles/download |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_robot\_sendmsg-企业内机器人发送消息权限 |
+| 权限要求 | permission-qyapi\_robot\_sendmsg-企业内机器人发消息权限 |
 
 ### 请求头
 

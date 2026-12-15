@@ -29,4 +29,4 @@ permissions: Pedia.Words.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/query-entry
-updated_at: 2026-06-04 19:10:43
+updated_at: 2026-12-15 10:56:41

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > 智能客服 > 创建自助单"
 doc_id: "B06Gkn9CAy"
-updated_at: "2026-06-04 19:10:45"
+updated_at: "2026-12-15 10:56:42"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-a-self-service-ticket
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > 智能客服 > 创建自助单
-> Updated: 2026-06-04 19:10:45
+> Updated: 2026-12-15 10:56:42
 
 # 创建自助单
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:10:45"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/customerService/tickets |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_customer\_service\_ticket\_write-客服行业的工单写接口权限 |
+| 权限要求 | permission-qyapi\_customer\_service\_ticket\_write-客服行业的工单写权限 |
 
 ### 请求头
 

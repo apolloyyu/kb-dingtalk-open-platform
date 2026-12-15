@@ -7,16 +7,16 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 机器人 > 发送普通消息 > 机器人发送群聊消息"
 doc_id: "D0ciWlxnVB"
-updated_at: "2026-11-30 16:21:26"
+updated_at: "2026-12-15 10:56:21"
 ---
 
 > Source: https://open.dingtalk.com/document/development/the-robot-sends-a-group-message
 > Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 发送普通消息 > 机器人发送群聊消息
-> Updated: 2026-11-30 16:21:26
+> Updated: 2026-12-15 10:56:21
 
 # 机器人发送群聊消息
 
-本文档介绍了通过应用机器人发送群聊消息。
+调用本接口，通过应用机器人发送群聊消息。
 
 ## 接口调用说明
 
@@ -29,7 +29,7 @@ updated_at: "2026-11-30 16:21:26"
 | HTTP URL | https://api.dingtalk.com/v1.0/robot/groupMessages/send |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_robot\_sendmsg-企业内机器人发送消息权限 |
+| 权限要求 | permission-qyapi\_robot\_sendmsg-企业内机器人发消息权限 |
 
 ### 请求头
 

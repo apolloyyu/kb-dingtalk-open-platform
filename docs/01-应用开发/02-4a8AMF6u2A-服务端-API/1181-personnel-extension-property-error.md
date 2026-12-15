@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 医疗 > 保存人员扩展属性"
 doc_id: "KedOSpXqUy"
-updated_at: "2026-06-04 19:11:18"
+updated_at: "2026-12-15 10:57:04"
 ---
 
 > Source: https://open.dingtalk.com/document/development/personnel-extension-property-error
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 医疗 > 保存人员扩展属性
-> Updated: 2026-06-04 19:11:18
+> Updated: 2026-12-15 10:57:04
 
 # 保存人员扩展属性
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:11:18"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/industry/medicals/users/{userId}/extends |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-Medical.ContactExt.Write-医疗通讯录拓展信息写权限 |
+| 权限要求 | permission-Medical.ContactExt.Write-【敏感】医疗通讯录拓展信息写权限 |
 
 ### 请求头
 

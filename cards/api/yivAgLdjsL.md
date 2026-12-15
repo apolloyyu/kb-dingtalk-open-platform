@@ -29,4 +29,4 @@ permissions: Drive.Space.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/new-space
-updated_at: 2026-06-04 19:09:25
+updated_at: 2026-12-15 10:56:15

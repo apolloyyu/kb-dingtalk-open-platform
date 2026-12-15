@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "专属钉钉 > 查询人脸录入状态"
 doc_id: "gPLQXfngVg"
-updated_at: "2026-06-02 19:19:56"
+updated_at: "2026-12-15 10:56:31"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-face-entry-status
 > Path: 应用开发 / 服务端 API / 专属钉钉 > 查询人脸录入状态
-> Updated: 2026-06-02 19:19:56
+> Updated: 2026-12-15 10:56:31
 
 # 查询人脸录入状态
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-02 19:19:56"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/exclusive/faces/recognizeStates/query |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-Custom.Ding.Face.State-专属钉钉人脸录入状态权限 |
+| 权限要求 | permission-Custom.Ding.Face.State-【敏感】专属钉钉人脸录入状态权限 |
 
 ### 请求头
 

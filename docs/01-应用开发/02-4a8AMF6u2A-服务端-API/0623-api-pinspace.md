@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 知识库 > 知识库管理 > 置顶知识库"
 doc_id: "HpM4guzAUA"
-updated_at: "2026-11-27 18:14:07"
+updated_at: "2026-12-15 10:56:17"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-pinspace
 > Path: 应用开发 / 服务端 API / 文档/文件 > 知识库 > 知识库管理 > 置顶知识库
-> Updated: 2026-11-27 18:14:07
+> Updated: 2026-12-15 10:56:17
 
 # 置顶知识库
 
@@ -24,8 +24,8 @@ updated_at: "2026-11-27 18:14:07"
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/doc/spaces/{spaceId}/pin |
 | HTTP Method | POST |
-| 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Document.Workspace.Write-知识库写权限 |
+| 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
+| 权限要求 | permission-Document.Workspace.Write-文档空间写权限 |
 
 ### 请求头
 

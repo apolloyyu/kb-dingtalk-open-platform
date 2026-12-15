@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 机器人 > 发送普通消息 > 自定义机器人发送群消息"
 doc_id: "uHJmwtLsII"
-updated_at: "2026-07-14 09:21:57"
+updated_at: "2026-12-15 10:56:22"
 ---
 
 > Source: https://open.dingtalk.com/document/development/custom-robots-send-group-messages
 > Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 发送普通消息 > 自定义机器人发送群消息
-> Updated: 2026-07-14 09:21:57
+> Updated: 2026-12-15 10:56:22
 
 # 自定义机器人发送群消息
 
@@ -36,7 +36,7 @@ updated_at: "2026-07-14 09:21:57"
 | HTTP URL | https://oapi.dingtalk.com/robot/send |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_base-调用企业API基础权限 |
+| 权限要求 | permission-qyapi\_base-调用企业API时需要具备的基本权限 |
 
 ### **查询参数**
 

@@ -29,4 +29,4 @@ permissions: Storage.RecycleBin.Write
 - 回收项ID列表，调用获取回收项列表接口获取，最大值30。
 
 source_url: https://open.dingtalk.com/document/development/batch-restore-recycled-items
-updated_at: 2026-06-03 17:22:00
+updated_at: 2026-12-15 10:56:19

@@ -32,4 +32,4 @@ permissions: qyapi_robot_sendmsg
 - 消息模板参数，详情参考消息发送与接收类型。长度限制 15000 字节以内。
 
 source_url: https://open.dingtalk.com/document/development/the-robot-sends-a-group-message
-updated_at: 2026-11-30 16:21:26
+updated_at: 2026-12-15 10:56:21

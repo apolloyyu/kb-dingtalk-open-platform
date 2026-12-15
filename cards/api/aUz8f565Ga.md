@@ -30,4 +30,4 @@ permissions: Esign.Common.ReadWrite
 - 实名认证成功后重定向地址。 **[!NOTE]** 地址有效期为2小时。
 
 source_url: https://open.dingtalk.com/document/development/obtain-the-address-that-is-redirected-to-the-user-s-real
-updated_at: 2026-06-04 19:11:09
+updated_at: 2026-12-15 10:56:56

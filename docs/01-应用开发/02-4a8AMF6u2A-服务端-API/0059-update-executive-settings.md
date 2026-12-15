@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 用户管理 > 设置高管模式"
 doc_id: "i51DcKjLJ4"
-updated_at: "2026-06-02 09:18:09"
+updated_at: "2026-12-15 10:55:54"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-executive-settings
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 用户管理 > 设置高管模式
-> Updated: 2026-06-02 09:18:09
+> Updated: 2026-12-15 10:55:54
 
 # 设置高管模式
 
@@ -26,14 +26,12 @@ updated_at: "2026-06-02 09:18:09"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/seniorSettings |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-qyapi\_manage\_addresslist-维护通讯录的接口访问权限 |
+| 权限要求 | permission-qyapi\_manage\_addresslist-通讯录数据管理权限 |
 
 ### 请求头
 

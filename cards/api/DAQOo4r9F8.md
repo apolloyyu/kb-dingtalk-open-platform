@@ -29,4 +29,4 @@ permissions: Esign.Common.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/get-a-list-of-all-contracts-for-the-process-task
-updated_at: 2026-11-27 18:14:28
+updated_at: 2026-12-15 10:57:03

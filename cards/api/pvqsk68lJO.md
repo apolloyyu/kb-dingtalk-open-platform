@@ -29,4 +29,4 @@ permissions: Esign.Common.ReadWrite
 - 文件直传地址, 可以重复使用，但是只能传相同的文件，有效期一小时。
 
 source_url: https://open.dingtalk.com/document/development/obtain-the-upload-url-of-a-file-1
-updated_at: 2026-06-23 18:15:58
+updated_at: 2026-12-15 10:56:57

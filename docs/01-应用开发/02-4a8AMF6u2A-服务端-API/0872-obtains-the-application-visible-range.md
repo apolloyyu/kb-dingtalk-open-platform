@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "钉钉应用 > 使用范围 > 获取企业应用的可使用范围"
 doc_id: "LPNPkwlsMI"
-updated_at: "2026-10-10 18:01:12"
+updated_at: "2026-12-15 10:56:37"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtains-the-application-visible-range
 > Path: 应用开发 / 服务端 API / 钉钉应用 > 使用范围 > 获取企业应用的可使用范围
-> Updated: 2026-10-10 18:01:12
+> Updated: 2026-12-15 10:56:37
 
 # 获取企业应用的可使用范围
 
@@ -20,14 +20,12 @@ updated_at: "2026-10-10 18:01:12"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/microApp/apps/{agentId}/scopes |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_microapp\_manage-管理微应用的权限 |
+| 权限要求 | permission-qyapi\_microapp\_manage-微应用管理权限 |
 
 ### 请求头
 

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "专属钉钉 > 获取人脸对比接口调用记录"
 doc_id: "esQ6obvUzK"
-updated_at: "2026-06-02 19:19:57"
+updated_at: "2026-12-15 10:56:32"
 ---
 
 > Source: https://open.dingtalk.com/document/development/you-can-call-this-operation-to-query-the-call-records
 > Path: 应用开发 / 服务端 API / 专属钉钉 > 获取人脸对比接口调用记录
-> Updated: 2026-06-02 19:19:57
+> Updated: 2026-12-15 10:56:32
 
 # 获取人脸对比接口调用记录
 
@@ -27,7 +27,7 @@ updated_at: "2026-06-02 19:19:57"
 | HTTP URL | https://api.dingtalk.com/v1.0/exclusive/faces/recognizeRecords/query |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-Custom.Ding.Face.Recognize-专属钉钉人脸识别权限 |
+| 权限要求 | permission-Custom.Ding.Face.Recognize-【敏感】专属钉钉人脸识别权限 |
 
 ### 请求头
 

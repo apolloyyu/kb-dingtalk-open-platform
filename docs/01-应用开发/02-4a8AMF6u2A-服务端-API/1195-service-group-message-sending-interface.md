@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 服务群 > 发送服务群消息"
 doc_id: "oMZLOhjdmK"
-updated_at: "2026-06-04 19:11:22"
+updated_at: "2026-12-15 10:57:05"
 ---
 
 > Source: https://open.dingtalk.com/document/development/service-group-message-sending-interface
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 服务群 > 发送服务群消息
-> Updated: 2026-06-04 19:11:22
+> Updated: 2026-12-15 10:57:05
 
 # 发送服务群消息
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:11:22"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/serviceGroup/messages/send |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-ServiceGroup.Message.Send-场景服务群发送消息权限 |
+| 权限要求 | permission-ServiceGroup.Message.Send-场景服务群发消息权限 |
 
 ### 请求头
 

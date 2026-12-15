@@ -29,4 +29,4 @@ permissions: Esign.Common.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/obtains-the-print-approval-list-for-process-tasks
-updated_at: 2026-11-27 18:14:26
+updated_at: 2026-12-15 10:57:02

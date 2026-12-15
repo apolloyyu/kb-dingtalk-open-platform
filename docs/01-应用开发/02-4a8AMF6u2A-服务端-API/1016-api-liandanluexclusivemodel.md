@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "模型服务 > 炼丹炉专属模型服务"
 doc_id: "HHkcQSu1d8"
-updated_at: "2026-06-04 19:11:32"
+updated_at: "2026-12-15 10:57:13"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-liandanluexclusivemodel
 > Path: 应用开发 / 服务端 API / 模型服务 > 炼丹炉专属模型服务
-> Updated: 2026-06-04 19:11:32
+> Updated: 2026-12-15 10:57:13
 
 # 炼丹炉专属模型服务
 
@@ -24,14 +24,12 @@ updated_at: "2026-06-04 19:11:32"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/aiPaaS/ai/generate |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-AIPaaS.Model.Read-炼丹炉模型读权限 |
+| 权限要求 | permission-AIPaaS.Model.Read-【敏感】大模型读权限 |
 
 ### 请求头
 

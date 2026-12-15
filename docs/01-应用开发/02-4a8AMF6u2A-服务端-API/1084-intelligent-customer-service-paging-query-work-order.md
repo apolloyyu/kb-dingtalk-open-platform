@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > 智能客服 > 分页查询工单"
 doc_id: "7i9CDUjr9d"
-updated_at: "2026-06-03 12:05:57"
+updated_at: "2026-12-15 10:56:44"
 ---
 
 > Source: https://open.dingtalk.com/document/development/intelligent-customer-service-paging-query-work-order
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > 智能客服 > 分页查询工单
-> Updated: 2026-06-03 12:05:57
+> Updated: 2026-12-15 10:56:44
 
 # 分页查询工单
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-03 12:05:57"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/customerService/tickets |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_customer\_service\_ticket\_read-客服行业的工单读接口权限 |
+| 权限要求 | permission-qyapi\_customer\_service\_ticket\_read-客服行业的工单读权限 |
 
 ### 请求头
 
@@ -43,9 +41,9 @@ updated_at: "2026-06-03 12:05:57"
 | productionType | Integer | 否 | 智能客服产品类型：   - **1**：智能客服 - **2**：服务群 - **1003**：服务台 - **1004**：小蜜客服 |
 | templateId | String | 是 | 工单模板ID。 |
 | ticketId | String | 否 | 工单ID。 |
-| sourceId | String | 否 | 会员来源，取`diamond`配置的值。  **[!NOTE]**     - 必须与`foreignId`参数配合使用。 - 两者需同时为空或同时非空。 |
-| foreignId | String | 否 | 第三方用户userid。  **[!NOTE]**     - 必须与 sourceId 参数配合使用。 - 两者需同时为空或同时非空。 |
-| ticketStatus | String | 否 | 工单状态。  **[!NOTE]**    在钉钉工单类型配置里的工单状态机里自主配置。 |
+| sourceId | String | 否 | 会员来源，取`diamond`配置的值。       - 必须与`foreignId`参数配合使用。 - 两者需同时为空或同时非空。 |
+| foreignId | String | 否 | 第三方用户userid。       - 必须与 sourceId 参数配合使用。 - 两者需同时为空或同时非空。 |
+| ticketStatus | String | 否 | 工单状态。      在钉钉工单类型配置里的工单状态机里自主配置。 |
 | startTime | Long | 否 | 开始时间，时间戳，单位毫秒。 |
 | endTime | Long | 否 | 结束时间，时间戳，单位毫秒。 |
 | nextToken | String | 是 | 查询数据的起始位置，0表示从头开始。 |
@@ -509,13 +507,13 @@ namespace AlibabaCloud.SDK.Sample
 | nextCursor | Long | 是否还有下一页数据。 |
 | total | Long | 总记录数。 |
 | list | Array | 查询结果。 |
-| foreignId | String | 第三方会员。  **[!NOTE]**    如果系统中不存在需要在CRM中新建。 |
+| foreignId | String | 第三方会员。      如果系统中不存在需要在CRM中新建。 |
 | sourceId | String | 第三方来源。 |
 | foreignName | String | 第三方会员名。 |
 | templateId | String | 工单模板ID。 |
 | title | String | 工单标题。 |
 | ticketId | String | 工单ID。 |
-| ticketStatus | String | 工单状态。  **[!NOTE]**    在钉钉工单类型配置里的工单状态机里自主配置。 |
+| ticketStatus | String | 工单状态。      在钉钉工单类型配置里的工单状态机里自主配置。 |
 | openInstanceId | String | 实例ID。 |
 | productionType | Integer | 智能客服产品类型：   - **1**：智能客服 - **2**：服务群 - **1003**：服务台 - **1004**：小蜜客服 |
 | gmtCreate | String | 创建时间。 |

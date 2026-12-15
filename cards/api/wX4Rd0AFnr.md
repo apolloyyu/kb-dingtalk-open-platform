@@ -36,4 +36,4 @@ permissions: ServiceGroup.Message.Send
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/service-group-sending-task-interface
-updated_at: 2026-07-15 17:02:08
+updated_at: 2026-12-15 10:57:04

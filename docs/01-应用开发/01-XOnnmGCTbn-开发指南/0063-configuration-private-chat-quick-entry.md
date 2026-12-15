@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "开发指南"
 breadcrumb: "开发酷应用 > 开发单聊酷应用 > 接入单聊酷应用"
 doc_id: "oBsF6IJ2SU"
-updated_at: "2026-11-25 18:46:48"
+updated_at: "2026-12-15 10:54:54"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/configuration-private-chat-quick-entry
 > Path: 应用开发 / 开发指南 / 开发酷应用 > 开发单聊酷应用 > 接入单聊酷应用
-> Updated: 2026-11-25 18:46:48
+> Updated: 2026-12-15 10:54:54
 
 # 接入单聊酷应用
 
@@ -30,7 +30,7 @@ updated_at: "2026-11-25 18:46:48"
 
    | **配置项** | **是否必填** | **说明** |
    | --- | --- | --- |
-   | 图标 | 是 | 酷应用图标，尺寸：240\*240px，格式：PNG。默认使用主应用图标。 |
+   | 图标 | 是 | 酷应用图标：  - **尺寸**：240\*240px，2M以内 - **格式**：支持png、jpg和jpeg三种图片格式 **[!NOTE]**  若不配置图片，默认使用主应用图标。 |
    | 名称 | 是 | 酷应用名称信息。 |
    | 描述 | 是 | 简要描述酷应用功能。 |
 2. 配置**单聊酷应用入口**。
@@ -38,6 +38,7 @@ updated_at: "2026-11-25 18:46:48"
    | **配置项** | **是否必填** | **说明** |
    | --- | --- | --- |
    | 名称 | 是 | 单聊应用入口的名称。名称长度不超过6个字。 |
+   | 图标 | 否 | 单聊酷应用入口图标：  - **尺寸**：48\*48px，2M以内 - **格式**：支持png、jpg和jpeg三种图片格式 |
    | 桌面端访问地址 | 是 | 桌面端访问地址：  - 填写说明：请输入https://或dingtalk://协议地址。 - 填写示例：如`https://open.dingtalk.com/developer`。 **[!NOTE]**  dingtalk协议参见[单聊相关跳转协议](0066-private-chat-related-jump-protocol.md)。 |
    | 移动端访问地址 | 是 | 移动端访问地址：  - 填写说明：请输入https://或dingtalk://协议地址。 - 填写示例：如`https://open.dingtalk.com/developer`。 **[!NOTE]**  dingtalk协议参见[单聊相关跳转协议](0066-private-chat-related-jump-protocol.md)。 |
 

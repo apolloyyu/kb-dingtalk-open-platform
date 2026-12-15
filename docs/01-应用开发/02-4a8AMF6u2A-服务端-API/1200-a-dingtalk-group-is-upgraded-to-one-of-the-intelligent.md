@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 服务群 > 升级普通群为服务群"
 doc_id: "KrDMBfRdXr"
-updated_at: "2026-06-04 19:11:24"
+updated_at: "2026-12-15 10:57:08"
 ---
 
 > Source: https://open.dingtalk.com/document/development/a-dingtalk-group-is-upgraded-to-one-of-the-intelligent
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 服务群 > 升级普通群为服务群
-> Updated: 2026-06-04 19:11:24
+> Updated: 2026-12-15 10:57:08
 
 # 升级普通群为服务群
 
-调用本接口将企业内部群、普通群，升级为智能服务群中的服务群。
-
-## 接口调用说明
-
-接口调用时如果不指定团队id和目标群组id，则必须指定服务群模板id，此时群会升级到企业默认团队下、该模板对应的默认群分组中。
+调用本接口将企业内部群、普通群，升级为智能服务群中的服务群。接口调用时如果不指定团队id和目标群组id，则必须指定服务群模板id，此时群会升级到企业默认团队下、该模板对应的默认群分组中。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/serviceGroup/normalGroups/upgrade |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群读写权限 |
+| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群管理权限 |
 
 ### 请求头
 

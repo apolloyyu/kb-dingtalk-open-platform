@@ -6,7 +6,7 @@ archived: false
 method: POST
 endpoint: https://api.dingtalk.com/v1.0/robot/privateChatMessages/batchRecall
 api_version: v2-new
-app_types: 第三方企业应用
+app_types: 企业内部应用, 第三方企业应用
 permissions: qyapi_robot_sendmsg
 
 ## Request headers
@@ -30,4 +30,4 @@ permissions: qyapi_robot_sendmsg
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/batch-withdrawal-of-single-chat-robot-messages-in-person-to-person-conversations
-updated_at: 2026-06-05 13:49:04
+updated_at: 2026-12-15 10:56:26

@@ -29,4 +29,4 @@ permissions: Esign.Common.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/query-enterprise-information
-updated_at: 2026-06-04 19:11:07
+updated_at: 2026-12-15 10:56:54

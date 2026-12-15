@@ -7,16 +7,16 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取流程的签署详情"
 doc_id: "pqtCZ4M1rE"
-updated_at: "2026-11-27 18:14:25"
+updated_at: "2026-12-15 10:57:01"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-the-details-of-process-signing
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取流程的签署详情
-> Updated: 2026-11-27 18:14:25
+> Updated: 2026-12-15 10:57:01
 
 # 获取流程的签署详情
 
-调用本接口根据taskId获取流程签署相关的详细信息，包括用户姓名及对应的签署状态。
+调用本接口，根据taskId获取流程签署相关的详细信息，包括用户姓名及对应的签署状态。
 
 ## 请求
 
@@ -25,7 +25,7 @@ updated_at: "2026-11-27 18:14:25"
 | HTTP URL | https://api.dingtalk.com/v2.0/esign/signTasks/{taskId} |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-Esign.Common.ReadWrite-E签宝数据管理权限 |
+| 权限要求 | permission-Esign.Common.ReadWrite-e签宝数据管理权限 |
 
 ### 请求头
 

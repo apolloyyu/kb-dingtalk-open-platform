@@ -29,4 +29,4 @@ permissions: ServiceGroup.Group.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/queries-active-service-users
-updated_at: 2026-06-04 19:11:23
+updated_at: 2026-12-15 10:57:07

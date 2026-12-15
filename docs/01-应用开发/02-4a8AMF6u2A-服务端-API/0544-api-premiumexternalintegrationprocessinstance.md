@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 高级版专享接口 > 自有 OA 审批 > 审批实例 > 保存流程中心外部集成审批实例"
 doc_id: "CPzgg9K5Sf"
-updated_at: "2026-11-27 18:12:55"
+updated_at: "2026-12-15 10:56:13"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-premiumexternalintegrationprocessinstance
 > Path: 应用开发 / 服务端 API / OA 审批 > 高级版专享接口 > 自有 OA 审批 > 审批实例 > 保存流程中心外部集成审批实例
-> Updated: 2026-11-27 18:12:55
+> Updated: 2026-12-15 10:56:13
 
 # 保存流程中心外部集成审批实例
 
@@ -57,7 +57,7 @@ updated_at: "2026-11-27 18:12:55"
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/premium/processCentres/instances |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限 |
+| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限（OA高级版专享） |
 
 ### 请求头
 

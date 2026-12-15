@@ -31,4 +31,4 @@ permissions: Esign.Common.ReadWrite
 - 企业在e签宝进行实名认证时，只能由企业的管理员或子管理员操作，因此实名入口的展示建议做权限判断，只展示给企业管理员。因e签宝应用首页也有实名入口，此企业实名入口展示非必须，ISV可实际需求处理。
 
 source_url: https://open.dingtalk.com/document/development/obtain-the-address-that-is-redirected-to-the-enterprise-s-real
-updated_at: 2026-06-04 19:11:10
+updated_at: 2026-12-15 10:56:56

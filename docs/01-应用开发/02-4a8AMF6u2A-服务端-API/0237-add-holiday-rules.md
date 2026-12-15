@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 假期管理 > 添加假期规则"
 doc_id: "ISJffNAr7n"
-updated_at: "2026-06-01 16:58:42"
+updated_at: "2026-12-15 10:56:01"
 ---
 
 > Source: https://open.dingtalk.com/document/development/add-holiday-rules
 > Path: 应用开发 / 服务端 API / 考勤 > 假期管理 > 添加假期规则
-> Updated: 2026-06-01 16:58:42
+> Updated: 2026-12-15 10:56:01
 
 # 添加假期规则
 
@@ -27,14 +27,12 @@ updated_at: "2026-06-01 16:58:42"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/attendance/leaves/types |
 | HTTP Method | POST |
-| 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_holiday\_manage-钉钉假期管理的权限 |
+| 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
+| 权限要求 | permission-qyapi\_holiday\_manage-钉钉假期管理权限 |
 
 ### 请求头
 
@@ -46,7 +44,7 @@ updated_at: "2026-06-01 16:58:42"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| opUserId | String | 是 | 管理员userId，同时该管理员需拥有OA审批应用的管理权限。  **[!NOTE]**  如果不满足条件，接口会报错，提示部门的管理员不存在。 |
+| opUserId | String | 是 | 管理员userId，同时该管理员需拥有OA审批应用的管理权限。    如果不满足条件，接口会报错，提示部门的管理员不存在。 |
 
 ### 请求体
 
@@ -54,19 +52,19 @@ updated_at: "2026-06-01 16:58:42"
 | --- | --- | --- | --- |
 | leaveName | String | 是 | 假期规则名称。 |
 | leaveViewUnit | String | 是 | 请假时长单位。   - **day**：天 - **halfDay**：半天 - **hour**：小时 |
-| bizType | String | 是 | 假期类型。   - **general\_leave**：普通假期 - **lieu\_leave**：加班转调休   **[!NOTE]**    一个企业只能存在一个加班转调休的假期规则。 |
-| naturalDayLeave | Boolean | 是 | 是否按照自然日统计请假时长。   - **true**：是 - **false**：否   **[!NOTE]**    例如，员工小明提交请假审批单，开始时间是2022年4月11日上午9:30，结束时间是2022年4月18日下午18:30，其中4月16和4月17为周六日休息。   - 当该参数传true时，小明发起该请假审批单后，计入的请假天数为8天。包含员工未排班的休息日或者法定节假日。 - 当该参数传false时，小明发起该请假审批单后，计入的请假天数为6天。不包含员工未排班的休息日或者法定节假日。 |
-| hoursInPerDay | Long | 是 | 每天折算的工作时长，为参数值的百分之一。  **[!NOTE]**    例如，某企业员工所在的班次工时是8小时，则该参数值为8\*100=800。 |
-| extras | String | 否 | 调休假有效期规则。   - **validity\_type**：有效类型    - **absolute\_time**：绝对时间   - **relative\_time**：相对时间 - **validity\_value**：延长日期    - 当validity\_type为**absolute\_time**，该值不为空且满足“yy-mm”格式。   - 当validity\_type为**relative\_time**，该值为大于1的整数。   **[!NOTE]**  假期类型biz\_type值为**lieu\_leave**时，该参数必传。 |
+| bizType | String | 是 | 假期类型。   - **general\_leave**：普通假期 - **lieu\_leave**：加班转调休       一个企业只能存在一个加班转调休的假期规则。 |
+| naturalDayLeave | Boolean | 是 | 是否按照自然日统计请假时长。   - **true**：是 - **false**：否       例如，员工小明提交请假审批单，开始时间是2022年4月11日上午9:30，结束时间是2022年4月18日下午18:30，其中4月16和4月17为周六日休息。   - 当该参数传true时，小明发起该请假审批单后，计入的请假天数为8天。包含员工未排班的休息日或者法定节假日。 - 当该参数传false时，小明发起该请假审批单后，计入的请假天数为6天。不包含员工未排班的休息日或者法定节假日。 |
+| hoursInPerDay | Long | 是 | 每天折算的工作时长，为参数值的百分之一。      例如，某企业员工所在的班次工时是8小时，则该参数值为8\*100=800。 |
+| extras | String | 否 | 调休假有效期规则。   - **validity\_type**：有效类型    - **absolute\_time**：绝对时间   - **relative\_time**：相对时间 - **validity\_value**：延长日期    - 当validity\_type为**absolute\_time**，该值不为空且满足“yy-mm”格式。   - 当validity\_type为**relative\_time**，该值为大于1的整数。     假期类型biz\_type值为**lieu\_leave**时，该参数必传。 |
 | paidLeave | Boolean | 否 | 是否带薪假。 |
 | paidLeave | Boolean | 否 | 是否带薪假。 |
 | visibilityRules | Array | 否 | 适用范围规则列表，不传默认为全公司。 |
 | visible | Array of String | 否 | 适用范围内数据列表。   - 当type=staff时，传员工userId列表。 - 当type=dept时，传部门id列表。 - 当type=label时，传角色id列表。 |
 | type | String | 否 | 适用范围规则类型。   - **dept**：部门 - **staff**：员工 - **label**：角色 |
-| whenCanLeave | String | 否 | 何时可请假。  **[!NOTE]**  第三方企业应用专属字段。   - **entry** 表示入职可用。 - **formal** 表示转正可用。 |
-| leaveTimeCeilMinUnit | String | 否 | 请假时长向上取整时的最小时长单位。  **[!NOTE]**  第三方企业应用专属字段。   - **hour** 小时，不足1小时按照1小时计算 - **halfHour** 半小时，不足半小时按照半小时计算 |
-| leaveTimeCeil | Boolean | 否 | 请假时长是否向上取整。  **[!NOTE]**  第三方企业应用专属字段。 |
-| minLeaveHour | double | 否 | 最小请假时长（请假单位为hour时生效），请假时长小于该值时自动取该值。  **[!NOTE]**  第三方企业应用专属字段。 |
+| whenCanLeave | String | 否 | 何时可请假。    第三方企业应用专属字段。   - **entry** 表示入职可用。 - **formal** 表示转正可用。 |
+| leaveTimeCeilMinUnit | String | 否 | 请假时长向上取整时的最小时长单位。    第三方企业应用专属字段。   - **hour** 小时，不足1小时按照1小时计算 - **halfHour** 半小时，不足半小时按照半小时计算 |
+| leaveTimeCeil | Boolean | 否 | 请假时长是否向上取整。    第三方企业应用专属字段。 |
+| minLeaveHour | double | 否 | 最小请假时长（请假单位为hour时生效），请假时长小于该值时自动取该值。    第三方企业应用专属字段。 |
 | submitTimeRule | Object | 否 | 限时提交规则。 |
 | timeValue | Long | 否 | 限制值。   - 当timeUnit为day时，有效值范围是0至30天。 - 当timeUnit为hour时，有效值范围是0至24小时。 |
 | timeUnit | String | 否 | 时间单位。   - **day**：天 - **hour**：小时 |
@@ -74,12 +72,12 @@ updated_at: "2026-06-01 16:58:42"
 | enableTimeLimit | Boolean | 否 | 是否开启限时提交功能。   - **true**：开启 - **false**：不开启 |
 | leaveCertificate | Object | 否 | 请假证明。 |
 | unit | String | 否 | 需提供请假证明时长单位。   - **hour**：小时 - **day**：天 |
-| duration | double | 否 | 超过多长时间需提供请假证明。   - 如果unit值为day，表示请假超过一天，需要提供请假证明。 - 如果unit值为hour，表示请假超过一小时，需要提供请假证明。   **[!NOTE]**  提交请假超过设置时间，审批单会自动出现请假证明填写项。 |
+| duration | double | 否 | 超过多长时间需提供请假证明。   - 如果unit值为day，表示请假超过一天，需要提供请假证明。 - 如果unit值为hour，表示请假超过一小时，需要提供请假证明。     提交请假超过设置时间，审批单会自动出现请假证明填写项。 |
 | enable | Boolean | 否 | 是否开启请假证明。   - **true**：开启 - **false**：不开启 |
 | promptInformation | String | 否 | 请假提示文案。 |
-| maxLeaveTime | Long | 否 | 最大请假时长（请假单位为hour或day时生效）。  **[!NOTE]**  第三方企业应用专属字段。 |
-| leaveHourCeil | String | 否 | 请假时长是否向上取整：  **[!NOTE]**  第三方企业应用专属字段。   - **up** 向上取整 - **down** 向下取整 - **none** 不取整 |
-| freedomLeave | Boolean | 否 | 不需要余额控制的请假类型（如事假）。  **[!NOTE]**  第三方企业应用专属字段。 |
+| maxLeaveTime | Long | 否 | 最大请假时长（请假单位为hour或day时生效）。    第三方企业应用专属字段。 |
+| leaveHourCeil | String | 否 | 请假时长是否向上取整：    第三方企业应用专属字段。   - **up** 向上取整 - **down** 向下取整 - **none** 不取整 |
+| freedomLeave | Boolean | 否 | 不需要余额控制的请假类型（如事假）。    第三方企业应用专属字段。 |
 
 ### 请求示例
 
@@ -765,7 +763,7 @@ namespace AlibabaCloud.SDK.Sample
 | leaveCode | String | 假期规则唯一标识。 |
 | leaveViewUnit | String | 请假单位。   - **day**：天 - **halfDay**：半天 - **hour**：小时 |
 | bizType | String | 假期类型。   - **general\_leave**：普通假期 - **lieu\_leave**：加班转调休 |
-| naturalDayLeave | Boolean | 是否按照自然日统计请假时长。   - **true**：是 - **false**：否   **[!NOTE]**    当为false的时候，用户发起请假时候会根据用户在请假时间段内的排班情况来计算请假时长。 |
+| naturalDayLeave | Boolean | 是否按照自然日统计请假时长。   - **true**：是 - **false**：否       当为false的时候，用户发起请假时候会根据用户在请假时间段内的排班情况来计算请假时长。 |
 | hoursInPerDay | Long | 每天折算的工作时长，为参数值的百分之一。  例如，某企业每天的工作时长设置为10小时，则该参数值为10\*100=1000。 |
 | visibilityRules | Array | 适用范围规则列表，不传默认为全公司。 |
 | visible | Array of String | 适用范围内数据列表。   - 当type=staff时，传员工userId列表。 - 当type=dept时，传部门id列表。 - 当type=label时，传角色id列表。 |

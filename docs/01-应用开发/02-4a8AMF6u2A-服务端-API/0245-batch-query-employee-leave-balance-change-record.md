@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 假期管理 > 批量查询员工假期余额变更记录"
 doc_id: "f8PgW8FwWT"
-updated_at: "2026-06-02 09:24:54"
+updated_at: "2026-12-15 10:56:02"
 ---
 
 > Source: https://open.dingtalk.com/document/development/batch-query-employee-leave-balance-change-record
 > Path: 应用开发 / 服务端 API / 考勤 > 假期管理 > 批量查询员工假期余额变更记录
-> Updated: 2026-06-02 09:24:54
+> Updated: 2026-12-15 10:56:02
 
 # 批量查询员工假期余额变更记录
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-02 09:24:54"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/attendance/vacations/records/query |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_holiday\_readonly-钉钉假期查询的权限 |
+| 权限要求 | permission-qyapi\_holiday\_readonly-钉钉假期读权限 |
 
 ### 请求头
 

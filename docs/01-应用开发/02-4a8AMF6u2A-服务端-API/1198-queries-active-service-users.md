@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 服务群 > 查询服务群活跃用户"
 doc_id: "AjrbM8o2jX"
-updated_at: "2026-06-04 19:11:23"
+updated_at: "2026-12-15 10:57:07"
 ---
 
 > Source: https://open.dingtalk.com/document/development/queries-active-service-users
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 服务群 > 查询服务群活跃用户
-> Updated: 2026-06-04 19:11:23
+> Updated: 2026-12-15 10:57:07
 
 # 查询服务群活跃用户
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:11:23"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/serviceGroup/groups/queryActiveUsers |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群读写权限 |
+| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群管理权限 |
 
 ### 请求头
 

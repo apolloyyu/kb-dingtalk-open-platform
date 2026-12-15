@@ -32,4 +32,4 @@ permissions: qyapi_robot_sendmsg
 - 调用本接口，批量发送人与机器人会话（人与机器人单聊）中机器人消息。适用于需要向多个用户（最多20个）批量发送机器人消息的场景，如企业通知、系统告警推送等场景。
 
 source_url: https://open.dingtalk.com/document/development/chatbots-send-one-on-one-chat-messages-in-batches
-updated_at: 2026-07-14 09:29:36
+updated_at: 2026-12-15 10:56:19

@@ -32,4 +32,4 @@ permissions: Pedia.Words.Read
 - 当前每页需要展示的数量，最大20。
 
 source_url: https://open.dingtalk.com/document/development/entry-search
-updated_at: 2026-06-04 19:10:44
+updated_at: 2026-12-15 10:56:41

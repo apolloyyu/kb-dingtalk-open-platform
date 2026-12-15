@@ -33,4 +33,4 @@ permissions: qyapi_microapp_manage
 - 删除的可使用角色列表，最大长度100。可通过获取角色列表接口获取id参数值。
 
 source_url: https://open.dingtalk.com/document/development/update-the-visible-range-of-micro-applications
-updated_at: 2026-07-14 09:22:23
+updated_at: 2026-12-15 10:56:36

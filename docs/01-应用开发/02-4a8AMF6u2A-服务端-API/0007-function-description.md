@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "API 调用指南 > 授权套件 > 概述"
 doc_id: "nrxHKmh83i"
-updated_at: "2026-07-02 10:35:05"
+updated_at: "2026-12-15 10:55:53"
 ---
 
 > Source: https://open.dingtalk.com/document/development/function-description
 > Path: 应用开发 / 服务端 API / API 调用指南 > 授权套件 > 概述
-> Updated: 2026-07-02 10:35:05
+> Updated: 2026-12-15 10:55:53
 
 # 概述
 
@@ -58,7 +58,9 @@ updated_at: "2026-07-02 10:35:05"
 
 ![非管理员](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/2111968761/p582166.gif)
 
-选定后，该管理员会收到一条消息卡片通知，提示其进行授权审批，样例如下：![iShot_2023-04-27_10..png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5079592871/p638726.png)
+选定后，该管理员会收到一条消息卡片通知，提示其进行授权审批，样例如下：
+
+![iShot_2023-04-27_10..png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5079592871/p638726.png)
 
 ## **第三方个人应用使用场景**
 

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "钉钉应用 > 版本管理 > 回滚企业内部小程序版本"
 doc_id: "O5PR7dz4rL"
-updated_at: "2026-06-03 11:47:36"
+updated_at: "2026-12-15 10:56:36"
 ---
 
 > Source: https://open.dingtalk.com/document/development/rollback-of-enterprise-internal-applet-version
 > Path: 应用开发 / 服务端 API / 钉钉应用 > 版本管理 > 回滚企业内部小程序版本
-> Updated: 2026-06-03 11:47:36
+> Updated: 2026-12-15 10:56:36
 
 # 回滚企业内部小程序版本
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-03 11:47:36"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/microApp/innerMiniApps/{agentId}/versions/rollback |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-qyapi\_microapp\_manage-管理微应用的权限 |
+| 权限要求 | permission-qyapi\_microapp\_manage-微应用管理权限 |
 
 ### 请求头
 

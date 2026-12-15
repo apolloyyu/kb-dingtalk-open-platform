@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "项目管理 > 任务 > 项目任务 > 搜索任务工作流状态"
 doc_id: "oUJsLLP2uK"
-updated_at: "2026-10-19 09:12:13"
+updated_at: "2026-12-15 10:57:14"
 ---
 
 > Source: https://open.dingtalk.com/document/development/search-task-workflow-status
 > Path: 应用开发 / 服务端 API / 项目管理 > 任务 > 项目任务 > 搜索任务工作流状态
-> Updated: 2026-10-19 09:12:13
+> Updated: 2026-12-15 10:57:14
 
 # 搜索任务工作流状态
 
@@ -25,7 +25,7 @@ updated_at: "2026-10-19 09:12:13"
 | HTTP URL | https://api.dingtalk.com/v1.0/project/users/{userId}/projects/{projectId}/taskflowStatuses/search |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-Project.Task.Read.All-项目应用项目读权限 |
+| 权限要求 | permission-Project.Task.Read.All-项目应用任务读权限 |
 
 ### 请求头
 

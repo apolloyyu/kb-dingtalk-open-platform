@@ -28,4 +28,4 @@ permissions: qyapi_ali_business_trip
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/business-travel-train-ticket-settlement-bookkeeping-query-interface
-updated_at: 2026-06-03 15:45:28
+updated_at: 2026-12-15 10:56:52

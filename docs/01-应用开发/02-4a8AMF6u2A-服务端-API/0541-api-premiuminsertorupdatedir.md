@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 高级版专享接口 > 自有 OA 审批 > 业务分组 > 创建或更新业务分组"
 doc_id: "LZsX7Q2LoD"
-updated_at: "2026-06-03 10:12:58"
+updated_at: "2026-12-15 10:56:11"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-premiuminsertorupdatedir
 > Path: 应用开发 / 服务端 API / OA 审批 > 高级版专享接口 > 自有 OA 审批 > 业务分组 > 创建或更新业务分组
-> Updated: 2026-06-03 10:12:58
+> Updated: 2026-12-15 10:56:11
 
 # 创建或更新业务分组
 
@@ -29,14 +29,12 @@ updated_at: "2026-06-03 10:12:58"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/premium/processCentres/directories |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限 |
+| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限（OA高级版专享） |
 
 ### 请求头
 

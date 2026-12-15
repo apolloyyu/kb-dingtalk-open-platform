@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > 阿里商旅 > 出差申请 > 回传第三方超标审批结果"
 doc_id: "XHJlaFVhmJ"
-updated_at: "2026-06-04 19:10:46"
+updated_at: "2026-12-15 10:56:47"
 ---
 
 > Source: https://open.dingtalk.com/document/development/dingtalk-oapi-alitrip-btrip-exceedapply-sync
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > 阿里商旅 > 出差申请 > 回传第三方超标审批结果
-> Updated: 2026-06-04 19:10:46
+> Updated: 2026-12-15 10:56:47
 
 # 回传第三方超标审批结果
 
-通过此接口回传第三方商旅系统中的超标审批结果至阿里商旅与钉钉平台，实现审批状态的同步。
-
-## 接口调用说明
-
-第三方超标审批单推送到企业后，企业审批结束，将审批结果回传给阿里商旅。
+通过此接口回传第三方商旅系统中的超标审批结果至阿里商旅与钉钉平台，实现审批状态的同步。第三方超标审批单推送到企业后，企业审批结束，将审批结果回传给阿里商旅。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/alitrip/exceedapply/sync |
 | HTTP Method | POST |
-| 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_ali\_business\_trip-阿里商旅专用权限点 |
+| 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
+| 权限要求 | permission-qyapi\_ali\_business\_trip-阿里商旅专用权限 |
 
 ### 请求头
 

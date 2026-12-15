@@ -7,16 +7,16 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 高级版专享接口 > 官方 OA 审批 > 审批任务 > 管理员批量转交指定员工的待处理任务"
 doc_id: "n3gGcuXyTV"
-updated_at: "2026-06-03 10:12:57"
+updated_at: "2026-12-15 10:56:10"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-premiumredirecttasksbymanager
 > Path: 应用开发 / 服务端 API / OA 审批 > 高级版专享接口 > 官方 OA 审批 > 审批任务 > 管理员批量转交指定员工的待处理任务
-> Updated: 2026-06-03 10:12:57
+> Updated: 2026-12-15 10:56:10
 
 # 管理员批量转交指定员工的待处理任务
 
-调用本接口可以由管理员批量将审批任务转交给组织内其他人员。
+调用本接口，可以由管理员批量将审批任务转交给组织内其他人员。
 
 ## **接口调用说明**
 
@@ -24,14 +24,12 @@ updated_at: "2026-06-03 10:12:57"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/premium/tasks/batchRedirect |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限 |
+| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限（OA高级版专享） |
 
 ### 请求头
 

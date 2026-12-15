@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "日程 > 日历 > 查询日历"
 doc_id: "G6AvqKZXRK"
-updated_at: "2026-06-02 09:25:08"
+updated_at: "2026-12-15 10:56:03"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-a-calendar
 > Path: 应用开发 / 服务端 API / 日程 > 日历 > 查询日历
-> Updated: 2026-06-02 09:25:08
+> Updated: 2026-12-15 10:56:03
 
 # 查询日历
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-02 09:25:08"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/calendar/users/{userId}/calendars |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用　appType-第三方个人应用 |
-| 权限要求 | permission-Calendar.Event.Read-日历应用中日历读权限 |
+| 权限要求 | permission-Calendar.Event.Read-日历应用中日程读权限 |
 
 ### 请求头
 

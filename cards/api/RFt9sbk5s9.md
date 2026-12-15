@@ -29,4 +29,4 @@ permissions: qyapi_robot_sendmsg
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/download-the-file-content-of-the-robot-receiving-message
-updated_at: 2026-06-05 13:41:57
+updated_at: 2026-12-15 10:56:23

@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > e签宝 2.0 > 用户 > 查询企业是否实名认证"
 doc_id: "6THV76J8WN"
-updated_at: "2026-06-04 19:11:07"
+updated_at: "2026-12-15 10:56:54"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-enterprise-information
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > e签宝 2.0 > 用户 > 查询企业是否实名认证
-> Updated: 2026-06-04 19:11:07
+> Updated: 2026-12-15 10:56:54
 
 # 查询企业是否实名认证
 
-调用本接口查询企业是否已在e签宝完成实名认证。已实名则会返回实名企业名称，未实名则可在应用内提醒用户进行实名。
-
-## 接口调用说明
-
-企业完成实名认证后才会生成印章，可在应用内展示给用户关联的e签宝企业名称。
+调用本接口查询企业是否已在e签宝完成实名认证。已实名则会返回实名企业名称，未实名则可在应用内提醒用户进行实名。企业完成实名认证后才会生成印章，可在应用内展示给用户关联的e签宝企业名称。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/esign/corps/infos |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-Esign.Common.ReadWrite-E签宝数据管理权限 |
+| 权限要求 | permission-Esign.Common.ReadWrite-e签宝数据管理权限 |
 
 ### 请求头
 

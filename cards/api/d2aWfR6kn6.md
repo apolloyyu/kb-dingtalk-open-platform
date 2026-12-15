@@ -29,4 +29,4 @@ permissions: qyapi_project
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/obtain-dingtalk-teambition-user-id-based-on-userid
-updated_at: 2026-10-19 09:12:37
+updated_at: 2026-12-15 10:57:15

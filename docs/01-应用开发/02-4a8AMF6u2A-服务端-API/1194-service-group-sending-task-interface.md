@@ -7,27 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 服务群 > 群发任务"
 doc_id: "wX4Rd0AFnr"
-updated_at: "2026-07-15 17:02:08"
+updated_at: "2026-12-15 10:57:04"
 ---
 
 > Source: https://open.dingtalk.com/document/development/service-group-sending-task-interface
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 服务群 > 群发任务
-> Updated: 2026-07-15 17:02:08
+> Updated: 2026-12-15 10:57:04
 
 # 群发任务
 
-调用本接口新增群发任务，实现效果与下图类似：
+调用本接口，新增群发任务。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/serviceGroup/messages/tasks/send |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-ServiceGroup.Message.Send-场景服务群发送消息权限 |
+| 权限要求 | permission-ServiceGroup.Message.Send-场景服务群发消息权限 |
 
 ### 请求头
 

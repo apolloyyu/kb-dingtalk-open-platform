@@ -31,4 +31,4 @@ permissions: qyapi_hrm_manager
 - 需要修改的选项值列表，最大值20。 - 如果modifyType值为**OPTIONS_ADD**，该参数值为自定义值。 - 如果modifyType值为**OPTIONS_DELETE**，该参数值可调用获取员工花名册字段信息接口获取label参数值。
 
 source_url: https://open.dingtalk.com/document/development/intelligent-personnel-roster-field-option-modification
-updated_at: 2026-06-04 19:10:24
+updated_at: 2026-12-15 10:56:38

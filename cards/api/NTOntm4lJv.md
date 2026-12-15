@@ -31,4 +31,4 @@ permissions: Contact.CooperateCorp.Write
 - 设置可见性类型，取值： - **0**：在上下游组织通讯录隐藏伙伴组织，即其它伙伴组织都看不到，额外设置的分支和部门可以看到。 - **1**：仅可见伙伴组织自己，即只能看到自己企业加入的成员，额外设置分支和部门可以被看到。
 
 source_url: https://open.dingtalk.com/document/development/set-the-visible-range-of-the-branch-in-the-group-1
-updated_at: 2026-11-30 14:43:13
+updated_at: 2026-12-15 10:55:59

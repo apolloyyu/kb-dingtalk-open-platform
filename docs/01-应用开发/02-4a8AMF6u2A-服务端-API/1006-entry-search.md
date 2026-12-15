@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "企业文化 > 企业百科 > 分页获取企业词条信息"
 doc_id: "BNlhFh2wJg"
-updated_at: "2026-06-04 19:10:44"
+updated_at: "2026-12-15 10:56:41"
 ---
 
 > Source: https://open.dingtalk.com/document/development/entry-search
 > Path: 应用开发 / 服务端 API / 企业文化 > 企业百科 > 分页获取企业词条信息
-> Updated: 2026-06-04 19:10:44
+> Updated: 2026-12-15 10:56:41
 
 # 分页获取企业词条信息
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:10:44"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/pedia/words/search |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Pedia.Words.Read-企业百科词条读权限 |
+| 权限要求 | permission-Pedia.Words.Read-企业百科读权限 |
 
 ### 请求头
 

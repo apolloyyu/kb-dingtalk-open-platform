@@ -28,4 +28,4 @@ permissions: Custom.Ding.Face.State
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/query-face-entry-status
-updated_at: 2026-06-02 19:19:56
+updated_at: 2026-12-15 10:56:31

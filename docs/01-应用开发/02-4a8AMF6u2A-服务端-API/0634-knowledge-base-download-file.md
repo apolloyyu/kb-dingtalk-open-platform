@@ -7,18 +7,22 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 知识库 > 知识库目录树管理 > 知识库下载文件"
 doc_id: "hBAt8HEEsv"
-updated_at: "2026-06-03 09:48:34"
+updated_at: "2026-12-15 10:56:18"
 ---
 
 > Source: https://open.dingtalk.com/document/development/knowledge-base-download-file
 > Path: 应用开发 / 服务端 API / 文档/文件 > 知识库 > 知识库目录树管理 > 知识库下载文件
-> Updated: 2026-06-03 09:48:34
+> Updated: 2026-12-15 10:56:18
 
 # 知识库下载文件
 
 调用本接口，获取知识库中文件的下载信息。
 
 ## **接口调用说明**
+
+> **[!NOTE]**
+>
+> 该接口只能下载知识库中的文件，不能下载文档。
 
 获取下载信息，请参考以下步骤：
 
@@ -72,9 +76,7 @@ public static void main(String[] args) {
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/storage/spaces/{spaceId}/dentries/{dentryId}/downloadInfos/query |
 | HTTP Method | POST |

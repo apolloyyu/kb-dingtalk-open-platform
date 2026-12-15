@@ -6,7 +6,7 @@ archived: false
 method: POST
 endpoint: https://api.dingtalk.com/v2.0/doc/spaces/{spaceId}/pin
 api_version: v2-new
-app_types: 第三方企业应用
+app_types: 企业内部应用, 第三方企业应用
 permissions: Document.Workspace.Write
 
 ## Request headers
@@ -28,4 +28,4 @@ permissions: Document.Workspace.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-pinspace
-updated_at: 2026-11-27 18:14:07
+updated_at: 2026-12-15 10:56:17

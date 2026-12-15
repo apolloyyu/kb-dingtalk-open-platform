@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取签署人签署地址"
 doc_id: "DVpTKRPC4Y"
-updated_at: "2026-11-27 18:14:24"
+updated_at: "2026-12-15 10:57:00"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-signatory-address
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > e签宝 2.0 > 签署流程 > 获取签署人签署地址
-> Updated: 2026-11-27 18:14:24
+> Updated: 2026-12-15 10:57:00
 
 # 获取签署人签署地址
 
@@ -25,7 +25,7 @@ updated_at: "2026-11-27 18:14:24"
 | HTTP URL | https://api.dingtalk.com/v2.0/esign/process/executeUrls |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-Esign.Common.ReadWrite-E签宝数据管理权限 |
+| 权限要求 | permission-Esign.Common.ReadWrite-e签宝数据管理权限 |
 
 ### 请求头
 

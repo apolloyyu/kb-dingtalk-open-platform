@@ -44,4 +44,4 @@ permissions: OfficialAccount.Message.Send
 - - 每位粉丝用户一天内最多允许收到三条来自同一服务窗的消息（包括服务窗后台群发、批量接口及单发接口）。
 
 source_url: https://open.dingtalk.com/document/development/batch-sending-of-service-window-messages
-updated_at: 2026-06-04 19:12:00
+updated_at: 2026-12-15 10:57:16

@@ -30,4 +30,4 @@ permissions: qyapi_robot_sendmsg
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/enterprise-chatbot-withdraws-internal-group-messages
-updated_at: 2026-06-05 13:49:05
+updated_at: 2026-12-15 10:56:26

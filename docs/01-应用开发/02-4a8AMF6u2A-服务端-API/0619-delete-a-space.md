@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 云盘（原钉盘） > 删除空间"
 doc_id: "V9Z8TrRdcV"
-updated_at: "2026-06-04 19:09:26"
+updated_at: "2026-12-15 10:56:16"
 ---
 
 > Source: https://open.dingtalk.com/document/development/delete-a-space
 > Path: 应用开发 / 服务端 API / 文档/文件 > 云盘（原钉盘） > 删除空间
-> Updated: 2026-06-04 19:09:26
+> Updated: 2026-12-15 10:56:16
 
 # 删除空间
 
-调用本接口删除企业共享空间。
-
-## 接口调用说明
-
-本接口不支持删除全员文件夹。
+调用本接口，删除企业共享空间，本接口不支持删除全员文件夹。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/drive/spaces/{spaceId} |
 | HTTP Method | DELETE |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Drive.Space.Write-钉盘应用盘空间写权限 |
+| 权限要求 | permission-Drive.Space.Write-钉盘应用中盘空间写权限 |
 
 ### 请求头
 

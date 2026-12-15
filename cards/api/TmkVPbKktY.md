@@ -16,10 +16,10 @@ permissions: Yida.Attachment.Read
 - appType (String, required): 应用编码，可在宜搭的应用设置中获取，如下图所示： image
 
 ## Query params
-- systemToken (String, required): 应用密钥，可在宜搭的应用设置中获取，如下图所示： image
+- systemToken (String, required): 应用密钥，在应用数据中获取。 image
 - userId (String, required): 用户的userid，可调用获取部门用户userid列表接口获取。
 - fileUrl (String, required): 宜搭附件地址。
-- optional: language(String), timeout(Long)
+- optional: language(String), timeout(Long), env(String)
 
 ## Body
 - none
@@ -31,4 +31,4 @@ permissions: Yida.Attachment.Read
 - 临时地址失效时间，单位毫秒。 例如：60000表示有效期一分钟。 - 最大值: 86400000 , 即24小时。 - 不填则默认60000，即1分钟 - 填0或者负数无效。
 
 source_url: https://open.dingtalk.com/document/development/obtain-the-temporary-free-access-address-of-yixian-accessories
-updated_at: 2026-06-02 11:32:15
+updated_at: 2026-12-15 10:56:04

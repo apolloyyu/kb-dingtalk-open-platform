@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > 阿里商旅 > 市内用车申请 > 审批市内用车申请单"
 doc_id: "zYuWEesjM9"
-updated_at: "2026-06-04 19:10:48"
+updated_at: "2026-12-15 10:56:50"
 ---
 
 > Source: https://open.dingtalk.com/document/development/approval-of-third-party-city-car-application-form
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > 阿里商旅 > 市内用车申请 > 审批市内用车申请单
-> Updated: 2026-06-04 19:10:48
+> Updated: 2026-12-15 10:56:50
 
 # 审批市内用车申请单
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:10:48"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/alitrip/cityCarApprovals |
 | HTTP Method | PUT |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_ali\_business\_trip\_write-阿里商旅专用写入权限点 |
+| 权限要求 | permission-qyapi\_ali\_business\_trip\_write-阿里商旅专用写权限 |
 
 ### 请求头
 

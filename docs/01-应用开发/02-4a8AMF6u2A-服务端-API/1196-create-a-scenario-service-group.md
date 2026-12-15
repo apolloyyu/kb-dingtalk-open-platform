@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 服务群 > 创建场景服务群"
 doc_id: "UdNVgTsFMk"
-updated_at: "2026-06-04 19:11:22"
+updated_at: "2026-12-15 10:57:06"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-a-scenario-service-group
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 服务群 > 创建场景服务群
-> Updated: 2026-06-04 19:11:22
+> Updated: 2026-12-15 10:57:06
 
 # 创建场景服务群
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:11:22"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/serviceGroup/groups |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群读写权限 |
+| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群管理权限 |
 
 ### 请求头
 

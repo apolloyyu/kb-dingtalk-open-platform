@@ -12,10 +12,10 @@
     "maintenance": "ops/INGEST.md"
   },
   "snapshot": {
-    "crawl_time": "2026-12-15T07:05:21+08:00",
+    "crawl_time": "2026-12-16T07:06:16+08:00",
     "documents": 3712,
-    "applied_at": "2026-12-15",
-    "diff_report": "ops/changes/2026-12-15-dingtalk-open-platform-docs-20261215-0701.md"
+    "applied_at": "2026-12-16",
+    "diff_report": "ops/changes/2026-12-16-dingtalk-open-platform-docs-20261216-0702.md"
   },
   "layers": {
     "raw": [

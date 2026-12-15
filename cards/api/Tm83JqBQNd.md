@@ -37,4 +37,4 @@ permissions: Carbon.Common.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/write-in-the-detailed-information-of-daily-user-carbon-data
-updated_at: 2026-06-03 09:34:07
+updated_at: 2026-12-15 10:57:17

@@ -31,4 +31,4 @@ permissions: qyapi_microapp_manage
 - 服务器出口IP白名单列表，最大值50。
 
 source_url: https://open.dingtalk.com/document/development/create-an-h5-application-for-your-enterprise
-updated_at: 2026-06-03 11:44:57
+updated_at: 2026-12-15 10:56:33

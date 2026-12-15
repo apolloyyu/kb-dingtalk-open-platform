@@ -29,4 +29,4 @@ permissions: Esign.Common.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/get-enterprise-console-address
-updated_at: 2026-06-04 19:11:08
+updated_at: 2026-12-15 10:56:55

@@ -32,4 +32,4 @@ permissions: qyapi_ali_business_trip_write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/approval-of-third-party-city-car-application-form
-updated_at: 2026-06-04 19:10:48
+updated_at: 2026-12-15 10:56:50

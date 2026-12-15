@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "更多开放 > 服务窗 > 发送服务窗单人消息"
 doc_id: "nRzXacXnOA"
-updated_at: "2026-06-04 19:12:01"
+updated_at: "2026-12-15 10:57:17"
 ---
 
 > Source: https://open.dingtalk.com/document/development/sends-a-single-message-from-the-service-window
 > Path: 应用开发 / 服务端 API / 更多开放 > 服务窗 > 发送服务窗单人消息
-> Updated: 2026-06-04 19:12:01
+> Updated: 2026-12-15 10:57:17
 
 # 发送服务窗单人消息
 
@@ -28,14 +28,12 @@ updated_at: "2026-06-04 19:12:01"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/crm/officialAccounts/oToMessages/send |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-OfficialAccount.Message.Send-服务窗发送消息权限 |
+| 权限要求 | permission-OfficialAccount.Message.Send-服务窗发消息权限 |
 
 ### 请求头
 

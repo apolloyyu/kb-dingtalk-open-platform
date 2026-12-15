@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "智能填表 > 获取用户创建的填表模板列表"
 doc_id: "F6MybUWUYe"
-updated_at: "2026-06-04 19:10:37"
+updated_at: "2026-12-15 10:56:39"
 ---
 
 > Source: https://open.dingtalk.com/document/development/new-obtains-the-template-that-a-user-creates
 > Path: 应用开发 / 服务端 API / 智能填表 > 获取用户创建的填表模板列表
-> Updated: 2026-06-04 19:10:37
+> Updated: 2026-12-15 10:56:39
 
 # 获取用户创建的填表模板列表
 
-用于获取用户创建的填表模板列表。
-
-## 接口调用说明
-
-目前智能填表目前仅支持查询旧版界面创建的表单数据，新版界面创建的表单无法查询。
+调用本接口，获取用户创建的填表模板列表。目前智能填表目前仅支持查询旧版界面创建的表单数据，新版界面创建的表单无法查询。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/swform/users/forms |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_swapp\_collection\_read-智能填表数据读取权限 |
+| 权限要求 | permission-qyapi\_swapp\_collection\_read-智能填表数据读权限 |
 
 ### 请求头
 

@@ -30,4 +30,4 @@ permissions: qyapi_customer_service_ticket_read
 - 查询单页查询的最大条目数，最大值为100。
 
 source_url: https://open.dingtalk.com/document/development/intelligent-customer-service-query-action-records
-updated_at: 2026-06-04 19:10:46
+updated_at: 2026-12-15 10:56:43

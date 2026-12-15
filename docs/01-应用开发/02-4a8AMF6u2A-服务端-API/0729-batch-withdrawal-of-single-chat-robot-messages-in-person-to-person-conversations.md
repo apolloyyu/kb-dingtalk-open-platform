@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 机器人 > 消息撤回 > 批量撤回人与人会话中机器人消息"
 doc_id: "4sQMa1PPDS"
-updated_at: "2026-06-05 13:49:04"
+updated_at: "2026-12-15 10:56:26"
 ---
 
 > Source: https://open.dingtalk.com/document/development/batch-withdrawal-of-single-chat-robot-messages-in-person-to-person-conversations
 > Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 消息撤回 > 批量撤回人与人会话中机器人消息
-> Updated: 2026-06-05 13:49:04
+> Updated: 2026-12-15 10:56:26
 
 # 批量撤回人与人会话中机器人消息
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-05 13:49:04"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/robot/privateChatMessages/batchRecall |
 | HTTP Method | POST |
-| 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_robot\_sendmsg-企业内机器人发送消息权限 |
+| 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
+| 权限要求 | permission-qyapi\_robot\_sendmsg-企业内机器人发消息权限 |
 
 ### 请求头
 

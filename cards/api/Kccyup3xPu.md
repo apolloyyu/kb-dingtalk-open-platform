@@ -29,4 +29,4 @@ permissions: Premium.Workflow.ReadWrite.All
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-premiumgetfieldmodifiedhistory
-updated_at: 2026-06-03 10:12:48
+updated_at: 2026-12-15 10:56:07

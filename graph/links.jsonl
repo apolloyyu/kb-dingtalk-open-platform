@@ -3143,7 +3143,7 @@
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0552-obtain-details-of-a-single-data-form-instance.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0013-server-api-error-codes-1.md", "text": "全局错误码", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0552-obtain-details-of-a-single-data-form-instance.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md", "text": "获取企业内部应用的accessToken", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0552-obtain-details-of-a-single-data-form-instance.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0477-workflow-overview.md", "text": "OA审批概述-名词解释", "n": 1}
-{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0553-common-questions-about-official-oa-approval.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0482-new-version-of-attachment-approval-process.md", "text": "审批附件的操作流程", "n": 2}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0553-common-questions-about-official-oa-approval.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0482-new-version-of-attachment-approval-process.md", "text": "OA审批流接入：附件审批的下载与预览", "n": 2}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0553-common-questions-about-official-oa-approval.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0493-obtain-the-form-schema.md", "text": "获取表单 schema", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0553-common-questions-about-official-oa-approval.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0498-create-an-approval-instance.md", "text": "发起审批实例", "n": 2}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0553-common-questions-about-official-oa-approval.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0503-obtains-the-information-about-approval-nail-disk.md", "text": "获取审批钉盘空间信息", "n": 1}

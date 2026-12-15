@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 上下游组织（原合作空间） > 设置伙伴组织在上下游组织内的可见范围"
 doc_id: "NTOntm4lJv"
-updated_at: "2026-11-30 14:43:13"
+updated_at: "2026-12-15 10:55:59"
 ---
 
 > Source: https://open.dingtalk.com/document/development/set-the-visible-range-of-the-branch-in-the-group-1
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 上下游组织（原合作空间） > 设置伙伴组织在上下游组织内的可见范围
-> Updated: 2026-11-30 14:43:13
+> Updated: 2026-12-15 10:55:59
 
 # 设置伙伴组织在上下游组织内的可见范围
 
@@ -20,14 +20,12 @@ updated_at: "2026-11-30 14:43:13"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/cooperateCorps/branchVisibleSettings |
 | HTTP Method | PUT |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Contact.CooperateCorp.Write-通讯录合作空间写权限 |
+| 权限要求 | permission-Contact.CooperateCorp.Write-通讯录上下游组织写权限 |
 
 ### 请求头
 

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "钉钉应用 > 应用管理 > 创建企业内部应用"
 doc_id: "OPYhzodKBE"
-updated_at: "2026-06-03 11:44:57"
+updated_at: "2026-12-15 10:56:33"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-an-h5-application-for-your-enterprise
 > Path: 应用开发 / 服务端 API / 钉钉应用 > 应用管理 > 创建企业内部应用
-> Updated: 2026-06-03 11:44:57
+> Updated: 2026-12-15 10:56:33
 
 # 创建企业内部应用
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-03 11:44:57"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/microApp/apps |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-qyapi\_microapp\_manage-管理微应用的权限 |
+| 权限要求 | permission-qyapi\_microapp\_manage-微应用管理权限 |
 
 ### 请求头
 
@@ -43,7 +41,7 @@ updated_at: "2026-06-03 11:44:57"
 | name | String | 是 | 应用名称。 |
 | desc | String | 是 | 应用描述。 |
 | icon | String | 否 | 应用图标media，调用[上传媒体文件](0644-upload-media-files.md)接口获取media\_id参数值。 |
-| homepageLink | String | 否 | 应用首页地址。  **[!NOTE]**     - 当`developType`=0，即创建企业内部H5微应用，该参数必传。 - 当`developType`=1，即创建企业内部小程序，该参数无需透传。 |
+| homepageLink | String | 否 | 应用首页地址。       - 当`developType`=0，即创建企业内部H5微应用，该参数必传。 - 当`developType`=1，即创建企业内部小程序，该参数无需透传。 |
 | pcHomepageLink | String | 否 | 应用PC端地址。 |
 | ompLink | String | 否 | 应用管理后台地址。 |
 | ipWhiteList | Array of String | 否 | 服务器出口IP白名单列表，最大值50。 |

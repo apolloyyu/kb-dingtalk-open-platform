@@ -30,4 +30,4 @@ permissions: qyapi_addresslist_search
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/address-book-search-department-id
-updated_at: 2026-06-01 16:07:06
+updated_at: 2026-12-15 10:55:55

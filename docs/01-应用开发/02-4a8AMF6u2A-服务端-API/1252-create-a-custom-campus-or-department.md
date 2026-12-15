@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 新教育 > 家校通讯录2.0 > 创建自定义校区或部门"
 doc_id: "TullpvkW0n"
-updated_at: "2026-06-04 19:11:29"
+updated_at: "2026-12-15 10:57:11"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-a-custom-campus-or-department
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 新教育 > 家校通讯录2.0 > 创建自定义校区或部门
-> Updated: 2026-06-04 19:11:29
+> Updated: 2026-12-15 10:57:11
 
 # 创建自定义校区或部门
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:11:29"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/edu/customDepts |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_edu\_safe-教育行业扩展通讯录写权限 |
+| 权限要求 | permission-qyapi\_edu\_safe-钉钉教育家校通讯录写权限 |
 
 ### 请求头
 

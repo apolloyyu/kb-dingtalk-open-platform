@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 考勤机管理 > 变更智能考勤机员工"
 doc_id: "lgUVvNL13m"
-updated_at: "2026-06-01 16:50:45"
+updated_at: "2026-12-15 10:56:00"
 ---
 
 > Source: https://open.dingtalk.com/document/development/change-intelligent-attendance-machine-staff
 > Path: 应用开发 / 服务端 API / 考勤 > 考勤机管理 > 变更智能考勤机员工
-> Updated: 2026-06-01 16:50:45
+> Updated: 2026-12-15 10:56:00
 
 # 变更智能考勤机员工
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-01 16:50:45"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/smartDevice/atmachines/users |
 | HTTP Method | PUT |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_dingtalk\_attendance\_manage-钉钉考勤机人员管理 |
+| 权限要求 | permission-qyapi\_dingtalk\_attendance\_manage-钉钉考勤机人员管理权限 |
 
 ### 请求头
 

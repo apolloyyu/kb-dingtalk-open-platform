@@ -7,27 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > e签宝 2.0 > 文件 > 获取文件详情"
 doc_id: "Vi47eNWF8K"
-updated_at: "2026-06-23 18:15:59"
+updated_at: "2026-12-15 10:56:58"
 ---
 
 > Source: https://open.dingtalk.com/document/development/gets-the-file-details
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > e签宝 2.0 > 文件 > 获取文件详情
-> Updated: 2026-06-23 18:15:59
+> Updated: 2026-12-15 10:56:58
 
 # 获取文件详情
 
-调用本接口查询文件详情，包括文件名称、大小、下载地址等。
+调用本接口，查询文件详情，包括文件名称、大小、下载地址等。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/esign/files/{fileId} |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-Esign.Common.ReadWrite-E签宝数据管理权限 |
+| 权限要求 | permission-Esign.Common.ReadWrite-e签宝数据管理权限 |
 
 ### 请求头
 

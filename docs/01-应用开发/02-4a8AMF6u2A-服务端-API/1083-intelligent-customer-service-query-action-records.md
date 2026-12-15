@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > 智能客服 > 查询动作记录"
 doc_id: "ht7UchEAba"
-updated_at: "2026-06-04 19:10:46"
+updated_at: "2026-12-15 10:56:43"
 ---
 
 > Source: https://open.dingtalk.com/document/development/intelligent-customer-service-query-action-records
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > 智能客服 > 查询动作记录
-> Updated: 2026-06-04 19:10:46
+> Updated: 2026-12-15 10:56:43
 
 # 查询动作记录
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-04 19:10:46"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/customerService/tickets/{ticketId}/actions |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_customer\_service\_ticket\_read-客服行业的工单读接口权限 |
+| 权限要求 | permission-qyapi\_customer\_service\_ticket\_read-客服行业的工单读权限 |
 
 ### 请求头
 

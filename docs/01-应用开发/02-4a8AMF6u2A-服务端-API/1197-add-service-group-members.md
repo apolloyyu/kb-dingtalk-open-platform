@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 行业开放 > 服务群 > 添加服务群成员"
 doc_id: "kx2sMzdKPC"
-updated_at: "2026-06-03 09:11:04"
+updated_at: "2026-12-15 10:57:06"
 ---
 
 > Source: https://open.dingtalk.com/document/development/add-service-group-members
 > Path: 应用开发 / 服务端 API / 行业与生态 > 行业开放 > 服务群 > 添加服务群成员
-> Updated: 2026-06-03 09:11:04
+> Updated: 2026-12-15 10:57:06
 
 # 添加服务群成员
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-03 09:11:04"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/serviceGroup/groups/members |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群读写权限 |
+| 权限要求 | permission-ServiceGroup.Group.ReadWrite-场景服务群管理权限 |
 
 ### 请求头
 
@@ -41,7 +39,7 @@ updated_at: "2026-06-03 09:11:04"
 | --- | --- | --- | --- |
 | openTeamId | String | 是 | 开放团队ID。如下图所示，查看**ID信息**内的**团队ID**值。 |
 | openConversationId | String | 是 | 服务群openConversionId，可调用[创建场景服务群](1196-create-a-scenario-service-group.md)接口获取openConversationId参数值。 |
-| userIds | Array of String | 是 | 待添加员工在钉钉组织内的的userId列表，最大值100。  **[!NOTE]**    请确保userId值的正确性，如果userId值不正确，该接口不会报错，添加时会自动忽略该成员。 |
+| userIds | Array of String | 是 | 待添加员工在钉钉组织内的的userId列表，最大值100。      请确保userId值的正确性，如果userId值不正确，该接口不会报错，添加时会自动忽略该成员。 |
 
 ### 请求示例
 

@@ -7,31 +7,25 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > e签宝 2.0 > 用户 > 查询个人是否实名认证"
 doc_id: "txKPk8z8US"
-updated_at: "2026-06-04 19:11:09"
+updated_at: "2026-12-15 10:56:55"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-personal-information
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > e签宝 2.0 > 用户 > 查询个人是否实名认证
-> Updated: 2026-06-04 19:11:09
+> Updated: 2026-12-15 10:56:55
 
 # 查询个人是否实名认证
 
-调用本接口查询当前用户是否已在e签宝完成实名认证。已实名则会返回个人实名名称，未实名则可在应用内提醒用户进行实名。
-
-## 接口调用说明
-
-完成实名认证后才能使用签署，ISV可根据需要在应用内展示给用户实名状态。
+调用本接口查询当前用户是否已在e签宝完成实名认证。已实名则会返回个人实名名称，未实名则可在应用内提醒用户进行实名。完成实名认证后才能使用签署，ISV可根据需要在应用内展示给用户实名状态。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v2.0/esign/users/{userId} |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-Esign.Common.ReadWrite-E签宝数据管理权限 |
+| 权限要求 | permission-Esign.Common.ReadWrite-e签宝数据管理权限 |
 
 ### 请求头
 

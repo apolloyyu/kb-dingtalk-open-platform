@@ -29,4 +29,4 @@ permissions: qyapi_ali_business_trip
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/query-the-application-form-for-third-party-vehicles-in-the-city
-updated_at: 2026-06-02 19:54:25
+updated_at: 2026-12-15 10:56:51

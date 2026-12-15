@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 常见问题"
 doc_id: "1dPbE5wApv"
-updated_at: "2026-12-04 09:40:26"
+updated_at: "2026-12-15 10:56:27"
 ---
 
 > Source: https://open.dingtalk.com/document/development/faq-robot
 > Path: 应用开发 / 服务端 API / 即时通信 > 常见问题
-> Updated: 2026-12-04 09:40:26
+> Updated: 2026-12-15 10:56:27
 
 # 常见问题
 
@@ -109,6 +109,25 @@ updated_at: "2026-12-04 09:40:26"
   示例：`dingtalk://dingtalkclient/page/link?url=http%3A%2F%2Fwww.dingtalk.com&pc_slide=true`
 
   **参数说明：**传参URL必须urlEncode(编码处理)，pc\_slide如果为true表示在PC客户端侧边栏打开, false或者不传表示用浏览器打开。
+- **调用**`/message/corpconversation/asyncsend_v2`**接口，报错：**`dept_id_list must null and to_all_user must false and user_id_list must less than 5`
+
+  答：这个错误来自发送工作通知接口，含义是 `dept_id_list`、`to_all_user`、`userid_list` 三个参数的组合不合法。该接口要求接收人参数满足以下互斥规则：
+
+  - `to_all_user=true` 时，`userid_list` 和 `dept_id_list` 必须为空（即发送给全员，不能再指定人或部门）。
+  - `to_all_user=false` 时，`userid_list` 和 `dept_id_list` 至少传一个，且不能同时都为空。
+  - 你收到的报错 `user_id_list must less than 5` 说明当前传入的 `userid_list` 长度超过了接口允许的阈值
+
+    **建议方案**：
+  - 若只发给少量用户：设 `to_all_user=false`，`dept_id_list` 置空或不传，`userid_list` 控制在限制以内。
+  - 若按部门发送：设 `to_all_user=false`，`userid_list` 置空或不传，只传 `dept_id_list`。
+  - 若发给全员：设 `to_all_user=true`，`userid_list` 和 `dept_id_list` 均不传或传 null。
+
+  ### 建议方案
+
+  - 若只发给少量用户：设 `to_all_user=false`，`dept_id_list` 置空或不传，`userid_list` 控制在限制以内。
+  - 若按部门发送：设 `to_all_user=false`，`userid_list` 置空或不传，只传 `dept_id_list`。
+  - 若发给全员：设 `to_all_user=true`，`userid_list` 和 `dept_id_list` 均不传或传 null。
+  - 核对实际传入的 `userid_list` 元素个数，确认是否超出限制；如确需超过阈值，请分批调用。
 
 ## **机器人**
 

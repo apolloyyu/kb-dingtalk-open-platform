@@ -32,4 +32,4 @@ permissions: qyapi_customer_service_ticket_write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/intelligent-customer-service-execute-work-order-activities
-updated_at: 2026-06-02 19:50:17
+updated_at: 2026-12-15 10:56:43

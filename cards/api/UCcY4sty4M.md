@@ -30,4 +30,4 @@ permissions: qyapi_microapp_manage
 - - 如果24小时内单击**撤销删除**按钮，应用会恢复正常状态。
 
 source_url: https://open.dingtalk.com/document/development/delete-an-internal-h5-application
-updated_at: 2026-06-04 19:10:03
+updated_at: 2026-12-15 10:56:35

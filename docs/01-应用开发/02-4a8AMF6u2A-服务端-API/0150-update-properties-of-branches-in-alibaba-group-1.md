@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 上下游组织（原合作空间） > 更新伙伴组织在上下游组织内的属性信息"
 doc_id: "XqJTg56oR9"
-updated_at: "2026-06-01 16:31:54"
+updated_at: "2026-12-15 10:55:58"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-properties-of-branches-in-alibaba-group-1
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 上下游组织（原合作空间） > 更新伙伴组织在上下游组织内的属性信息
-> Updated: 2026-06-01 16:31:54
+> Updated: 2026-12-15 10:55:58
 
 # 更新伙伴组织在上下游组织内的属性信息
 
@@ -24,24 +24,24 @@ updated_at: "2026-06-01 16:31:54"
 >
 > 如果更新伙伴组织在通讯录的位置是一级目录，调用本接口的挂载部门参数linkDeptId，需要传-1。
 
-例如，测试组织演示是上下游组织钉钉上下游联盟内的伙伴组织，调用本接口可以更新测试组织演示的别名和在通讯录内的位置，如图。 ![](https://img.alicdn.com/imgextra/i3/O1CN01kAYPkt24zBn8b0ua4_!!6000000007461-2-tps-1192-866.png)
+例如，测试组织演示是上下游组织钉钉上下游联盟内的伙伴组织，调用本接口可以更新测试组织演示的别名和在通讯录内的位置，如图：
+
+![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8533037971/p1117887.png)
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/cooperateCorps/branchAttributes |
 | HTTP Method | PUT |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Contact.CooperateCorp.Write-通讯录合作空间写权限 |
+| 权限要求 | permission-Contact.CooperateCorp.Write-通讯录上下游组织写权限 |
 
 ### 请求头
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。   **[!NOTE]**    调用本接口，需要使用上下游组织的访问凭证，不能使用所属组织的访问凭证。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。       调用本接口，需要使用上下游组织的访问凭证，不能使用所属组织的访问凭证。 |
 
 ### 请求体
 

@@ -29,4 +29,4 @@ permissions: Workflow.Form.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/query-form-components-that-have-been-set-as-criteria-1
-updated_at: 2026-06-03 10:12:24
+updated_at: 2026-12-15 10:56:05

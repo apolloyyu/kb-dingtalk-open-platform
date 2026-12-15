@@ -6,7 +6,7 @@ archived: false
 method: GET
 endpoint: https://api.dingtalk.com/v1.0/robot/oToMessages/readStatus
 api_version: v2-new
-app_types: 第三方企业应用
+app_types: 企业内部应用, 第三方企业应用
 permissions: qyapi_robot_sendmsg
 
 ## Request headers
@@ -31,4 +31,4 @@ permissions: qyapi_robot_sendmsg
 - - 一次最多可以查询一条单聊信息20名接收者的消息是否已读数据。
 
 source_url: https://open.dingtalk.com/document/development/chatbot-batch-query-the-read-status-of-messages
-updated_at: 2026-06-05 13:41:56
+updated_at: 2026-12-15 10:56:23

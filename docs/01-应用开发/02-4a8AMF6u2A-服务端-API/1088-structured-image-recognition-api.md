@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "行业与生态 > 生态开放 > AI > OCR文字识别"
 doc_id: "GmQYnoAIsl"
-updated_at: "2026-06-03 09:51:00"
+updated_at: "2026-12-15 10:56:45"
 ---
 
 > Source: https://open.dingtalk.com/document/development/structured-image-recognition-api
 > Path: 应用开发 / 服务端 API / 行业与生态 > 生态开放 > AI > OCR文字识别
-> Updated: 2026-06-03 09:51:00
+> Updated: 2026-12-15 10:56:45
 
 # OCR文字识别
 
@@ -25,7 +25,7 @@ updated_at: "2026-06-03 09:51:00"
 | HTTP URL | https://oapi.dingtalk.com/topapi/ocr/structured/recognize |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用appType-第三方企业应用 |
-| 权限要求 | permission-`qyapi_ocr_structured`-ocr结构化图片识别能力的权限 |
+| 权限要求 | permission-qyapi\_ocr\_structured-ocr识别权限 |
 
 ### **查询参数**
 

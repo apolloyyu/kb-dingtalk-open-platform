@@ -21,13 +21,13 @@ permissions: ServiceGroup.Group.ReadWrite
 ## Body
 - openTeamId (String, required): 开放团队ID。如下图所示，查看**ID信息**内的**团队ID**值。
 - openConversationId (String, required): 服务群openConversionId，可调用创建场景服务群接口获取openConversationId参数值。
-- userIds (Array of String, required): 待添加员工在钉钉组织内的的userId列表，最大值100。 **[!NOTE]** 请确保userId值的正确性，如果userId值不正确，该接口不会报错，添加时会自动忽略该成员。
+- userIds (Array of String, required): 待添加员工在钉钉组织内的的userId列表，最大值100。 请确保userId值的正确性，如果userId值不正确，该接口不会报错，添加时会自动忽略该成员。
 
 ## Returns
 - optional: success(Boolean)
 
 ## Limits
-- 待添加员工在钉钉组织内的的userId列表，最大值100。 **[!NOTE]** 请确保userId值的正确性，如果userId值不正确，该接口不会报错，添加时会自动忽略该成员。
+- 待添加员工在钉钉组织内的的userId列表，最大值100。 请确保userId值的正确性，如果userId值不正确，该接口不会报错，添加时会自动忽略该成员。
 
 source_url: https://open.dingtalk.com/document/development/add-service-group-members
-updated_at: 2026-06-03 09:11:04
+updated_at: 2026-12-15 10:57:06

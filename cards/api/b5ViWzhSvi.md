@@ -28,4 +28,4 @@ permissions: Custom.TrustedDevice.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/query-trusted-device-details
-updated_at: 2026-06-04 19:09:55
+updated_at: 2026-12-15 10:56:28

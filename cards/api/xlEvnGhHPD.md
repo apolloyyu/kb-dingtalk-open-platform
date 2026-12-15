@@ -31,4 +31,4 @@ permissions: qyapi_service_account_message
 - - 使用dep_id_list或is_to_all方式做大规模人群推送时，选中人数上限为10万人。如果超过此上限，群发失败，群发任务不会执行。
 
 source_url: https://open.dingtalk.com/document/development/api-sendmessage
-updated_at: 2026-06-04 19:09:55
+updated_at: 2026-12-15 10:56:29

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 存储管理 > 回收站管理 > 批量还原回收项"
 doc_id: "cWs4Htpc7j"
-updated_at: "2026-06-03 17:22:00"
+updated_at: "2026-12-15 10:56:19"
 ---
 
 > Source: https://open.dingtalk.com/document/development/batch-restore-recycled-items
 > Path: 应用开发 / 服务端 API / 文档/文件 > 存储管理 > 回收站管理 > 批量还原回收项
-> Updated: 2026-06-03 17:22:00
+> Updated: 2026-12-15 10:56:19
 
 # 批量还原回收项
 
@@ -20,14 +20,12 @@ updated_at: "2026-06-03 17:22:00"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/storage/recycleBins/{recycleBinId}/recycleItems/batchRestore |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Storage.RecycleBin.Write-钉盘应用回收站文件写权限 |
+| 权限要求 | permission-Storage.RecycleBin.Write-企业存储回收站写权限 |
 
 ### 请求头
 
@@ -499,12 +497,12 @@ namespace AlibabaCloud.SDK.Sample
 | resultItems | Array | 批量还原文件或文件夹的结果列表。 |
 | recycleBinId | String | 回收站ID。 |
 | recycleItemId | String | 回收项ID。 |
-| async | Boolean | 是否是异步任务。   - **true**：是 - **false**：否   **[!NOTE]**    如果操作对象有子节点，则会异步处理。 |
-| success | Boolean | 是否成功。   - **true**：成功 - **false**：失败   **[!NOTE]**    异步任务该字段不返回。 |
-| errorCode | String | 错误原因。  **[!NOTE]**    异步任务该字段不返回。 |
+| async | Boolean | 是否是异步任务。   - **true**：是 - **false**：否       如果操作对象有子节点，则会异步处理。 |
+| success | Boolean | 是否成功。   - **true**：成功 - **false**：失败       异步任务该字段不返回。 |
+| errorCode | String | 错误原因。      异步任务该字段不返回。 |
 | taskId | String | 异步任务ID，可用于查询任务执行状态。   - 企业内部应用，可调用[获取存储中异步任务信息](https://open.dingtalk.com/document/orgapp-server/get-the-asynchronous-task-information-in-storage)接口查询任务执行状态。 - 第三方企业应用，可调用[获取存储中异步任务信息](https://open.dingtalk.com/document/isvapp-server/get-the-asynchronous-task-information-in-storage)接口查询任务执行状态。 |
-| spaceId | String | 还原后的文件或文件夹所在的空间ID。  **[!NOTE]**    非失败情况下，同步或异步都会返回。 |
-| dentryId | String | 还原后的文件或文件夹ID。  **[!NOTE]**    非失败情况下，同步或异步都会返回。 |
+| spaceId | String | 还原后的文件或文件夹所在的空间ID。      非失败情况下，同步或异步都会返回。 |
+| dentryId | String | 还原后的文件或文件夹ID。      非失败情况下，同步或异步都会返回。 |
 
 ### 响应体示例
 

@@ -30,4 +30,4 @@ permissions: qyapi_robot_sendmsg
 - 用于批量撤回人与机器人会话中机器人消息。调用时通过 POST 请求提交 robotCode、processQueryKeys 等业务字段。本接口适用于企业24小时内撤回错误发送的通知消息等场景。
 
 source_url: https://open.dingtalk.com/document/development/batch-message-recall-chat
-updated_at: 2026-06-05 13:49:03
+updated_at: 2026-12-15 10:56:25

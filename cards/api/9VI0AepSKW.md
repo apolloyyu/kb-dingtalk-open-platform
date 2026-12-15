@@ -29,4 +29,4 @@ permissions: qyapi_manage_addresslist
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-changedingtalkid
-updated_at: 2026-06-04 14:29:35
+updated_at: 2026-12-15 10:55:55

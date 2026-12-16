@@ -2289,7 +2289,7 @@ updated_at: "2026-11-27 18:11:57"
 | 41023 | 缺少suiteticket | 缺少suiteticket。检查suiteticket参数是否为空。 |  |
 | 41024 | 缺少suitesecret | 缺少suitesecret。检查suitesecret参数是否为空。 |  |
 | 41025 | 缺少permanent\_code | 缺少permanent\_code。检查permanent\_code永久授权码参数是否为空。可通过[获取授权企业的永久授权码](1878-obtain-a-permanent-authorization-code.md)接口获取。 |  |
-| 41026 | 缺少tmp\_auth\_code | 缺少tmp\_auth\_code。检查tmp\_auth\_code临时授权码参数是否为空。可参见[企业授权开通应用事件](../04-LFcRvVD08N-事件订阅/0254-enterprise-authorization-to-open-application-event-history.md)。 **说明** 临时授权码只能使用一次。 |  |
+| 41026 | 缺少tmp\_auth\_code | 缺少tmp\_auth\_code。检查tmp\_auth\_code临时授权码参数是否为空。可参见[企业授权开通应用事件](../04-LFcRvVD08N-事件订阅/0256-enterprise-authorization-to-open-application-event-history.md)。 **说明** 临时授权码只能使用一次。 |  |
 | 41027 | 需要授权企业的corpid参数 | 需要授权企业的corpid参数。检查corpid参数是否为空。corpid参数可在[开发者后台](https://open-dev.dingtalk.com/#/index)首页获取。 |  |
 | 41028 | 禁止给全员发送消息 | 禁止给全员发送消息。检查是否有全员发送消息的权限，ISV没有该权限。 |  |
 | 41029 | 超过消息接收者人数上限，企业接入为5000，ISV接入为1000 | 超过消息接收者人数上限。发送OA消息人数超上限。 \* **企业消息人数上限**：5000 \* **ISV消息人数上限**：1000 |  |

@@ -64,6 +64,6 @@ updated_at: "2026-11-25 18:45:20"
 
 智能硬件支持小助理总结完成、小助理状态变更和AIoT设备上行等回调事件，更多事件可参考[事件订阅总览](../04-LFcRvVD08N-事件订阅/0002-org-event-overview.md)。
 
-- [DingTalkA1小助理总结完成事件](../04-LFcRvVD08N-事件订阅/0125-events-aone-assistant-summary-change.md)
-- [DingTalkA1小助理状态变更](../04-LFcRvVD08N-事件订阅/0124-events-aone-assistant-status-change-1.md)
-- [AIoT设备上行事件](../04-LFcRvVD08N-事件订阅/0119-events-aiot-device-uplink-event.md)
+- [DingTalkA1小助理总结完成事件](../04-LFcRvVD08N-事件订阅/0127-events-aone-assistant-summary-change.md)
+- [DingTalkA1小助理状态变更](../04-LFcRvVD08N-事件订阅/0126-events-aone-assistant-status-change-1.md)
+- [AIoT设备上行事件](../04-LFcRvVD08N-事件订阅/0121-events-aiot-device-uplink-event.md)

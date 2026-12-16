@@ -153,12 +153,12 @@ updated_at: "2026-11-25 18:45:49"
 
 视听智能服务支持BV看鉴设备上下线事件、记录状态变更等回调事件：
 
-- [BV看鉴设备上下线事件](../04-LFcRvVD08N-事件订阅/0127-events-kanjian-device-online-changed.md)
-- [BV看鉴录制状态变更事件](../04-LFcRvVD08N-事件订阅/0129-events-kanjian-recording-status-changed.md)
-- [BV看鉴记录状态变更事件](../04-LFcRvVD08N-事件订阅/0128-events-kanjian-record-status-changed.md)
-- [DingTalkB1设备状态变更事件](../04-LFcRvVD08N-事件订阅/0130-events-badge-device-status-change.md)
-- [AI销售管理设备使用人变更事件](../04-LFcRvVD08N-事件订阅/0131-events-dvi-device-owner-change.md)
-- [智能工牌自定义AI分析项完成事件](../04-LFcRvVD08N-事件订阅/0132-events-dvi-custom-ai-analysis-completed.md)
+- [BV看鉴设备上下线事件](../04-LFcRvVD08N-事件订阅/0129-events-kanjian-device-online-changed.md)
+- [BV看鉴录制状态变更事件](../04-LFcRvVD08N-事件订阅/0131-events-kanjian-recording-status-changed.md)
+- [BV看鉴记录状态变更事件](../04-LFcRvVD08N-事件订阅/0130-events-kanjian-record-status-changed.md)
+- [DingTalkB1设备状态变更事件](../04-LFcRvVD08N-事件订阅/0132-events-badge-device-status-change.md)
+- [AI销售管理设备使用人变更事件](../04-LFcRvVD08N-事件订阅/0133-events-dvi-device-owner-change.md)
+- [智能工牌自定义AI分析项完成事件](../04-LFcRvVD08N-事件订阅/0134-events-dvi-custom-ai-analysis-completed.md)
 
 ## **使用教程**
 

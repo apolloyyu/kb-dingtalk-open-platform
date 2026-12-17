@@ -22,7 +22,7 @@ updated_at: "2026-11-30 14:43:15"
 
 > **[!NOTE]**
 >
-> 当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景。[查看全部专享OpenAPI](1452-description-of-new-oa-approval-premium-exclusive-openapi-and-solutions.md)。
+> 当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景。[查看全部专享OpenAPI](1451-description-of-new-oa-approval-premium-exclusive-openapi-and-solutions.md)。
 
 - 当前接口仅支持已OA审批管理员身份调用，即opUserId需要传OA审批管理员userId才能归档。
 - 本接口只能归档已审批完成的审批实例，不能归档流程中的审批实例。归档后将不允许用户再次修改该审批实例。

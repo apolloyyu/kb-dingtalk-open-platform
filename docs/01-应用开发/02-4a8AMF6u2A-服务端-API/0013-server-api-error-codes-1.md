@@ -1774,7 +1774,7 @@ updated_at: "2026-11-27 18:11:57"
 | 403 | forbidden.accessDenied | The operator has no permission. | 当前用户无此操作权限。 |
 | 403 | forbidden.accessDenied | 当前用户无此操作权限 | 当前用户无此操作权限 |
 | 403 | forbidden.accessDenied | 用户无操作权限 | 当前用户无此操作权限；用户无操作权限 |
-| 403 | Forbidden.AccessDenied.AccessTokenPermissionDenied | 没有调用该接口的权限 | 需要申请下接口权限，请参考[添加接口调用权限](0005-add-api-permission.md)。 |
+| 403 | Forbidden.AccessDenied.AccessTokenPermissionDenied | 没有调用该接口的权限 | 需要申请下接口权限，请参考[添加接口调用权限](0004-add-api-permission.md)。 |
 | 403 | Forbidden.AccessDenied.IpNotInWhiteList | 访问ip不在白名单之中 | \* 企业应用：检查配置的服务器出口IP地址是否和请求IP地址一致。 \* ISV应用：检查套IP白名单和请求是否一致。 |
 | 403 | forbidden.accessDenied.notInOrg | %s | 组织外成员无权限 |
 | 403 | Forbidden.AccessDenied.QpmLimitForAppkeyAndApi | 您的企业应用调用钉钉开放平台当前接口的所有请求都被暂时禁用了 | 当前企业应用调用开放接口触发了QPM限流。 |
@@ -2164,7 +2164,7 @@ updated_at: "2026-11-27 18:11:57"
 | 33008 | 无效的微应用OA后台的主页 | 无效的微应用OA后台的主页。校验下微应用的后台管理的主页失败，必须以http开头或https开头。 |  |
 | 33012 | 无效的USERID | 无效的USERID。请检查userid是否正确，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |  |
 | 33013 | 企业自建微应用的个数过多，通过接口创建微应用受限 | 企业自建微应用的个数过多，通过接口创建微应用受限。此限制只针对企业自建微应用，对ISV应用没有限制。 |  |
-| 34001 | 无效的会话id | 无效的会话id。检查下所传的chatId字段是否为空。可通过[创建群](1493-session-management-creates-groups.md)接口获取chatId。 |  |
+| 34001 | 无效的会话id | 无效的会话id。检查下所传的chatId字段是否为空。可通过[创建群](1629-session-management-creates-groups.md)接口获取chatId。 |  |
 | 34002 | 无效的会话消息的发送者 | 无效的会话消息的发送者。检查下sender字段是否为空。 |  |
 | 34003 | 无效的会话消息的发送者的企业Id | 无效的会话消息的发送者的企业Id。检查下发送者的企业Id。可在[开发者后台](https://open-dev.dingtalk.com/#/index)首页获取。 |  |
 | 34004 | 无效的会话消息的类型 | 无效的会话消息的类型。检查下msgtype字段，是否为空，是否是定义的类型。msgtype请参考[消息通知类型](0772-message-types-and-data-format.md)。 |  |
@@ -2195,8 +2195,8 @@ updated_at: "2026-11-27 18:11:57"
 | 400023 | 用户不存在 | 用户不存在。无。 |  |
 | 40003 | 不合法的UserID | 不合法的UserID。确保该id在通讯录中存在，且是在你所传access\_token对应的企业里。可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |  |
 | 40004 | 不合法的媒体文件类型 | 不合法的媒体文件类型。检查下type字段，只支持image、voice、file。 |  |
-| 400040 | 回调不存在 | 回调不存在。检查是否注册回调事件。可通过[查询订阅事件](1879-query-subscribed-events.md)接口获取。 |  |
-| 400041 | 回调已经存在 | 回调已经存在。检查该回调事件是否已注册过。可通过[查询订阅事件](1879-query-subscribed-events.md)接口获取。 |  |
+| 400040 | 回调不存在 | 回调不存在。检查是否注册回调事件。可通过[查询订阅事件](1880-query-subscribed-events.md)接口获取。 |  |
+| 400041 | 回调已经存在 | 回调已经存在。检查该回调事件是否已注册过。可通过[查询订阅事件](1880-query-subscribed-events.md)接口获取。 |  |
 | 400042 | 企业不存在 | 企业不存在。无。 |  |
 | 400043 | 企业不合法 | 企业不合法。无。 |  |
 | 40005 | 不合法的文件类型 | 不合法的文件类型。如果是文件类型，检查下是否是支持。目前只支持doc、docx、xls、xlsx、ppt、pptx、zip、pdf、rar。 |  |
@@ -2248,14 +2248,14 @@ updated_at: "2026-11-27 18:11:57"
 | 40068 | 不合法的偏移量 | 不合法的偏移量。偏移量必须大于0。 |  |
 | 40069 | 不合法的分页大小 | 不合法的分页大小。分页大小不合法，具体参考每个接口的参数定义。 |  |
 | 40070 | 不合法的排序参数 | 不合法的排序参数。具体参考获取部门成员接口里面对order字段的定义。 |  |
-| 40073 | 不存在的openid | 不存在的openid。openid不能为空。可通过[根据sns临时授权码获取用户信息](1464-obtain-the-user-information-based-on-the-sns-temporary-authorization.md)接口获取。 |  |
+| 40073 | 不存在的openid | 不存在的openid。openid不能为空。可通过[根据sns临时授权码获取用户信息](1465-obtain-the-user-information-based-on-the-sns-temporary-authorization.md)接口获取。 |  |
 | 40077 | 不存在的预授权码 | 不存在的预授权码。无。 |  |
 | 40078 | 不存在的临时授权码 | 不存在的临时授权码。临时授权码不能为空，且只能被使用一次，可参见以下接口：   - 小程序：[免登授权码](../03-Ogu5SlPY4t-客户端-JSAPI/0479-mini-program-free-login.md) - H5微应用：[免登流程](../03-Ogu5SlPY4t-客户端-JSAPI/0851-logon-free-process.md) |  |
 | 40079 | 不存在的授权信息 | 不存在的授权信息。检查下企业是否授权，授权方法参考[应用授权](0040-overview-of-application-licensing.md)。 |  |
 | 40080 | 不合法的suitesecret | 不合法的suitesecret。无。 |  |
 | 40082 | 不合法的suitetoken | 不合法的suitetoken。检查下token。 |  |
 | 40083 | 不合法的suiteid | 不合法的suiteid。suiteKey字段不合法。 |  |
-| 40084 | 不合法的永久授权码 | 不合法的永久授权码。检查下永久授权码是否正确。可通过[获取授权企业的永久授权码](1878-obtain-a-permanent-authorization-code.md)接口获取。 |  |
+| 40084 | 不合法的永久授权码 | 不合法的永久授权码。检查下永久授权码是否正确。可通过[获取授权企业的永久授权码](1879-obtain-a-permanent-authorization-code.md)接口获取。 |  |
 | 40085 | 不存在的suiteticket | 不存在的suiteticket。检查下suiteticket是否正确，确保是由回调接口正确来接收suiteticket。 |  |
 | 40086 | 不合法的第三方应用appid | 不合法的第三方应用appid。appid字段不能为空。 |  |
 | 40087 | 创建永久授权码失败 | 创建永久授权码失败。稍后再重试下，确保参数都传对。 |  |
@@ -2275,7 +2275,7 @@ updated_at: "2026-11-27 18:11:57"
 | 41004 | 缺少secret参数 | 检查下secret参数是否为空。检查下secret参数是否为空。 |  |
 | 41005 | 缺少多媒体文件数据 | 缺少多媒体文件数据。无。 |  |
 | 41006 | 缺少media\_id参数 | 缺少media\_id参数。检查下media\_id参数是否为空。可通过[上传媒体文件](0644-upload-media-files.md)接口获取。 |  |
-| 41007 | 无效的ssocode | 无效的ssocode。sso的永久授权code无效，检查下是否为空，可参见[获取微应用后台免登的access\_token](1461-obtain-the-ssotoken-for-micro-application-background-logon-free.md)。 |  |
+| 41007 | 无效的ssocode | 无效的ssocode。sso的永久授权code无效，检查下是否为空，可参见[获取微应用后台免登的access\_token](1462-obtain-the-ssotoken-for-micro-application-background-logon-free.md)。 |  |
 | 41008 | 缺少oauth | 缺少oauth。无。 |  |
 | 41009 | 缺少UserID | 缺少UserID。检查下UserID是否为空。 |  |
 | 41010 | 缺少url | 缺少url。检查下url是否为空。 |  |
@@ -2288,7 +2288,7 @@ updated_at: "2026-11-27 18:11:57"
 | 41022 | 缺少suitetoken | 缺少suitetoken。检查suitetoken参数是否为空。 |  |
 | 41023 | 缺少suiteticket | 缺少suiteticket。检查suiteticket参数是否为空。 |  |
 | 41024 | 缺少suitesecret | 缺少suitesecret。检查suitesecret参数是否为空。 |  |
-| 41025 | 缺少permanent\_code | 缺少permanent\_code。检查permanent\_code永久授权码参数是否为空。可通过[获取授权企业的永久授权码](1878-obtain-a-permanent-authorization-code.md)接口获取。 |  |
+| 41025 | 缺少permanent\_code | 缺少permanent\_code。检查permanent\_code永久授权码参数是否为空。可通过[获取授权企业的永久授权码](1879-obtain-a-permanent-authorization-code.md)接口获取。 |  |
 | 41026 | 缺少tmp\_auth\_code | 缺少tmp\_auth\_code。检查tmp\_auth\_code临时授权码参数是否为空。可参见[企业授权开通应用事件](../04-LFcRvVD08N-事件订阅/0256-enterprise-authorization-to-open-application-event-history.md)。 **说明** 临时授权码只能使用一次。 |  |
 | 41027 | 需要授权企业的corpid参数 | 需要授权企业的corpid参数。检查corpid参数是否为空。corpid参数可在[开发者后台](https://open-dev.dingtalk.com/#/index)首页获取。 |  |
 | 41028 | 禁止给全员发送消息 | 禁止给全员发送消息。检查是否有全员发送消息的权限，ISV没有该权限。 |  |
@@ -2369,7 +2369,7 @@ updated_at: "2026-11-27 18:11:57"
 | 48002 | Api禁用 | Api禁用。无。 |  |
 | 48003 | suitetoken无效 | suitetoken无效。请检查该suitetoken是否已经过期或不正确。 |  |
 | 48004 | 授权关系无效 | 授权关系无效。无。 |  |
-| 49000 | 缺少chatid | 缺少chatid。请检查参数中是否有chatid。可通过[创建群](1493-session-management-creates-groups.md)接口获取chatId。 |  |
+| 49000 | 缺少chatid | 缺少chatid。请检查参数中是否有chatid。可通过[创建群](1629-session-management-creates-groups.md)接口获取chatId。 |  |
 | 49001 | 绑定的微应用超过个数限制 | 绑定的微应用超过个数限制。绑定群会话和微应用超过5个。 |  |
 | 49002 | 一个群只能被一个ISV套件绑定一次 | 一个群只能被一个ISV套件绑定一次。无。 |  |
 | 49003 | 操作者必须为群主 | 操作者必须为群主。无。 |  |
@@ -2502,8 +2502,8 @@ updated_at: "2026-11-27 18:11:57"
 | 900002 | 加密时间戳参数非法 | 加密时间戳参数非法。加密时间戳不能为空。 |  |
 | 900003 | 加密随机字符串参数非法 | 加密随机字符串参数非法。加密随机字符串不能为空。 |  |
 | 900004 | 不合法的aeskey | 不合法的aeskey。检查aeskey是否符合规格，长度固定为43个字符，从a-z, A-Z, 0-9共62个字符中选取，是AESKey的Base64编码。解码后即为32字节长的AESKey。 |  |
-| 900005 | 签名不匹配 | 签名不匹配。检查签名计算的参数是否正确。  个人免登：[个人免登场景的签名计算方法](1440-signature-personal-registration.md) \* 第三方企业：[第三方访问接口的签名计算方法](1441-the-signature-calculation-method-of-the-third-party-access-interface.md) |  |
-| 900006 | 计算签名错误 | 计算签名错误。检查签名计算的参数是否正确。 \* 个人免登：[个人免登场景的签名计算方法](1440-signature-personal-registration.md) \* 第三方企业：[第三方访问接口的签名计算方法](1441-the-signature-calculation-method-of-the-third-party-access-interface.md) |  |
+| 900005 | 签名不匹配 | 签名不匹配。检查签名计算的参数是否正确。  个人免登：[个人免登场景的签名计算方法](1439-signature-personal-registration.md) \* 第三方企业：[第三方访问接口的签名计算方法](1440-the-signature-calculation-method-of-the-third-party-access-interface.md) |  |
+| 900006 | 计算签名错误 | 计算签名错误。检查签名计算的参数是否正确。 \* 个人免登：[个人免登场景的签名计算方法](1439-signature-personal-registration.md) \* 第三方企业：[第三方访问接口的签名计算方法](1440-the-signature-calculation-method-of-the-third-party-access-interface.md) |  |
 | 900007 | 计算加密文字错误 | 计算加密文字错误。检查是否安装JRE补丁或者对应的JRE版本是否正常。 |  |
 | 900008 | 计算解密文字错误 | 计算解密文字错误。检查是否安装JRE补丁或者对应的JRE版本是否正常。 |  |
 | 900009 | 计算解密文字长度不匹配 | 计算解密文字长度不匹配。检查aeskey是否符合规格。长度固定为43个字符，从a-z, A-Z, 0-9共62个字符中选取，是AESKey的Base64编码。 |  |

@@ -100,4 +100,4 @@ updated_at: "2026-11-27 12:04:06"
 
 > **[!NOTE]**
 >
-> 完整应用内购流程，请参考[什么是应用内购](../02-4a8AMF6u2A-服务端-API/0876-application-market-overview.md#90dce87776mn7)。
+> 完整应用内购流程，请参考[什么是应用内购](../02-4a8AMF6u2A-服务端-API/0875-application-market-overview.md#90dce87776mn7)。

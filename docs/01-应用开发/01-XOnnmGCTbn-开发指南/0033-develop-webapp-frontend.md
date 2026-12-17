@@ -22,8 +22,8 @@ updated_at: "2026-07-22 16:55:18"
 
 ### **前提条件**
 
-1. 成为[钉钉开发者](0006-get-developer-permissions.md)。
-2. 创建[应用创建与配置](0007-create-application.md)，获取应用凭证信息 Client ID、Client Secret和应用 Agent ID。
+1. 成为[钉钉开发者](0023-get-developer-permissions.md)。
+2. 创建[应用创建与配置](0006-create-application.md)，获取应用凭证信息 Client ID、Client Secret和应用 Agent ID。
 
 ### **钉钉客户端 JSAPI 鉴权**
 
@@ -500,5 +500,5 @@ updated_at: "2026-07-22 16:55:18"
 
 开发完成后，你需要完成以下步骤：
 
-- 企业内部应用：[发布应用](0019-publish-dingtalk-application.md)，如果你需要实现免登、接入事件订阅和使用钉钉服务端 API，需要[开发网页应用服务端](0034-develop-webapp-backend.md)。
+- 企业内部应用：[发布应用](0018-publish-dingtalk-application.md)，如果你需要实现免登、接入事件订阅和使用钉钉服务端 API，需要[开发网页应用服务端](0034-develop-webapp-backend.md)。
 - 第三发企业应用：[配置网页应用](0032-configure-web-application.md)

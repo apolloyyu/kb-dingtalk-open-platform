@@ -20,7 +20,7 @@ updated_at: "2026-07-24 09:20:30"
 
 ## **前提条件**
 
-完成[成为钉钉开发者](../../01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)的流程。
+完成[成为钉钉开发者](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md)的流程。
 
 ## **操作步骤**
 

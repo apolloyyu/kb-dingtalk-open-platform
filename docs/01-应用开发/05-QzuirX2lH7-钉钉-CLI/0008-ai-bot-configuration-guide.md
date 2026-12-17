@@ -156,7 +156,7 @@ dws contact me --format json
 
 > **[!IMPORTANT]**
 >
-> 在添加钉钉机器人前，需要具备该组织的开发者权限，如何添加请参见[获取开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)说明。
+> 在添加钉钉机器人前，需要具备该组织的开发者权限，如何添加请参见[获取开发者权限](../01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md)说明。
 
 ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/9913806871/p1093838.png)
 

@@ -20,7 +20,7 @@ updated_at: "2026-05-19 19:46:20"
 
 ## **准备工作**
 
-1. 拥有所在钉钉组织开发者后台的[开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
+1. 拥有所在钉钉组织开发者后台的[开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md)。
 2. 入驻[1688开放平台](https://open.1688.com/console?spm=a260s.11051009.jb7hjul7.7.77fe55edxZ8PH3)，订购[关键词检索代采解决方案](https://open.1688.com/solution/detail?spm=a260s.26059361.0.0.bad555ed86uGMu&key=1675408994871&category=null)，获取 1688 开放应用的 App Key 和 App Secret 。
 
 ## **操作步骤**

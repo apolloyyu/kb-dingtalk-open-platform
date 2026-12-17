@@ -102,7 +102,7 @@ updated_at: "2026-10-16 09:23:11"
 
 ### **前置条件**
 
-- **应用准备：**完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0007-create-application.md)的流程。
+- **应用准备：**完成[应用创建与配置](../01-XOnnmGCTbn-开发指南/0006-create-application.md)的流程。
 - **权限要求：**接口权限默认开通，无需申请。
 - **开发环境：**已安装Java开发环境（JDK 8及以上版本）。
 - **SDK准备：**下载钉钉旧版服务端SDK，SDK下载详情参见[服务端SDK下载](0002-download-the-server-side-sdk.md)。
@@ -113,7 +113,7 @@ updated_at: "2026-10-16 09:23:11"
 
 步骤二：申请接口权限，申请工作通知相关接口的权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)。调用接口时，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的access\_token](1457-obtain-orgapp-token.md)。调用接口时，通过accessToken鉴权调用者身份。
 
 步骤四：调用工作通知相关API：
 
@@ -142,7 +142,7 @@ updated_at: "2026-10-16 09:23:11"
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的access\_token](1457-obtain-orgapp-token.md)。
 
 ```
 public void getAccessToken() throws ApiException {

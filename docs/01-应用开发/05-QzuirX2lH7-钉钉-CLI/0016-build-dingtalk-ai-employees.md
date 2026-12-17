@@ -33,7 +33,7 @@ updated_at: "2026-07-14 09:22:38"
 
 ## **前提条件**
 
-- 请选择您有开发者权限的组织，或者选择某个组织后[获取开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
+- 请选择您有开发者权限的组织，或者选择某个组织后[获取开发者权限](../01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md)。
 
 ## **步骤一：一键创建OpenClaw机器人**
 

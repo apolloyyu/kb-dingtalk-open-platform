@@ -26,7 +26,7 @@ REST API发起请求适用于对程序自定义要求较高的场景。需要手
 
 ## **准备工作**
 
-- 拥有所在钉钉组织开发者后台的[开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
+- 拥有所在钉钉组织开发者后台的[开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md)。
 - 拥有一个所在钉钉组织连接平台的[连接器](0010-create-connector.md)。
 
 ## **鉴权设置**

@@ -124,7 +124,7 @@ updated_at: "2026-11-27 18:15:16"
 
 ### **计算巢配置RDS数据源**
 
-1. 应用部署页选择部署方式是以下任意一种方式时，详情请参考文档[计算巢应用部署](../01-XOnnmGCTbn-开发指南/0010-deploy-applications.md)。
+1. 应用部署页选择部署方式是以下任意一种方式时，详情请参考文档[计算巢应用部署](../01-XOnnmGCTbn-开发指南/0009-deploy-applications.md)。
 
    ![计算巢部署方式](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1904438871/p421609.png)
 2. 将RDS关联到计算巢应用。

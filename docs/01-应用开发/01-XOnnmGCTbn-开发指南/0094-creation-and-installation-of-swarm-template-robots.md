@@ -24,7 +24,7 @@ updated_at: "2026-07-22 16:55:30"
 
 ## **前提条件**
 
-已经完成[获取开发者权限](0006-get-developer-permissions.md)流程。
+已经完成[获取开发者权限](0023-get-developer-permissions.md)流程。
 
 ## **操作步骤**
 

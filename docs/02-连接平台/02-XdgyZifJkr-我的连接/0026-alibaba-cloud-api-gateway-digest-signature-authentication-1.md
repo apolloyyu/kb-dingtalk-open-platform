@@ -26,7 +26,7 @@ API网关摘要签名认证，需要使用签名密钥对请求内容进行签�
 
 ## **准备工作**
 
-- 拥有所在钉钉组织开发者后台的[开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
+- 拥有所在钉钉组织开发者后台的[开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md)。
 - 拥有一个所在钉钉组织连接平台的[连接器](0010-create-connector.md)。
 - 拥有一个[阿里云API网关应用](https://apigateway.console.aliyun.com/?spm=5176.8465980.top-nav.22.432e1450nEHDnz&accounttraceid=59d7a2cdbc244dce96d55203fa295c49mgvw#/cn-hangzhou/apps/list?AppName=)并查询应用AppKey和AppSecret。
 

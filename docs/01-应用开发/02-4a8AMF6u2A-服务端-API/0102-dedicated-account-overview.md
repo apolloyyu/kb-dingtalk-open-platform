@@ -37,7 +37,7 @@ updated_at: "2026-11-30 14:43:07"
 
 | API | 说明 | 新版规范（新版服务端API） | 旧版规范（服务端API） |
 | --- | --- | --- | --- |
-| 创建企业账号用户 | 创建企业账号新用户。 | - | [创建专属账号用户](1466-create-dedicated-accounts.md)  **[!NOTE]**  文档已迁移至历史文档目录下。   - 如果未使用本接口，推荐根据账号类型选择使用[创建SSO企业账号](0103-create-an-sso-account.md)或者[创建钉钉自建企业账号](0105-create-dingtalk-user-created-dedicated-account.md)或者[邀请其他组织企业账号加入](0117-invite-other-organization-specific-accounts-to-join.md)接口。 - 如果已使用本接口，建议您根据自身实际情况评估是否切换至推荐接口。 |
+| 创建企业账号用户 | 创建企业账号新用户。 | - | [创建专属账号用户](1467-create-dedicated-accounts.md)  **[!NOTE]**  文档已迁移至历史文档目录下。   - 如果未使用本接口，推荐根据账号类型选择使用[创建SSO企业账号](0103-create-an-sso-account.md)或者[创建钉钉自建企业账号](0105-create-dingtalk-user-created-dedicated-account.md)或者[邀请其他组织企业账号加入](0117-invite-other-organization-specific-accounts-to-join.md)接口。 - 如果已使用本接口，建议您根据自身实际情况评估是否切换至推荐接口。 |
 | 创建SSO企业账号 | 创建SSO企业账号新用户。 | - | [创建SSO企业账号](0103-create-an-sso-account.md) |
 | 创建钉钉自建企业账号 | 创建钉钉自建企业账号新用户。 | - | [创建钉钉自建企业账号](0105-create-dingtalk-user-created-dedicated-account.md) |
 | 邀请其他组织企业账号加入 | 邀请其他组织企业账号加入。 | - | [邀请其他组织企业账号加入](0117-invite-other-organization-specific-accounts-to-join.md) |

@@ -29,4 +29,4 @@ permissions: not_stated
 - - 建议将`access_token`缓存至数据库或内存，并设置定时刷新（过期前10分钟）。
 
 source_url: https://open.dingtalk.com/document/development/server-api-calling-guide
-updated_at: 2026-07-02 10:34:59
+updated_at: 2026-12-18 17:59:02

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "开发指南"
 breadcrumb: "开发小程序应用 > 开发小程序服务端"
 doc_id: "q0OjrkNfMA"
-updated_at: "2026-09-10 14:29:08"
+updated_at: "2026-12-18 17:57:42"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/optional-develop-a-small-program-server
 > Path: 应用开发 / 开发指南 / 开发小程序应用 > 开发小程序服务端
-> Updated: 2026-09-10 14:29:08
+> Updated: 2026-12-18 17:57:42
 
 # 开发小程序服务端
 
@@ -47,11 +47,13 @@ updated_at: "2026-09-10 14:29:08"
    > > 访问ip不在白名单之中，request ip=\*\*\*.\*\*\*.\*\*\*.\*\*\*, appKey(dingxxx)
 
    建议将生产环境和服务测试环境的所有可能出口 IP 添加至此处，支持多个 IP 以换行分隔。
+
+   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/2687857971/p1118829.png)
 3. 实现免登
 
    用户无需输入账号密码即可完成身份验证。推荐使用“扫码登录”或“静默授权”模式。
 
-   详细流程请参考：[网页应用（H5微应用）免登](../02-4a8AMF6u2A-服务端-API/0017-enterprise-internal-application-logon-free.md)。
+   详细流程请参考：[企业内部网页应用免登](../02-4a8AMF6u2A-服务端-API/0017-enterprise-internal-application-logon-free.md)。
 4. 申请接口调用权限。
 
    根据业务需求，在应用详情页中为应用添加所需的 API 权限。例如：发送机器人消息、读取组织架构、创建日程等。

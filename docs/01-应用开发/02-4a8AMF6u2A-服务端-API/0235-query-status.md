@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 假勤审批 > 查询请假状态"
 doc_id: "1DFxFzoUPK"
-updated_at: "2026-05-27 17:06:25"
+updated_at: "2026-12-18 17:59:38"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-status
 > Path: 应用开发 / 服务端 API / 考勤 > 假勤审批 > 查询请假状态
-> Updated: 2026-05-27 17:06:25
+> Updated: 2026-12-18 17:59:38
 
 # 查询请假状态
 
@@ -136,6 +136,7 @@ Console.WriteLine(rsp.Body);
 | end\_time | Number | 1599465600000 | 请假结束时间，Unix时间戳。 |
 | start\_time | Number | 1599372000000 | 请假开始时间，Unix时间戳。 |
 | userid | String | user456 | 用户ID。 |
+| leave\_code | String | 4d44xxxxaaec94f | 假期规则的唯一标识是leave\_code，可通过[名词解释](0164-attendance-overview.md#section-qu3-2r4-dye)进行了解。 |
 | success | Boolean | true | 请求是否成功。   - **true**：成功 - **false**：失败 |
 | request\_id | String | 5lbpbi9p1awk | 请求ID。 |
 

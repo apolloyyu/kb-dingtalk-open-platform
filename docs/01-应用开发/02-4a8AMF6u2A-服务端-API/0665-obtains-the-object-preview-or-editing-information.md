@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 存储管理 > 文件管理 > 获取文件预览或编辑信息"
 doc_id: "wMBLkN5SHV"
-updated_at: "2026-06-02 18:49:01"
+updated_at: "2026-12-18 17:59:57"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtains-the-object-preview-or-editing-information
 > Path: 应用开发 / 服务端 API / 文档/文件 > 存储管理 > 文件管理 > 获取文件预览或编辑信息
-> Updated: 2026-06-02 18:49:01
+> Updated: 2026-12-18 17:59:57
 
 # 获取文件预览或编辑信息
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 18:49:01"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/storage/spaces/{spaceId}/dentries/{dentryId}/openInfos/query |
 | HTTP Method | POST |
@@ -55,7 +53,7 @@ updated_at: "2026-06-02 18:49:01"
 | option | Object | 否 | 可选参数。 |
 | version | Long | 否 | 指定文件的版本号，可调用[获取文件或文件夹列表](0661-get-a-list-of-files-or-folders.md)接口获取id参数值。 |
 | type | String | 否 | 文件的打开方式：   - **PREVIEW**：预览，默认值 - **EDIT**：编辑 |
-| waterMark | Boolean | 否 | 是否需要水印：   - **true**：需要 - **false**：不需要，默认值   **[!NOTE]**    目前仅WPS格式文件(Word、Excel、PPT、Pdf)支持水印。 |
+| waterMark | Boolean | 否 | 是否需要水印：   - **true**：需要 - **false**：不需要，默认值       目前仅WPS格式文件(Word、Excel、PPT、Pdf)支持水印。 |
 | checkLogin | Boolean | 否 | 是否检查钉钉登录态，目前仅对type参数值为PREVIEW时生效。   - **true**：检查，进入页面会校验钉钉登录态。如果没有登录态，会跳转到登录页面，登录成功后继续跳转到当前页面。 - **false**（默认值）：不检查，进入页面不校验钉钉登录态，但有以下限制：    - 支持基础文档格式文件（Word、Excel、PPT、Pdf)、部分图片格式(jpg、jpeg、jpe、png、gif、bmp、pcx、jiff、tiff、tif、ico、fax、wbmp、webp）和所有类型音视频文件。预览窗口右上角不支持转发副本、在线编辑、下载等功能操作。   - 链接获取后，只能被访问一次（针对浏览器session）。   - 链接获取后，5分钟不使用会自动失效。 |
 
 ### 请求示例
@@ -546,6 +544,7 @@ Content-Type:application/json
 | 400 | dentryExtensionNotSupport | %s | 文件后缀不支持 |
 | 400 | fileViral | %s | 病毒文件 |
 | 400 | fileMalicious | %s | 恶意文件 |
+| 400 | userIdentityIllegal | %s | 用户身份不合法 |
 | 403 | permissionDenied | %s | 用户缺少读取文件的权限 |
 | 404 | spaceNotExist | %s | 空间不存在 |
 | 404 | dentryNotExist | %s | 文件不存在 |

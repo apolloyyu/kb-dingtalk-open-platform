@@ -30,4 +30,4 @@ permissions: Storage.File.Read
 - 每页条目数，默认100，最大100。
 
 source_url: https://open.dingtalk.com/document/development/obtains-a-list-of-file-versions
-updated_at: 2026-06-04 19:09:33
+updated_at: 2026-12-18 17:59:44

@@ -7,16 +7,23 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "API 调用指南 > 申请 API 权限 > 添加接口调用权限"
 doc_id: "gbzpopAqPD"
-updated_at: "2026-07-02 10:35:03"
+updated_at: "2026-12-18 17:59:09"
 ---
 
 > Source: https://open.dingtalk.com/document/development/add-api-permission
 > Path: 应用开发 / 服务端 API / API 调用指南 > 申请 API 权限 > 添加接口调用权限
-> Updated: 2026-07-02 10:35:03
+> Updated: 2026-12-18 17:59:09
 
 # 添加接口调用权限
 
 调用钉钉服务端接口前，需要先添加所需接口的调用权限，应用创建后，系统默认添加身份验证和消息通知接口权限。鼓励应用使用尽可能多的接口，实现跟钉钉核心能力的全面互通。
+
+> **[!IMPORTANT]**
+>
+> 接口调用权限与dws权限不是一套申请体系，鉴权方式与权限的均不同：
+>
+> - **Open API调用**：申请普通权限或申请特殊权限，请参考本文内容介绍；
+> - **申请DWS权限**：请参考[钉钉DWS权限管控指南](../05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md)。
 
 ## 适用对象
 

@@ -7,26 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 存储管理 > 文件管理 > 获取文件版本列表"
 doc_id: "VDoksyHHbC"
-updated_at: "2026-06-04 19:09:33"
+updated_at: "2026-12-18 17:59:44"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtains-a-list-of-file-versions
 > Path: 应用开发 / 服务端 API / 文档/文件 > 存储管理 > 文件管理 > 获取文件版本列表
-> Updated: 2026-06-04 19:09:33
+> Updated: 2026-12-18 17:59:44
 
 # 获取文件版本列表
 
-调用本接口，获取文件版本列表。
-
-## 接口调用说明
-
-在存储空间内调用[提交文件](0670-submittal-file.md)接口时，如果文件名策略使用的是`OVERWRITE`，当出现上传同名文件时，该文件会产生历史版本。
+调用本接口，获取文件版本列表。在存储空间内调用[提交文件](0670-submittal-file.md)接口时，如果文件名策略使用的是`OVERWRITE`，当出现上传同名文件时，该文件会产生历史版本。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/storage/spaces/{spaceId}/dentries/{dentryId}/versions |
 | HTTP Method | GET |
@@ -543,6 +537,7 @@ Content-Type:application/json
 | 400 | paramError.spaceId | %s | 参数错误-spaceId |
 | 400 | paramError.parentId | %s | 参数错误-parentId |
 | 400 | paramError.maxResults | %s | 参数错误-maxResults |
+| 400 | userIdentityIllegal | %s | 用户身份不合法 |
 | 403 | permissionDenied | %s | 用户缺少获取文件(夹)信息的权限 |
 | 500 | systemError | %s | 系统错误 |
 | 500 | unknownError | Unknown Error | 未知错误 |

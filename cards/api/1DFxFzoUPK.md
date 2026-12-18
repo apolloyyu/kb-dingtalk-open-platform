@@ -26,7 +26,7 @@ permissions: qyapi_get_attendance_data
 - size (Number, required): 支持分页查询，与offset参数同时设置时才生效，此参数代表分页大小，最大20。
 
 ## Returns
-- optional: errcode(Number), result(LeaveStatusListVO), has_more(Boolean), leave_status(LeaveStatusVO[]), duration_unit(String), duration_percent(Number), end_time(Number), start_time(Number), userid(String), success(Boolean), request_id(String)
+- optional: errcode(Number), result(LeaveStatusListVO), has_more(Boolean), leave_status(LeaveStatusVO[]), duration_unit(String), duration_percent(Number), end_time(Number), start_time(Number), userid(String), leave_code(String), success(Boolean), request_id(String)
 
 ## Limits
 - 待查询用户的ID列表，每次最多100个。
@@ -36,4 +36,4 @@ permissions: qyapi_get_attendance_data
 - 假期时长\*100，例如用户请假时长为1天，该值就等于100。
 
 source_url: https://open.dingtalk.com/document/development/query-status
-updated_at: 2026-05-27 17:06:25
+updated_at: 2026-12-18 17:59:38

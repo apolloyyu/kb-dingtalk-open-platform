@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "钉钉 CLI"
 breadcrumb: "常见问题"
 doc_id: "nWQwMZwEmA"
-updated_at: "2026-08-12 09:20:57"
+updated_at: "2026-12-18 18:00:09"
 ---
 
 > Source: https://open.dingtalk.com/document/development/dws-cli-frequently-asked-questions
 > Path: 应用开发 / 钉钉 CLI / 常见问题
-> Updated: 2026-08-12 09:20:57
+> Updated: 2026-12-18 18:00:09
 
 # 常见问题
 
@@ -66,3 +66,12 @@ updated_at: "2026-08-12 09:20:57"
 - **想做一个自动回复消息的机器人，dws CLI 能做吗？**
 
   可以，请参见文档：[5分钟配置：给自己配个嘴替AI 机器人](0008-ai-bot-configuration-guide.md)。
+- **在使用dws时，提示****缺少某权限，但在开发者后台「权限管理」中以及点击报错自带的申请链接里均搜索不到该权限？**
+
+  接口调用权限与dws权限不是一套申请体系，鉴权方式与权限的均不同：
+
+  - **Open API调用**：
+
+    - **普通权限或特殊权限**：参考[添加接口调用权限](../02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md)介绍
+    - **敏感权限**：参考[应用使用敏感权限](../02-4a8AMF6u2A-服务端-API/0003-use-sensitive-permissions.md)介绍
+  - **申请DWS权限**：参考本文[钉钉DWS权限管控指南](0003-dws-permission-management-guide.md)介绍

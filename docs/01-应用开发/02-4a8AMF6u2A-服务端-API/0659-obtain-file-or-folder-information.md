@@ -7,26 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 存储管理 > 文件管理 > 获取文件或文件夹信息"
 doc_id: "EJ3viBi5oJ"
-updated_at: "2026-06-04 19:09:33"
+updated_at: "2026-12-18 17:59:48"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-file-or-folder-information
 > Path: 应用开发 / 服务端 API / 文档/文件 > 存储管理 > 文件管理 > 获取文件或文件夹信息
-> Updated: 2026-06-04 19:09:33
+> Updated: 2026-12-18 17:59:48
 
 # 获取文件或文件夹信息
 
-调用本接口，在存储空间内添加文件夹或文件时，获取相关信息。
-
-## 接口调用说明
-
-获取的文件和文件夹信息时，如果是文件夹类型，则不会获取文件大小和文件后缀。
+调用本接口，在存储空间内添加文件夹或文件时，获取相关信息。获取的文件和文件夹信息时，如果是文件夹类型，则不会获取文件大小和文件后缀。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/storage/spaces/{spaceId}/dentries/{dentryId}/query |
 | HTTP Method | POST |
@@ -594,6 +588,7 @@ Content-Type:application/json
 | HttpCode | 错误码 | 错误信息 | 说明 |
 | --- | --- | --- | --- |
 | 400 | paramError | %s | 参数错误 |
+| 400 | userIdentityIllegal | %s | 用户身份不合法 |
 | 403 | permissionDenied | %s | 用户缺少获取文件(夹)信息的权限 |
 | 404 | spaceNotExist | %s | 空间不存在 |
 | 404 | dentryNotExist | %s | 文件不存在 |

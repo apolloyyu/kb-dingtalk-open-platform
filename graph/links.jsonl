@@ -60,7 +60,7 @@
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0026-optional-develop-a-small-program-server.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0002-download-the-server-side-sdk.md", "text": "服务端SDK下载", "n": 1}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0026-optional-develop-a-small-program-server.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md", "text": "添加接口调用权限", "n": 1}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0026-optional-develop-a-small-program-server.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0013-server-api-error-codes-1.md", "text": "全局错误码", "n": 1}
-{"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0026-optional-develop-a-small-program-server.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0017-enterprise-internal-application-logon-free.md", "text": "网页应用（H5微应用）免登", "n": 1}
+{"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0026-optional-develop-a-small-program-server.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0017-enterprise-internal-application-logon-free.md", "text": "企业内部网页应用免登", "n": 1}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0026-optional-develop-a-small-program-server.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0027-authorization-overview.md", "text": "获取访问凭证（accessToken）", "n": 1}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0026-optional-develop-a-small-program-server.md", "to": "docs/01-应用开发/04-LFcRvVD08N-事件订阅/0003-configure-stream-push.md", "text": "配置 HTTP 推送（不推荐）", "n": 2}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0027-upload-miniapp.md", "to": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0006-create-application.md", "text": "应用创建与配置", "n": 1}
@@ -91,9 +91,9 @@
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0033-develop-webapp-frontend.md", "to": "docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0740-on-the-pc-select-the-person-in-the-enterprise.md", "text": "biz.contact.choose", "n": 1}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0034-develop-webapp-backend.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0002-download-the-server-side-sdk.md", "text": "服务端SDK下载", "n": 1}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0034-develop-webapp-backend.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md", "text": "添加接口调用权限", "n": 1}
-{"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0034-develop-webapp-backend.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0017-enterprise-internal-application-logon-free.md", "text": "网页应用（H5微应用）免登", "n": 1}
-{"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0034-develop-webapp-backend.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0020-web-applications-h5.md", "text": "开发并测试第三方企业网页应用（H5）免登", "n": 1}
-{"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0034-develop-webapp-backend.md", "to": "docs/01-应用开发/04-LFcRvVD08N-事件订阅/0004-develop-stream-mode-push-server.md", "text": "开发 HTTP 推送服务端", "n": 2}
+{"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0034-develop-webapp-backend.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0017-enterprise-internal-application-logon-free.md", "text": "企业内部网页应用免登", "n": 1}
+{"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0034-develop-webapp-backend.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0020-web-applications-h5.md", "text": "第三方企业网页应用免登", "n": 1}
+{"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0034-develop-webapp-backend.md", "to": "docs/01-应用开发/04-LFcRvVD08N-事件订阅/0004-develop-stream-mode-push-server.md", "text": "开发 HTTP 模式", "n": 2}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0035-application-visible-range.md", "to": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0006-create-application.md", "text": "应用创建与配置", "n": 3}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0035-application-visible-range.md", "to": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md", "text": "获取开发者权限", "n": 3}
 {"from": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0036-harmony-adaptation-guide.md", "to": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0006-create-application.md", "text": "应用创建与配置", "n": 1}
@@ -258,10 +258,15 @@
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0001-server-api-calling-guide.md", "to": "docs/01-应用开发/06-JDICnQyZLF-开发工具/0005-api-explorer.md", "text": "服务端调试工具", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0003-use-sensitive-permissions.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0007-function-description.md", "text": "钉钉统一授权套件", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0003-use-sensitive-permissions.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0010-unified-licensing-suite-sdk.md", "text": "统一授权套件 SDK", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0003-use-sensitive-permissions.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "text": "钉钉DWS权限管控指南", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0003-use-sensitive-permissions.md", "to": "docs/01-应用开发/07-TjCzIgfQs3-平台服务/0066-ngliko.md", "text": "技术支持", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0002-download-the-server-side-sdk.md", "text": "新版服务端API", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0010-unified-licensing-suite-sdk.md", "text": "统一授权套件", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "text": "钉钉DWS权限管控指南", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0005-data-faq.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0003-use-sensitive-permissions.md", "text": "应用使用敏感权限", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0005-data-faq.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md", "text": "添加接口调用权限", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0005-data-faq.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md", "text": "获取企业内部应用访问凭证", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0005-data-faq.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "text": "钉钉DWS权限管控指南", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0007-function-description.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0053-dingtalk-retrieve-user-information.md", "text": "获取用户通讯录个人信息", "n": 6}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0008-applications-authorization.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0009-instructions-for-use.md", "text": "组织授权（应用授权）", "n": 2}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0008-applications-authorization.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0010-unified-licensing-suite-sdk.md", "text": "统一授权套件SDK-个人授权", "n": 2}
@@ -980,7 +985,7 @@
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0161-updates-the-property-information-of-a-branch-organization-in-a.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0157-obtains-the-branch-organization-list.md", "text": "获取分支组织列表", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0028-obtain-identity-credentials.md", "text": "获取登录用户的访问凭证", "n": 2}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0031-obtain-user-token.md", "text": "获取用户token", "n": 2}
-{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0047-address-book-employee-operations.md", "text": "创建、获取、更新和删除企业员工", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0047-address-book-employee-operations.md", "text": "员工信息同步：从HR系统到钉钉通讯录的实时联动", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0053-dingtalk-retrieve-user-information.md", "text": "获取用户通讯录个人信息", "n": 2}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0054-user-information-creation.md", "text": "创建用户", "n": 3}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0056-query-user-details.md", "text": "查询用户详情", "n": 2}
@@ -991,7 +996,9 @@
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0080-query-department-details0-v2.md", "text": "获取部门详情", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0081-user-management-acquires-the-list-departments.md", "text": "获取部门列表", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0096-add-enterprise-external-contacts.md", "text": "添加外部联系人", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0117-invite-other-organization-specific-accounts-to-join.md", "text": "邀请其他组织企业账号加入", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0953-intelligent-personnel-staff-transfer.md", "text": "智能人事员工调岗", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0163-common-errors.md", "to": "docs/01-应用开发/07-TjCzIgfQs3-平台服务/0066-ngliko.md", "text": "技术支持", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0164-attendance-overview.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0165-operation-related-to-attendance-group.md", "text": "考勤规则配置：考勤组的批量创建与动态调整", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0164-attendance-overview.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0166-attendance-group-member-operations.md", "text": "考勤人员分配：成员批量加入与精准管理", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0164-attendance-overview.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0167-the-replenishment-card-of-enterprise-self-developed-attendance-system-is-synchronized.md", "text": "补卡自动同步：审批通过实时更新钉钉考勤状态", "n": 1}
@@ -1232,7 +1239,9 @@
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0198-queries-attendance-group-information-by-id.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0194-groupid-to-groupkey.md", "text": "groupId转换为groupKey", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0198-queries-attendance-group-information-by-id.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1457-obtain-orgapp-token.md", "text": "获取企业内部应用的access\\_token", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0199-open-attendance-clock-in-data.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0013-server-api-error-codes-1.md", "text": "全局错误码", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0199-open-attendance-clock-in-data.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0164-attendance-overview.md", "text": "假勤审批", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0199-open-attendance-clock-in-data.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0200-attendance-clock-in-record-is-open.md", "text": "获取打卡详情", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0199-open-attendance-clock-in-data.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0499-obtains-the-details-of-a-single-approval-instance-pop.md", "text": "OA 审批流程实例 ID", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0199-open-attendance-clock-in-data.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1457-obtain-orgapp-token.md", "text": "获取企业内部应用的access\\_token", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0199-open-attendance-clock-in-data.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1459-obtain-isvapp-token.md", "text": "获取第三方企业的access\\_token", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0200-attendance-clock-in-record-is-open.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0013-server-api-error-codes-1.md", "text": "全局错误码", "n": 1}
@@ -1356,6 +1365,7 @@
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0234-calculate-leave-duration.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1457-obtain-orgapp-token.md", "text": "获取企业内部应用的access\\_token", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0234-calculate-leave-duration.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1459-obtain-isvapp-token.md", "text": "获取第三方企业的access\\_token", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0235-query-status.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0013-server-api-error-codes-1.md", "text": "全局错误码", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0235-query-status.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0164-attendance-overview.md", "text": "名词解释", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0235-query-status.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1457-obtain-orgapp-token.md", "text": "获取企业内部应用的access\\_token", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0236-holiday-management-describe.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0241-initialize-holiday-balance.md", "text": "初始化假期余额", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0237-add-holiday-rules.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0013-server-api-error-codes-1.md", "text": "全局错误码", "n": 1}
@@ -4596,12 +4606,17 @@
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0789-api-createanddeliveraicard.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0037-obtain-the-access-token-of-the-authorized-enterprise-1.md", "text": "获取第三方应用授权企业的accessToken", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0018-publish-dingtalk-application.md", "text": "发布应用", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0081-configure-the-robot-application.md", "text": "配置企业机器人", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0707-development-robot-overview.md", "text": "机器人类型", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0725-chatbot-batch-query-the-read-status-of-messages.md", "text": "批量查询人与机器人会话机器人消息是否已读", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0726-query-the-read-list-of-robot-messages-in-person-to-person-conversations.md", "text": "查询人与人会话中机器人消息已读列表", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0727-chatbot-queries-the-read-status-of-a-message.md", "text": "查询企业机器人群聊消息用户已读状态", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0738-obtain-a-group-session.md", "text": "查询群信息", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0766-asynchronous-sending-of-enterprise-session-messages.md", "text": "发送工作通知", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0769-obtain-the-sending-progress-of-asynchronous-sending-of-enterprise-session.md", "text": "获取工作通知消息的发送进度", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0770-gets-the-result-of-sending-messages-asynchronously-to-the-enterprise.md", "text": "获取工作通知消息的发送结果", "n": 3}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0772-message-types-and-data-format.md", "text": "消息通知类型-OA消息", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0773-message-link-description.md", "text": "消息链接说明", "n": 1}
+{"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md", "to": "docs/01-应用开发/07-TjCzIgfQs3-平台服务/0066-ngliko.md", "text": "技术支持", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0791-dingtalk-todo-task-overview.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0792-supervision-tasks-tracking-supervision.md", "text": "培训任务督办：让企业学习的跟踪督办更高效", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0791-dingtalk-todo-task-overview.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0793-add-dingtalk-to-do-task.md", "text": "创建钉钉待办任务", "n": 1}
 {"from": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0791-dingtalk-todo-task-overview.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0794-api-createpersonaltodotask.md", "text": "创建钉钉个人待办任务", "n": 1}
@@ -10383,6 +10398,8 @@
 {"from": "docs/01-应用开发/04-LFcRvVD08N-事件订阅/0365-live-stream-events.md", "to": "docs/01-应用开发/04-LFcRvVD08N-事件订阅/0353-third-party-enterprise-application-address-book-change-event-subscription-process.md", "text": "事件与回调流程", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0002-dingtalk-dws-cli-install-guide.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "text": "钉钉DWS权限管控指南", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0002-dingtalk-dws-cli-install-guide.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0005-manage-permissions-enterprise.md", "text": "如何单独管理企业自建Agent的权限", "n": 1}
+{"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0003-use-sensitive-permissions.md", "text": "应用使用敏感权限", "n": 1}
+{"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md", "text": "添加接口调用权限", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0004-cli-permissions-organizational-members.md", "text": "如何开通组织成员CLI权限申请", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0005-manage-permissions-enterprise.md", "text": "如何单独管理企业自建Agent的权限", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0008-ai-bot-configuration-guide.md", "to": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md", "text": "获取开发者权限", "n": 1}
@@ -10404,6 +10421,9 @@
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0021-create-dingtalk-intelligent-agent-application.md", "to": "docs/01-应用开发/01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md", "text": "获取开发者权限", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0021-create-dingtalk-intelligent-agent-application.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0013-open-claw-nail-insertion-plugin.md", "text": "Open Claw钉钉插件", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0021-create-dingtalk-intelligent-agent-application.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0020-deepseek-harness-dingtalk-integration.md", "text": "DeepSeek Harness 钉钉插件", "n": 1}
+{"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0028-dws-cli-frequently-asked-questions.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0003-use-sensitive-permissions.md", "text": "应用使用敏感权限", "n": 1}
+{"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0028-dws-cli-frequently-asked-questions.md", "to": "docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md", "text": "添加接口调用权限", "n": 1}
+{"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0028-dws-cli-frequently-asked-questions.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "text": "钉钉DWS权限管控指南", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0028-dws-cli-frequently-asked-questions.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0008-ai-bot-configuration-guide.md", "text": "5分钟配置：给自己配个嘴替AI 机器人", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0029-dws-cli-log.md", "to": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md", "text": "钉钉DWS权限管控指南", "n": 1}
 {"from": "docs/01-应用开发/05-QzuirX2lH7-钉钉-CLI/0029-dws-cli-log.md", "to": "docs/05-互动卡片/03-lHGhOeTVdR-JSON-构建卡片（AI）/0013-json-card-usage-examples.md", "text": "使用示例", "n": 1}

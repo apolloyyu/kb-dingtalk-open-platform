@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "钉钉 CLI"
 breadcrumb: "新手入门 > 权限管理 > 钉钉DWS权限管控指南"
 doc_id: "LM6PVPZroC"
-updated_at: "2026-11-27 13:40:13"
+updated_at: "2026-12-18 18:00:07"
 ---
 
 > Source: https://open.dingtalk.com/document/development/dws-permission-management-guide
 > Path: 应用开发 / 钉钉 CLI / 新手入门 > 权限管理 > 钉钉DWS权限管控指南
-> Updated: 2026-11-27 13:40:13
+> Updated: 2026-12-18 18:00:07
 
 # 钉钉DWS权限管控指南
 
@@ -151,3 +151,12 @@ DWS CLI（DingTalk WorkSpace CLI）将钉钉的群聊、通讯录、日历、文
 - **Q11：之前可以使用CLI，现在没有权限了，应该怎么办？**
 
   为了让企业使用钉钉CLI更安全，本次更新命令权限控制新增指令级。如对您原有权限有影响，需管理员在开发者后台重新配置一下CLI权限。
+- **Q12：在使用dws时，提示****缺少某权限，但在开发者后台「权限管理」中以及点击报错自带的申请链接里均搜索不到该权限？**
+
+  接口调用权限与dws权限不是一套申请体系，鉴权方式与权限的均不同：
+
+  - **Open API调用**：
+
+    - **普通权限或特殊权限**：参考[添加接口调用权限](../02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md)介绍
+    - **敏感权限**：参考[应用使用敏感权限](../02-4a8AMF6u2A-服务端-API/0003-use-sensitive-permissions.md)介绍
+  - **申请DWS权限**：参考本文[钉钉DWS权限管控指南](#)介绍

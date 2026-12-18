@@ -7,32 +7,31 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "历史文档（不推荐） > 即时通信 > DING > DING 服务"
 doc_id: "doc_8522a8bdc55f4ca7"
-updated_at: "2026-06-04 19:09:57"
+updated_at: "2026-12-18 18:00:06"
 ---
 
 > Source: https://open.dingtalk.com/document/development/send-in-application-ding
 > Path: 应用开发 / 服务端 API / 历史文档（不推荐） > 即时通信 > DING > DING 服务
-> Updated: 2026-06-04 19:09:57
+> Updated: 2026-12-18 18:00:06
 
 # DING服务
 
 调用本接口通过专属DING服务中设置的互动服务窗来发送应用内DING。
 
-## 接口调用说明
-
-- 该文档将不再维护，如需使用请使用[发送DING消息](0717-robot-sends-nail-message.md)新接口。
-- 专属钉钉API接口仅针对专属钉钉客户开放，专属钉钉简介和本文档中API使用问题咨询请[查看专属钉钉说明](https://oa.dingtalk.com/register_new.htm?spm=ding_open_doc.document.0.0.20851fcacmWWQT&source=50061&useMt2=1#/)。
+> **[!IMPORTANT]**
+>
+> - 本接口已完成升级，后续将维持现有功能且不再新增能力。
+> - 未接入的开发者建议使用新版[发送DING消息](0717-robot-sends-nail-message.md)接口，已接入用户不受影响。
+> - 专属钉钉API接口仅针对专属钉钉客户开放，专属钉钉简介和本文档中API使用问题咨询请[查看专属钉钉说明](https://oa.dingtalk.com/register_new.htm?spm=ding_open_doc.document.0.0.20851fcacmWWQT&source=50061&useMt2=1#/)。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/exclusive/appDings/send |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-Custom.Ding.Send-专属钉钉发DING权限 |
+| 权限要求 | 不支持新增 |
 
 ### 请求头
 

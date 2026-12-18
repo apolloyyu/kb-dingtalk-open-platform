@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "API 调用指南 > 服务端SDK下载"
 doc_id: "5sZqhSBh98"
-updated_at: "2026-10-19 09:15:07"
+updated_at: "2026-12-18 18:11:09"
 ---
 
 > Source: https://open.dingtalk.com/document/development/download-the-server-side-sdk
 > Path: 应用开发 / 服务端 API / API 调用指南 > 服务端SDK下载
-> Updated: 2026-10-19 09:15:07
+> Updated: 2026-12-18 18:11:09
 
 # 服务端SDK下载
 
@@ -23,7 +23,7 @@ updated_at: "2026-10-19 09:15:07"
 > 在使用钉钉接口前，请先确认接口版本（新版或旧版），然后下载对应版本的 SDK 或引入对应的 Maven 依赖进行调用：**注意：新旧两个版本的 SDK 不可混用。**
 >
 > - **旧版接口**：请参考本文「[旧版服务端SDK](#section-q8u-97x-mxu)」说明，使用[旧版工具包](#sectiondiv-d1x-qb4-rrq)，**Maven 版本固定为**`2.0.0`。
-> - **新版接口**：请参考本文「[新版服务端SDK](#section-3uc-c2m-3no) 」说明，使用[新版工具包](#e2287636e4q62)，**Maven 最新版本为**`2.2.65`。
+> - **新版接口**：请参考本文「[新版服务端SDK](#section-3uc-c2m-3no) 」说明，使用[新版工具包](#e2287636e4q62)，**Maven 最新版本为**`2.3.1`。
 
 ## 新版API VS 旧版API
 
@@ -167,7 +167,7 @@ updated_at: "2026-10-19 09:15:07"
   <dependency>
    <groupId>com.aliyun</groupId>
    <artifactId>dingtalk</artifactId>
-   <version>2.2.65</version>
+   <version>2.3.1</version>
   </dependency>
   ```
 

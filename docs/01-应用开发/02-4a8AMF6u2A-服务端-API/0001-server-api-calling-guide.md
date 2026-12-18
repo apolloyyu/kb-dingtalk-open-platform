@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "API 调用指南 > API 调用步骤详解"
 doc_id: "wSZghZdSMI"
-updated_at: "2026-07-02 10:34:59"
+updated_at: "2026-12-18 17:59:02"
 ---
 
 > Source: https://open.dingtalk.com/document/development/server-api-calling-guide
 > Path: 应用开发 / 服务端 API / API 调用指南 > API 调用步骤详解
-> Updated: 2026-07-02 10:34:59
+> Updated: 2026-12-18 17:59:02
 
 # API 调用步骤详解
 
@@ -253,3 +253,16 @@ curl -i 'https://oapi.dingtalk.com/topapi/v2/user/get' \
 如果你在开发过程中遇到了任何问题，可通过扫描下方二维码加入“钉钉开发者社区（互助群）”寻求帮助：
 
 ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/7516308771/p1071955.png)
+
+## **常见问题**
+
+- **为什么在调用服务端API时，报错提示：访问IP不在白名单内？**
+
+  如果是在开发**小程序**或**网页应用**过程中提示“**访问IP不在白名单内**”，需确保是否已经在**开发配置** > **安全设置**中填写出口 IP。
+
+  > **[!NOTE]**
+  >
+  > - 出口 IP：指调用钉钉服务端 API 时，必须在开发者后台配置的合法服务器 IP 地址列表，用于建立安全白名单机制。需填入企业服务器的公网 IP（支持 IPv4，多个 IP 用逗号分隔，部分场景支持通配符）。
+  > - 若未配置或请求 IP 不在列表中或未正确配置，当发起 API 请求时，将返回如下错误提示：*访问ip不在白名单之中，request ip=\*\*\*.\*\*\*.\*\*\*.\*\*\*, appKey(dingxxx)*。
+
+  ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3687857971/p1118830.png)

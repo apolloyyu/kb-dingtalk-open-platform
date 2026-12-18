@@ -7,20 +7,16 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 存储管理 > 文件管理 > 批量获取文件缩略图"
 doc_id: "mS8pSXRxNj"
-updated_at: "2026-06-15 11:26:25"
+updated_at: "2026-12-18 17:59:59"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-file-thumbnails-in-bulk
 > Path: 应用开发 / 服务端 API / 文档/文件 > 存储管理 > 文件管理 > 批量获取文件缩略图
-> Updated: 2026-06-15 11:26:25
+> Updated: 2026-12-18 17:59:59
 
 # 批量获取文件缩略图
 
-调用本接口，批量获取文件的缩略图信息。
-
-## **接口调用说明**
-
-在存储空间内上传的图片、wps格式文档（Word、Excel和PowerPoint）、PDF格式文件和txt格式文件，会异步自动生成缩略图。
+调用本接口，批量获取文件的缩略图信息。在存储空间内上传的图片、wps格式文档（Word、Excel和PowerPoint）、PDF格式文件和txt格式文件，会异步自动生成缩略图。
 
 ## 请求
 
@@ -489,6 +485,7 @@ Content-Type:application/json
 | 400 | dentryFormatNotSupport | %s | 该格式不支持获取缩略图 |
 | 400 | fileViral | %s | 病毒文件 |
 | 400 | fileMalicious | %s | 恶意文件 |
+| 400 | userIdentityIllegal | %s | 用户身份不合法 |
 | 403 | thumbnailNotExist | %s | 缩略图不存在 |
 | 500 | systemError | %s | 系统错误 |
 | 500 | unknownError | Unknown Error | 未知错误 |

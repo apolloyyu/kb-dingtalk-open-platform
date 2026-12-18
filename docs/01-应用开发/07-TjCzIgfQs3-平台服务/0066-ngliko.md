@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "平台服务"
 breadcrumb: "服务支持 > 技术支持"
 doc_id: "aybLtjzeIy"
-updated_at: "2026-08-05 11:35:16"
+updated_at: "2026-12-18 17:58:03"
 ---
 
 > Source: https://open.dingtalk.com/document/services/ngliko
 > Path: 应用开发 / 平台服务 / 服务支持 > 技术支持
-> Updated: 2026-08-05 11:35:16
+> Updated: 2026-12-18 17:58:03
 
 # 技术支持
 
@@ -39,6 +39,29 @@ updated_at: "2026-08-05 11:35:16"
 ## 获取支持
 
 为提供更好的服务质量，减少等待时间，建议先通过自助工具解决。如果未解决问题，可以通过以下步骤进行咨询。
+
+### **提交工单**
+
+1. 点击钉钉官网文档或[开发者后台](https://open-dev.dingtalk.com/)的右下角图标，并点击**提交工单**。
+
+   > **[!NOTE]**
+   >
+   > 提交工单，需要登录[开发者后台](https://open-dev.dingtalk.com/)，并具有开发者权限。
+
+   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3887857971/p1118699.png)
+2. 然后在工单页面，点击**创建工单。**
+
+   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3887857971/p1118700.png)
+3. 填写工单信息，并点击**确定**即可。
+
+   > **[!NOTE]**
+   >
+   > 提交工单前，请在问题描述中补充问题详细信息，确保能够更好的定位错误原因：
+   >
+   > - 获取企业的 **CorpId**（企业唯一标识，可在开发者后台页面查看），用于定位调用来源。
+   > - 若涉及接口调用问题，请记录请求的完整信息，包括接口URL、参数、返回结果及 **requestID**（请求唯一标识，用于日志追踪）。
+
+   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3887857971/p1118704.png)
 
 ### **AI 客服自助答疑**
 

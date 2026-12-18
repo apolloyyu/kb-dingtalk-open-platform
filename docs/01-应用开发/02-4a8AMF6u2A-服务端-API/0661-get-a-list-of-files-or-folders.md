@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 存储管理 > 文件管理 > 获取文件或文件夹列表"
 doc_id: "SDdLWa7D1P"
-updated_at: "2026-06-02 18:49:01"
+updated_at: "2026-12-18 17:59:55"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-a-list-of-files-or-folders
 > Path: 应用开发 / 服务端 API / 文档/文件 > 存储管理 > 文件管理 > 获取文件或文件夹列表
-> Updated: 2026-06-02 18:49:01
+> Updated: 2026-12-18 17:59:55
 
 # 获取文件或文件夹列表
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 18:49:01"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/storage/spaces/{spaceId}/dentries |
 | HTTP Method | GET |
@@ -509,7 +507,7 @@ namespace AlibabaCloud.SDK.Sample
 | width | Integer | 缩略图宽度，单位px。 |
 | height | Integer | 缩略图高度，单位px。 |
 | url | String | 缩略图url。 |
-| nextToken | String | 分页游标。  **[!NOTE]**    该字段不为空，表示有更多数据。 |
+| nextToken | String | 分页游标。      该字段不为空，表示有更多数据。 |
 
 ### 响应体示例
 
@@ -561,6 +559,7 @@ Content-Type:application/json
 | HttpCode | 错误码 | 错误信息 | 说明 |
 | --- | --- | --- | --- |
 | 400 | paramError | %s | 参数错误 |
+| 400 | userIdentityIllegal | %s | 用户身份不合法 |
 | 403 | permissionDenied | %s | 用户缺少获取文件列表的权限 |
 | 404 | spaceNotExist | %s | 空间不存在 |
 | 404 | dentryNotExist | %s | 文件不存在 |

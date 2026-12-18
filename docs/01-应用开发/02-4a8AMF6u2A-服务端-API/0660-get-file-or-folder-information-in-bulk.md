@@ -7,26 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "文档/文件 > 存储管理 > 文件管理 > 批量获取文件或文件夹信息"
 doc_id: "QJopbaOGJh"
-updated_at: "2026-06-04 19:09:34"
+updated_at: "2026-12-18 17:59:51"
 ---
 
 > Source: https://open.dingtalk.com/document/development/get-file-or-folder-information-in-bulk
 > Path: 应用开发 / 服务端 API / 文档/文件 > 存储管理 > 文件管理 > 批量获取文件或文件夹信息
-> Updated: 2026-06-04 19:09:34
+> Updated: 2026-12-18 17:59:51
 
 # 批量获取文件或文件夹信息
 
-在存储空间内添加的文件夹或上传的文件，可调用本接口批量获取相关信息。
-
-## 接口调用说明
-
-获取的文件和文件夹信息时，如果是文件夹，则无法获取文件大小和文件后缀字段。
+在存储空间内添加的文件夹或上传的文件，可调用本接口批量获取相关信息。获取的文件和文件夹信息时，如果是文件夹，则无法获取文件大小和文件后缀字段。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/storage/spaces/{spaceId}/dentries/query |
 | HTTP Method | POST |
@@ -626,6 +620,7 @@ Content-Type:application/json
 | HttpCode | 错误码 | 错误信息 | 说明 |
 | --- | --- | --- | --- |
 | 400 | paramError | %s | 参数错误 |
+| 400 | userIdentityIllegal | %s | 用户身份不合法 |
 | 403 | permissionDenied | %s | 用户缺少获取文件(夹)信息的权限 |
 | 404 | spaceNotExist | %s | 空间不存在 |
 | 500 | systemError | %s | 系统错误 |

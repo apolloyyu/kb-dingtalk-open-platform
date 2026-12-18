@@ -29,4 +29,4 @@ permissions: not_stated
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/download-the-server-side-sdk
-updated_at: 2026-10-19 09:15:07
+updated_at: 2026-12-18 18:11:09

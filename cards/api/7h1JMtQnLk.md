@@ -29,7 +29,7 @@ permissions: AIPaaS.Model.Read
 - optional: created(Long), model(String), id(String), choices(Array), finishReason(String), message(Object), role(String), content(String), reasoning_content(String), usage(Object), total_tokens(Integer), prompt_tokens(Integer), completion_tokens(Integer)
 
 ## Limits
-- 请求返回的最大 Token 数， `max_tokens` 的设置不会影响大模型的生成过程，但如果模型生成的 Token 数超过了设定的 `max_tokens`，本次请求将返回截断后的内容。 **[!NOTE]** - **默认值**: 模型的最大输出长度 - **最大值**: 模型的最大输出长度 - 请根据具体需求合理设置 `max_tokens` 的值，以达到预期效果。
+- 请求返回的最大 Token 数， `max_tokens` 的设置不会影响大模型的生成过程，但如果模型生成的 Token 数超过了设定的 `max_tokens`，本次请求将返回截断后的内容。 - **默认值**: 模型的最大输出长度 - **最大值**: 模型的最大输出长度 - 请根据具体需求合理设置 `max_tokens` 的值，以达到预期效果。
 
 source_url: https://open.dingtalk.com/document/development/api-exclusivemodelcompleteservice
-updated_at: 2026-06-03 09:16:29
+updated_at: 2026-12-15 10:57:13

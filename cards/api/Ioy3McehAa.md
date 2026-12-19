@@ -29,4 +29,4 @@ permissions: qyapi_ali_business_trip
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/dingtalk-oapi-alitrip-btrip-exceedapply-hotel-get
-updated_at: 2026-06-02 19:51:48
+updated_at: 2026-12-15 10:56:46

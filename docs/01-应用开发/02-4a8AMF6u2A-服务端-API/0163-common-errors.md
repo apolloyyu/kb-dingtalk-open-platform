@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 常见问题"
 doc_id: "Kv55fVtVUr"
-updated_at: "2026-07-02 10:35:57"
+updated_at: "2026-12-18 17:59:25"
 ---
 
 > Source: https://open.dingtalk.com/document/development/common-errors
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 常见问题
-> Updated: 2026-07-02 10:35:57
+> Updated: 2026-12-18 17:59:25
 
 # 常见问题
 
@@ -24,16 +24,16 @@ updated_at: "2026-07-02 10:35:57"
 
   - 用户的userid在同一企业下是全局唯一的，不会出现重复现象；
   - 用户的unionId在同一个应用服务内是全局唯一的。例如，小钉同时在三个企业内，共用了同一个第三方企业应用，通过该第三方企业应用获取小钉的信息，unionId是相同的。
-  - 通过userId可以查询对应unionId，请参见[查询用户详情](0055-query-user-details.md)。反之通过unionId也查询对应的userId，请参见[根据unionid获取用户userid](0063-query-a-user-by-the-union-id.md)。
+  - 通过userId可以查询对应unionId，请参见[查询用户详情](0056-query-user-details.md)。反之通过unionId也查询对应的userId，请参见[根据unionid获取用户userid](0072-query-a-user-by-the-union-id.md)。
 - **调用获取用户Token接口未返回corpId**
 
   答：调用[获取用户token](0031-obtain-user-token.md)接口出现上述问题可能原因是：在[获取登录用户的访问凭证](0028-obtain-identity-credentials.md)进行构造登录授权页面时需传上scope=openid%20corpid 授权后取到authcode再获取用户Token即可返回corpid。
 - **如何获取企业全部员工信息**
 
-  答：钉钉尚未提供获取企业全部员工信息接口，开发者可以通过以下方式获取企业全部员工信息，详细流程可参考[创建、获取、更新和删除企业员工](0047-address-book-employee-operations.md)使用案例。
+  答：钉钉尚未提供获取企业全部员工信息接口，开发者可以通过以下方式获取企业全部员工信息，详细流程可参考[员工信息同步：从HR系统到钉钉通讯录的实时联动](0047-address-book-employee-operations.md)使用案例。
 
   - 可以先调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口，获取到该企业下所有部门ID。
-  - 遍历调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口。
+  - 遍历调用[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口。
 
     确保通讯录接口权限为**全部员工**。
 
@@ -51,10 +51,10 @@ updated_at: "2026-07-02 10:35:57"
   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/7579592871/p1084673.png)
 - **如何清除用户信息中部门主管**
 
-  答：调用[更新用户信息](0056-user-information-update.md)接口清除部门主管的方式：清空部门主管传参force\_update\_fields（强制更新字段）设置dept\_manager\_userid\_list（部门主管），不要传dept\_manager\_userid\_list为空，否则会出现异常。
+  答：调用[更新用户信息](0057-user-information-update.md)接口清除部门主管的方式：清空部门主管传参force\_update\_fields（强制更新字段）设置dept\_manager\_userid\_list（部门主管），不要传dept\_manager\_userid\_list为空，否则会出现异常。
 - **调用查询用户详情接口，无法获取用户手机号**
 
-  答：调用[查询用户详情](0055-query-user-details.md)接口出现上述错误原因可能为：接口权限不足。
+  答：调用[查询用户详情](0056-query-user-details.md)接口出现上述错误原因可能为：接口权限不足。
 
   解决方案：在[钉钉开发者后台](https://open-dev.dingtalk.com/#/)，打开该应用详情，找到接口权限入口，申请开通里面获取手机号信息的权限。
 
@@ -83,10 +83,10 @@ updated_at: "2026-07-02 10:35:57"
   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/6523897661/p513163.png)
 - **调用更新用户信息报错{"errcode":40022，"errmsg": "企业中的手机号码和登录钉钉的手机号码不一致，暂时不支持修改用户信息，可以删除后重新添加"}**
 
-  答：调用[更新用户信息](0056-user-information-update.md)接口出现上述错误原因为：接口暂时不支持修改用户手机号，可以删除后重新添加。
+  答：调用[更新用户信息](0057-user-information-update.md)接口出现上述错误原因为：接口暂时不支持修改用户手机号，可以删除后重新添加。
 - **调用根据手机号查询用户报错{"errmsg": "无权限调用"}**
 
-  答：调用[根据手机号查询用户](0062-query-users-by-phone-number.md)接口出现上述错误原因可能为：应用版本过老（使用corpId和Corpsecret获取accessToken的应用）。
+  答：调用[根据手机号查询用户](0066-query-users-by-phone-number.md)接口出现上述错误原因可能为：应用版本过老（使用corpId和Corpsecret获取accessToken的应用）。
 
   解决方案：需要创建新应用获取。
 - **调用创建用户报错{"errmsg": "系统繁忙"}**
@@ -136,7 +136,7 @@ updated_at: "2026-07-02 10:35:57"
     用户点击进行授权后，会跳转到https://www.aaaaa.com/a/b?authCode=xxxx&state=dddd 通过该地址即可获取authCode。
 
     **第2步**：获取到的authCode后，通过调用[获取用户token](0031-obtain-user-token.md)获取个人用户的accessToken。详情可以查看[获取登录用户的访问凭证](0028-obtain-identity-credentials.md)。
-- 调用更新/删除/查询用户报错{"errcode":60121，"errmsg":"找不到该用户"}
+- **调用更新/删除/查询用户报错{"errcode":60121，"errmsg":"找不到该用户"}**
 
   答：出现上述错误时可能原因包括但不限于以下情况：
 
@@ -148,8 +148,11 @@ updated_at: "2026-07-02 10:35:57"
   答：调用[获取部门详情](0080-query-department-details0-v2.md)接口出现上述错误可能原因如下：
 
   传参dept\_id为-7（-7是家校通讯录部门ID），家校通讯录dept\_id=-7不支持调用通讯录管理场景文档。
-- 调用更新用户信息报错{'errmsg': '修改失败，已开启智能人事职位管理，请前往「智能人事」中修改或使用「智能人事员工调岗」（https://open.dingtalk.com/document/development/intelligent-personnel-staff-transfer）'， 'errcode': 12150}
+- **调用更新用户信息报错{'errmsg': '修改失败，已开启智能人事职位管理，请前往「智能人事」中修改或使用「智能人事员工调岗」（https://open.dingtalk.com/document/development/intelligent-personnel-staff-transfer）'， 'errcode': 12150}**
 
-  答：调用[更新用户信息](0056-user-information-update.md)接口出现上述错误可能原因如下：
+  答：调用[更新用户信息](0057-user-information-update.md)接口出现上述错误可能原因如下：
 
-  已开启智能人事职位管理的场景，若需更新用户信息中职位（title）或部门（deptid）就需要根据[智能人事员工调岗](0954-intelligent-personnel-staff-transfer.md)来更新。
+  已开启智能人事职位管理的场景，若需更新用户信息中职位（title）或部门（deptid）就需要根据[智能人事员工调岗](0953-intelligent-personnel-staff-transfer.md)来更新。
+- **在调用**[邀请其他组织企业账号加入](0117-invite-other-organization-specific-accounts-to-join.md)**接口时返回****{"code":0,"data":[{"code":40103,"msg":"已发出邀请,对方同意后即可加入组织","success":false}],"msg":"成功","succeed":true}****，但被邀请人未能收到邀请，是为什么？**
+
+  答：返回40103则代表已经发送邀请成功，若未能收到邀请，需要确认被邀请人是否未能订阅团队邀请这个系统账号的通知，若该问题仍未解决，可通过[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)，选择合适的方式进行咨询。

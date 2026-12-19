@@ -28,4 +28,4 @@ permissions: Calendar.Event.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/query-a-calendar
-updated_at: 2026-06-02 09:25:08
+updated_at: 2026-12-15 10:56:03

@@ -32,4 +32,4 @@ permissions: qyapi_manage_addresslist
 - 高管白名单角色列表。 参数**permitStaffIds**、**permitDeptIds**、**permitTagIds**列表内元素之和最大为200。
 
 source_url: https://open.dingtalk.com/document/development/update-executive-settings
-updated_at: 2026-06-02 09:18:09
+updated_at: 2026-12-15 10:55:54

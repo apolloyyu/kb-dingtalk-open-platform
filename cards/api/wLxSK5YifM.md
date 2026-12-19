@@ -29,4 +29,4 @@ permissions: qyapi_robot_sendmsg
 - 分页查询每页的数量，最大值200。
 
 source_url: https://open.dingtalk.com/document/development/chatbot-queries-the-read-status-of-a-message
-updated_at: 2026-06-05 13:49:01
+updated_at: 2026-12-15 10:56:25

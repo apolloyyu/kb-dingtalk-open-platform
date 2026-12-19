@@ -35,7 +35,7 @@ updated_at: "2026-06-01 09:15:45"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | 30c9a84136943eaxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)接口获取。 |
+| access\_token | String | 是 | 30c9a84136943eaxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1457-obtain-orgapp-token.md)接口获取。 |
 
 ### **请求体**
 
@@ -43,7 +43,7 @@ updated_at: "2026-06-01 09:15:45"
 | --- | --- | --- | --- | --- |
 | unionid | String | 是 | lO44Wvqzy7siE | 服务号的unionid，可通过[查询服务号列表](0812-query-service-number-list.md)接口获取。 |
 | article | ArticleCreateDTO | 是 |  | 文章参数对象。 |
-| thumb\_media\_id | String | 否 | @lALPBbCc1XuaP\_rNAljNAlg | 图文消息的封面图片素材id，可以通过[上传媒体文件](0643-upload-media-files.md)接口上传图片获取mediaId。 |
+| thumb\_media\_id | String | 否 | @lALPBbCc1XuaP\_rNAljNAlg | 图文消息的封面图片素材id，可以通过[上传媒体文件](0644-upload-media-files.md)接口上传图片获取mediaId。 |
 | content | String | 是 | <div>123</div> | 文章内容（html格式）。 |
 | title | String | 是 | 修改后标题 | 文章标题。 |
 | article\_id | Number | 是 | 129003 | 文章id，可以通过[查询文章列表](0817-query-the-article-list.md)接口获取。 |

@@ -20,7 +20,7 @@ updated_at: "2026-11-27 18:12:28"
 
 ## 接口调用说明
 
-调用本接口之前，需要先接入[事件订阅](../04-LFcRvVD08N-事件订阅/0001-overview-of-event-subscription.md)并订阅[设备绑定会议室变更](../04-LFcRvVD08N-事件订阅/0084-event-open-meeting-room-device-bind-change.md)事件。
+调用本接口之前，需要先接入[事件订阅](../04-LFcRvVD08N-事件订阅/0001-overview-of-event-subscription.md)并订阅[设备绑定会议室变更](../04-LFcRvVD08N-事件订阅/0086-event-open-meeting-room-device-bind-change.md)事件。
 
 ## 请求
 
@@ -35,15 +35,15 @@ updated_at: "2026-11-27 18:12:28"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 查询参数
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| operatorUnionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0055-query-user-details.md)接口获取。 |
-| deviceId | String | 否 | 需要查询的设备ID，该参数从订阅[设备绑定会议室变更](../04-LFcRvVD08N-事件订阅/0084-event-open-meeting-room-device-bind-change.md)事件中获取。 |
-| deviceUnionId | String | 否 | 需要查询的设备unionId，该参数从订阅[设备绑定会议室变更](../04-LFcRvVD08N-事件订阅/0084-event-open-meeting-room-device-bind-change.md)事件中获取。 |
+| operatorUnionId | String | 是 | 操作人的unionId，可调用[查询用户详情](0056-query-user-details.md)接口获取。 |
+| deviceId | String | 否 | 需要查询的设备ID，该参数从订阅[设备绑定会议室变更](../04-LFcRvVD08N-事件订阅/0086-event-open-meeting-room-device-bind-change.md)事件中获取。 |
+| deviceUnionId | String | 否 | 需要查询的设备unionId，该参数从订阅[设备绑定会议室变更](../04-LFcRvVD08N-事件订阅/0086-event-open-meeting-room-device-bind-change.md)事件中获取。 |
 
 ### 请求体
 

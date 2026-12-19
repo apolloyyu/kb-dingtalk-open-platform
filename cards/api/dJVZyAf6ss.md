@@ -33,4 +33,4 @@ permissions: Premium.Workflow.ReadWrite.All
 - - 每个企业最多创建流程中心200个模板，超过最大数量后调用接口会报错。
 
 source_url: https://open.dingtalk.com/document/development/api-premiumsaveintegratedprocess
-updated_at: 2026-06-03 10:12:59
+updated_at: 2026-12-15 10:56:12

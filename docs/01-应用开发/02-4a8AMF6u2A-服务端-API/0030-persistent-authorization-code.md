@@ -43,7 +43,7 @@ updated_at: "2026-06-30 16:49:02"
 
 | 名称 | 参数类型 | 是否必选 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | 5c5e303c-xxxx83ff1f7bef | 应用的授权凭证，调用[获取第三方个人应用的access\_token](0034-obtain-personal-application.md)接口获取。 |
+| access\_token | String | 是 | 5c5e303c-xxxx83ff1f7bef | 应用的授权凭证，调用[获取第三方个人应用的access\_token](0032-obtain-personal-application.md)接口获取。 |
 
 ### **请求体**
 

@@ -31,4 +31,4 @@ permissions: qyapi_service_account_message
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/service-account-query-msgsend-records
-updated_at: 2026-06-02 19:12:39
+updated_at: 2026-12-15 10:56:29

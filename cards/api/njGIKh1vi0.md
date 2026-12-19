@@ -32,4 +32,4 @@ permissions: qyapi_robot_sendmsg
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/the-robot-sends-ordinary-messages-in-a-person-to-person-conversation
-updated_at: 2026-07-14 09:29:37
+updated_at: 2026-12-15 10:56:20

@@ -29,4 +29,4 @@ permissions: qyapi_microapp_manage
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/rollback-of-enterprise-internal-applet-version
-updated_at: 2026-06-03 11:47:36
+updated_at: 2026-12-15 10:56:36

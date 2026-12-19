@@ -23,7 +23,7 @@ updated_at: "2026-07-22 16:55:13"
 - 已经了解了钉钉开放平台的基础概念，详细内容参见[基础概念](0001-basic-concepts-beta.md)。
 - 已经了解了钉钉开放平台的应用类型，详细内容参见[应用类型与能力说明](0002-application-type-introduction.md)。
 - 如果在开发过程中遇到问题，可参见[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)提供工单。
-- 在正式开始前，你需要[获取开发者权限](0006-get-developer-permissions.md)，成为钉钉开发者。
+- 在正式开始前，你需要[获取开发者权限](0023-get-developer-permissions.md)，成为钉钉开发者。
 
 ## 创建和配置应用
 

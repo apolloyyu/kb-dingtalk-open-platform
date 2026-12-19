@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 高级版专享接口 > 自有 OA 审批 > 审批表单 > 保存流程中心外部集成审批模板"
 doc_id: "dJVZyAf6ss"
-updated_at: "2026-06-03 10:12:59"
+updated_at: "2026-12-15 10:56:12"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-premiumsaveintegratedprocess
 > Path: 应用开发 / 服务端 API / OA 审批 > 高级版专享接口 > 自有 OA 审批 > 审批表单 > 保存流程中心外部集成审批模板
-> Updated: 2026-06-03 10:12:59
+> Updated: 2026-12-15 10:56:12
 
 # 保存流程中心外部集成审批模板
 
@@ -22,7 +22,7 @@ updated_at: "2026-06-03 10:12:59"
 
 > **[!NOTE]**
 >
-> 当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景，查看全部[专享OpenAPI](1452-description-of-new-oa-approval-premium-exclusive-openapi-and-solutions.md)。
+> 当前接口为[OA高级版](dingtalk://dingtalkclient/page/link?url=https%3A%2F%2Fpage.dingtalk.com%2Fwow%2Fdingtalk%2Fdefault%2Fdingtalk%2FlnfR8GaRSWqNncZHSvLLx%3Fdd_mini_app_id%3D5000000004997171&web_wnd=general&width=480&height=800)专享接口，升级OA高级版可用，可满足更高级的开发需求，响应个性化的业务场景，查看全部[专享OpenAPI](1451-description-of-new-oa-approval-premium-exclusive-openapi-and-solutions.md)。
 
 - 每个企业最多创建流程中心200个模板，超过最大数量后调用接口会报错。
 - 钉钉客户端展示审批列表时，仅展示模板表单的前三个选项。
@@ -31,20 +31,18 @@ updated_at: "2026-06-03 10:12:59"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/premium/processCentres/schemas |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限 |
+| 权限要求 | permission-Premium.Workflow.ReadWrite.All-OA审批工作流读写权限（OA高级版专享） |
 
 ### 请求头
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 

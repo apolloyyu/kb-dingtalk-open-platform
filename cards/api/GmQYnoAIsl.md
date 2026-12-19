@@ -7,7 +7,7 @@ method: POST
 endpoint: https://oapi.dingtalk.com/topapi/ocr/structured/recognize
 api_version: v1-oapi
 app_types: 企业内部应用, 第三方企业应用
-permissions: not_stated
+permissions: qyapi_ocr_structured
 
 ## Request headers
 - none
@@ -29,4 +29,4 @@ permissions: not_stated
 - 识别图片地址，最大长度1000。
 
 source_url: https://open.dingtalk.com/document/development/structured-image-recognition-api
-updated_at: 2026-06-03 09:51:00
+updated_at: 2026-12-15 10:56:45

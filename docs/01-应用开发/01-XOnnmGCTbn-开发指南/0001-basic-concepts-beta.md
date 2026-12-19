@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "开发指南"
 breadcrumb: "平台简介 > 基础概念"
 doc_id: "sCL2QMwMeu"
-updated_at: "2026-07-22 16:55:12"
+updated_at: "2026-12-15 10:54:53"
 ---
 
 > Source: https://open.dingtalk.com/document/dingstart/basic-concepts-beta
 > Path: 应用开发 / 开发指南 / 平台简介 > 基础概念
-> Updated: 2026-07-22 16:55:12
+> Updated: 2026-12-15 10:54:53
 
 # 基础概念
 
@@ -62,7 +62,7 @@ updated_at: "2026-07-22 16:55:12"
 
 用户跨应用统一标识，同一用户在同一个开放平台账号下的所有应用中拥有相同的UnionId，用于跨应用数据打通。
 
-**查看路径**：通过用户的userId调用[查询用户详情](../02-4a8AMF6u2A-服务端-API/0055-query-user-details.md)接口获取`unionid`参数值。
+**查看路径**：通过用户的userId调用[查询用户详情](../02-4a8AMF6u2A-服务端-API/0056-query-user-details.md)接口获取`unionid`参数值。
 
 ### **Unified App ID**
 
@@ -104,14 +104,16 @@ updated_at: "2026-07-22 16:55:12"
 
 - **定义**：应用的身份凭证对（类似用户名和密码）。
 - **用途**：用于获取 `access_token`，企业内部应用和第三方应用均使用此机制。
-- **注意**：`Client Secret` 属于私密密钥，必须妥善保管，不可泄露。
+- **注意**：`Client Secret` 属于私密密钥，务必妥善保管、切勿泄露。如需重置，点击**刷新图标**即可；**重置后旧的 Client Secret 立即失效，所有使用处需同步更新为最新值，请谨慎操作**。
+
+  ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3923037971/p1117414.png)
 - **获取**：在[钉钉开发者后台](http://open-dev.dingtalk.com/)创建企业内部应用或第三方企业应用后，系统会自动生成一对 Client ID和 Client Secret。
 
   > **[!NOTE]**
   >
   > 如果企业内部应用授权给服务商开发，服务商需要根据**CustomKey**和**CustomSecret**获取授权。
 
-  ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1997117961/p726090.png)
+  ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3923037971/p726090.png)
 
 ### **access\_token**
 
@@ -120,8 +122,8 @@ updated_at: "2026-07-22 16:55:12"
 - **注意**：有效期通常为 7200 秒（2小时），有效期内重复获取会自动续期。
 - **获取：**
 
-  - 企业内部应用，通过[获取企业内部应用的accessToken](../02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)接口获取access\_token。
-  - 第三方企业应用，通过[获取第三方应用授权企业的accessToken](../02-4a8AMF6u2A-服务端-API/0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取access\_token。
+  - 企业内部应用，通过[获取企业内部应用的accessToken](../02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)接口获取access\_token。
+  - 第三方企业应用，通过[获取第三方应用授权企业的accessToken](../02-4a8AMF6u2A-服务端-API/0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取access\_token。
 - **差异：**
 
   - 企业内部应用的 `access_token` 具备该应用所申请的所有权限。

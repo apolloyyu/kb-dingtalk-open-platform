@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 官方 OA 审批 > 审批表单 > 查询已设置为条件的表单组件"
 doc_id: "uB6xY2eYXw"
-updated_at: "2026-06-03 10:12:24"
+updated_at: "2026-12-15 10:56:05"
 ---
 
 > Source: https://open.dingtalk.com/document/development/query-form-components-that-have-been-set-as-criteria-1
 > Path: 应用开发 / 服务端 API / OA 审批 > 官方 OA 审批 > 审批表单 > 查询已设置为条件的表单组件
-> Updated: 2026-06-03 10:12:24
+> Updated: 2026-12-15 10:56:05
 
 # 查询已设置为条件的表单组件
 
@@ -33,13 +33,13 @@ updated_at: "2026-06-03 10:12:24"
 | HTTP URL | https://api.dingtalk.com/v1.0/workflow/processes/conditions/components |
 | HTTP Method | GET |
 | 支持的应用类型 | appType-第三方企业应用 |
-| 权限要求 | permission-Workflow.Form.Read-工作流模板读权限。 |
+| 权限要求 | permission-Workflow.Form.Read-工作流模板读权限 |
 
 ### 请求头
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 

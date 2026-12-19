@@ -41,4 +41,4 @@ permissions: qyapi_ali_business_trip_write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/synchronize-third-party-city-vehicle-approval-form
-updated_at: 2026-06-04 19:10:47
+updated_at: 2026-12-15 10:56:49

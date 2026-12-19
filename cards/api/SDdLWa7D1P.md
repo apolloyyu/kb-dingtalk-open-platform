@@ -30,4 +30,4 @@ permissions: Storage.File.Read
 - 每页条目数，最大值50。
 
 source_url: https://open.dingtalk.com/document/development/get-a-list-of-files-or-folders
-updated_at: 2026-06-02 18:49:01
+updated_at: 2026-12-18 17:59:55

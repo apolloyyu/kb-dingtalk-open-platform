@@ -43,7 +43,7 @@ updated_at: "2026-07-14 09:22:37"
 
 ## **前提条件**
 
-- 请选择您有开发者权限的组织，或者选择某个组织后[获取开发者权限](../01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
+- 请选择您有开发者权限的组织，或者选择某个组织后[获取开发者权限](../01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md)。
 - 已经了解了钉钉开放平台的基础概念和应用类型，基础概念详见[基础概念](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md)，应用类型介绍详见[应用类型与能力说明](../01-XOnnmGCTbn-开发指南/0002-application-type-introduction.md)。
 
 ## **步骤一：创建钉钉应用**

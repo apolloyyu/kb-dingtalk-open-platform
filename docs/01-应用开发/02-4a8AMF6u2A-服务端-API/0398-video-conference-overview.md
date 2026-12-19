@@ -246,8 +246,8 @@ updated_at: "2026-10-19 09:11:31"
 
 会议室支持预定等事件，包括预定成功、取消等。
 
-- [设备中控事件](../04-LFcRvVD08N-事件订阅/0079-events-open-meeting-room-central-control.md)
-- [会议室事件](../04-LFcRvVD08N-事件订阅/0078-nqrbp8.md)
+- [设备中控事件](../04-LFcRvVD08N-事件订阅/0081-events-open-meeting-room-central-control.md)
+- [会议室事件](../04-LFcRvVD08N-事件订阅/0080-nqrbp8.md)
 
 ### **集成方案**
 

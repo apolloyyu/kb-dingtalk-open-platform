@@ -7,16 +7,23 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "API 调用指南 > 申请 API 权限 > 应用使用敏感权限"
 doc_id: "pROxoPXvvK"
-updated_at: "2026-11-27 18:11:53"
+updated_at: "2026-12-18 17:59:15"
 ---
 
 > Source: https://open.dingtalk.com/document/development/use-sensitive-permissions
 > Path: 应用开发 / 服务端 API / API 调用指南 > 申请 API 权限 > 应用使用敏感权限
-> Updated: 2026-11-27 18:11:53
+> Updated: 2026-12-18 17:59:15
 
 # 应用使用敏感权限
 
 如果你的应用需要调用涉及组织核心数据的敏感接口（如通讯录写操作、多维表读写等），必须经过严格的权限授权流程。本文将系统介绍敏感权限的概念、开发者接入流程、管理员授权体验及常见问题处理，帮助你顺利完成敏感权限的管理。
+
+> **[!IMPORTANT]**
+>
+> 接口调用权限与dws权限不是一套申请体系，鉴权方式与权限的均不同：
+>
+> - **Open API调用**：申请敏感权限，请参考本文内容介绍；
+> - **申请DWS权限**：请参考[钉钉DWS权限管控指南](../05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md)。
 
 ## **概念介绍**
 

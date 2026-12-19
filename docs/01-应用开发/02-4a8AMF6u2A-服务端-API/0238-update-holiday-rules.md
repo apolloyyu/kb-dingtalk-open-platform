@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 假期管理 > 更新假期规则"
 doc_id: "srZ9Fyuwom"
-updated_at: "2026-11-30 14:43:14"
+updated_at: "2026-12-15 10:56:02"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-holiday-rules
 > Path: 应用开发 / 服务端 API / 考勤 > 假期管理 > 更新假期规则
-> Updated: 2026-11-30 14:43:14
+> Updated: 2026-12-15 10:56:02
 
 # 更新假期规则
 
@@ -40,20 +40,18 @@ updated_at: "2026-11-30 14:43:14"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/attendance/leaves/types |
 | HTTP Method | PUT |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_holiday\_manage-钉钉假期管理的权限 |
+| 权限要求 | permission-qyapi\_holiday\_manage-钉钉假期管理权限 |
 
 ### 请求头
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 

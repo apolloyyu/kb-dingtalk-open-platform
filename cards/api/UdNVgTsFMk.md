@@ -32,4 +32,4 @@ permissions: ServiceGroup.Group.ReadWrite
 - 群成员员工ID列表，最大值20。
 
 source_url: https://open.dingtalk.com/document/development/create-a-scenario-service-group
-updated_at: 2026-06-04 19:11:22
+updated_at: 2026-12-15 10:57:06

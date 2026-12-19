@@ -37,4 +37,4 @@ permissions: qyapi_holiday_readonly
 - 以小时计算的消费额度。 - **说明** 假期类型按小时，计算该值不为空且按百分之一小时折算。例如：1000=10小时。
 
 source_url: https://open.dingtalk.com/document/development/batch-query-employee-leave-balance-change-record
-updated_at: 2026-06-02 09:24:54
+updated_at: 2026-12-15 10:56:02

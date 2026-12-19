@@ -30,4 +30,4 @@ permissions: qyapi_swapp_collection_read
 - 每页最大条目数，最大值200。
 
 source_url: https://open.dingtalk.com/document/development/new-obtains-the-template-that-a-user-creates
-updated_at: 2026-06-04 19:10:37
+updated_at: 2026-12-15 10:56:39

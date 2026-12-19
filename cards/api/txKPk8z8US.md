@@ -29,4 +29,4 @@ permissions: Esign.Common.ReadWrite
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/query-personal-information
-updated_at: 2026-06-04 19:11:09
+updated_at: 2026-12-15 10:56:55

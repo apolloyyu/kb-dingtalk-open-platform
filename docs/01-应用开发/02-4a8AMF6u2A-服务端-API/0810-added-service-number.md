@@ -31,17 +31,17 @@ updated_at: "2026-06-01 09:15:34"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | 30c9a84136943eaxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)接口获取。 |
+| access\_token | String | 是 | 30c9a84136943eaxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1457-obtain-orgapp-token.md)接口获取。 |
 
 ### **请求体**
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | name | String | 是 | 创建服务号 | 服务号名称。 |
-| avatar\_media\_id | String | 是 | @lALPBbCc1XuaP\_rNAljNAlg | 头像图片mediaId，可以通过[上传媒体文件](0643-upload-media-files.md)接口上传图片获取mediaId。 |
+| avatar\_media\_id | String | 是 | @lALPBbCc1XuaP\_rNAljNAlg | 头像图片mediaId，可以通过[上传媒体文件](0644-upload-media-files.md)接口上传图片获取mediaId。 |
 | brief | String | 否 | 互动服务窗 | 机器人管理列表中的简介。 |
 | desc | String | 是 | 我是描述 | 机器人主页中的服务号功能简介，最多200个字符。 |
-| preview\_media\_id | String | 是 | @lALPBbCc1XuaP\_rNAljNAlg | 机器人主页中，消息预览图片的mediaId，可以通过[上传媒体文件](0643-upload-media-files.md)接口上传图片获取mediaId。 |
+| preview\_media\_id | String | 是 | @lALPBbCc1XuaP\_rNAljNAlg | 机器人主页中，消息预览图片的mediaId，可以通过[上传媒体文件](0644-upload-media-files.md)接口上传图片获取mediaId。 |
 
 ### **请求示例**
 

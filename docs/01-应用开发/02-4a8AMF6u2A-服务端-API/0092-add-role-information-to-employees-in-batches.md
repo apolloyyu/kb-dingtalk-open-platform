@@ -31,14 +31,14 @@ updated_at: "2026-05-27 13:09:22"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | 6d1bxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)接口获取。 |
+| access\_token | String | 是 | 6d1bxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1457-obtain-orgapp-token.md)接口获取。 |
 
 ### **请求体**
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
 | roleIds | String | 是 | 1507113584 | 角色roleId列表，可调用[获取角色列表](0088-obtains-a-list-of-enterprise-roles.md)接口获取。  多个roleId用英文逗号（,）分隔，最多可传20个。 |
-| userIds | String | 是 | user1 | 员工的userId，可通过调用[根据手机号查询用户](0062-query-users-by-phone-number.md)获取。  多个userId用英文逗号（,）分隔，最多可传20个。 |
+| userIds | String | 是 | user1 | 员工的userId，可通过调用[根据手机号查询用户](0066-query-users-by-phone-number.md)获取。  多个userId用英文逗号（,）分隔，最多可传20个。 |
 
 ### **请求示例**
 

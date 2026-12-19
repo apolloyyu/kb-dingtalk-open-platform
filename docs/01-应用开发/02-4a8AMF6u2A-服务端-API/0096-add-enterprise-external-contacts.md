@@ -31,7 +31,7 @@ updated_at: "2026-05-27 13:09:30"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | 6d1bxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1456-obtain-orgapp-token.md)接口获取。 |
+| access\_token | String | 是 | 6d1bxxxx | 调用该接口的应用凭证，通过[获取企业内部应用的access\_token](1457-obtain-orgapp-token.md)接口获取。 |
 
 ### **请求体**
 
@@ -43,11 +43,11 @@ updated_at: "2026-05-27 13:09:30"
 | share\_dept\_ids | Number[] | 否 | [1,2,3] | 共享给的部门ID，可调用[获取子部门ID列表](0082-obtain-the-list-of-sub-department-ids.md)接口获取，每次调用最多传20个部门ID。 |
 | address | String | 否 | 北京市 | 地址。 |
 | remark | String | 否 | 王经理 | 备注。 |
-| follower\_user\_id | String | 是 | manager4220 | 负责人的userId，可通过[根据手机号查询用户](0062-query-users-by-phone-number.md)接口获取userId，  每次调用最多传20个userId。 |
+| follower\_user\_id | String | 是 | manager4220 | 负责人的userId，可通过[根据手机号查询用户](0066-query-users-by-phone-number.md)接口获取userId，  每次调用最多传20个userId。 |
 | name | String | 是 | 张xx | 外部联系人的姓名。 |
 | state\_code | String | 是 | 86 | 手机号国家码。 |
 | company\_name | String | 否 | 钉钉 | 外部联系人的企业名称。 |
-| share\_user\_ids | String[] | 否 | ["023420013644"] | 共享给的员工userid列表，可通过[根据手机号查询用户](0062-query-users-by-phone-number.md)接口获取userId，每次调用最多传20个userId。 |
+| share\_user\_ids | String[] | 否 | ["023420013644"] | 共享给的员工userid列表，可通过[根据手机号查询用户](0066-query-users-by-phone-number.md)接口获取userId，每次调用最多传20个userId。 |
 | mobile | String | 是 | 130xxxx8888 | 外部联系人的手机号。 |
 
 ### **请求示例**

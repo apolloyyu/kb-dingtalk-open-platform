@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 常见问题"
 doc_id: "rrjHdUvwHr"
-updated_at: "2026-07-14 09:21:49"
+updated_at: "2026-12-15 10:56:14"
 ---
 
 > Source: https://open.dingtalk.com/document/development/common-questions-about-official-oa-approval
 > Path: 应用开发 / 服务端 API / OA 审批 > 常见问题
-> Updated: 2026-07-14 09:21:49
+> Updated: 2026-12-15 10:56:14
 
 # 常见问题
 
@@ -25,7 +25,7 @@ updated_at: "2026-07-14 09:21:49"
   答：调用[获取表单 schema](0493-obtain-the-form-schema.md)接口报错“code: 500, 未知错误”，可能为权限问题：可以获取的表单是经过用户授权的，获取不到的表单没有经过用户授权的。授权获取审批实例数据文档参见[唤起授权弹窗](../03-Ogu5SlPY4t-客户端-JSAPI/0007-jsapi-request-auth-info.md)。
 - **如何在审批中添加附件？**
 
-  答：审批附件的实现需要配合服务端API和前端API实现，详细流程可参考[审批附件的操作流程](0482-new-version-of-attachment-approval-process.md)使用案例。
+  答：审批附件的实现需要配合服务端API和前端API实现，详细流程可参考[OA审批流接入：附件审批的下载与预览](0482-new-version-of-attachment-approval-process.md)使用案例。
 
   > **[!NOTE]**
   >
@@ -36,7 +36,7 @@ updated_at: "2026-07-14 09:21:49"
   3. 使用步骤2得到的参数，传递给发起审批接口中的附件组件。
 - **如何获取审批中的附件？**
 
-  答：审批附件的实现需要配合服务端API和前端API实现，详细流程可参考[审批附件的操作流程](0482-new-version-of-attachment-approval-process.md)使使用案例。
+  答：审批附件的实现需要配合服务端API和前端API实现，详细流程可参考[OA审批流接入：附件审批的下载与预览](0482-new-version-of-attachment-approval-process.md)使使用案例。
 
   1. 调用[授权预览审批附件](0504-official-authorized-preview-approval-attachment.md)接口。注意此接口会进行授权，只有传递的userid对应的用户才可以成功预览附件。
   2. 使用参数space\_id，调用[上传附件到钉盘/从钉盘选择文件](../03-Ogu5SlPY4t-客户端-JSAPI/0333-jsapi-upload-attachment-to-ding-talk.md)，获取钉盘附件的信息。
@@ -214,3 +214,30 @@ updated_at: "2026-07-14 09:21:49"
 
 1. 调用自有OA审批创建实例接口，参数process\_code必须来自[创建或更新审批模板](0511-create-orupdate-the-approval-template-new.md)接口，不能使用从审批后台地址栏中截取的process\_code。
 2. 调用自有OA审批的更新实例状态接口，参数process\_instance\_id必须来自[创建实例](0514-create-a-ticket-approval-instance.md)接口，不能传入官方审批流中发起审批实例接口得到的process\_instance\_id。
+
+## **审批事件**
+
+- **OA审批结果通过****Stream****方式推送通知，服务端没有收到****Stream****通知消息，是为什么？**
+
+  答：OA审批事件通过Stream推送需要同时满足后台配置和服务端代码两个层面的条件。以下是收不到通知的常见原因排查清单：
+
+  - **确认订阅规则是否精确匹配**：`bpms_instance_change` 事件不支持通配订阅，必须在开发者后台的事件订阅列表中填写完整的订阅规则路径，如果只填了 `bpms_instance_change` 而没有带 processCode/type 路径，不会收到任何推送。
+  - **确认 Stream 通道已成功建立**：在开发者后台 开发配置 > 事件订阅 页面：
+
+    - 确认已选择 **Stream 模式推送**
+    - 确认点击过 「已完成接入验证连接通道」 且验证通过
+    - 确认点击了 「保存」，保存后事件订阅列表才会展示并生效
+  - **确认服务端代码正确注册了事件监听**：使用 `registerAllEventListener` 注册通用事件监听器，而非仅注册 callback 监听。
+
+    ```
+    .registerAllEventListener(new GenericEventListener() {
+        public EventAckStatus onEvent(GenericOpenDingTalkEvent event) {
+            // 处理事件
+            return EventAckStatus.SUCCESS;
+        }
+    })
+    ```
+
+    确保返回 `EventAckStatus.SUCCESS`；若抛异常或返回 `LATER`，钉钉会重试但最终可能丢弃。
+  - **确认应用类型与权限**：该事件仅支持企业内部应用的 Stream 推送，确认 Client ID / Client Secret 使用的是同一个应用的凭证。
+  - **确认审批实例确实触发了对应 type**：`type=finish` 仅在审批正常结束（同意或拒绝）时触发；发起人撤销是 `terminate`，删除是 `delete`。如果你只订阅了 `finish`，撤销操作不会推送。

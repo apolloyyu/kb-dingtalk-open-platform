@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 假期管理 > 批量查询员工假期余额变更记录"
 doc_id: "f8PgW8FwWT"
-updated_at: "2026-06-02 09:24:54"
+updated_at: "2026-12-15 10:56:02"
 ---
 
 > Source: https://open.dingtalk.com/document/development/batch-query-employee-leave-balance-change-record
 > Path: 应用开发 / 服务端 API / 考勤 > 假期管理 > 批量查询员工假期余额变更记录
-> Updated: 2026-06-02 09:24:54
+> Updated: 2026-12-15 10:56:02
 
 # 批量查询员工假期余额变更记录
 
@@ -20,26 +20,24 @@ updated_at: "2026-06-02 09:24:54"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/attendance/vacations/records/query |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_holiday\_readonly-钉钉假期查询的权限 |
+| 权限要求 | permission-qyapi\_holiday\_readonly-钉钉假期读权限 |
 
 ### 请求头
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| opUserId | String | 是 | 当前企业内拥有OA审批应用权限的管理员的userId，建议传入企业主管理员userId，可调用[获取管理员列表](0067-query-the-administrator-list.md)接口，获取返回参数主管理员`userId`字段。 |
+| opUserId | String | 是 | 当前企业内拥有OA审批应用权限的管理员的userId，建议传入企业主管理员userId，可调用[获取管理员列表](0061-query-the-administrator-list.md)接口，获取返回参数主管理员`userId`字段。 |
 | leaveCode | String | 是 | 假期类型唯一标识，调用[查询假期规则列表](0243-holiday-type-query.md)接口获取`leave_code`参数值。 |
 | userIds | Array of String | 是 | 待查询员工userId列表，每次调用最多传50个userId。 |
 | pageNumber | Long | 是 | 分页游标：   - 首次查询，该参数传0。 - 非首次查询，根据上一次的偏移量的累积值进行传参。 |

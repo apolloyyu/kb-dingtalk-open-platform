@@ -38,4 +38,4 @@ permissions: qyapi_holiday_manage
 - 如下图所示，在**考勤应用** > **假期管理** > **假期规则**页面，可以查看共4个假期规则。
 
 source_url: https://open.dingtalk.com/document/development/update-holiday-rules
-updated_at: 2026-11-30 14:43:14
+updated_at: 2026-12-15 10:56:02

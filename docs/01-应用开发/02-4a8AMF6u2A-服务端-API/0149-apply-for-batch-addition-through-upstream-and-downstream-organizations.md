@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 上下游组织（原合作空间） > 批量通过伙伴组织的加入申请"
 doc_id: "Yu9LHSbXJD"
-updated_at: "2026-11-30 14:43:11"
+updated_at: "2026-12-15 10:55:57"
 ---
 
 > Source: https://open.dingtalk.com/document/development/apply-for-batch-addition-through-upstream-and-downstream-organizations
 > Path: 应用开发 / 服务端 API / 通讯录管理 > 上下游组织（原合作空间） > 批量通过伙伴组织的加入申请
-> Updated: 2026-11-30 14:43:11
+> Updated: 2026-12-15 10:55:57
 
 # 批量通过伙伴组织的加入申请
 
@@ -34,20 +34,18 @@ updated_at: "2026-11-30 14:43:11"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/contact/cooperateCorps/unionApplications/approve |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-Contact.CooperateCorp.Write-通讯录合作空间写权限 |
+| 权限要求 | permission-Contact.CooperateCorp.Write-通讯录上下游组织写权限 |
 
 ### 请求头
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 

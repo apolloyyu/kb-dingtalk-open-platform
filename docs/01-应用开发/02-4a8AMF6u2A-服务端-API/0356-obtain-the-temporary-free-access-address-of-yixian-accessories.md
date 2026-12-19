@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "宜搭 > 附件 > 获取宜搭附件临时免登地址"
 doc_id: "TmkVPbKktY"
-updated_at: "2026-06-02 11:32:15"
+updated_at: "2026-12-15 10:56:04"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-the-temporary-free-access-address-of-yixian-accessories
 > Path: 应用开发 / 服务端 API / 宜搭 > 附件 > 获取宜搭附件临时免登地址
-> Updated: 2026-06-02 11:32:15
+> Updated: 2026-12-15 10:56:04
 
 # 获取宜搭附件临时免登地址
 
@@ -20,9 +20,7 @@ updated_at: "2026-06-02 11:32:15"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/yida/apps/temporaryUrls/{appType} |
 | HTTP Method | GET |
@@ -33,7 +31,7 @@ updated_at: "2026-06-02 11:32:15"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 路径参数
 
@@ -45,18 +43,19 @@ updated_at: "2026-06-02 11:32:15"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| systemToken | String | 是 | 应用密钥，可在宜搭的应用设置中获取，如下图所示：  image |
-| userId | String | 是 | 用户的userid，可调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
-| language | String | 否 | 语言，取值：   - **zh\_CN**：中文（默认值） - **en\_US**：英文 |
+| systemToken | String | 是 | 应用密钥，在应用数据中获取。  image |
+| userId | String | 是 | 用户的userid，可调用[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
+| language | String | 否 | 语言，取值：   - zh\_CN：中文（默认值） - en\_US：英文 |
 | fileUrl | String | 是 | 宜搭附件地址。 |
 | timeout | Long | 否 | 临时地址失效时间，单位毫秒。  例如：60000表示有效期一分钟。   - 最大值: 86400000 , 即24小时。 - 不填则默认60000，即1分钟 - 填0或者负数无效。 |
+| env | String | 否 | 宜搭业务环境：   - **sgp\_vpc**：海外版 - **vpc**：国内版   **[!NOTE]**  不传时沿用现有应用环境自动识别与路由行为。 |
 
 ### 请求示例
 
 HTTP
 
 ```
-GET /v1.0/yida/apps/temporaryUrls/APP_PBKT0xxx?systemToken=hexxxx&userId=manager123&language=zh_CN&fileUrl=https://www.aliwork.com/fileHandle?appType=APP_VN7I6xxx&fileName=fileName.xlsx&instId=&type=download&timeout=60000 HTTP/1.1
+GET /v1.0/yida/apps/temporaryUrls/{appType}?systemToken=String&userId=String&language=String&fileUrl=String&timeout=Long&env=String HTTP/1.1
 Host:api.dingtalk.com
 x-acs-dingtalk-access-token:BExxx
 Content-Type:application/json

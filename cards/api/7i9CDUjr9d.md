@@ -31,4 +31,4 @@ permissions: qyapi_customer_service_ticket_read
 - 查询单页查询的最大条目数，最大值为100。
 
 source_url: https://open.dingtalk.com/document/development/intelligent-customer-service-paging-query-work-order
-updated_at: 2026-06-03 12:05:57
+updated_at: 2026-12-15 10:56:44

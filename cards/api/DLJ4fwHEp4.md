@@ -28,4 +28,4 @@ permissions: qyapi_swapp_collection_read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/obtains-the-instance-details-of-a-single-fill-table
-updated_at: 2026-06-04 19:10:38
+updated_at: 2026-12-15 10:56:40

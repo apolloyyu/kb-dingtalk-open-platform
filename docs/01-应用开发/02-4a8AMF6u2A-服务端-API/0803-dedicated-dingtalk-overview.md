@@ -129,45 +129,45 @@ updated_at: "2026-09-18 09:11:26"
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [DING服务](0840-send-in-application-ding.md) | 通过专属DING服务中设置的互动服务窗来发送应用内DING。 | 新版 |
+| [DING服务](1639-send-in-application-ding.md) | 通过专属DING服务中设置的互动服务窗来发送应用内DING。 | 新版 |
 
 #### **文件**
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [发送文件更改的评论](0842-send-comments-on-file-changes.md) | 发送文件更改的评论。 | 新版 |
-| [获取文件操作记录](0841-obtain-file-operation-records.md) | 获取专属钉钉内成员所有所在组织的操作文件或文档的记录。 | 新版 |
-| [获取专属存储文件路径](0843-api-getprivatestorefilepath.md) | 根据 spaceId 和 dentryId 获取专属存储文件路径。 | 新版 |
+| [发送文件更改的评论](0841-send-comments-on-file-changes.md) | 发送文件更改的评论。 | 新版 |
+| [获取文件操作记录](0840-obtain-file-operation-records.md) | 获取专属钉钉内成员所有所在组织的操作文件或文档的记录。 | 新版 |
+| [获取专属存储文件路径](0842-api-getprivatestorefilepath.md) | 根据 spaceId 和 dentryId 获取专属存储文件路径。 | 新版 |
 
 #### **企业内部群**
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [查询企业内部群信息](0844-obtain-group-info.md) | 查询企业内部群信息。 | 新版 |
-| [企业内部群禁言或解除禁言](0845-exclusive-dingtalk-group-ban.md) | 设置企业内部群禁言或者解除企业内部群禁言。 | 新版 |
-| [获取群活跃明细列表](0846-obtains-the-group-activity-details-list.md) | 获取自己企业下群组的相关信息列表。 | 新版 |
+| [查询企业内部群信息](0843-obtain-group-info.md) | 查询企业内部群信息。 | 新版 |
+| [企业内部群禁言或解除禁言](0844-exclusive-dingtalk-group-ban.md) | 设置企业内部群禁言或者解除企业内部群禁言。 | 新版 |
+| [获取群活跃明细列表](0845-obtains-the-group-activity-details-list.md) | 获取自己企业下群组的相关信息列表。 | 新版 |
 
 #### **其他**
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [获取防截屏操作记录](0849-obtain-anti-screen-capture-operation-records.md) | 获取企业员工防截屏操作记录。 | 新版 |
-| [同步存储数据](0847-api-datasync.md) | 为应用同步数据到专属存储。 | 新版 |
-| [专属小红点推送](0848-push-a-red-dot-to-the-micro-application.md) | 给企业自建或第三方企业应用推送在快捷栏上显示的小红点信息。 | 新版 |
-| [查询实人认证状态](0850-queries-the-id-verification-status.md) | 查询实人认证状态。 | 新版 |
-| [查询人脸录入状态](0851-query-face-entry-status.md) | 查询人脸录入状态。 | 新版 |
-| [获取实人认证接口调用记录](0852-obtains-the-call-record-of-the-id-authentication-api.md) | 获取实人认证接口调用记录。 | 新版 |
-| [获取人脸对比接口调用记录](0853-you-can-call-this-operation-to-query-the-call-records.md) | 获取人脸对比接口调用记录。 | 新版 |
-| [根据会议逻辑ID查询会议基本信息](0854-query-basic-meeting-information-using-a-logical-id.md) | 根据会议逻辑ID查询会议基本信息，包括会议标题、创建者昵称、开始时间等。 | 新版 |
-| [获取企业专属钉钉权益列表](0855-api-queryexclusivebenefits.md) | 获取企业专属钉钉的权益列表。 | 新版 |
-| [更新发送文件的检测状态](0856-update-the-detection-status-of-a-sent-file.md) | 更改发送文件的检测状态。 | 新版 |
-| [企业员工专属安全管控功能命中查询](0857-api-checkcontrolhitstatus.md) | 查询企业员工专属安全管控功能命中情况。 | 新版 |
+| [获取防截屏操作记录](0848-obtain-anti-screen-capture-operation-records.md) | 获取企业员工防截屏操作记录。 | 新版 |
+| [同步存储数据](0846-api-datasync.md) | 为应用同步数据到专属存储。 | 新版 |
+| [专属小红点推送](0847-push-a-red-dot-to-the-micro-application.md) | 给企业自建或第三方企业应用推送在快捷栏上显示的小红点信息。 | 新版 |
+| [查询实人认证状态](0849-queries-the-id-verification-status.md) | 查询实人认证状态。 | 新版 |
+| [查询人脸录入状态](0850-query-face-entry-status.md) | 查询人脸录入状态。 | 新版 |
+| [获取实人认证接口调用记录](0851-obtains-the-call-record-of-the-id-authentication-api.md) | 获取实人认证接口调用记录。 | 新版 |
+| [获取人脸对比接口调用记录](0852-you-can-call-this-operation-to-query-the-call-records.md) | 获取人脸对比接口调用记录。 | 新版 |
+| [根据会议逻辑ID查询会议基本信息](0853-query-basic-meeting-information-using-a-logical-id.md) | 根据会议逻辑ID查询会议基本信息，包括会议标题、创建者昵称、开始时间等。 | 新版 |
+| [获取企业专属钉钉权益列表](0854-api-queryexclusivebenefits.md) | 获取企业专属钉钉的权益列表。 | 新版 |
+| [更新发送文件的检测状态](0855-update-the-detection-status-of-a-sent-file.md) | 更改发送文件的检测状态。 | 新版 |
+| [企业员工专属安全管控功能命中查询](0856-api-checkcontrolhitstatus.md) | 查询企业员工专属安全管控功能命中情况。 | 新版 |
 
 ### 回调事件列表
 
 专属钉钉支持企业员工发送文件的检测事件和服务号收到用户消息回调事件。
 
-- [服务号接收单聊消息](../04-LFcRvVD08N-事件订阅/0216-service-number-receiving-single-chat-message.md)
-- [企业员工发送文件的检测事件](../04-LFcRvVD08N-事件订阅/0218-detection-event-of-enterprise-employee-sending-file.md)
-- [专属群扩容审批](../04-LFcRvVD08N-事件订阅/0214-exclusive-group-expansion-approval.md)
-- [专属钉钉数据迁移](../04-LFcRvVD08N-事件订阅/0215-dedicated-dingtalk-data-migration.md)
+- [服务号接收单聊消息](../04-LFcRvVD08N-事件订阅/0218-service-number-receiving-single-chat-message.md)
+- [企业员工发送文件的检测事件](../04-LFcRvVD08N-事件订阅/0220-detection-event-of-enterprise-employee-sending-file.md)
+- [专属群扩容审批](../04-LFcRvVD08N-事件订阅/0216-exclusive-group-expansion-approval.md)
+- [专属钉钉数据迁移](../04-LFcRvVD08N-事件订阅/0217-dedicated-dingtalk-data-migration.md)

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "API 调用指南 > API 调用步骤详解"
 doc_id: "wSZghZdSMI"
-updated_at: "2026-07-02 10:34:59"
+updated_at: "2026-12-18 17:59:02"
 ---
 
 > Source: https://open.dingtalk.com/document/development/server-api-calling-guide
 > Path: 应用开发 / 服务端 API / API 调用指南 > API 调用步骤详解
-> Updated: 2026-07-02 10:34:59
+> Updated: 2026-12-18 17:59:02
 
 # API 调用步骤详解
 
@@ -25,7 +25,7 @@ updated_at: "2026-07-02 10:34:59"
 ## **前置工作**
 
 1. **基础概念**：已了解钉钉开放平台的基础概念及各产品块文档说明，详见[基础概念](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md)文档说明。
-2. **接口频率限制：**已了解API的调用频率限制，详见[调用频次与限流](1445-how-to-process-api-throttling-on-the-dingtalk-server.md)文档说明。
+2. **接口频率限制：**已了解API的调用频率限制，详见[调用频次与限流](1444-how-to-process-api-throttling-on-the-dingtalk-server.md)文档说明。
 3. **开发者权限**：具有[开发者后台](https://open-dev.dingtalk.com/?spm=dd_developers.header.unLogin.openDevBtn&hash=%23%2F#/)子管理员和开发者权限，也可以登录钉钉开发者完成新用户的注册与激活。
 4. **获取用户**`UserId`：登录[钉钉管理后台](http://oa.dingtalk.com/)并在**通讯录 > 成员管理**下查看`UserId`，详见[基础概念](../01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md)说明。
 
@@ -69,13 +69,13 @@ updated_at: "2026-07-02 10:34:59"
 
 > **[!IMPORTANT]**
 >
-> 在获取**Access Token**前，需要确定接口需要申请的是[普通权限](0005-add-api-permission.md)还是[敏感权限](0003-use-sensitive-permissions.md)，两种方式的获取方式不一样。
+> 在获取**Access Token**前，需要确定接口需要申请的是[普通权限](0004-add-api-permission.md)还是[敏感权限](0003-use-sensitive-permissions.md)，两种方式的获取方式不一样。
 
 ### **普通权限API**
 
 #### **调用接口获取Token**
 
-1. 访问[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口，通过右侧的**API调试**按钮打开[服务端调试工具](../06-JDICnQyZLF-开发工具/0005-api-explorer.md)。
+1. 访问[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口，通过右侧的**API调试**按钮打开[服务端调试工具](../06-JDICnQyZLF-开发工具/0005-api-explorer.md)。
 2. 在调试工具中，替换`appkey（参数值替换为提前获取的Client ID）`和`appSecret（参数值替换为提前获取的Client Secret）`的值，并点击**发起调试**按钮。
 
    > **[!IMPORTANT]**
@@ -127,7 +127,7 @@ updated_at: "2026-07-02 10:34:59"
 
 ### **普通权限API**
 
-获取用户详情需要通过调用[查询用户详情](0055-query-user-details.md)接口，获取方式可直接使用钉钉SDK或通过HTTP方式直接获取，可根据实际需求进行选择。
+获取用户详情需要通过调用[查询用户详情](0056-query-user-details.md)接口，获取方式可直接使用钉钉SDK或通过HTTP方式直接获取，可根据实际需求进行选择。
 
 #### **方式一：使用钉钉SDK（推荐）**
 
@@ -253,3 +253,16 @@ curl -i 'https://oapi.dingtalk.com/topapi/v2/user/get' \
 如果你在开发过程中遇到了任何问题，可通过扫描下方二维码加入“钉钉开发者社区（互助群）”寻求帮助：
 
 ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/7516308771/p1071955.png)
+
+## **常见问题**
+
+- **为什么在调用服务端API时，报错提示：访问IP不在白名单内？**
+
+  如果是在开发**小程序**或**网页应用**过程中提示“**访问IP不在白名单内**”，需确保是否已经在**开发配置** > **安全设置**中填写出口 IP。
+
+  > **[!NOTE]**
+  >
+  > - 出口 IP：指调用钉钉服务端 API 时，必须在开发者后台配置的合法服务器 IP 地址列表，用于建立安全白名单机制。需填入企业服务器的公网 IP（支持 IPv4，多个 IP 用逗号分隔，部分场景支持通配符）。
+  > - 若未配置或请求 IP 不在列表中或未正确配置，当发起 API 请求时，将返回如下错误提示：*访问ip不在白名单之中，request ip=\*\*\*.\*\*\*.\*\*\*.\*\*\*, appKey(dingxxx)*。
+
+  ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3687857971/p1118830.png)

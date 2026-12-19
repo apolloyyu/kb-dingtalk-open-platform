@@ -31,4 +31,4 @@ permissions: Storage.File.Read
 - 属性可见性。 - **PUBLIC**：所有应用都可见 - **PRIVATE**：仅限当前应用可见
 
 source_url: https://open.dingtalk.com/document/development/get-file-or-folder-information-in-bulk
-updated_at: 2026-06-04 19:09:34
+updated_at: 2026-12-18 17:59:51

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "OA 审批 > 自有 OA 审批 > 流程中心任务 > 创建流程中心待处理任务"
 doc_id: "mxGLeu4NYE"
-updated_at: "2026-11-27 18:12:49"
+updated_at: "2026-12-15 10:56:05"
 ---
 
 > Source: https://open.dingtalk.com/document/development/create-pending-tasks-in-process-center
 > Path: 应用开发 / 服务端 API / OA 审批 > 自有 OA 审批 > 流程中心任务 > 创建流程中心待处理任务
-> Updated: 2026-11-27 18:12:49
+> Updated: 2026-12-15 10:56:05
 
 # 创建流程中心待处理任务
 
@@ -31,16 +31,16 @@ updated_at: "2026-11-27 18:12:49"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | processInstanceId | String | 是 | OA审批流程实例ID，可调用[创建实例](0514-create-a-ticket-approval-instance.md)接口获取`processInstanceId`参数值。 |
-| activityId | String | 否 | 自定义审批节点ID，自定义参数，最大长度256字符。 |
+| activityId | String | 否 | 自定义审批节点ID，最大长度256字符。  **[!NOTE]**  该参数为自定义参数，可自行设置。 |
 | tasks | Array | 是 | 任务列表，最多20个元素。 |
-| userId | String | 否 | 用户userId，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| userId | String | 否 | 用户userId，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | url | String | 否 | 待办事项跳转URL，最大长度1024字符。     - 创建审批实例里的url，实现的是钉钉审批应用里的审批单跳转。 - 本接口的url，实现的是钉钉待办页面，对应的待办卡片的跳转。 - 钉钉的待办页面，同时支持移动端和PC端，所以本接口传的url参数，它所对应的页面需要适配移动端和PC端。 |
 | customData | String | 否 | 用户自定义数据，页面跳转时将通过url参数回传，最大长度500字符。 |
 | dueTimestamp | Long | 否 | 任务截止时间，Unix时间戳，单位毫秒。设置该参数后，将在钉钉待办中心展示审批任务截止时间信息，支持按截止时间排序，今日截止、已逾期等标签筛选等。 |

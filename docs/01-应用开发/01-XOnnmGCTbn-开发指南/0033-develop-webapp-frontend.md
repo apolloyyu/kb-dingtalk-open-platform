@@ -22,12 +22,12 @@ updated_at: "2026-07-22 16:55:18"
 
 ### **前提条件**
 
-1. 成为[钉钉开发者](0006-get-developer-permissions.md)。
-2. 创建[应用创建与配置](0023-create-application.md)，获取应用凭证信息 Client ID、Client Secret和应用 Agent ID。
+1. 成为[钉钉开发者](0023-get-developer-permissions.md)。
+2. 创建[应用创建与配置](0006-create-application.md)，获取应用凭证信息 Client ID、Client Secret和应用 Agent ID。
 
 ### **钉钉客户端 JSAPI 鉴权**
 
-1. 调用[获取企业内部应用的accessToken](../02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)接口，获取应用凭证 AccessToken。
+1. 调用[获取企业内部应用的accessToken](../02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)接口，获取应用凭证 AccessToken。
 2. 根据应用凭证 AccessToken，调用[获取jsapiTicket](../02-4a8AMF6u2A-服务端-API/0038-create-a-jsapi-ticket.md)接口，获取返回参数 jsapiTicket 字段值。
 
    > **[!NOTE]**
@@ -286,7 +286,7 @@ updated_at: "2026-07-22 16:55:18"
 
 确保服务端开发者已完成以下操作：
 
-1. 调用[获取第三方应用授权企业的accessToken](../02-4a8AMF6u2A-服务端-API/0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口，获取应用凭证 AccessToken。
+1. 调用[获取第三方应用授权企业的accessToken](../02-4a8AMF6u2A-服务端-API/0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口，获取应用凭证 AccessToken。
 
    > **[!NOTE]**
    >

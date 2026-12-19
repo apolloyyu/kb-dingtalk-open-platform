@@ -28,4 +28,4 @@ permissions: Storage.File.Read
 - 文件ID，最大值30，调用获取文件或文件夹列表接口获取id参数值。
 
 source_url: https://open.dingtalk.com/document/development/get-file-thumbnails-in-bulk
-updated_at: 2026-06-15 11:26:25
+updated_at: 2026-12-18 17:59:59

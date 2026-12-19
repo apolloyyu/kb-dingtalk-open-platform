@@ -29,4 +29,4 @@ permissions: Storage.File.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/obtains-the-object-preview-or-editing-information
-updated_at: 2026-06-02 18:49:01
+updated_at: 2026-12-18 17:59:57

@@ -33,7 +33,7 @@ updated_at: "2026-07-02 10:35:54"
    > 只支持xlsx，xls，csv，txt格式文件。
 
    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/9903630871/p1075881.png)
-2. 调用[获取文件上传信息](0669-obtain-file-upload-informations.md)接口，获取media\_id。
+2. 调用[获取文件上传信息](0671-obtain-file-upload-informations.md)接口，获取media\_id。
 3. 调用[异步转译通讯录ID](0135-asynchronous-address-book-file-content-translation.md)接口，获取转译任务ID。
 
    > **[!NOTE]**
@@ -63,7 +63,7 @@ updated_at: "2026-07-02 10:35:54"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 

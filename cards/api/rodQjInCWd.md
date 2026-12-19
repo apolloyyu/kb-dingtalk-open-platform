@@ -30,4 +30,4 @@ permissions: qyapi_edu_safe
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/delete-parent-relationship
-updated_at: 2026-06-04 19:11:27
+updated_at: 2026-12-15 10:57:10

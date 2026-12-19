@@ -28,4 +28,4 @@ permissions: Custom.Ding.RealPeople.Recognize
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/queries-the-id-verification-status
-updated_at: 2026-06-02 19:19:55
+updated_at: 2026-12-15 10:56:31

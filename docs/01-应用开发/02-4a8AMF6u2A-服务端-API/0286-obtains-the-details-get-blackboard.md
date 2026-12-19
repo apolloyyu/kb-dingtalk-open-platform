@@ -40,7 +40,7 @@ updated_at: "2026-06-02 09:18:06"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，企业内部应用通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，企业内部应用通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 查询参数
 
@@ -479,7 +479,7 @@ namespace AlibabaCloud.SDK.Sample
 | deptList | Array | 接收部门列表。 |
 | deptId | String | 部门id。 |
 | name | String | 部门名称。 |
-| attachments | Array | 附件列表      如需下载公告附件，请参考文档[获取文件下载信息](0673-obtains-the-download-information-about-a-file.md)，使用本接口返回的附件信息进行下载。 |
+| attachments | Array | 附件列表      如需下载公告附件，请参考文档[获取文件下载信息](0672-obtains-the-download-information-about-a-file.md)，使用本接口返回的附件信息进行下载。 |
 | fileName | String | 文件名称。 |
 | fileType | String | 文件类型。 |
 | dentryId | String | 文件id。 |

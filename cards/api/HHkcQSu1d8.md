@@ -31,4 +31,4 @@ permissions: AIPaaS.Model.Read
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-liandanluexclusivemodel
-updated_at: 2026-06-04 19:11:32
+updated_at: 2026-12-15 10:57:13

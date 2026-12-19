@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "专属钉钉 > 互动服务窗 > 消息群发 > 查询群发消息列表"
 doc_id: "XJIKLgbGw4"
-updated_at: "2026-06-02 19:12:39"
+updated_at: "2026-12-15 10:56:29"
 ---
 
 > Source: https://open.dingtalk.com/document/development/service-account-query-msgsend-records
 > Path: 应用开发 / 服务端 API / 专属钉钉 > 互动服务窗 > 消息群发 > 查询群发消息列表
-> Updated: 2026-06-02 19:12:39
+> Updated: 2026-12-15 10:56:29
 
 # 查询群发消息列表
 
@@ -20,20 +20,18 @@ updated_at: "2026-06-02 19:12:39"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/exclusive/follow/message/queryMsgSendRecords |
 | HTTP Method | POST |
 | 支持的应用类型 | appType-企业内部应用 |
-| 权限要求 | permission-qyapi\_service\_account\_message-企业内部服务号消息权限 |
+| 权限要求 | permission-qyapi\_service\_account\_message-服务号消息管理权限 |
 
 ### 请求头
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 

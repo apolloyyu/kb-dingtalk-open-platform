@@ -33,14 +33,14 @@ updated_at: "2026-06-02 09:24:46"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | orgName | String | 是 | 上下游组织名称。 |
-| logoMediaId | String | 否 | 上下游组织的logo，调用[上传媒体文件](0643-upload-media-files.md)接口获取图片的media\_id参数值。 |
+| logoMediaId | String | 否 | 上下游组织的logo，调用[上传媒体文件](0644-upload-media-files.md)接口获取图片的media\_id参数值。 |
 | industryCode | Long | 否 | 行业code。 |
 
 ### 请求示例

@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 考勤机管理 > 变更智能考勤机员工"
 doc_id: "lgUVvNL13m"
-updated_at: "2026-06-01 16:50:45"
+updated_at: "2026-12-15 10:56:00"
 ---
 
 > Source: https://open.dingtalk.com/document/development/change-intelligent-attendance-machine-staff
 > Path: 应用开发 / 服务端 API / 考勤 > 考勤机管理 > 变更智能考勤机员工
-> Updated: 2026-06-01 16:50:45
+> Updated: 2026-12-15 10:56:00
 
 # 变更智能考勤机员工
 
@@ -20,29 +20,27 @@ updated_at: "2026-06-01 16:50:45"
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/smartDevice/atmachines/users |
 | HTTP Method | PUT |
 | 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_dingtalk\_attendance\_manage-钉钉考勤机人员管理 |
+| 权限要求 | permission-qyapi\_dingtalk\_attendance\_manage-钉钉考勤机人员管理权限 |
 
 ### 请求头
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| delUserIds | Array of String | 否 | 移除的员工userId列表，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
+| delUserIds | Array of String | 否 | 移除的员工userId列表，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
 | deviceIds | Array of String | 否 | 加密后的考勤机设备ID列表，字符串数组，可调用[查询考勤机信息](0225-query-attendance-machine-information.md)接口获取deviceId参数值。 |
-| addUserIds | Array of String | 否 | 新增的员工userId列表，可通过[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)接口获取。 |
-| devIds | Array of Long | 否 | 考勤机设备ID列表，Long数组，可调用[查询设备列表](0977-intelligent-hardware-list-query.md)接口获取device\_id参数值。 |
+| addUserIds | Array of String | 否 | 新增的员工userId列表，可通过[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口获取。 |
+| devIds | Array of Long | 否 | 考勤机设备ID列表，Long数组，可调用[查询设备列表](0976-intelligent-hardware-list-query.md)接口获取device\_id参数值。 |
 | delDeptIds | Array of Long | 否 | 删除的部门id列表，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 | addDeptIds | Array of Long | 否 | 新增的部门id列表，可调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口获取dept\_id参数值。 |
 

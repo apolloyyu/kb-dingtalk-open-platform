@@ -26,7 +26,7 @@ permissions: Storage.DownloadInfo.Read
 - optional: protocol(String), headerSignatureInfo(Object), resourceUrls(Array of String), headers(Map<String, String>), expirationSeconds(Integer), region(String), internalResourceUrls(Array of String)
 
 ## Limits
-- none stated
+- > 该接口只能下载知识库中的文件，不能下载文档。
 
 source_url: https://open.dingtalk.com/document/development/knowledge-base-download-file
-updated_at: 2026-06-03 09:48:34
+updated_at: 2026-12-15 10:56:18

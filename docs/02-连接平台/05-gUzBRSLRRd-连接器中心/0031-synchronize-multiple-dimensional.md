@@ -18,7 +18,7 @@ updated_at: "2026-05-19 19:46:26"
 
 ## **准备工作**
 
-1. 拥有所在钉钉组织开发者后台的[开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0006-get-developer-permissions.md)。
+1. 拥有所在钉钉组织开发者后台的[开发者权限](../../01-应用开发/01-XOnnmGCTbn-开发指南/0023-get-developer-permissions.md)。
 2. 入驻抖音开放平台，获取 抖音开放平台应用App Key 、 App Secret。
 
 ## 操作步骤

@@ -22,11 +22,11 @@ updated_at: "2026-08-04 09:07:27"
 
 - **发出来的卡片不符合预期**
 
-  使用[卡片调试工具](0776-card-debugging-tool.md)查看下发的卡片数据是否正确。
+  使用[卡片调试工具](0786-card-debugging-tool.md)查看下发的卡片数据是否正确。
 - **设置卡片数据中非String类型的参数如何处理**
 
-  - **新版接口**：如果是新版接口，包括[创建卡片](0777-interface-for-creating-a-card-instance.md)、[创建并投放卡片](0780-create-and-deliver-cards.md)和[更新卡片](0779-interactive-card-update-interface.md)，按照[API 卡片数据的填写说明](0786-instructions-for-filling-in-api-card-data.md)填写卡片数据即可。
-  - **旧版接口**：例如机器人[发送钉钉互动卡片（高级版）](1488-send-interactive-dynamic-cards-1.md)，需要使用`sys_full_json_obj` 字段，比如创建、更新卡片的接口是用 `Map<String, String>` 传递卡片数据，这种方式参数值只能传递 String 类型。`sys_full_json_obj` 字段是卡片数据中内置的一个参数，参数值格式是`JSONString`，如需设置卡片的非String参数值，参考以下步骤：
+  - **新版接口**：如果是新版接口，包括[创建卡片](0775-interface-for-creating-a-card-instance.md)、[创建并投放卡片](0779-create-and-deliver-cards.md)和[更新卡片](0777-interactive-card-update-interface.md)，按照[API 卡片数据的填写说明](0784-instructions-for-filling-in-api-card-data.md)填写卡片数据即可。
+  - **旧版接口**：例如机器人[发送钉钉互动卡片（高级版）](1624-send-interactive-dynamic-cards-1.md)，需要使用`sys_full_json_obj` 字段，比如创建、更新卡片的接口是用 `Map<String, String>` 传递卡片数据，这种方式参数值只能传递 String 类型。`sys_full_json_obj` 字段是卡片数据中内置的一个参数，参数值格式是`JSONString`，如需设置卡片的非String参数值，参考以下步骤：
 
     1. 将所有非 `String` 参数构建成一个 `JSONObject`
 
@@ -68,7 +68,7 @@ updated_at: "2026-08-04 09:07:27"
 
   `userIdType` 字段控制着整个请求中用户 ID 的类型，包括卡片创建人的 ID、私有数据归属人的 ID 等。目前，`userIdType` 有两个可选值：
 
-  - **1（默认）**： userId 模式，可通过调用[获取部门用户userid列表](0064-query-the-list-of-department-userids.md)获取。
+  - **1（默认）**： userId 模式，可通过调用[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)获取。
   - **2**：unionId 模式，可以通过调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)获取。
 
   `userIdType`的选取可以参考下述规则：
@@ -142,11 +142,11 @@ updated_at: "2026-08-04 09:07:27"
 
        ![image.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/6312993871/p792088.png)
      - **方式二**：使用图片直接搭建，布局参考方式 一 的模板布局。
-  2. **第二步：通过调用服务端API-**[关闭互动卡片吊顶](0758-close-interactive-card-ceiling.md)**实现关闭。**
+  2. **第二步：通过调用服务端API-**[关闭互动卡片吊顶](0760-close-interactive-card-ceiling.md)**实现关闭。**
 
      > **[!IMPORTANT]**
      >
-     > 设置回传请求需调用[注册卡片回调地址](0783-register-card-callback-address.md)。
+     > 设置回传请求需调用[注册卡片回调地址](0781-register-card-callback-address.md)。
 
      选择“X”图片组件所在的布局 > 点击“X” > 点击事件类型选择“回传请求” > 设置回传参数。
 

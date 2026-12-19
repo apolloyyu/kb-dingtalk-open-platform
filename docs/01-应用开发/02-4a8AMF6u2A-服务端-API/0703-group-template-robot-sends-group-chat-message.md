@@ -5,13 +5,13 @@ namespace: "development"
 slug: "group-template-robot-sends-group-chat-message"
 group: "应用开发"
 tab: "服务端 API"
-breadcrumb: "即时通信 > 机器人 > 使用教程 > 群模板机器人发送群聊消息"
+breadcrumb: "即时通信 > 使用教程 > 机器人 > 群模板机器人发送群聊消息"
 doc_id: "lrp4ohBZhD"
 updated_at: "2026-05-15 13:07:49"
 ---
 
 > Source: https://open.dingtalk.com/document/development/group-template-robot-sends-group-chat-message
-> Path: 应用开发 / 服务端 API / 即时通信 > 机器人 > 使用教程 > 群模板机器人发送群聊消息
+> Path: 应用开发 / 服务端 API / 即时通信 > 使用教程 > 机器人 > 群模板机器人发送群聊消息
 > Updated: 2026-05-15 13:07:49
 
 # 群模板机器人发送群聊消息
@@ -20,12 +20,12 @@ updated_at: "2026-05-15 13:07:49"
 
 ## **明确需求**
 
-在正式开发之前，你可以提前了解，本文档将帮助你使用群模板机器人通过[发送群助手消息](0759-group-template-robot-message.md)接口发送群聊消息。为了帮助你快速上手，你可以尝试运行“快速体验”提供的示例 demo。这将帮助你对群模板机器人的使用有一个直观的体验。
+在正式开发之前，你可以提前了解，本文档将帮助你使用群模板机器人通过[发送群助手消息](0761-group-template-robot-message.md)接口发送群聊消息。为了帮助你快速上手，你可以尝试运行“快速体验”提供的示例 demo。这将帮助你对群模板机器人的使用有一个直观的体验。
 
 ## **前提条件**
 
 1. 完成[创建群模板机器人](../01-XOnnmGCTbn-开发指南/0094-creation-and-installation-of-swarm-template-robots.md)流程。
-2. 完成 OpenAPI 接口的[调用权限申请](0005-add-api-permission.md)，需申请`钉钉群消息管理权限`。
+2. 完成 OpenAPI 接口的[调用权限申请](0004-add-api-permission.md)，需申请`钉钉群消息管理权限`。
 3. 开发环境准备：
 
    - Java：已安装 JDK 1.8 及以上
@@ -167,4 +167,4 @@ updated_at: "2026-05-15 13:07:49"
 
 ## **相关文档**
 
-- [发送群助手消息](0759-group-template-robot-message.md)
+- [发送群助手消息](0761-group-template-robot-message.md)

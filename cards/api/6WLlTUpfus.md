@@ -31,4 +31,4 @@ permissions: qyapi_addresslist_search
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/address-book-search-user-id
-updated_at: 2026-06-01 15:38:10
+updated_at: 2026-12-15 10:55:54

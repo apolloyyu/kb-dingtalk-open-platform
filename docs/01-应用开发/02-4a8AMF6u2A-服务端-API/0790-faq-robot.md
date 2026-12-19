@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "即时通信 > 常见问题"
 doc_id: "1dPbE5wApv"
-updated_at: "2026-12-04 09:40:26"
+updated_at: "2026-12-18 18:00:02"
 ---
 
 > Source: https://open.dingtalk.com/document/development/faq-robot
 > Path: 应用开发 / 服务端 API / 即时通信 > 常见问题
-> Updated: 2026-12-04 09:40:26
+> Updated: 2026-12-18 18:00:02
 
 # 常见问题
 
@@ -28,10 +28,16 @@ updated_at: "2026-12-04 09:40:26"
   答：UUID主要用于控制建群请求的幂等性，防止手抖、重试时错误地重复创建群聊会话。
 - **如何获取群聊的人员或群聊名称信息?**
 
-  答：若群聊为企业内部群，可通过[查询群信息](0736-obtain-a-group-session.md)接口获取。
+  答：若群聊为企业内部群，可通过[查询群信息](0738-obtain-a-group-session.md)接口获取。
 - **人员离职，普通群若要移除对应人员有自动化方案吗？**
 
   答：普通群暂无方案，因普通群中人员存在并无其他关联关系。目前只有企业内部群可以满足离职时自动离开本企业下的内部群。
+- **开放平台接口如何获取群签到信息？**
+
+  答：钉钉开放平台目前没有"群签到"专用接口。
+- **群里已经被撤回的消息或文件，是否可以看到撤回前被哪些群成员查看/或者下载？**
+
+  答：目前官方服务端 API 不支持查询已撤回消息在撤回前的已读/下载记录。查询是否已读目前仅支持机器人发送的消息：[批量查询人与机器人会话机器人消息是否已读](0725-chatbot-batch-query-the-read-status-of-messages.md) / [查询人与人会话中机器人消息已读列表](0726-query-the-read-list-of-robot-messages-in-person-to-person-conversations.md) / [查询企业机器人群聊消息用户已读状态](0727-chatbot-queries-the-read-status-of-a-message.md)
 
 ## **消息通知**
 
@@ -109,6 +115,19 @@ updated_at: "2026-12-04 09:40:26"
   示例：`dingtalk://dingtalkclient/page/link?url=http%3A%2F%2Fwww.dingtalk.com&pc_slide=true`
 
   **参数说明：**传参URL必须urlEncode(编码处理)，pc\_slide如果为true表示在PC客户端侧边栏打开, false或者不传表示用浏览器打开。
+- **调用**`/message/corpconversation/asyncsend_v2`**接口，报错：**`dept_id_list must null and to_all_user must false and user_id_list must less than 5`
+
+  答：这个错误来自发送工作通知接口，含义是 `dept_id_list`、`to_all_user`、`userid_list` 三个参数的组合不合法。该接口要求接收人参数满足以下互斥规则：
+
+  - `to_all_user=true` 时，`userid_list` 和 `dept_id_list` 必须为空（即发送给全员，不能再指定人或部门）。
+  - `to_all_user=false` 时，`userid_list` 和 `dept_id_list` 至少传一个，且不能同时都为空。
+  - 你收到的报错 `user_id_list must less than 5` 说明当前传入的 `userid_list` 长度超过了接口允许的阈值
+
+    **建议方案**：
+  - 若只发给少量用户：设 `to_all_user=false`，`dept_id_list` 置空或不传，`userid_list` 控制在限制以内。
+  - 若按部门发送：设 `to_all_user=false`，`userid_list` 置空或不传，只传 `dept_id_list`。
+  - 若发给全员：设 `to_all_user=true`，`userid_list` 和 `dept_id_list` 均不传或传 null。
+  - 核对实际传入的 `userid_list` 元素个数，确认是否超出限制；如确需超过阈值，请分批调用。
 
 ## **机器人**
 
@@ -172,3 +191,15 @@ updated_at: "2026-12-04 09:40:26"
   > 例如“机器人”所在企业为“测试组织演示”，创建企业内部群必须为“测试组织演示[内部群]”。
 
   ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/4118309761/p604999.png)
+- **企业自建机器人是否支持外部群？**
+
+  企业自建机器人仅本组织成员可用，不支持外部群，外部群需使用自定义机器人，详情参考[机器人类型](0707-development-robot-overview.md#2e01c99ac5520)说明。
+- **应用内 DING 会扣电话/短信额度吗？**
+
+  正常不会。应用内 DING 和电话/短信 DING 使用独立的额度。如果确实出现了扣错的情况，请通过[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)介绍提交工单，并提供企业 corpId、请求时间、requestId 和实际请求参数（去掉 accessToken 等敏感信息）进行排查。
+- **DING消息发送频率有限制吗？**
+
+  有，应用内 DING 单次最多 200 人，服务端按 robotCode 限流**，**实际还受线上配置及网关限流约束。
+- **3. 增购包中的一条DING消息怎么算？**
+
+  按实际发送成功的接收人数计量。比如一次调用发送给 100 人，成功 98 人、失败 2 人，最终消耗 98 条额度。发送失败的部分有额度返还机制，用户未读不算发送失败。

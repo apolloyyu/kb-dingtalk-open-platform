@@ -30,4 +30,4 @@ permissions: qyapi_base
 - - **每个机器人每分钟最多发送20条消息到群里，如果超过20条，会限流10分钟。**
 
 source_url: https://open.dingtalk.com/document/development/custom-robots-send-group-messages
-updated_at: 2026-07-14 09:21:57
+updated_at: 2026-12-15 10:56:22

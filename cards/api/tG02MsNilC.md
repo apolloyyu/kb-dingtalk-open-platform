@@ -30,4 +30,4 @@ permissions: qyapi_microapp_manage
 - 应用描述，最大长度200个字符。
 
 source_url: https://open.dingtalk.com/document/development/update-internal-h5-applications
-updated_at: 2026-11-30 14:43:19
+updated_at: 2026-12-15 10:56:34

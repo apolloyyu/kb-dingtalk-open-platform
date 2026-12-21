@@ -128,7 +128,7 @@ Teambition钉钉项目是一款集项目、任务管理于一体的数字化协�
 
 步骤三：申请接口权限，申请会议相关接口的权限。
 
-步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)，调用接口时，通过accessToken鉴权调用者身份。
+步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)，调用接口时，通过accessToken鉴权调用者身份。
 
 步骤五：调用服务端文档相关API。
 
@@ -196,7 +196,7 @@ Teambition钉钉项目是一款集项目、任务管理于一体的数字化协�
 
 ### 步骤四：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public void getAccessToken() throws Exception {

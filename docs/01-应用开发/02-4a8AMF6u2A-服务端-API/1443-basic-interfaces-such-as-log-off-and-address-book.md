@@ -24,8 +24,8 @@ updated_at: "2026-11-27 18:14:33"
 
 | **API** | **接口说明** |
 | --- | --- |
-| [获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md) | 调用本接口获取access\_token，调用服务端API获取应用资源时，需要通过access\_token来鉴权调用者身份进行授权。 |
-| [获取第三方个人应用的access\_token](0032-obtain-personal-application.md) | 调用本接口获取第三方个人应用的access\_token。 |
+| [获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md) | 调用本接口获取access\_token，调用服务端API获取应用资源时，需要通过access\_token来鉴权调用者身份进行授权。 |
+| [获取第三方个人应用的access\_token](0034-obtain-personal-application.md) | 调用本接口获取第三方个人应用的access\_token。 |
 | [获取用户token](0031-obtain-user-token.md) | 调用本接口获取用户token。 |
 | [获取jsapiTicket](0038-create-a-jsapi-ticket.md) | 当开发H5微应用时，需要先通过本接口获取jsapi\_ticket，然后再生成鉴权签名，最后调用dd.config完成鉴权。 |
 | [获取微应用后台免登的accessToken](0024-obtain-the-access-token-of-the-micro-application-background-without-log-on.md) | 调用本接口获取微应用后台免登的access\_token。获取的access\_token即ssotoken只在应用管理后台免登场景中使用。 |
@@ -127,15 +127,15 @@ updated_at: "2026-11-27 18:14:33"
 
 | **API** | **接口说明** |
 | --- | --- |
-| [添加企业待入职员工](0955-add-employees-to-be-hired-through-intelligent-personnel.md) | 添加企业待入职员工。 |
-| [获取待入职员工列表](0943-intelligent-personnel-query-the-list-of-employees-to-be-hired.md) | 查询企业待入职员工userid列表。 |
-| [获取在职员工列表](0945-intelligent-personnel-query-the-list-of-on-the-job-employees-of-the.md) | 查询企业在职员工userid列表。 |
-| [更新员工花名册信息](0939-intelligent-personnel-update-employee-file-information.md) | 更新员工档案信息，支持明细分组。 |
-| [获取员工花名册字段信息](0938-api-getemployeerosterbyfield.md) | 查询员工花名册指定字段的信息，支持明细分组字段。 |
-| [获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md) | 获取员工花名册的元数据，包括花名册分组、字段等。 |
-| [批量获取员工离职信息](0948-obtain-resignation-information-of-employees-new-version.md) | 批量查询员工的离职信息，如离职人员的部门ID、离职主动原因和被动原因等。 |
-| [智能人事员工调岗](0953-intelligent-personnel-staff-transfer.md) | 给智能人事员工调岗，支持以下内容调整，如员工部门列表、主部门、职务、职位和职级。 |
-| [获取离职员工列表](0946-obtain-the-list-of-employees-who-have-left.md) | 查询企业离职员工userId列表。 |
+| [添加企业待入职员工](0954-add-employees-to-be-hired-through-intelligent-personnel.md) | 添加企业待入职员工。 |
+| [获取待入职员工列表](0948-intelligent-personnel-query-the-list-of-employees-to-be-hired.md) | 查询企业待入职员工userid列表。 |
+| [获取在职员工列表](0946-intelligent-personnel-query-the-list-of-on-the-job-employees-of-the.md) | 查询企业在职员工userid列表。 |
+| [更新员工花名册信息](0936-intelligent-personnel-update-employee-file-information.md) | 更新员工档案信息，支持明细分组。 |
+| [获取员工花名册字段信息](0939-api-getemployeerosterbyfield.md) | 查询员工花名册指定字段的信息，支持明细分组字段。 |
+| [获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md) | 获取员工花名册的元数据，包括花名册分组、字段等。 |
+| [批量获取员工离职信息](0950-obtain-resignation-information-of-employees-new-version.md) | 批量查询员工的离职信息，如离职人员的部门ID、离职主动原因和被动原因等。 |
+| [智能人事员工调岗](0955-intelligent-personnel-staff-transfer.md) | 给智能人事员工调岗，支持以下内容调整，如员工部门列表、主部门、职务、职位和职级。 |
+| [获取离职员工列表](0947-obtain-the-list-of-employees-who-have-left.md) | 查询企业离职员工userId列表。 |
 
 ## **钉钉客联清单**
 

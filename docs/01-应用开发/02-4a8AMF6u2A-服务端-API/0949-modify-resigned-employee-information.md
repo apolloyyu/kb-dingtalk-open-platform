@@ -33,13 +33,13 @@ updated_at: "2026-06-04 19:10:27"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| userId | String | 是 | 已离职员工的userId，可调用[获取离职员工列表](0946-obtain-the-list-of-employees-who-have-left.md)接口获取离职员工userId。 |
+| userId | String | 是 | 已离职员工的userId，可调用[获取离职员工列表](0947-obtain-the-list-of-employees-who-have-left.md)接口获取离职员工userId。 |
 | lastWorkDate | Long | 是 | 最后工作日，即离职日期，格式为毫秒值时间戳。 |
 | dismissionMemo | String | 是 | 离职备注信息。 |
 

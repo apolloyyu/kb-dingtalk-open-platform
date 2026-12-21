@@ -22,4 +22,4 @@ updated_at: "2025-09-03 15:56:18"
 
 ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/6956817661/p508736.png)
 
-当群聊酷应用机器人同时接入发消息和收消息的能力时，群聊酷应用机器人就具备与用户进行消息对话的能力了，我们称为对话式机器人。当你需要了解如何接收消息，详情参考[机器人接收消息](0079-robot-receive-message.md)，当你需要了解如何发送消息，详情参考[机器人回复/发送消息](0080-robot-reply-and-send-messages.md)。
+当群聊酷应用机器人同时接入发消息和收消息的能力时，群聊酷应用机器人就具备与用户进行消息对话的能力了，我们称为对话式机器人。当你需要了解如何接收消息，详情参考[机器人接收消息](0080-robot-receive-message.md)，当你需要了解如何发送消息，详情参考[机器人回复/发送消息](0081-robot-reply-and-send-messages.md)。

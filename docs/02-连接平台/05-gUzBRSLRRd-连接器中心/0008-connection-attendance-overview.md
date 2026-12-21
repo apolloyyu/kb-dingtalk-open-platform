@@ -543,10 +543,10 @@ OA审批常用组件包含基础控件、增强控件和套件：
 
 | **模块** | **核心能力** |
 | --- | --- |
-| 获取花名册元数据 | 获取员工花名册的元数据定义（包括花名册分组、字段定义），更多信息查看[获取花名册元数据](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0936-intelligent-personnel-roster-metadata-query.md)接口介绍。 |
-| 获取员工花名册字段信息 | 获取员工花名册字段信息，更多信息查看[获取员工花名册字段信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0938-api-getemployeerosterbyfield.md)接口介绍。 |
-| 获取花名册字段组详情 | 提供给 ISV 查询花名册的员工档案信息中有权限的字段列表，更多信息查看[获取花名册字段组详情](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0937-get-roster-field-group-details.md)接口介绍。 |
-| 更新员工花名册信息 | 更新员工花名册信息，更多信息查看[更新员工花名册信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0939-intelligent-personnel-update-employee-file-information.md)接口介绍。 |
+| 获取花名册元数据 | 获取员工花名册的元数据定义（包括花名册分组、字段定义），更多信息查看[获取花名册元数据](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0937-intelligent-personnel-roster-metadata-query.md)接口介绍。 |
+| 获取员工花名册字段信息 | 获取员工花名册字段信息，更多信息查看[获取员工花名册字段信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0939-api-getemployeerosterbyfield.md)接口介绍。 |
+| 获取花名册字段组详情 | 提供给 ISV 查询花名册的员工档案信息中有权限的字段列表，更多信息查看[获取花名册字段组详情](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0938-get-roster-field-group-details.md)接口介绍。 |
+| 更新员工花名册信息 | 更新员工花名册信息，更多信息查看[更新员工花名册信息](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0936-intelligent-personnel-update-employee-file-information.md)接口介绍。 |
 
 #### **员工管理**
 
@@ -558,9 +558,9 @@ OA审批常用组件包含基础控件、增强控件和套件：
 
 | **模块** | **核心能力** |
 | --- | --- |
-| 待入职员工 | 添加待入职员工信息，获取待入职员工列表，更多信息查看[添加待入职员工](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0944-add-employees-to-be-hired-supports-system-and-custom-fields.md)相关接口介绍。 |
-| 在职员工 | 获取在职员工列表，更多信息查看[获取在职员工列表](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0945-intelligent-personnel-query-the-list-of-on-the-job-employees-of-the.md)接口介绍。 |
-| 离职员工 | 获取离职员工列表，获取离职员工信息，修改员工最后一次离职信息，更多信息查看[获取离职员工列表](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0946-obtain-the-list-of-employees-who-have-left.md)相关接口介绍。 |
+| 待入职员工 | 添加待入职员工信息，获取待入职员工列表，更多信息查看[添加待入职员工](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0943-add-employees-to-be-hired-supports-system-and-custom-fields.md)相关接口介绍。 |
+| 在职员工 | 获取在职员工列表，更多信息查看[获取在职员工列表](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0946-intelligent-personnel-query-the-list-of-on-the-job-employees-of-the.md)接口介绍。 |
+| 离职员工 | 获取离职员工列表，获取离职员工信息，修改员工最后一次离职信息，更多信息查看[获取离职员工列表](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0947-obtain-the-list-of-employees-who-have-left.md)相关接口介绍。 |
 
 ### **使用教程**
 

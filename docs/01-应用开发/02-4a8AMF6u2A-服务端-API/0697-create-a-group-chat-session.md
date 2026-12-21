@@ -46,7 +46,7 @@ updated_at: "2026-07-14 09:22:00"
    > 用于后续步骤正常调用群聊会话相关接口，未申请接口权限，调用接口时会提示“没有调用该接口的权限”。
 
    ![群开放-创建场景群-步骤一-添加接口调用权限](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/0212993871/p377484.png)
-5. 获取应用访问凭证。以企业内部应用为例，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。调用群聊会话相关接口时，通过accessToken鉴权调用者身份。
+5. 获取应用访问凭证。以企业内部应用为例，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。调用群聊会话相关接口时，通过accessToken鉴权调用者身份。
 
    > **[!NOTE]**
    >

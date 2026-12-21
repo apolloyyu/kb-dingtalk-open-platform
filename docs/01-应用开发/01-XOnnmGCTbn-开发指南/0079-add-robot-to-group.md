@@ -20,7 +20,7 @@ updated_at: "2026-07-21 15:01:08"
 
 ## **前提条件**
 
-1. 完成[配置企业机器人](0081-configure-the-robot-application.md)流程。
+1. 完成[配置企业机器人](0078-configure-the-robot-application.md)流程。
 2. 完成[发布应用](0018-publish-dingtalk-application.md)流程。
 
 ## **操作步骤**
@@ -39,7 +39,7 @@ updated_at: "2026-07-21 15:01:08"
         | --- | --- |
         | 群名称 | 填写群名称信息。 |
         | 群场景 | 选择内部群。  **[!NOTE]**  群场景必须为内部群。 |
-        | 群归属 | 需与[配置企业机器人](0081-configure-the-robot-application.md)的企业保持一致。 |
+        | 群归属 | 需与[配置企业机器人](0078-configure-the-robot-application.md)的企业保持一致。 |
      3. 单击确认，完成群聊会话创建。
 2. 进入群聊会话，单击右上角**群设置**标识。
 

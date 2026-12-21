@@ -1,11 +1,11 @@
-# 考勤规则配置：考勤组的批量创建与动态调整
+# 考勤数据抽查：跨部门考勤核查与异常预警
 
 doc_id: 9xgadQlBCR
 completeness: partial
 partial_reason: missing_basic_table,missing_method,missing_request_section,missing_response_section
 archived: false
 method: —
-endpoint: https://oapi.dingtalk.com/topapi/attendance/shift/add
+endpoint: https://oapi.dingtalk.com/topapi/attendance/isopensmartreport
 api_version: v1-oapi
 app_types: not_stated
 permissions: not_stated
@@ -26,11 +26,14 @@ permissions: not_stated
 - none
 
 ## Limits
-- 传统模式下，HR在系统中规划好新的考勤规则后，需手动登录钉钉后台逐个创建考勤组、设置班次、添加成员。千人级企业通常有20-50个考勤组，手工操作耗时数小时且容易出现班次错误或人员遗漏。
-- - **审计留痕**：每次API调用均记录操作人、时间戳、考勤组ID、员工userId等详细信息,满足企业合规审计与追溯要求。
-- - **审计日志完整**：每次API调用均记录操作人、时间戳、变更内容，满足企业合规审计与追溯要求。
 - - **缓存策略**：`access_token`有效期为2小时，建议在内存或Redis中缓存，过期前5分钟主动刷新。
 - - **异常重试**：网络波动时自动重试，最多3次，间隔递增（1s → 2s → 4s）。
+- - `size`：分页大小，最大100。
+- - `column_id_list`：报表列ID，多值用英文逗号分隔，每次最多传20个。
+- - `to_date`：结束时间，与开始时间间隔不超过31天。
+- 结束时间减去开始时间必须在31天以内。如需获取更长时间范围的数据，需分段多次调用，每次查询不超过31天。
+- - **Q4：columnIdList参数最多支持多少个列ID？**
+- 每次最多传20个列ID，多个列ID用英文逗号分隔。如需查询超过20个列的数据，需分多次调用。
 
-source_url: https://open.dingtalk.com/document/development/operation-related-to-attendance-group
-updated_at: 2026-09-23 12:04:24
+source_url: https://open.dingtalk.com/document/development/hidden-common-callback-events
+updated_at: 2026-11-06 11:34:15

@@ -21,7 +21,7 @@ updated_at: "2026-08-25 09:39:07"
 > **[!IMPORTANT]**
 >
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[更新员工花名册信息](0939-intelligent-personnel-update-employee-file-information.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[更新员工花名册信息](0936-intelligent-personnel-update-employee-file-information.md)接口，已接入用户不受影响。
 
 ## 权限
 

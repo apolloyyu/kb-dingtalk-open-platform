@@ -119,7 +119,7 @@ updated_at: "2026-10-16 09:23:08"
 
 步骤二：申请接口权限，在权限搜索框中输入`qyapi_chat_manage`并申请权限。
 
-步骤三：调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口，应用访问凭证。调用接口时，通过accessToken鉴权调用者身份。
+步骤三：调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口，应用访问凭证。调用接口时，通过accessToken鉴权调用者身份。
 
 步骤四：获取关键参数：
 
@@ -155,7 +155,7 @@ updated_at: "2026-10-16 09:23:08"
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public void getAccessToken() throws Exception {

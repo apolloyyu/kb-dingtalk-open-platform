@@ -6,7 +6,7 @@ slug: "the-enterprise-big-screen-displays-the-attendance-of-employees"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 集成方案 > 考勤数据可视化：实时到岗监控与异常预警展示"
-doc_id: "KyPWUiGk6g"
+doc_id: "0nxu85pR9m"
 updated_at: "2026-09-23 12:04:29"
 ---
 

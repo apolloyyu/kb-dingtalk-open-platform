@@ -175,13 +175,13 @@ updated_at: "2026-10-28 15:14:07"
 
 企业若需要集成更多考勤相关能力，可参考下方内容进行接入：
 
-- [考勤数据可视化：实时到岗监控与异常预警展示](0168-the-enterprise-big-screen-displays-the-attendance-of-employees.md)
-- [补卡自动同步：审批通过实时更新钉钉考勤状态](0167-the-replenishment-card-of-enterprise-self-developed-attendance-system-is-synchronized.md)
-- [考勤规则配置：考勤组的批量创建与动态调整](0165-operation-related-to-attendance-group.md)
-- [考勤人员分配：成员批量加入与精准管理](0166-attendance-group-member-operations.md)
-- [考勤日报生成：按天统计与多维度数据分析](0169-obtain-the-employee-attendance-report-information.md)
-- [打卡数据同步：硬件打卡记录自动上传至钉钉](0170-enterprise-s-own-oa-approval-system-synchronized-to-dingtalk-during-holidays.md)
-- [假勤审批集成：假勤数据自动同步至钉钉考勤](0171-attendance-synchronizes-information.md)
+- [考勤数据可视化：实时到岗监控与异常预警展示](0169-the-enterprise-big-screen-displays-the-attendance-of-employees.md)
+- [补卡自动同步：审批通过实时更新钉钉考勤状态](0168-the-replenishment-card-of-enterprise-self-developed-attendance-system-is-synchronized.md)
+- [考勤规则配置：考勤组的批量创建与动态调整](0166-operation-related-to-attendance-group.md)
+- [考勤人员分配：成员批量加入与精准管理](0167-attendance-group-member-operations.md)
+- [考勤日报生成：按天统计与多维度数据分析](0170-obtain-the-employee-attendance-report-information.md)
+- [打卡数据同步：硬件打卡记录自动上传至钉钉](0171-enterprise-s-own-oa-approval-system-synchronized-to-dingtalk-during-holidays.md)
+- [假勤审批集成：假勤数据自动同步至钉钉考勤](0172-attendance-synchronizes-information.md)
 
 ## 名词解释
 

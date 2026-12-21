@@ -123,7 +123,7 @@ updated_at: "2026-09-23 12:04:42"
 
 步骤二：申请接口权限，申请会议相关接口的权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)，调用接口时，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)，调用接口时，通过accessToken鉴权调用者身份。
 
 步骤四：调用服务端会议相关API。
 
@@ -165,7 +165,7 @@ updated_at: "2026-09-23 12:04:42"
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public void getAccessToken() throws Exception {

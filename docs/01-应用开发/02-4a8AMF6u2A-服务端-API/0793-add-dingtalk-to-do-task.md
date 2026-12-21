@@ -39,7 +39,7 @@ updated_at: "2026-11-17 17:35:02"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，授权后使用返回的**authCode** ，通过调用[获取用户token](0031-obtain-user-token.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证。   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，授权后使用返回的**authCode** ，通过调用[获取用户token](0031-obtain-user-token.md)接口获取。 |
 
 ### 路径参数
 

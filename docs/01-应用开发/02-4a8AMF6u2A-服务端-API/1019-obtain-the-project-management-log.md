@@ -33,7 +33,7 @@ updated_at: "2026-07-20 09:21:50"
 
 步骤三，根据[添加接口调用权限](0004-add-api-permission.md)文档，搜索“项目管理”，申请相应权限。
 
-步骤四，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+步骤四，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 步骤五，调用服务端项目管理相关API。
 
@@ -59,7 +59,7 @@ updated_at: "2026-07-20 09:21:50"
 
 ## 步骤四，获取应用访问凭证accessToken
 
-根据步骤二中的AppKey和AppSecret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤二中的AppKey和AppSecret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 ## 步骤五，调用服务端项目管理相关API
 

@@ -6,7 +6,7 @@ slug: "enterprise-s-own-oa-approval-system-synchronized-to-dingtalk-during-holid
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 集成方案 > 打卡数据同步：硬件打卡记录自动上传至钉钉"
-doc_id: "qieVTeeppo"
+doc_id: "ANOoKtLNB2"
 updated_at: "2026-09-23 12:04:31"
 ---
 

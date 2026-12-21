@@ -6,7 +6,7 @@ slug: "operation-related-to-attendance-group"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 集成方案 > 考勤规则配置：考勤组的批量创建与动态调整"
-doc_id: "9xgadQlBCR"
+doc_id: "HpgAC8DZHF"
 updated_at: "2026-09-23 12:04:24"
 ---
 

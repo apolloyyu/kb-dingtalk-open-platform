@@ -6,7 +6,7 @@ slug: "attendance-group-member-operations"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 集成方案 > 考勤人员分配：成员批量加入与精准管理"
-doc_id: "HpgAC8DZHF"
+doc_id: "nTMMOfrMW3"
 updated_at: "2026-09-23 12:04:26"
 ---
 
@@ -177,7 +177,7 @@ public void getAccessToken() throws ApiException {
 
 > **[!NOTE]**
 >
-> 考勤组管理的操作流程，详情参见[考勤规则配置：考勤组的批量创建与动态调整](0165-operation-related-to-attendance-group.md)。
+> 考勤组管理的操作流程，详情参见[考勤规则配置：考勤组的批量创建与动态调整](0166-operation-related-to-attendance-group.md)。
 
 1. **批量新增参与考勤人员**：调用服务端API-[批量新增参与考勤人员](0190-batch-add-employees-under-the-attendance-group.md)接口，实现新增考勤组参与考勤人员。
 

@@ -6,7 +6,7 @@ slug: "web-applications-h5"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "认证与授权 > 身份验证（免登） > 集成方案 > 第三方企业应用 > 第三方企业网页应用免登"
-doc_id: "nmjqYSGD9C"
+doc_id: "75Mh6g9M28"
 updated_at: "2026-09-10 14:32:59"
 ---
 
@@ -102,8 +102,8 @@ updated_at: "2026-09-10 14:32:59"
    ```
 3. 调用下方接口，获取应用访问凭证：
 
-   1. 企业内部应用：通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。
-   2. 第三方企业应用：通过调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。
+   1. 企业内部应用：通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。
+   2. 第三方企业应用：通过调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。
 4. 根据免登授权码 code 和 应用 AccessToken，调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口，获取免登用户信息，包括用户userId、用户unionId等信息。
 
 ## **体验示例（Demo）**

@@ -6,7 +6,7 @@ slug: "address-book-employee-operations"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 集成方案 > 员工信息同步：从HR系统到钉钉通讯录的实时联动"
-doc_id: "58Wi4Lt3sV"
+doc_id: "Rqv5HvWlb3"
 updated_at: "2026-09-23 12:04:19"
 ---
 

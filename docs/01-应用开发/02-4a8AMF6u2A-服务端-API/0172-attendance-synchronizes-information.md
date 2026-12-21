@@ -6,7 +6,7 @@ slug: "attendance-synchronizes-information"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 集成方案 > 假勤审批集成：假勤数据自动同步至钉钉考勤"
-doc_id: "ANOoKtLNB2"
+doc_id: "u9i2MeTTzp"
 updated_at: "2026-09-23 12:04:32"
 ---
 

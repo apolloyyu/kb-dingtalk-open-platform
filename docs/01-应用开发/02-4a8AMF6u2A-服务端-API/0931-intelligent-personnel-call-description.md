@@ -54,25 +54,25 @@ updated_at: "2026-10-19 09:11:43"
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md) | 调用本接口获取员工花名册的元数据，包括花名册分组、字段等。 | 旧版 |
-| [获取花名册字段组详情](0937-get-roster-field-group-details.md) | 调用本接口查询花名册的员工档案信息中有权限的字段列表。 | 旧版 |
-| [获取员工花名册字段信息](0938-api-getemployeerosterbyfield.md) | 调用本接口查询员工花名册指定字段的信息，支持明细分组字段。 | 新版 |
-| [更新员工花名册信息](0939-intelligent-personnel-update-employee-file-information.md) | 调用本接口更新员工档案信息，支持明细分组。 | 旧版 |
-| [新增或删除花名册选项类型字段的选项](0940-intelligent-personnel-roster-field-option-modification.md) | 调用本接口新增或删除智能人事花名册选项类型字段的选项。 | 新版 |
+| [获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md) | 调用本接口获取员工花名册的元数据，包括花名册分组、字段等。 | 旧版 |
+| [获取花名册字段组详情](0938-get-roster-field-group-details.md) | 调用本接口查询花名册的员工档案信息中有权限的字段列表。 | 旧版 |
+| [获取员工花名册字段信息](0939-api-getemployeerosterbyfield.md) | 调用本接口查询员工花名册指定字段的信息，支持明细分组字段。 | 新版 |
+| [更新员工花名册信息](0936-intelligent-personnel-update-employee-file-information.md) | 调用本接口更新员工档案信息，支持明细分组。 | 旧版 |
+| [新增或删除花名册选项类型字段的选项](0942-intelligent-personnel-roster-field-option-modification.md) | 调用本接口新增或删除智能人事花名册选项类型字段的选项。 | 新版 |
 | [查询花名册中有权限的字段列表](0941-query-the-list-of-fields-with-permissions-in-the-roster.md) | 调用本接口产品方案商查询花名册的员工档案信息中有权限的字段列表。 | 新版 |
 
 #### **员工管理**
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [获取待入职员工列表](0943-intelligent-personnel-query-the-list-of-employees-to-be-hired.md) | 查询企业待入职员工userid列表。 | 旧版 |
-| [添加待入职员工](0944-add-employees-to-be-hired-supports-system-and-custom-fields.md) | 添加待入职员工信息。 | 新版 |
-| [获取在职员工列表](0945-intelligent-personnel-query-the-list-of-on-the-job-employees-of-the.md) | 查询企业在职员工userid列表。 | 旧版 |
-| [获取离职员工列表](0946-obtain-the-list-of-employees-who-have-left.md) | 查询企业离职员工userid列表。 | 新版 |
-| [修改已离职员工信息](0947-modify-resigned-employee-information.md) | 修改智能人事中已离职员工的信息。 | 新版 |
-| [批量获取员工离职信息](0948-obtain-resignation-information-of-employees-new-version.md) | 根据用户userId，批量查询员工的离职信息，如离职人员的部门ID、离职主动原因和被动原因等。 | 新版 |
-| [员工加入待离职](0949-api-empstartdismission.md) | 给员工办理离职，加入到待离职列表。 | 新版 |
-| [撤销员工待离职](0950-api-revoketermination.md) | 撤销员工待离职状态，从待离职列表中删除。 | 新版 |
+| [获取待入职员工列表](0948-intelligent-personnel-query-the-list-of-employees-to-be-hired.md) | 查询企业待入职员工userid列表。 | 旧版 |
+| [添加待入职员工](0943-add-employees-to-be-hired-supports-system-and-custom-fields.md) | 添加待入职员工信息。 | 新版 |
+| [获取在职员工列表](0946-intelligent-personnel-query-the-list-of-on-the-job-employees-of-the.md) | 查询企业在职员工userid列表。 | 旧版 |
+| [获取离职员工列表](0947-obtain-the-list-of-employees-who-have-left.md) | 查询企业离职员工userid列表。 | 新版 |
+| [修改已离职员工信息](0949-modify-resigned-employee-information.md) | 修改智能人事中已离职员工的信息。 | 新版 |
+| [批量获取员工离职信息](0950-obtain-resignation-information-of-employees-new-version.md) | 根据用户userId，批量查询员工的离职信息，如离职人员的部门ID、离职主动原因和被动原因等。 | 新版 |
+| [员工加入待离职](0944-api-empstartdismission.md) | 给员工办理离职，加入到待离职列表。 | 新版 |
+| [撤销员工待离职](0945-api-revoketermination.md) | 撤销员工待离职状态，从待离职列表中删除。 | 新版 |
 | [更新待离职员工离职信息](0951-api-updateempdismissioninfo.md) | 根据离职用户 userId 和 离职原因 ID 等信息，更新待离职员工的离职信息。 | 新版 |
 | [获取企业已有的所有离职原因](0952-api-getalldismissionreasons.md) | 获取企业已有的离职原因（不包含被删除的）。 | 新版 |
 
@@ -80,10 +80,10 @@ updated_at: "2026-10-19 09:11:43"
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [智能人事员工调岗](0953-intelligent-personnel-staff-transfer.md) | 调用本接口给智能人事员工调岗，支持以下内容调整，如员工部门列表、主部门、职务、职位和职级。 | 新版 |
-| [确认员工离职并删除](0954-api-hrmprocessterminationandhandover.md) | 根据操作员工 ID、离职人员 ID，实现企业员工离职并删除的功能。 | 新版 |
-| [添加企业待入职员工](0955-add-employees-to-be-hired-through-intelligent-personnel.md) | 根据企业待入职员工相关信息添加待入职员工。 | 旧版 |
-| [智能人事员工调岗](0953-intelligent-personnel-staff-transfer.md) | 智能人事员工调岗，支持以下内容调整，如员工部门列表、主部门、职务、职位和职级。 | 新版 |
+| [智能人事员工调岗](0955-intelligent-personnel-staff-transfer.md) | 调用本接口给智能人事员工调岗，支持以下内容调整，如员工部门列表、主部门、职务、职位和职级。 | 新版 |
+| [确认员工离职并删除](0956-api-hrmprocessterminationandhandover.md) | 根据操作员工 ID、离职人员 ID，实现企业员工离职并删除的功能。 | 新版 |
+| [添加企业待入职员工](0954-add-employees-to-be-hired-through-intelligent-personnel.md) | 根据企业待入职员工相关信息添加待入职员工。 | 旧版 |
+| [智能人事员工调岗](0955-intelligent-personnel-staff-transfer.md) | 智能人事员工调岗，支持以下内容调整，如员工部门列表、主部门、职务、职位和职级。 | 新版 |
 
 ### 回调事件列表
 

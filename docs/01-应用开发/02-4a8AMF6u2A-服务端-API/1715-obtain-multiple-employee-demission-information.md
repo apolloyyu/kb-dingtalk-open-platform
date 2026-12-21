@@ -22,7 +22,7 @@ updated_at: "2026-08-25 09:39:10"
 >
 > - 浏览器可能会转义某些字符导致请求失败，调试时请使用curl或者代码模拟请求。
 > - 本接口已完成升级，后续将维持现有功能且不再新增能力。
-> - 未接入的开发者建议使用新版[批量获取员工离职信息](0948-obtain-resignation-information-of-employees-new-version.md)接口，已接入用户不受影响。
+> - 未接入的开发者建议使用新版[批量获取员工离职信息](0950-obtain-resignation-information-of-employees-new-version.md)接口，已接入用户不受影响。
 
 ## 权限
 
@@ -50,7 +50,7 @@ updated_at: "2026-08-25 09:39:10"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| userid\_list | String | 是 | user123,user456 | 要查询的离职员工userid，多个员工用逗号分隔，最大长度50，通过[获取离职员工列表](0946-obtain-the-list-of-employees-who-have-left.md)接口获取data\_list参数值。  如果传入为非离职员工userid，不会返回信息。 |
+| userid\_list | String | 是 | user123,user456 | 要查询的离职员工userid，多个员工用逗号分隔，最大长度50，通过[获取离职员工列表](0947-obtain-the-list-of-employees-who-have-left.md)接口获取data\_list参数值。  如果传入为非离职员工userid，不会返回信息。 |
 
 ## 返回参数
 

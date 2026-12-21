@@ -46,7 +46,7 @@ updated_at: "2026-08-07 14:53:22"
 
 步骤三：在权限管理中申请机器人相关接口权限。
 
-步骤四：调用[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)接口获取企业内部应用的`accessToken`。
+步骤四：调用[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)接口获取企业内部应用的`accessToken`。
 
 步骤五：登录[互动卡片普通版搭建平台](https://card.dingtalk.com/card-builder)，搭建卡片模板。
 
@@ -79,7 +79,7 @@ updated_at: "2026-08-07 14:53:22"
 
 ## 步骤四：获取企业内部应用的accessToken
 
-根据步骤二中的AppKey和AppSecret，根据[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)接口获取应用访问凭证。
+根据步骤二中的AppKey和AppSecret，根据[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)接口获取应用访问凭证。
 
 ## 步骤五：选择Ding Card互动卡片
 

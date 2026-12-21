@@ -6,7 +6,7 @@ slug: "operations-related-to-address-book-departments"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 集成方案 > 组织架构维护：部门信息的批量创建与智能更新"
-doc_id: "Rqv5HvWlb3"
+doc_id: "uYLZbIXHIn"
 updated_at: "2026-09-23 12:04:21"
 ---
 

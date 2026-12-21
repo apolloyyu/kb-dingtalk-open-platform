@@ -170,7 +170,7 @@ d. 调用获取日志阅读情况接口，查看日志的已读人数、评论�
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public String getAccessToken() {

@@ -37,14 +37,14 @@ updated_at: "2026-06-04 19:10:24"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
 | userIdList | Array of String | 是 | 员工的 userId 列表，多个 userId 之间使用英文逗号分隔，一次最多支持传100个值。 |
-| fieldFilterList | Array of String | 否 | 需要获取的花名册字段field\_code值列表，多个字段之间使用逗号分隔，一次最多支持传100个值。       - 该参数不传时，获取全部字段信息。 - 查询字段越少，RT越低，建议按需查询。      - 企业内部应用：    - 查看[花名册自定义字段业务code](0942-roster-custom-field-business-code.md)中field\_code字段。   - 调用获取[获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md)接口获取field\_code参数值。 - 第三方企业应用，调用[查询花名册中有权限的字段列表](0941-query-the-list-of-fields-with-permissions-in-the-roster.md)接口获取field\_code参数值。 |
+| fieldFilterList | Array of String | 否 | 需要获取的花名册字段field\_code值列表，多个字段之间使用逗号分隔，一次最多支持传100个值。       - 该参数不传时，获取全部字段信息。 - 查询字段越少，RT越低，建议按需查询。      - 企业内部应用：    - 查看[花名册自定义字段业务code](0940-roster-custom-field-business-code.md)中field\_code字段。   - 调用获取[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口获取field\_code参数值。 - 第三方企业应用，调用[查询花名册中有权限的字段列表](0941-query-the-list-of-fields-with-permissions-in-the-roster.md)接口获取field\_code参数值。 |
 | appAgentId | Long | 是 | 应用的AgentId，详情参考[AgentId](https://open.dingtalk.com/document/development/basic-concepts-beta#884d363067bnq)。 |
 | text2SelectConvert | Boolean | 否 | 文本转选项字段处理标识。   - 如果设置为false，岗位职级字段的 label 和 value 返回的都是名称，例如 :  ``` {                     "fieldName": "岗位职级",                     "fieldCode": "sys01-positionLevel",                     "groupId": "sys01",                     "fieldValueList": [                         {                             "itemIndex": 0,                             "label": "test",                             "value": "test"                         }                     ]          } ```  - 如果设置为true，岗位职级字段的 label 返回的名称，value返回的对应id，例如：  ``` {                     "fieldName": "岗位职级",                     "fieldCode": "sys01-positionLevel",                     "groupId": "sys01",                     "fieldValueList": [                         {                             "itemIndex": 0,                             "label": "test",                             "value": "10007"                         }                     ]          } ``` |
 

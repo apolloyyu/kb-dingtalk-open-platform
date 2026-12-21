@@ -30,7 +30,7 @@ updated_at: "2026-12-18 17:59:25"
   答：调用[获取用户token](0031-obtain-user-token.md)接口出现上述问题可能原因是：在[获取登录用户的访问凭证](0028-obtain-identity-credentials.md)进行构造登录授权页面时需传上scope=openid%20corpid 授权后取到authcode再获取用户Token即可返回corpid。
 - **如何获取企业全部员工信息**
 
-  答：钉钉尚未提供获取企业全部员工信息接口，开发者可以通过以下方式获取企业全部员工信息，详细流程可参考[员工信息同步：从HR系统到钉钉通讯录的实时联动](0047-address-book-employee-operations.md)使用案例。
+  答：钉钉尚未提供获取企业全部员工信息接口，开发者可以通过以下方式获取企业全部员工信息，详细流程可参考[员工信息同步：从HR系统到钉钉通讯录的实时联动](0048-address-book-employee-operations.md)使用案例。
 
   - 可以先调用[获取部门列表](0081-user-management-acquires-the-list-departments.md)接口，获取到该企业下所有部门ID。
   - 遍历调用[获取部门用户userid列表](0069-query-the-list-of-department-userids.md)接口。
@@ -152,7 +152,7 @@ updated_at: "2026-12-18 17:59:25"
 
   答：调用[更新用户信息](0057-user-information-update.md)接口出现上述错误可能原因如下：
 
-  已开启智能人事职位管理的场景，若需更新用户信息中职位（title）或部门（deptid）就需要根据[智能人事员工调岗](0953-intelligent-personnel-staff-transfer.md)来更新。
+  已开启智能人事职位管理的场景，若需更新用户信息中职位（title）或部门（deptid）就需要根据[智能人事员工调岗](0955-intelligent-personnel-staff-transfer.md)来更新。
 - **在调用**[邀请其他组织企业账号加入](0117-invite-other-organization-specific-accounts-to-join.md)**接口时返回****{"code":0,"data":[{"code":40103,"msg":"已发出邀请,对方同意后即可加入组织","success":false}],"msg":"成功","succeed":true}****，但被邀请人未能收到邀请，是为什么？**
 
   答：返回40103则代表已经发送邀请成功，若未能收到邀请，需要确认被邀请人是否未能订阅团队邀请这个系统账号的通知，若该问题仍未解决，可通过[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)，选择合适的方式进行咨询。

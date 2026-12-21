@@ -97,7 +97,7 @@ updated_at: "2026-11-18 16:09:36"
      onFail: function (err) {},
    });
    ```
-3. 调用[获取应用的 Access Token](0034-api-gettoken.md)接口，获取应用访问凭证。
+3. 调用[获取应用的 Access Token](0036-api-gettoken.md)接口，获取应用访问凭证。
 4. 根据免登授权码 code 和 应用 AccessToken，调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口，获取免登用户信息，包括用户userId、用户unionId等信息。
 
 > **[!NOTE]**

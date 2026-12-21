@@ -26,7 +26,7 @@ updated_at: "2026-11-27 18:14:30"
 
 步骤三：[申请客户管理接口权限](0004-add-api-permission.md)。搜索“CRM”，申请相应的权限。
 
-步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 步骤五：调用服务端客户管理相关API。
 
@@ -57,7 +57,7 @@ updated_at: "2026-11-27 18:14:30"
 
 ## 步骤四：获取应用访问凭证accessToken。
 
-根据步骤二中的AppKey和AppSecret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤二中的AppKey和AppSecret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 > **[!NOTE]**
 >

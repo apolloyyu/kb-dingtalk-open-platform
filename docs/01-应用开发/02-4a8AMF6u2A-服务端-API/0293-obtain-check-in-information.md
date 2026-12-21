@@ -6,7 +6,7 @@ slug: "obtain-check-in-information"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "签到 > 集成方案 > 签到数据自动采集：从钉钉签到到业务系统实时同步"
-doc_id: "ApvXyICPxJ"
+doc_id: "doc_d560177569bf4741"
 updated_at: "2026-09-23 12:04:38"
 ---
 
@@ -143,7 +143,7 @@ updated_at: "2026-09-23 12:04:38"
 
 ### 步骤二：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public String getAccessToken() {

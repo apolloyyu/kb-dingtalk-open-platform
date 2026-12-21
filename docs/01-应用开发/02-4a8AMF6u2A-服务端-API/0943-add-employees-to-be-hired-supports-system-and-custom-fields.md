@@ -33,7 +33,7 @@ updated_at: "2026-06-04 19:10:26"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
 ### 请求体
 
@@ -44,12 +44,12 @@ updated_at: "2026-06-04 19:10:26"
 | mobile | String | 是 | 待入职员工的手机号。 |
 | agentId | Long | 否 | 应用的agentId，请参考[基础概念-AgentId](https://open.dingtalk.com/document/development/basic-concepts-beta#884d363067bnq)。 |
 | groups | Array | 否 | 待入职员工花名册分组列表，建议不超过5个。 |
-| groupId | String | 否 | 分组ID，可调用[获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md)接口获取group\_id参数值。 |
+| groupId | String | 否 | 分组ID，可调用[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口获取group\_id参数值。 |
 | sections | Array | 否 | 分组内字段列表，建议不超过5个。 |
 | oldIndex | Integer | 否 | 当前字段在分组内的序列号。 |
 | empFieldVOList | Array | 否 | 分组内字段信息列表，建议不超过5个。 |
 | value | String | 否 | 分组内字段的值。 |
-| fieldCode | String | 否 | 分组内字段fieldCode，可调用[获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md)接口获取的field\_code参数值。 |
+| fieldCode | String | 否 | 分组内字段fieldCode，可调用[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口获取的field\_code参数值。 |
 | needSendPreEntryMsg | Boolean | 否 | 是否发送完善入职登记表的IM消息给员工本人：   - true：发送 - false：不发送 |
 
 ### 请求示例

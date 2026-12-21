@@ -9,16 +9,16 @@
 
 - 用户标识须区分创建时指定与创建后修改；分别核对 [创建用户](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0054-user-information-creation.md) 与 [查询用户详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0056-query-user-details.md)。userId、unionId 与工号字段不可仅按名称互换——[基础概念](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md) · [通讯录概述·名词解释](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0046-contacts-overview.md)
 - 注意：旧版（归档）JSAPI 文档里的"工号/emplId"多为 userid 的历史命名混用，勿按字面理解
-- 会话标识 openConversationId：获取 = [创建群返回](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0736-create-common-group-new-version-v2.md) / [chatId 转换接口](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0743-obtain-group-openconversationid.md) / [JSAPI 选择会话 chooseChat](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0319-jsapi-choose-chat.md) / [机器人接收消息回调](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0079-robot-receive-message.md)；`openChatByConversationId` 是**消费**该 ID 的跳转 JSAPI，不是获取途径
+- 会话标识 openConversationId：获取 = [创建群返回](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0736-create-common-group-new-version-v2.md) / [chatId 转换接口](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0743-obtain-group-openconversationid.md) / [JSAPI 选择会话 chooseChat](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0319-jsapi-choose-chat.md) / [机器人接收消息回调](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0080-robot-receive-message.md)；`openChatByConversationId` 是**消费**该 ID 的跳转 JSAPI，不是获取途径
 
-- 主部门与部门列表、部门主管是不同问题；先查 [花名册字段业务 code](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0942-roster-custom-field-business-code.md)、[按字段获取员工花名册](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0938-api-getemployeerosterbyfield.md)，按原文核对权限与应用类型。
+- 主部门与部门列表、部门主管是不同问题；先查 [花名册字段业务 code](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0940-roster-custom-field-business-code.md)、[按字段获取员工花名册](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0939-api-getemployeerosterbyfield.md)，按原文核对权限与应用类型。
 
 > 局部复核：2026-10-20，用户标识生命周期与部门字段入口；2026-11-16，媒体文件时效依据；其余主题仍沿用原复核基线。
 
 ## 凭证与鉴权
 
-- [获取企业内部应用的 accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md) — 全库被引用第二多的文档
-- [获取第三方应用授权企业的 accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)（ISV/服务商场景）
+- [获取企业内部应用的 accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md) — 全库被引用第二多的文档
+- [获取第三方应用授权企业的 accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)（ISV/服务商场景）
 - [获取用户 token（OAuth 登录态）](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0031-obtain-user-token.md)
 - [JSAPI 鉴权（jsapi_ticket / dd.config）](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0002-jsapi-authentication.md)
 - 基础概念（CorpId/UserId/UnionId/AgentId、凭证体系）：[基础概念](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0001-basic-concepts-beta.md)
@@ -44,8 +44,8 @@
 
 ## 机器人（Bot）
 
-- [机器人应用概述](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0077-robot-application-overview.md) · [配置企业机器人](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0081-configure-the-robot-application.md)
-- [机器人接收消息](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0079-robot-receive-message.md) · [机器人回复/发送消息](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0080-robot-reply-and-send-messages.md)
+- [机器人应用概述](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0077-robot-application-overview.md) · [配置企业机器人](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0078-configure-the-robot-application.md)
+- [机器人接收消息](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0080-robot-receive-message.md) · [机器人回复/发送消息](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0081-robot-reply-and-send-messages.md)
 - 群自定义机器人（Webhook 推送）：[创建](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0083-custom-bot-creation-and-installation.md) · [获取 Webhook 地址](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0085-obtain-the-webhook-address-of-a-custom-robot.md) · [安全设置](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0084-customize-robot-security-settings.md)
 
 ## 群文件与媒体
@@ -82,7 +82,7 @@
 
 - [通讯录概述](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0046-contacts-overview.md) · [查询用户详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0056-query-user-details.md) · [获取部门用户 userid 列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0069-query-the-list-of-department-userids.md)
 - 全量接口清单见 [服务端API/通讯录管理](01-应用开发/02-服务端API/05-通讯录管理.md)（115 篇）
-- "主部门"无独立读写接口：文档承载字段是[智能人事员工调岗](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0953-intelligent-personnel-staff-transfer.md)的 `mainDeptIdAfterTransfer`（职位管理升级后修改主部门的文档支持途径）；[用户详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0056-query-user-details.md)的 `dept_id_list` 只是"所属部门id列表"，**文档未定义"第一个是主部门"之类语义**
+- "主部门"无独立读写接口：文档承载字段是[智能人事员工调岗](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0955-intelligent-personnel-staff-transfer.md)的 `mainDeptIdAfterTransfer`（职位管理升级后修改主部门的文档支持途径）；[用户详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0056-query-user-details.md)的 `dept_id_list` 只是"所属部门id列表"，**文档未定义"第一个是主部门"之类语义**
 
 ## 互动卡片
 

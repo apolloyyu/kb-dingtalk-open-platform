@@ -6,7 +6,7 @@ slug: "third-party-personal-applet-to-obtain-login-user-information-tutorial"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "通讯录管理 > 集成方案 > 第三方个人小程序获取登录用户信息"
-doc_id: "uYxi6nrUyo"
+doc_id: "doc_6c57b3624e9c41c9"
 updated_at: "2026-09-15 09:36:10"
 ---
 

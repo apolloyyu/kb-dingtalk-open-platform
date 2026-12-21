@@ -181,7 +181,7 @@ updated_at: "2026-11-25 18:45:49"
 
 步骤三：申请接口权限，申请视听智能服务`Dvi.Audio.Analysis.Read`权限点，如何申请请参考[添加接口调用权限](0004-add-api-permission.md)。
 
-步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
+步骤四：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。调用接口时，通过accessToken鉴权调用者身份。
 
 步骤五：调用离线 ASR 识别服务，消耗对应的资源包额度，进入**【开放能力】-【视听智能服务】**进行查看与管理。
 

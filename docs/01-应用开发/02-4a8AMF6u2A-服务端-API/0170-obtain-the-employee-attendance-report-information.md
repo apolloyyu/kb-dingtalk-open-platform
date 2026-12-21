@@ -6,7 +6,7 @@ slug: "obtain-the-employee-attendance-report-information"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 集成方案 > 考勤日报生成：按天统计与多维度数据分析"
-doc_id: "0nxu85pR9m"
+doc_id: "qieVTeeppo"
 updated_at: "2026-11-27 18:12:09"
 ---
 

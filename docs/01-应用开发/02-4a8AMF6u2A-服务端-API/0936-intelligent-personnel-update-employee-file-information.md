@@ -49,10 +49,10 @@ updated_at: "2026-11-30 16:21:32"
 | groups | EmpGroupFieldVo[] | 否 |  | 花名册分组。 |
 | sections | EmpListFieldVo[] | 否 |  | 分组下明细，非明细分组仅一条明细。 |
 | section | EmpFieldVo[] | 否 |  | 分组下字段列表。 |
-| field\_code | String | 否 | sys01-birthTime | 更新的字段code，调用[获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md)接口获取field\_code参数值。  **[!NOTE]**   - sys00分组内字段code值为汉字，如姓名，更新时直接传入**"姓名"**作为该参数值。 - sys00分组内的字段，**部门**和**直属主管**暂不支持接口更新。 |
+| field\_code | String | 否 | sys01-birthTime | 更新的字段code，调用[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口获取field\_code参数值。  **[!NOTE]**   - sys00分组内字段code值为汉字，如姓名，更新时直接传入**"姓名"**作为该参数值。 - sys00分组内的字段，**部门**和**直属主管**暂不支持接口更新。 |
 | value | String | 否 | 2020-10-10 | 更新的字段值。   - 如果field\_code对应字段的field\_type为**TextField**，该字段值自定义。 - 如果field\_code对应字段的field\_type为**DDDateField**，该字段值传日期格式为"yyyy-MM-dd"。 - 如果field\_code对应字段的field\_type为**DDSelectField**，该字段值传option\_text内的value。结果显示为value对应的label值。  **[!NOTE]**  例如“民族”字段获取的元数据信息如截图，此时value传1，该员工的民族会更改为“汉族”。iShot2022-02-25 10 |
 | old\_index | Number | 否 | 0 | 明细下标。   - 传入该值时，表示当前传入的section为编辑员工花名册现有的第**old\_index**条明细，此时只编辑该条明细中传入的字段。 - 不传入该值时，表示当前传入的section为新增明细，此时会保存该条明细传入的字段，未传字段会清空。 |
-| group\_id | String | 否 | sys01 | 分组标识，调用[获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md)接口获取group\_id参数值。 |
+| group\_id | String | 否 | sys01 | 分组标识，调用[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口获取group\_id参数值。 |
 | userid | String | 是 | 123456 | 被更新字段信息的员工userid。  **[!NOTE]**  确保该userId是当前本企业内正确的值，否则接口会报错**系统错误**。 |
 
 ### **请求示例**

@@ -4,8 +4,8 @@
 > 生成物（ops/scripts/build_links.py），勿手改。
 
 - 1214 ← [全局错误码](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0013-server-api-error-codes-1.md)（服务端 API）
-- 1121 ← [获取企业内部应用的accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)（服务端 API）
-- 783 ← [获取第三方应用授权企业的accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)（服务端 API）
+- 1121 ← [获取企业内部应用的accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)（服务端 API）
+- 783 ← [获取第三方应用授权企业的accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)（服务端 API）
 - 385 ← [获取企业内部应用的access_token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1457-obtain-orgapp-token.md)（服务端 API）
 - 288 ← [查询用户详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0056-query-user-details.md)（服务端 API）
 - 247 ← [服务商获取第三方应用授权企业的access_token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1459-obtain-isvapp-token.md)（服务端 API）
@@ -50,12 +50,12 @@
 - 17 ← [添加权限](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0677-add-permissions-file.md)（服务端 API）
 - 17 ← [事件订阅总览](../docs/01-应用开发/04-LFcRvVD08N-事件订阅/0002-org-event-overview.md)（事件订阅）
 - 17 ← [配置事件推送方式](../docs/01-应用开发/04-LFcRvVD08N-事件订阅/0003-configure-stream-push.md)（事件订阅）
-- 16 ← [配置企业机器人](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0081-configure-the-robot-application.md)（开发指南）
+- 16 ← [配置企业机器人](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0078-configure-the-robot-application.md)（开发指南）
 - 16 ← [查询日程列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0255-query-an-event-list.md)（服务端 API）
 - 16 ← [创建知识库文档](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0632-create-team-space-document.md)（服务端 API）
 - 16 ← [提交文件](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0670-submittal-file.md)（服务端 API）
 - 16 ← [创建钉钉客联钉外账号](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1858-create-bc-account-association.md)（服务端 API）
-- 15 ← [获取第三方企业应用的suiteAccessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0033-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md)（服务端 API）
+- 15 ← [获取第三方企业应用的suiteAccessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0035-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md)（服务端 API）
 - 15 ← [获取角色列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0088-obtains-a-list-of-enterprise-roles.md)（服务端 API）
 - 15 ← [获取外部联系人列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0099-obtain-the-external-contact-list.md)（服务端 API）
 - 15 ← [创建或更新审批表单模板](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0492-create-an-approval-form-template.md)（服务端 API）
@@ -99,7 +99,7 @@
 - 10 ← [获取班次摘要信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0208-enterprise-shift-query-in-batches.md)（服务端 API）
 - 10 ← [查询会议室列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0441-check-the-meeting-room-list.md)（服务端 API）
 - 10 ← [创建实例](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0514-create-a-ticket-approval-instance.md)（服务端 API）
-- 10 ← [获取花名册元数据](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0936-intelligent-personnel-roster-metadata-query.md)（服务端 API）
+- 10 ← [获取花名册元数据](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0937-intelligent-personnel-roster-metadata-query.md)（服务端 API）
 - 10 ← [获取申请单列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1102-search-enterprise-approval-form-data.md)（服务端 API）
 - 10 ← [获取个人或企业客户的元数据](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1358-obtain-the-metadata-of-individual-enterprise-customers.md)（服务端 API）
 - 10 ← [新建知识库](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1687-create-a-team-space.md)（服务端 API）

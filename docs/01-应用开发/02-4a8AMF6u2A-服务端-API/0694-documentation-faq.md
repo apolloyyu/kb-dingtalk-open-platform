@@ -437,7 +437,7 @@ updated_at: "2026-11-11 17:26:43"
      > 首次调用可能需要在应用中申请「通讯录」相关权限。获取到 `operatorId` 后建议将其保存下来（如配置为环境变量），避免每次都通过接口获取。
 - **AccessToken 过期了怎么办**
 
-  AccessToken 的有效期为 **7200 秒（2 小时）**。过期后需要重新调用 [获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取新的 Token。
+  AccessToken 的有效期为 **7200 秒（2 小时）**。过期后需要重新调用 [获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取新的 Token。
 
   建议在应用中实现 Token 缓存和自动刷新机制：
 

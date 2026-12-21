@@ -81,7 +81,7 @@ updated_at: "2026-07-20 09:21:43"
           });
         });
         ```
-   4. 获取企业凭证，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取企业的凭证access\_token。
+   4. 获取企业凭证，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取企业的凭证access\_token。
    5. 获取用户信息，调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口获取用户信息。
 3. 集成教育相关接口。
 

@@ -6,7 +6,7 @@ slug: "applications-without-registration"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "认证与授权 > 身份验证（免登） > 集成方案 > 第三方企业应用 > 第三方企业小程序免登"
-doc_id: "KTTeAIvIrw"
+doc_id: "nmjqYSGD9C"
 updated_at: "2026-09-10 14:33:01"
 ---
 
@@ -110,7 +110,7 @@ updated_at: "2026-09-10 14:33:01"
      complete: () => {},
    });
    ```
-3. 调用[获取应用的 Access Token](0034-api-gettoken.md)接口，获取应用访问凭证。
+3. 调用[获取应用的 Access Token](0036-api-gettoken.md)接口，获取应用访问凭证。
 4. 根据免登授权码`code` 和应用`accessToken`，调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口，获取用户信息，包括`userId`、`unionId`等。
 
    > **[!NOTE]**

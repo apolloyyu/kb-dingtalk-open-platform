@@ -103,7 +103,7 @@ updated_at: "2026-07-24 09:20:47"
 
    > **[!NOTE]**
    >
-   > appKey和AppSecret，可通过调用[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0036-obtain-the-access-token-of-an-internal-app.md)接口获取。
+   > appKey和AppSecret，可通过调用[获取企业内部应用的accessToken](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)接口获取。
 
    ```
    pm.sendRequest("https://oapi.dingtalk.com/gettoken?appkey=xxxx&appsecret=xxxxxx", function (err, response) {

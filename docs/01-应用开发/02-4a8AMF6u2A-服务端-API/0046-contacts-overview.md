@@ -231,10 +231,10 @@ updated_at: "2026-10-19 09:11:14"
 
 企业若需要集成更多通讯录相关能力，可参考下方内容进行接入：
 
-- [员工信息同步：从HR系统到钉钉通讯录的实时联动](0047-address-book-employee-operations.md)
-- [组织架构维护：部门信息的批量创建与智能更新](0048-operations-related-to-address-book-departments.md)
-- [企业OA与钉钉通讯录双向同步：实现多系统数据闭环](0049-synchronization-between-enterprise-oa-system-and-dingtalk-address-book.md)
-- [第三方个人小程序获取登录用户信息](0050-third-party-personal-applet-to-obtain-login-user-information-tutorial.md)
+- [员工信息同步：从HR系统到钉钉通讯录的实时联动](0048-address-book-employee-operations.md)
+- [组织架构维护：部门信息的批量创建与智能更新](0049-operations-related-to-address-book-departments.md)
+- [企业OA与钉钉通讯录双向同步：实现多系统数据闭环](0050-synchronization-between-enterprise-oa-system-and-dingtalk-address-book.md)
+- [第三方个人小程序获取登录用户信息](0047-third-party-personal-applet-to-obtain-login-user-information-tutorial.md)
 
 ## 名词解释
 

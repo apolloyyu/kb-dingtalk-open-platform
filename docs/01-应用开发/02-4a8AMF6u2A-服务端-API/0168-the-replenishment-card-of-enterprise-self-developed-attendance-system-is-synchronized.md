@@ -6,7 +6,7 @@ slug: "the-replenishment-card-of-enterprise-self-developed-attendance-system-is-
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 集成方案 > 补卡自动同步：审批通过实时更新钉钉考勤状态"
-doc_id: "nTMMOfrMW3"
+doc_id: "KyPWUiGk6g"
 updated_at: "2026-09-23 12:04:28"
 ---
 

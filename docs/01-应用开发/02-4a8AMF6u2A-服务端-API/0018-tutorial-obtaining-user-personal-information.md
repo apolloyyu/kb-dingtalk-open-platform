@@ -6,7 +6,7 @@ slug: "tutorial-obtaining-user-personal-information"
 group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "认证与授权 > 身份验证（免登） > 集成方案 > 企业内部应用 > 网页方式登录应用（第三方网站）"
-doc_id: "fhfqc76nqi"
+doc_id: "KTTeAIvIrw"
 updated_at: "2026-11-18 15:56:46"
 ---
 

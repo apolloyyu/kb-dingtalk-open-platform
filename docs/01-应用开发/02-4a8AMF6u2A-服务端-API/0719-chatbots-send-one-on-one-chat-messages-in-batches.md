@@ -20,7 +20,7 @@ updated_at: "2026-12-15 10:56:19"
 
 ## **接口调用说明**
 
-本接口支持企业内部应用机器人，详情参考[配置企业机器人](../01-XOnnmGCTbn-开发指南/0081-configure-the-robot-application.md)。
+本接口支持企业内部应用机器人，详情参考[配置企业机器人](../01-XOnnmGCTbn-开发指南/0078-configure-the-robot-application.md)。
 
 ## 请求
 
@@ -35,7 +35,7 @@ updated_at: "2026-12-15 10:56:19"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 请求体
 

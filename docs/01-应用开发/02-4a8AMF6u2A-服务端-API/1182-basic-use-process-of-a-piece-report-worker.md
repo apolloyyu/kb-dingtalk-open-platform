@@ -26,7 +26,7 @@ updated_at: "2026-11-30 16:21:33"
 
 步骤三，[申请制造业接口权限](0004-add-api-permission.md)，申请相应的权限。
 
-步骤四，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+步骤四，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 步骤五，钉钉应用市场开通**计件日结**应用并完成配置。
 
@@ -57,7 +57,7 @@ updated_at: "2026-11-30 16:21:33"
 
 ## 步骤四，获取应用访问凭证accessToken
 
-根据步骤二中的AppKey和AppSecret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤二中的AppKey和AppSecret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 ## 步骤五，开通计件日结应用并完成配置
 

@@ -1,22 +1,22 @@
 ---
-title: "获取离职员工列表"
-source_url: "https://open.dingtalk.com/document/development/obtain-the-list-of-employees-who-have-left"
+title: "撤销员工待离职"
+source_url: "https://open.dingtalk.com/document/development/api-revoketermination"
 namespace: "development"
-slug: "obtain-the-list-of-employees-who-have-left"
+slug: "api-revoketermination"
 group: "应用开发"
 tab: "服务端 API"
-breadcrumb: "智能人事 > 员工管理 > 获取离职员工列表"
-doc_id: "kY0wgVqoE6"
-updated_at: "2026-06-04 19:10:26"
+breadcrumb: "智能人事 > 员工管理 > 撤销员工待离职"
+doc_id: "tdooKbEXXL"
+updated_at: "2026-06-04 19:10:29"
 ---
 
-> Source: https://open.dingtalk.com/document/development/obtain-the-list-of-employees-who-have-left
-> Path: 应用开发 / 服务端 API / 智能人事 > 员工管理 > 获取离职员工列表
-> Updated: 2026-06-04 19:10:26
+> Source: https://open.dingtalk.com/document/development/api-revoketermination
+> Path: 应用开发 / 服务端 API / 智能人事 > 员工管理 > 撤销员工待离职
+> Updated: 2026-06-04 19:10:29
 
-# 获取离职员工列表
+# 撤销员工待离职
 
-调用本接口，查询企业离职员工userId列表。
+撤销员工待离职状态，从待离职列表中删除
 
 ## 请求
 
@@ -24,33 +24,36 @@ updated_at: "2026-06-04 19:10:26"
 
 | 字段 | 值 |
 | --- | --- |
-| HTTP URL | https://api.dingtalk.com/v1.0/hrm/employees/dismissions |
-| HTTP Method | GET |
-| 支持的应用类型 | appType-企业内部应用　appType-第三方企业应用 |
-| 权限要求 | permission-qyapi\_hrm\_read\_user-智能人事个人信息读权限 |
+| HTTP URL | https://api.dingtalk.com/v1.0/hrm/pendingDismission/revoke |
+| HTTP Method | POST |
+| 支持的应用类型 | appType-企业内部应用 |
+| 权限要求 | permission-Hrm.Process.ReadWrite-智能人事流程读写权限 |
 
 ### 请求头
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 |
 
-### 查询参数
+### 请求体
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| nextToken | Long | 否 | 分页查询的游标。   - 如果是首次查询，该参数传0或者不传。 - 如果是非首次查询，该参数传上次调用时返回的nextToken。 |
-| maxResults | Integer | 否 | 每页条目数，默认值30，最大值50。 |
+| userId | String | 否 | 撤销离职员工userId。 |
 
 ### 请求示例
 
 HTTP
 
 ```
-GET /v1.0/hrm/employees/dismissions?nextToken=0&maxResults=30 HTTP/1.1
+POST /v1.0/hrm/pendingDismission/revoke HTTP/1.1
 Host:api.dingtalk.com
-x-acs-dingtalk-access-token:xxxxx
+x-acs-dingtalk-access-token:e73d7d0e99d234368c4f5b0088edc9c9
 Content-Type:application/json
+
+{
+  "userId" : "2163515669935611"
+}
 ```
 
 Java
@@ -64,8 +67,10 @@ import com.aliyun.tea.*;
 public class Sample {
 
     /**
-     * 使用 Token 初始化账号Client
+     * <b>description</b> :
+     * <p>使用 Token 初始化账号Client</p>
      * @return Client
+     * 
      * @throws Exception
      */
     public static com.aliyun.dingtalkhrm_1_0.Client createClient() throws Exception {
@@ -78,13 +83,12 @@ public class Sample {
     public static void main(String[] args_) throws Exception {
         java.util.List<String> args = java.util.Arrays.asList(args_);
         com.aliyun.dingtalkhrm_1_0.Client client = Sample.createClient();
-        com.aliyun.dingtalkhrm_1_0.models.QueryDismissionStaffIdListHeaders queryDismissionStaffIdListHeaders = new com.aliyun.dingtalkhrm_1_0.models.QueryDismissionStaffIdListHeaders();
-        queryDismissionStaffIdListHeaders.xAcsDingtalkAccessToken = "<your access token>";
-        com.aliyun.dingtalkhrm_1_0.models.QueryDismissionStaffIdListRequest queryDismissionStaffIdListRequest = new com.aliyun.dingtalkhrm_1_0.models.QueryDismissionStaffIdListRequest()
-                .setNextToken(0L)
-                .setMaxResults(30);
+        com.aliyun.dingtalkhrm_1_0.models.RevokeTerminationHeaders revokeTerminationHeaders = new com.aliyun.dingtalkhrm_1_0.models.RevokeTerminationHeaders();
+        revokeTerminationHeaders.xAcsDingtalkAccessToken = "<your access token>";
+        com.aliyun.dingtalkhrm_1_0.models.RevokeTerminationRequest revokeTerminationRequest = new com.aliyun.dingtalkhrm_1_0.models.RevokeTerminationRequest()
+                .setUserId("2163515669935611");
         try {
-            client.queryDismissionStaffIdListWithOptions(queryDismissionStaffIdListRequest, queryDismissionStaffIdListHeaders, new com.aliyun.teautil.models.RuntimeOptions());
+            client.revokeTerminationWithOptions(revokeTerminationRequest, revokeTerminationHeaders, new com.aliyun.teautil.models.RuntimeOptions());
         } catch (TeaException err) {
             if (!com.aliyun.teautil.Common.empty(err.code) && !com.aliyun.teautil.Common.empty(err.message)) {
                 // err 中含有 code 和 message 属性，可帮助开发定位问题
@@ -106,6 +110,7 @@ Python
 ```
 # -*- coding: utf-8 -*-
 # This file is auto-generated, don't edit it. Thanks.
+import os
 import sys
 
 from typing import List
@@ -137,14 +142,13 @@ class Sample:
         args: List[str],
     ) -> None:
         client = Sample.create_client()
-        query_dismission_staff_id_list_headers = dingtalkhrm__1__0_models.QueryDismissionStaffIdListHeaders()
-        query_dismission_staff_id_list_headers.x_acs_dingtalk_access_token = '<your access token>'
-        query_dismission_staff_id_list_request = dingtalkhrm__1__0_models.QueryDismissionStaffIdListRequest(
-            next_token=0,
-            max_results=30
+        revoke_termination_headers = dingtalkhrm__1__0_models.RevokeTerminationHeaders()
+        revoke_termination_headers.x_acs_dingtalk_access_token = '<your access token>'
+        revoke_termination_request = dingtalkhrm__1__0_models.RevokeTerminationRequest(
+            user_id='2163515669935611'
         )
         try:
-            client.query_dismission_staff_id_list_with_options(query_dismission_staff_id_list_request, query_dismission_staff_id_list_headers, util_models.RuntimeOptions())
+            client.revoke_termination_with_options(revoke_termination_request, revoke_termination_headers, util_models.RuntimeOptions())
         except Exception as err:
             if not UtilClient.empty(err.code) and not UtilClient.empty(err.message):
                 # err 中含有 code 和 message 属性，可帮助开发定位问题
@@ -155,14 +159,13 @@ class Sample:
         args: List[str],
     ) -> None:
         client = Sample.create_client()
-        query_dismission_staff_id_list_headers = dingtalkhrm__1__0_models.QueryDismissionStaffIdListHeaders()
-        query_dismission_staff_id_list_headers.x_acs_dingtalk_access_token = '<your access token>'
-        query_dismission_staff_id_list_request = dingtalkhrm__1__0_models.QueryDismissionStaffIdListRequest(
-            next_token=0,
-            max_results=30
+        revoke_termination_headers = dingtalkhrm__1__0_models.RevokeTerminationHeaders()
+        revoke_termination_headers.x_acs_dingtalk_access_token = '<your access token>'
+        revoke_termination_request = dingtalkhrm__1__0_models.RevokeTerminationRequest(
+            user_id='2163515669935611'
         )
         try:
-            await client.query_dismission_staff_id_list_with_options_async(query_dismission_staff_id_list_request, query_dismission_staff_id_list_headers, util_models.RuntimeOptions())
+            await client.revoke_termination_with_options_async(revoke_termination_request, revoke_termination_headers, util_models.RuntimeOptions())
         except Exception as err:
             if not UtilClient.empty(err.code) and not UtilClient.empty(err.message):
                 # err 中含有 code 和 message 属性，可帮助开发定位问题
@@ -186,8 +189,8 @@ use AlibabaCloud\Tea\Exception\TeaError;
 use AlibabaCloud\Tea\Utils\Utils;
 
 use Darabonba\OpenApi\Models\Config;
-use AlibabaCloud\SDK\Dingtalk\Vhrm_1_0\Models\QueryDismissionStaffIdListHeaders;
-use AlibabaCloud\SDK\Dingtalk\Vhrm_1_0\Models\QueryDismissionStaffIdListRequest;
+use AlibabaCloud\SDK\Dingtalk\Vhrm_1_0\Models\RevokeTerminationHeaders;
+use AlibabaCloud\SDK\Dingtalk\Vhrm_1_0\Models\RevokeTerminationRequest;
 use AlibabaCloud\Tea\Utils\Utils\RuntimeOptions;
 
 class Sample {
@@ -209,14 +212,13 @@ class Sample {
      */
     public static function main($args){
         $client = self::createClient();
-        $queryDismissionStaffIdListHeaders = new QueryDismissionStaffIdListHeaders([]);
-        $queryDismissionStaffIdListHeaders->xAcsDingtalkAccessToken = "<your access token>";
-        $queryDismissionStaffIdListRequest = new QueryDismissionStaffIdListRequest([
-            "nextToken" => 0,
-            "maxResults" => 30
+        $revokeTerminationHeaders = new RevokeTerminationHeaders([]);
+        $revokeTerminationHeaders->xAcsDingtalkAccessToken = "<your access token>";
+        $revokeTerminationRequest = new RevokeTerminationRequest([
+            "userId" => "2163515669935611"
         ]);
         try {
-            $client->queryDismissionStaffIdListWithOptions($queryDismissionStaffIdListRequest, $queryDismissionStaffIdListHeaders, new RuntimeOptions([]));
+            $client->revokeTerminationWithOptions($revokeTerminationRequest, $revokeTerminationHeaders, new RuntimeOptions([]));
         }
         catch (Exception $err) {
             if (!($err instanceof TeaError)) {
@@ -242,6 +244,9 @@ Go
 package main
 
 import (
+  "encoding/json"
+  "strings"
+  "fmt"
   "os"
   util  "github.com/alibabacloud-go/tea-utils/v2/service"
   dingtalkhrm_1_0  "github.com/alibabacloud-go/dingtalk/hrm_1_0"
@@ -249,11 +254,13 @@ import (
   "github.com/alibabacloud-go/tea/tea"
 )
 
-/**
- * 使用 Token 初始化账号Client
- * @return Client
- * @throws Exception
- */
+// Description:
+// 
+// 使用 Token 初始化账号Client
+// 
+// @return Client
+// 
+// @throws Exception
 func CreateClient () (_result *dingtalkhrm_1_0.Client, _err error) {
   config := &openapi.Config{}
   config.Protocol = tea.String("https")
@@ -269,11 +276,10 @@ func _main (args []*string) (_err error) {
     return _err
   }
 
-  queryDismissionStaffIdListHeaders := &dingtalkhrm_1_0.QueryDismissionStaffIdListHeaders{}
-  queryDismissionStaffIdListHeaders.XAcsDingtalkAccessToken = tea.String("<your access token>")
-  queryDismissionStaffIdListRequest := &dingtalkhrm_1_0.QueryDismissionStaffIdListRequest{
-    NextToken: tea.Int64(0),
-    MaxResults: tea.Int32(30),
+  revokeTerminationHeaders := &dingtalkhrm_1_0.RevokeTerminationHeaders{}
+  revokeTerminationHeaders.XAcsDingtalkAccessToken = tea.String("<your access token>")
+  revokeTerminationRequest := &dingtalkhrm_1_0.RevokeTerminationRequest{
+    UserId: tea.String("2163515669935611"),
   }
   tryErr := func()(_e error) {
     defer func() {
@@ -281,7 +287,7 @@ func _main (args []*string) (_err error) {
         _e = r
       }
     }()
-    _, _err = client.QueryDismissionStaffIdListWithOptions(queryDismissionStaffIdListRequest, queryDismissionStaffIdListHeaders, &util.RuntimeOptions{})
+    _, _err = client.RevokeTerminationWithOptions(revokeTerminationRequest, revokeTerminationHeaders, &util.RuntimeOptions{})
     if _err != nil {
       return _err
     }
@@ -315,38 +321,38 @@ func main() {
 Node.js
 
 ```
+'use strict';
 // This file is auto-generated, don't edit it
-import Util, * as $Util from '@alicloud/tea-util';
-import dingtalkhrm_1_0, * as $dingtalkhrm_1_0 from '@alicloud/dingtalk/hrm_1_0';
-import OpenApi, * as $OpenApi from '@alicloud/openapi-client';
-import * as $tea from '@alicloud/tea-typescript';
+const Util = require('@alicloud/tea-util');
+const dingtalkhrm_1_0 = require('@alicloud/dingtalk/hrm_1_0');
+const OpenApi = require('@alicloud/openapi-client');
+const Tea = require('@alicloud/tea-typescript');
 
-export default class Client {
+class Client {
 
   /**
    * 使用 Token 初始化账号Client
    * @return Client
    * @throws Exception
    */
-  static createClient(): dingtalkhrm_1_0 {
-    let config = new $OpenApi.Config({ });
-    config.protocol = "https";
-    config.regionId = "central";
-    return new dingtalkhrm_1_0(config);
+  static createClient() {
+    let config = new OpenApi.Config({ });
+    config.protocol = 'https';
+    config.regionId = 'central';
+    return new dingtalkhrm_1_0.default(config);
   }
 
-  static async main(args: string[]): Promise<void> {
+  static async main(args) {
     let client = Client.createClient();
-    let queryDismissionStaffIdListHeaders = new $dingtalkhrm_1_0.QueryDismissionStaffIdListHeaders({ });
-    queryDismissionStaffIdListHeaders.xAcsDingtalkAccessToken = "<your access token>";
-    let queryDismissionStaffIdListRequest = new $dingtalkhrm_1_0.QueryDismissionStaffIdListRequest({
-      nextToken: 0,
-      maxResults: 30,
+    let revokeTerminationHeaders = new dingtalkhrm_1_0.RevokeTerminationHeaders({ });
+    revokeTerminationHeaders.xAcsDingtalkAccessToken = '<your access token>';
+    let revokeTerminationRequest = new dingtalkhrm_1_0.RevokeTerminationRequest({
+      userId: '2163515669935611',
     });
     try {
-      await client.queryDismissionStaffIdListWithOptions(queryDismissionStaffIdListRequest, queryDismissionStaffIdListHeaders, new $Util.RuntimeOptions({ }));
+      await client.revokeTerminationWithOptions(revokeTerminationRequest, revokeTerminationHeaders, new Util.RuntimeOptions({ }));
     } catch (err) {
-      if (!Util.empty(err.code) && !Util.empty(err.message)) {
+      if (!Util.default.empty(err.code) && !Util.default.empty(err.message)) {
         // err 中含有 code 和 message 属性，可帮助开发定位问题
       }
 
@@ -355,6 +361,7 @@ export default class Client {
 
 }
 
+exports.Client = Client;
 Client.main(process.argv.slice(2));
 ```
 
@@ -377,11 +384,17 @@ namespace AlibabaCloud.SDK.Sample
     public class Sample 
     {
 
-        /**
-         * 使用 Token 初始化账号Client
-         * @return Client
-         * @throws Exception
-         */
+        /// <term><b>Description:</b></term>
+        /// <description>
+        /// <para>使用 Token 初始化账号Client</para>
+        /// </description>
+        /// 
+        /// <returns>
+        /// Client
+        /// </returns>
+        /// 
+        /// <term><b>Exception:</b></term>
+        /// Exception
         public static AlibabaCloud.SDK.Dingtalkhrm_1_0.Client CreateClient()
         {
             AlibabaCloud.OpenApiClient.Models.Config config = new AlibabaCloud.OpenApiClient.Models.Config();
@@ -393,16 +406,15 @@ namespace AlibabaCloud.SDK.Sample
         public static void Main(string[] args)
         {
             AlibabaCloud.SDK.Dingtalkhrm_1_0.Client client = CreateClient();
-            AlibabaCloud.SDK.Dingtalkhrm_1_0.Models.QueryDismissionStaffIdListHeaders queryDismissionStaffIdListHeaders = new AlibabaCloud.SDK.Dingtalkhrm_1_0.Models.QueryDismissionStaffIdListHeaders();
-            queryDismissionStaffIdListHeaders.XAcsDingtalkAccessToken = "<your access token>";
-            AlibabaCloud.SDK.Dingtalkhrm_1_0.Models.QueryDismissionStaffIdListRequest queryDismissionStaffIdListRequest = new AlibabaCloud.SDK.Dingtalkhrm_1_0.Models.QueryDismissionStaffIdListRequest
+            AlibabaCloud.SDK.Dingtalkhrm_1_0.Models.RevokeTerminationHeaders revokeTerminationHeaders = new AlibabaCloud.SDK.Dingtalkhrm_1_0.Models.RevokeTerminationHeaders();
+            revokeTerminationHeaders.XAcsDingtalkAccessToken = "<your access token>";
+            AlibabaCloud.SDK.Dingtalkhrm_1_0.Models.RevokeTerminationRequest revokeTerminationRequest = new AlibabaCloud.SDK.Dingtalkhrm_1_0.Models.RevokeTerminationRequest
             {
-                NextToken = 0,
-                MaxResults = 30,
+                UserId = "2163515669935611",
             };
             try
             {
-                client.QueryDismissionStaffIdListWithOptions(queryDismissionStaffIdListRequest, queryDismissionStaffIdListHeaders, new AlibabaCloud.TeaUtil.Models.RuntimeOptions());
+                client.RevokeTerminationWithOptions(revokeTerminationRequest, revokeTerminationHeaders, new AlibabaCloud.TeaUtil.Models.RuntimeOptions());
             }
             catch (TeaException err)
             {
@@ -434,9 +446,9 @@ namespace AlibabaCloud.SDK.Sample
 
 | 名称 | 类型 | 描述 |
 | --- | --- | --- |
-| nextToken | Long | 分页游标。 |
-| hasMore | Boolean | 是否还有更多数据， 以此为依据判断是否继续查询下一页。   - **true**：有 - **false**：没有 |
-| userIdList | Array of String | 返回的离职人员userId列表。 |
+| requestId | String | 请求 ID。 |
+| result | Boolean | 结果内容。 |
+| success | Boolean | 接口调用是否成功。 |
 
 ### 响应体示例
 
@@ -445,9 +457,9 @@ HTTP/1.1 200 OK
 Content-Type:application/json
 
 {
-  "nextToken" : 0,
-  "hasMore" : true,
-  "userIdList" : [ "user001" ]
+  "requestId" : "679477AA-74B9-764E-9B2C-BD73540FD227",
+  "result" : true,
+  "success" : true
 }
 ```
 
@@ -457,5 +469,6 @@ Content-Type:application/json
 
 | HttpCode | 错误码 | 错误信息 | 说明 |
 | --- | --- | --- | --- |
-| 400 | invalidParameter | 参数错误 | 分页参数错误 |
+| 400 | invalidParameter | 参数错误 | 未填离职人userId |
+| 401 | businessError | 业务异常 | 例如员工不是待离职状态等异常 |
 | 500 | systemError | 系统异常 | 系统异常 |

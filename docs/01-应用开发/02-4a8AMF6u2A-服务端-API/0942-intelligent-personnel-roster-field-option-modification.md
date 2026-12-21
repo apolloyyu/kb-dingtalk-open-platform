@@ -31,7 +31,7 @@ updated_at: "2026-12-15 10:56:38"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0037-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
+| x-acs-dingtalk-access-token | String | 是 | 调用该接口的访问凭证，通过以下获取：   - 企业内部应用，调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。 - 第三方企业应用，调用[获取第三方应用授权企业的accessToken](0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)接口获取。 |
 
 ### 查询参数
 
@@ -43,9 +43,9 @@ updated_at: "2026-12-15 10:56:38"
 
 | 名称 | 类型 | 是否必填 | 描述 |
 | --- | --- | --- | --- |
-| groupId | String | 是 | 花名册分组ID，可调用[获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md)接口获取group\_id参数值。 |
-| fieldCode | String | 是 | 花名册字段标识。   - 企业内部应用，可调用[获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md)接口获取。 - 第三方企业应用，可调用[查询花名册中有权限的字段列表](0941-query-the-list-of-fields-with-permissions-in-the-roster.md)接口获取。 |
-| labels | Array of String | 是 | 需要修改的选项值列表，最大值20。   - 如果modifyType值为**OPTIONS\_ADD**，该参数值为自定义值。 - 如果modifyType值为**OPTIONS\_DELETE**，该参数值可调用[获取员工花名册字段信息](0938-api-getemployeerosterbyfield.md)接口获取label参数值。 |
+| groupId | String | 是 | 花名册分组ID，可调用[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口获取group\_id参数值。 |
+| fieldCode | String | 是 | 花名册字段标识。   - 企业内部应用，可调用[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口获取。 - 第三方企业应用，可调用[查询花名册中有权限的字段列表](0941-query-the-list-of-fields-with-permissions-in-the-roster.md)接口获取。 |
+| labels | Array of String | 是 | 需要修改的选项值列表，最大值20。   - 如果modifyType值为**OPTIONS\_ADD**，该参数值为自定义值。 - 如果modifyType值为**OPTIONS\_DELETE**，该参数值可调用[获取员工花名册字段信息](0939-api-getemployeerosterbyfield.md)接口获取label参数值。 |
 | modifyType | String | 是 | 修改类型。   - **OPTIONS\_ADD**：添加选项 - **OPTIONS\_DELETE**：删除选项 |
 
 ### 请求示例

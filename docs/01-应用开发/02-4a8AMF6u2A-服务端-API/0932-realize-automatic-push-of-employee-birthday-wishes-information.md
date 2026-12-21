@@ -109,13 +109,13 @@ updated_at: "2026-10-16 09:23:15"
 
 步骤二：申请接口权限，申请智能人事相关接口的权限。
 
-步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)，通过accessToken鉴权调用者身份。
+步骤三：获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)，通过accessToken鉴权调用者身份。
 
 步骤四：调用服务端智能人事和工作通知相关API：
 
-1. 调用服务端API-[获取员工花名册字段信息](0938-api-getemployeerosterbyfield.md)接口，获取员工的民族。
-2. 如果获取员工民族的字段为空，说明该员工的民族字段没有填写，调用服务端API-[获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md)接口，获取员工花名册字段元数据值。
-3. 调用服务端API-[更新员工花名册信息](0939-intelligent-personnel-update-employee-file-information.md)接口，更新员工的民族信息。
+1. 调用服务端API-[获取员工花名册字段信息](0939-api-getemployeerosterbyfield.md)接口，获取员工的民族。
+2. 如果获取员工民族的字段为空，说明该员工的民族字段没有填写，调用服务端API-[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口，获取员工花名册字段元数据值。
+3. 调用服务端API-[更新员工花名册信息](0936-intelligent-personnel-update-employee-file-information.md)接口，更新员工的民族信息。
 
 ## **实施步骤**
 
@@ -144,7 +144,7 @@ updated_at: "2026-10-16 09:23:15"
 
 ### 步骤三：获取访问凭证（accessToken）
 
-根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0036-obtain-the-access-token-of-an-internal-app.md)。
+根据步骤一中 的 Client ID 和 Client Secret，获取应用访问凭证[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)。
 
 ```
 public void getAccessToken() throws Exception {
@@ -168,7 +168,7 @@ public void getAccessToken() throws Exception {
 
 ### **步骤四：核心API调用**
 
-1. 调用服务端API-[获取员工花名册字段信息](0938-api-getemployeerosterbyfield.md)接口，获取员工信息。
+1. 调用服务端API-[获取员工花名册字段信息](0939-api-getemployeerosterbyfield.md)接口，获取员工信息。
 
    ```
    public void getEmployeeRosterByField() throws Exception {
@@ -235,7 +235,7 @@ public void getAccessToken() throws Exception {
    - `fieldCode`：字段代码标识。
    - `fieldName`：字段中文名称。
    - `fieldValueList`：字段值列表，包含label（字段取值）和value（字段展示值）。
-2. 如果未获取到民族字段信息，调用服务端API-[获取花名册元数据](0936-intelligent-personnel-roster-metadata-query.md)接口，获取的民族字段元数据信息。
+2. 如果未获取到民族字段信息，调用服务端API-[获取花名册元数据](0937-intelligent-personnel-roster-metadata-query.md)接口，获取的民族字段元数据信息。
 
    ```
    public void smartworkHrmRosterMetaGet() throws ApiException {
@@ -265,11 +265,11 @@ public void getAccessToken() throws Exception {
    - `field_code`：字段代码标识。
    - `field_type`：字段类型，`TextField`（文本）、`DDPhotoField`（附件）、`DDSelectField`（选项）
    - `option_text`：选项值JSON字符串，包含所有可选的label-value对。
-3. 根据民族字段元数据信息的value值，调用服务端API-[更新员工花名册信息](0939-intelligent-personnel-update-employee-file-information.md)接口，更新员工的民族信息。
+3. 根据民族字段元数据信息的value值，调用服务端API-[更新员工花名册信息](0936-intelligent-personnel-update-employee-file-information.md)接口，更新员工的民族信息。
 
    > **[!NOTE]**
    >
-   > [更新员工花名册信息](0939-intelligent-personnel-update-employee-file-information.md)接口，指定value值，员工的民族组队值会更新为对应的label值，例如更新张三的民族信息时，指定value值为1，张三的民族信息会显示为对应的汉族。
+   > [更新员工花名册信息](0936-intelligent-personnel-update-employee-file-information.md)接口，指定value值，员工的民族组队值会更新为对应的label值，例如更新张三的民族信息时，指定value值为1，张三的民族信息会显示为对应的汉族。
 
    ```
    public void smartworkHrmEmployeeV2Update() throws ApiException {

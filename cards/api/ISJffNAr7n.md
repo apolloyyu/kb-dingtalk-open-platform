@@ -40,4 +40,4 @@ permissions: qyapi_holiday_manage
 - 每天折算的工作时长，为参数值的百分之一。 例如，某企业每天的工作时长设置为10小时，则该参数值为10\*100=1000。
 
 source_url: https://open.dingtalk.com/document/development/add-holiday-rules
-updated_at: 2026-12-15 10:56:01
+updated_at: 2026-12-22 18:18:12

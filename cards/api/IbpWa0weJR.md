@@ -29,7 +29,7 @@ permissions: Yida.Form.Write
 - none
 
 ## Limits
-- none stated
+- 本接口只能更新单个流程实例的表单数据，你可以根须下方的需求，选择合适的接口：
 
 source_url: https://open.dingtalk.com/document/development/api-updateformdata-v2
-updated_at: 2026-06-15 10:44:17
+updated_at: 2026-12-22 18:18:17

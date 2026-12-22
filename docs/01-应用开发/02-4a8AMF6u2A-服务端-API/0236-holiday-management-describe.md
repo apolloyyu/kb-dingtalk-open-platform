@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 假期管理 > 概述"
 doc_id: "f933Zw9pYu"
-updated_at: "2025-09-10 19:29:31"
+updated_at: "2026-12-22 18:18:10"
 ---
 
 > Source: https://open.dingtalk.com/document/development/holiday-management-describe
 > Path: 应用开发 / 服务端 API / 考勤 > 假期管理 > 概述
-> Updated: 2025-09-10 19:29:31
+> Updated: 2026-12-22 18:18:10
 
 # 概述
 
@@ -48,3 +48,13 @@ updated_at: "2025-09-10 19:29:31"
 
 1. 调用[初始化假期余额](0241-initialize-holiday-balance.md)接口。
 2. 管理员[钉钉管理后台](https://oa.dingtalk.com) **> 工作台 > 应用管理 > OA审批 > 假期管理 > 员工假期余额**，查看更新后的员工余额。![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/6540958661/p517894.png)
+
+## 场景三：企业自有加班审批流，加班时长转调休余额
+
+1. 调用[添加假期规则](0237-add-holiday-rules.md)创建 `bizType=lieu_leave` 的调休规则（一个企业仅一个；`extras` 有效期规则必传）。
+2. 区分两条路径：
+
+   - 使用钉钉加班审批：默认加班时长自动计入调休余额，无需额外开发；
+   - 使用企业自有加班审批流：订阅审批结果事件，审批通过后调用[批量更新假期余额]增加余额。
+3. 调用要点：`leave_code` 必须为 API 创建的假期类型；时长按百分之一折算（如加班 2 小时传 `quota_num_per_hour=200`）；建议 `reason` 填加班单号便于对账；更新为在原余额上累加，不影响已消耗额度。
+4. 结果核对：[查询假期余额](0240-query-holiday-balance.md)查当前额度，[批量查询员工假期余额变更记录](0245-batch-query-employee-leave-balance-change-record.md)查每笔增减流水。

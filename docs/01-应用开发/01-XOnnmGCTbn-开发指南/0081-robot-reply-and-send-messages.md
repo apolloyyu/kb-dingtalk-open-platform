@@ -36,7 +36,7 @@ updated_at: "2026-06-30 09:01:08"
 
 1. 通过应用机器人 Webhook url 进行发送消息：
 
-   1. 在[机器人接收消息](0080-robot-receive-message.md)中，获取群内应用机器人的 Webhook url 地址。详情参考[获取应用机器人 Webhook](../02-4a8AMF6u2A-服务端-API/0790-faq-robot.md#3d0beea13di8p)。
+   1. 在[机器人接收消息](0080-robot-receive-message.md)中，获取群内应用机器人的 Webhook url 地址。详情参考[获取应用机器人 Webhook](../02-4a8AMF6u2A-服务端-API/0787-faq-robot.md#3d0beea13di8p)。
    2. Java 开发环境准备：
 
       - 引入 Java SDK ，更多语言 SDK 参考[旧版服务端SDK下载](../02-4a8AMF6u2A-服务端-API/0002-download-the-server-side-sdk.md)。
@@ -105,13 +105,13 @@ updated_at: "2026-06-30 09:01:08"
 
 ## **通过服务端 API 发送消息**
 
-服务端 API 发送消息列表，更多 API 内容参考[机器人服务端 API](../02-4a8AMF6u2A-服务端-API/0707-development-robot-overview.md)。
+服务端 API 发送消息列表，更多 API 内容参考[机器人服务端 API](https://open.dingtalk.com/document/development/development-robot-overview)。
 
 | **API 名称** | **描述** |
 | --- | --- |
-| [机器人发送群聊消息](../02-4a8AMF6u2A-服务端-API/0721-the-robot-sends-a-group-message.md) | 群内发送消息。  暂不支持 @ 功能 |
-| [批量发送人与机器人会话中机器人消息](../02-4a8AMF6u2A-服务端-API/0719-chatbots-send-one-on-one-chat-messages-in-batches.md) | 人与机器人会话中发送消息。  暂不支持 @ 功能 |
-| [人与人会话中机器人发送普通消息](../02-4a8AMF6u2A-服务端-API/0720-the-robot-sends-ordinary-messages-in-a-person-to-person-conversation.md) | 人与人会话中发送消息。  暂不支持 @ 功能  **[!NOTE]**  仅在[单聊酷应用](0062-private-chat-coolapp-overview.md)场景下使用。 |
+| [机器人发送群聊消息](../02-4a8AMF6u2A-服务端-API/0713-the-robot-sends-a-group-message.md) | 群内发送消息。  暂不支持 @ 功能 |
+| [批量发送人与机器人会话中机器人消息](../02-4a8AMF6u2A-服务端-API/0711-chatbots-send-one-on-one-chat-messages-in-batches.md) | 人与机器人会话中发送消息。  暂不支持 @ 功能 |
+| [人与人会话中机器人发送普通消息](../02-4a8AMF6u2A-服务端-API/0712-the-robot-sends-ordinary-messages-in-a-person-to-person-conversation.md) | 人与人会话中发送消息。  暂不支持 @ 功能  **[!NOTE]**  仅在[单聊酷应用](0062-private-chat-coolapp-overview.md)场景下使用。 |
 
 服务端 API 调用详情参考文档[服务端SDK下载](../02-4a8AMF6u2A-服务端-API/0002-download-the-server-side-sdk.md)。
 
@@ -119,4 +119,4 @@ updated_at: "2026-06-30 09:01:08"
 
 机器人发送消息开发完成后，需进行[发布应用](0018-publish-dingtalk-application.md)。
 
-> 如果机器人的消息样式无法满足你的需求，可参考[互动卡片](../02-4a8AMF6u2A-服务端-API/0774-overview-card.md)。
+> 如果机器人的消息样式无法满足你的需求，可参考[互动卡片](https://open.dingtalk.com/document/development/overview-card)。

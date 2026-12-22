@@ -98,7 +98,7 @@ updated_at: "2026-11-30 14:42:35"
          ![文本消息选择.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1728550071/p714489.png)
       4. 配置参数：
 
-         - accessToken：选择**输入值**，本示例填写：[机器人Webhook的access\_token值](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0790-faq-robot.md#9a81a0140cuz4)。
+         - accessToken：选择**输入值**，本示例填写：[机器人Webhook的access\_token值](../../01-应用开发/02-4a8AMF6u2A-服务端-API/0787-faq-robot.md#9a81a0140cuz4)。
          - 文本消息：选择**引入值 > 执行动作 >** **出参.OneConsole返回结果.翻译结果字符串**。
 
            ![AI中机器人设置.png](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/1728550071/p714495.png)

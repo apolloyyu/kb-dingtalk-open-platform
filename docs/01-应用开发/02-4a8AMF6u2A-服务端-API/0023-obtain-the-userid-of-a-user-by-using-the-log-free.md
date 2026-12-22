@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "认证与授权 > 身份验证（免登） > 通过免登码获取用户信息"
 doc_id: "H2mylS6eke"
-updated_at: "2026-07-02 10:35:34"
+updated_at: "2026-12-22 18:18:09"
 ---
 
 > Source: https://open.dingtalk.com/document/development/obtain-the-userid-of-a-user-by-using-the-log-free
 > Path: 应用开发 / 服务端 API / 认证与授权 > 身份验证（免登） > 通过免登码获取用户信息
-> Updated: 2026-07-02 10:35:34
+> Updated: 2026-12-22 18:18:09
 
 # 通过免登码获取用户信息
 
@@ -31,7 +31,7 @@ updated_at: "2026-07-02 10:35:34"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | 6ed1bxxx | 调用该API的应用凭证。   - 企业内部应用，通过[获取企业内部应用的access\_token](1457-obtain-orgapp-token.md)接口获取。 - 第三方企业应用，通过[获取第三方企业的access\_token](1459-obtain-isvapp-token.md)接口获取。 |
+| access\_token | String | 是 | 6ed1bxxx | 调用该API的应用凭证。   - 企业内部应用，通过[获取企业内部应用的access\_token](1454-obtain-orgapp-token.md)接口获取。 - 第三方企业应用，通过[获取第三方企业的access\_token](1456-obtain-isvapp-token.md)接口获取。 |
 
 ### **请求体**
 
@@ -161,4 +161,15 @@ Console.WriteLine(rsp.Body);
 
 ### **错误码**
 
-若调用该接口报错，可根据错误信息在[全局错误码](0013-server-api-error-codes-1.md)文档中查找解决方案。
+调用本接口换取用户信息失败时，请按以下顺序核对：
+
+| **排查项** | **核对方法** | **典型表现** |
+| --- | --- | --- |
+| 授权码是否过期/复用 | - code 自获取起 5 分钟内有效，且只能使用一次； - 前端重试、后端重复消费都会导致失败 | 偶发失败、重试后必失败 |
+| AppKey/AppSecret（Client ID/Secret） | - 获取 access\_token 所用凭证必须与产生该 code 的应用一致； - 勿混用测试/生产应用或 ISV/内部应用凭证； | 获取 token 即报错，或换用户时报权限/凭证类错误 |
+| access\_token 类型 | - 企业内部应用用企业内部 accessToken； - 第三方企业应用用授权企业的 accessToken； - 管理后台免登用后台专用 accessToken；   **[!NOTE]**  三者不可混用。 | 换用户报不合法的访问凭证 |
+| corpId | - `requestAuthCode` 传入的 corpId 必须是当前企业； - H5 首页地址中 `$CORPID$` 占位符需被正确替换； | 前端报 invalid corpid 或 code 换不到人 |
+| 应用发布状态 | - 应用需已发布/上线，且当前用户在可见范围内； - 小程序修改可信域名后需重新上传并发布才生效； | 开发工具正常、真机/线上失败 |
+| 接口权限 | - 应用需具备调用本接口的基本权限（通讯录个人信息读权限） | 报权限类 errcode |
+
+以上均确认无误仍失败，请携带返回的 `request_id` 与 errcode 查阅[全局错误码](0013-server-api-error-codes-1.md)。

@@ -28,4 +28,4 @@ permissions: qyapi_base
 - 免登授权码，获取方式请参考： - 小程序：getAuthCode - 微应用：requestAuthCode **[!NOTE]** 此授权码五分钟内有效，且只能使用一次。
 
 source_url: https://open.dingtalk.com/document/development/obtain-the-userid-of-a-user-by-using-the-log-free
-updated_at: 2026-07-02 10:35:34
+updated_at: 2026-12-22 18:18:09

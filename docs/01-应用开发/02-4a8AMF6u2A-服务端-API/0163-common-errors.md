@@ -152,7 +152,7 @@ updated_at: "2026-12-18 17:59:25"
 
   答：调用[更新用户信息](0057-user-information-update.md)接口出现上述错误可能原因如下：
 
-  已开启智能人事职位管理的场景，若需更新用户信息中职位（title）或部门（deptid）就需要根据[智能人事员工调岗](0955-intelligent-personnel-staff-transfer.md)来更新。
+  已开启智能人事职位管理的场景，若需更新用户信息中职位（title）或部门（deptid）就需要根据[智能人事员工调岗](0952-intelligent-personnel-staff-transfer.md)来更新。
 - **在调用**[邀请其他组织企业账号加入](0117-invite-other-organization-specific-accounts-to-join.md)**接口时返回****{"code":0,"data":[{"code":40103,"msg":"已发出邀请,对方同意后即可加入组织","success":false}],"msg":"成功","succeed":true}****，但被邀请人未能收到邀请，是为什么？**
 
   答：返回40103则代表已经发送邀请成功，若未能收到邀请，需要确认被邀请人是否未能订阅团队邀请这个系统账号的通知，若该问题仍未解决，可通过[技术支持](../07-TjCzIgfQs3-平台服务/0066-ngliko.md)，选择合适的方式进行咨询。

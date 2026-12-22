@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "认证与授权 > 身份验证（免登） > 集成方案 > 企业内部应用 > 网页方式登录应用（第三方网站）"
 doc_id: "KTTeAIvIrw"
-updated_at: "2026-11-18 15:56:46"
+updated_at: "2026-12-22 18:18:03"
 ---
 
 > Source: https://open.dingtalk.com/document/development/tutorial-obtaining-user-personal-information
 > Path: 应用开发 / 服务端 API / 认证与授权 > 身份验证（免登） > 集成方案 > 企业内部应用 > 网页方式登录应用（第三方网站）
-> Updated: 2026-11-18 15:56:46
+> Updated: 2026-12-22 18:18:03
 
 # 网页方式登录应用（第三方网站）
 
@@ -40,7 +40,7 @@ updated_at: "2026-11-18 15:56:46"
 
 ### 适用场景
 
-本文档适用于**企业内部应用**开发者，需要在第三方网站（浏览器环境）中实现钉钉用户身份认证并获取用户授权的个人通讯录信息。
+本方案仅适用于外部浏览器环境，构造第三方网站中实现钉钉用户身份认证并获取用户授权的个人通讯录信息。若页面在钉钉客户端内打开，请改用[企业内部网页应用免登](0017-enterprise-internal-application-logon-free.md)（JSAPI 方式），不要构造 OAuth2 登录链接。
 
 > **[!NOTE]**
 >

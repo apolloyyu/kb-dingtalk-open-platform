@@ -5,14 +5,14 @@ namespace: "development"
 slug: "asynchronous-sending-of-enterprise-session-messages"
 group: "应用开发"
 tab: "服务端 API"
-breadcrumb: "即时通信 > 消息通知 > 工作通知 > 发送工作通知"
+breadcrumb: "即时通信 > 消息通知 > 发送工作通知"
 doc_id: "qjsm3ypsHu"
-updated_at: "2026-05-29 09:13:40"
+updated_at: "2026-12-22 18:18:20"
 ---
 
 > Source: https://open.dingtalk.com/document/development/asynchronous-sending-of-enterprise-session-messages
-> Path: 应用开发 / 服务端 API / 即时通信 > 消息通知 > 工作通知 > 发送工作通知
-> Updated: 2026-05-29 09:13:40
+> Path: 应用开发 / 服务端 API / 即时通信 > 消息通知 > 发送工作通知
+> Updated: 2026-12-22 18:18:20
 
 # 发送工作通知
 
@@ -20,11 +20,11 @@ updated_at: "2026-05-29 09:13:40"
 
 ## **接口调用说明**
 
-工作通知消息是以某个应用的名义推送到员工的工作通知消息，例如生日祝福、入职提醒等。可以发送文本、语音、链接等，消息类型和样例可参考[消息通知类型](0772-message-types-and-data-format.md)。
+工作通知消息是以某个应用的名义推送到员工的工作通知消息，例如生日祝福、入职提醒等。可以发送文本、语音、链接等，消息类型和样例可参考[消息通知类型](0764-message-types-and-data-format.md)。
 
 > **[!NOTE]**
 >
-> 如果接口发送成功，接收人没有收到信息，可调用[获取工作通知消息的发送结果](0770-gets-the-result-of-sending-messages-asynchronously-to-the-enterprise.md)查询结果，并对比文档中的返回错误码。
+> 如果接口发送成功，接收人没有收到信息，可调用[获取工作通知消息的发送结果](0771-gets-the-result-of-sending-messages-asynchronously-to-the-enterprise.md)查询结果，并对比文档中的返回错误码。
 
 ![工作通知](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5476921161/p230053.png)
 
@@ -32,10 +32,10 @@ updated_at: "2026-05-29 09:13:40"
 
 > **[!IMPORTANT]**
 >
-> 2020年11月27日以后创建的第三方企业应用，请调用[使用模板发送工作通知消息](0771-work-notification-templating-send-notification-interface.md)接口发送工作通知。
+> 2020年11月27日以后创建的第三方企业应用，请调用[使用模板发送工作通知消息](0769-work-notification-templating-send-notification-interface.md)接口发送工作通知。
 
 - 适用场景：适用于发送通知类的消息，不包含审批任务等。
-- 不适用场景：需要发送一条任务类的通知提醒给员工，比如审批任务等，调用此接口无法实现。这种场景可以使用[创建待办](0793-add-dingtalk-to-do-task.md)接口。
+- 不适用场景：需要发送一条任务类的通知提醒给员工，比如审批任务等，调用此接口无法实现。这种场景可以使用[创建钉钉待办任务](0790-add-dingtalk-to-do-task.md)接口。
 
 ### **频率限制**
 
@@ -63,7 +63,7 @@ updated_at: "2026-05-29 09:13:40"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | bE74xxxx | 调用该API的应用凭证。   - 企业内部应用，通过[获取企业内部应用的access\_token](1457-obtain-orgapp-token.md)接口获取。 - 第三方企业应用，通过[获取第三方企业的access\_token](1459-obtain-isvapp-token.md)接口获取。 |
+| access\_token | String | 是 | bE74xxxx | 调用该API的应用凭证。   - 企业内部应用，通过[获取企业内部应用的access\_token](1454-obtain-orgapp-token.md)接口获取。 - 第三方企业应用，通过[获取第三方企业的access\_token](1456-obtain-isvapp-token.md)接口获取。 |
 
 ### **请求体**
 
@@ -73,7 +73,8 @@ updated_at: "2026-05-29 09:13:40"
 | userid\_list | String | 否 | user123,user456 | 接收者的userid列表，最大用户列表长度100。 |
 | dept\_id\_list | String | 否 | 123,345 | 接收者的部门id列表，最大列表长度20。  接收者是部门ID时，包括子部门下的所有用户。 |
 | to\_all\_user | Boolean | 否 | false | 是否发送给企业全部用户。  **[!NOTE]**  当设置为false时必须指定userid\_list或dept\_id\_list其中一个参数的值。 |
-| msg | JSON Object | 是 | {  "msgtype": "text",  "text": {  "content": "请提交日报。"  }  } | 消息内容，最长不超过2048个字节，支持以下[消息通知类型](0772-message-types-and-data-format.md)，msgtype 包括：  **[!IMPORTANT]**  发送消息时，不支持同时发送多种消息类型。   - text：文本消息 - image：图片消息 - voice：语音消息 - file：文件消息 - link：链接消息 - oa：OA消息  **[!NOTE]**  OA消息支持通过`status_bar`参数设置消息状态文案和颜色，发送后可通过[更新工作通知状态栏](0768-update-work-notification-status-bar.md)接口更新消息状态和颜色。 - markdown：Markdown消息 - action\_card：卡片消息 |
+| msg | JSON Object | 是 | {  "msgtype": "text",  "text": {  "content": "请提交日报。"  }  } | 消息内容，最长不超过2048个字节，支持以下[消息通知类型](0764-message-types-and-data-format.md)，msgtype 包括：  **[!IMPORTANT]**  发送消息时，不支持同时发送多种消息类型。   - text：文本消息 - image：图片消息 - voice：语音消息 - file：文件消息 - link：链接消息 - oa：OA消息  **[!NOTE]**  OA消息支持通过`status_bar`参数设置消息状态文案和颜色，发送后可通过[更新工作通知状态栏](0768-update-work-notification-status-bar.md)接口更新消息状态和颜色。 - markdown：Markdown消息 - action\_card：卡片消息 |
+| enable\_id\_trans | Boolean | 否 | false | 是否开启id转译，默认false。  **[!NOTE]**  仅第三方应用需要用到，企业内部应用可以忽略。 |
 
 ### **请求示例**
 
@@ -174,7 +175,7 @@ Console.WriteLine(rsp.Body);
 | 名称 | 类型 | 示例值 | 描述 |
 | --- | --- | --- | --- |
 | request\_id | String | 4jzllmte0wau | 请求ID。 |
-| errmsg | String | ok | 返回码描述。  **[!IMPORTANT]**  如果接口发送成功，接收人没有收到信息，可调用[获取工作通知消息的发送结果](0770-gets-the-result-of-sending-messages-asynchronously-to-the-enterprise.md)查询结果，并对比文档中的返回错误码。 |
+| errmsg | String | ok | 返回码描述。  **[!IMPORTANT]**  如果接口发送成功，接收人没有收到信息，可调用[获取工作通知消息的发送结果](0771-gets-the-result-of-sending-messages-asynchronously-to-the-enterprise.md)查询结果，并对比文档中的返回错误码。 |
 | errcode | Number | 0 | 返回码。 |
 | task\_id | Number | 256271667526 | 创建的异步发送任务ID。 |
 

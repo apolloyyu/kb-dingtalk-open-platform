@@ -7,16 +7,27 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "宜搭 > 表单 > 更新表单数据"
 doc_id: "IbpWa0weJR"
-updated_at: "2026-06-15 10:44:17"
+updated_at: "2026-12-22 18:18:17"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-updateformdata-v2
 > Path: 应用开发 / 服务端 API / 宜搭 > 表单 > 更新表单数据
-> Updated: 2026-06-15 10:44:17
+> Updated: 2026-12-22 18:18:17
 
 # 更新表单数据
 
 调用本接口，更新指定的流程实例表单数据。
+
+## **接口调用说明**
+
+本接口只能更新单个流程实例的表单数据，你可以根须下方的需求，选择合适的接口：
+
+| **需求** | **应使用接口** |
+| --- | --- |
+| 更新单个流程实例的整单表单数据 | 本接口（PUT /v2.0/yida/forms/instances） |
+| 更新单实例子表（按子表字段整体更新） | [更新宜搭子表单数据](0335-api-updatesubtable.md) |
+| 更新单实例子表的指定行 | [通过RowId更新子表单数据](0339-update-the-subform-data-via-rowid.md) |
+| 对多个实例批量更新相同组件值 | [批量更新表单实例内的组件值](0340-batch-update-of-component-values-in-form-instances.md)（支持异步，`noExecuteExpression=true` 可提升单次上限） |
 
 ## **请求**
 

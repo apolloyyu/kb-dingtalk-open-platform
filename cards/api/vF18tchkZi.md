@@ -34,4 +34,4 @@ permissions: Yida.Form.Write
 - none stated
 
 source_url: https://open.dingtalk.com/document/development/api-updatesubtable
-updated_at: 2026-06-15 10:51:12
+updated_at: 2026-12-22 18:18:16

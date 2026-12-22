@@ -21,7 +21,7 @@ permissions: qyapi_base
 ## Body
 - agent_id (Long, required): 发送消息时使用的微应用的AgentID。 - 企业内部应用可在开发者后台的应用详情页面查看。 - 第三方企业应用可调用获取企业授权信息接口获取。
 - msg (JSON Object, required): 消息内容，最长不超过2048个字节，支持以下消息通知类型，msgtype 包括： **[!IMPORTANT]** 发送消息时，不支持同时发送多种消息类型。 - text：文本消息 - image：图片消息 - voice：语音消息 - file：文件消息 - link：链接消息 - oa：OA消息 **[!NOTE]** OA消息支持通过`status_bar`参数设置消息状态文案和颜色，发送后可通过更新工作通知状态栏接口更新消息状态和颜色。 - markdown：Markdown消息 - action_card
-- optional: userid_list(String), dept_id_list(String), to_all_user(Boolean)
+- optional: userid_list(String), dept_id_list(String), to_all_user(Boolean), enable_id_trans(Boolean)
 
 ## Returns
 - optional: request_id(String), errmsg(String), errcode(Number), task_id(Number)
@@ -36,4 +36,4 @@ permissions: qyapi_base
 - - 企业内部应用或第三方企业应用发送消息时，每分钟最多有5000人可以接收到消息。
 
 source_url: https://open.dingtalk.com/document/development/asynchronous-sending-of-enterprise-session-messages
-updated_at: 2026-05-29 09:13:40
+updated_at: 2026-12-22 18:18:20

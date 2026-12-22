@@ -34,4 +34,4 @@ permissions: Yida.Form.Write
 - 是否不触发表单绑定的校验规则、关联业务规则和第三方服务回调。 - **true**：不触发 - **false**：触发 该参数值传true可以降低API的耗时以及获得更大的单次更新数据量上限。
 
 source_url: https://open.dingtalk.com/document/development/batch-update-of-component-values-in-form-instances
-updated_at: 2026-06-03 10:11:49
+updated_at: 2026-12-22 18:18:15

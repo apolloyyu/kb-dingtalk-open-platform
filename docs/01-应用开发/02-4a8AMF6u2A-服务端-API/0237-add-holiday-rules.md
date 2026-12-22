@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "考勤 > 假期管理 > 添加假期规则"
 doc_id: "ISJffNAr7n"
-updated_at: "2026-12-15 10:56:01"
+updated_at: "2026-12-22 18:18:12"
 ---
 
 > Source: https://open.dingtalk.com/document/development/add-holiday-rules
 > Path: 应用开发 / 服务端 API / 考勤 > 假期管理 > 添加假期规则
-> Updated: 2026-12-15 10:56:01
+> Updated: 2026-12-22 18:18:12
 
 # 添加假期规则
 
@@ -20,10 +20,22 @@ updated_at: "2026-12-15 10:56:01"
 
 ## 接口调用说明
 
+### **假期规则类别**
+
 调用本接口创建的假期规则主要有两类：
 
 - 普通假期规则，例如事假、婚假等，此类假期规则可以修改余额，调用本接口创建普通假期后，余额默认是0，需要再调用[初始化假期余额](0241-initialize-holiday-balance.md)接口，初始化假期余额。
 - 调休假期规则，调用本接口添加的调休假期，默认余额规则是**加班时长自动计入调休余额**，无需调用初始化余额接口。 ![图示](https://img.alicdn.com/imgextra/i4/O1CN01w35q5j1b14xOtYzDs_!!6000000003404-2-tps-1532-718.png)
+
+### **接口限制与说明**
+
+| **限制项** | **说明** |
+| --- | --- |
+| 余额管理范围 | 仅本接口（API）创建的假期支持[批量更新假期余额](0242-bulk-update-holiday-balance.md)；考勤后台创建/系统默认的假期不支持。 |
+| 调休规则数量 | 一个企业仅一个 `lieu_leave` 规则。 |
+| 普通假期余额 | 创建后默认 0，须先调用[初始化假期余额](0241-initialize-holiday-balance.md)。 |
+| 单位与折算 | day/halfDay/hour；`hoursInPerDay` 与余额均按百分之一折算。 |
+| 来源区分 | [查询假期规则列表](0243-holiday-type-query.md) `source=external/inner` 可辨别创建来源。 |
 
 ## 请求
 

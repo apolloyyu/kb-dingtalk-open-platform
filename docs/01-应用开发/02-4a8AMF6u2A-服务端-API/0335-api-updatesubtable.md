@@ -7,16 +7,16 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "宜搭 > 表单 > 更新宜搭子表单数据"
 doc_id: "vF18tchkZi"
-updated_at: "2026-06-15 10:51:12"
+updated_at: "2026-12-22 18:18:16"
 ---
 
 > Source: https://open.dingtalk.com/document/development/api-updatesubtable
 > Path: 应用开发 / 服务端 API / 宜搭 > 表单 > 更新宜搭子表单数据
-> Updated: 2026-06-15 10:51:12
+> Updated: 2026-12-22 18:18:16
 
 # 更新宜搭子表单数据
 
-调用本接口更新宜搭表单的子表数据。
+调用本接口，更新宜搭表单的子表数据。更多更新接口的选型对比见[接口调用说明](0322-api-updateformdata-v2.md#3f4d8bb6f7bpp)。
 
 ## **请求**
 

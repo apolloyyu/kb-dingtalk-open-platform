@@ -38,4 +38,4 @@ permissions: qyapi_holiday_manage
 - 4. 调用本接口更新张三的假期余额，接口参数**quota_num_per_day**值传的是1000，调用结果产生的记录是添加了一天，最终余额为8天。
 
 source_url: https://open.dingtalk.com/document/development/bulk-update-holiday-balance
-updated_at: 2026-05-27 17:06:28
+updated_at: 2026-12-22 18:18:13

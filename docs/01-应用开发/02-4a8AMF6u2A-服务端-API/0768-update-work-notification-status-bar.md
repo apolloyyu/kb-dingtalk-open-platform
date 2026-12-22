@@ -5,13 +5,13 @@ namespace: "development"
 slug: "update-work-notification-status-bar"
 group: "应用开发"
 tab: "服务端 API"
-breadcrumb: "即时通信 > 消息通知 > 工作通知 > 更新工作通知状态栏"
+breadcrumb: "即时通信 > 消息通知 > 更新工作通知状态栏"
 doc_id: "pqDHKIzFIJ"
 updated_at: "2026-07-13 09:43:54"
 ---
 
 > Source: https://open.dingtalk.com/document/development/update-work-notification-status-bar
-> Path: 应用开发 / 服务端 API / 即时通信 > 消息通知 > 工作通知 > 更新工作通知状态栏
+> Path: 应用开发 / 服务端 API / 即时通信 > 消息通知 > 更新工作通知状态栏
 > Updated: 2026-07-13 09:43:54
 
 # 更新工作通知状态栏
@@ -36,7 +36,7 @@ updated_at: "2026-07-13 09:43:54"
 
 | 名称 | 类型 | 是否必填 | 示例值 | 描述 |
 | --- | --- | --- | --- | --- |
-| access\_token | String | 是 | bE74xxxx | 调用该API的应用凭证。   - 企业内部应用，通过[获取企业内部应用的access\_token](1457-obtain-orgapp-token.md)接口获取。 - 第三方企业应用，通过[获取第三方企业的access\_token](1459-obtain-isvapp-token.md)接口获取。 |
+| access\_token | String | 是 | bE74xxxx | 调用该API的应用凭证。   - 企业内部应用，通过[获取企业内部应用的access\_token](1454-obtain-orgapp-token.md)接口获取。 - 第三方企业应用，通过[获取第三方企业的access\_token](1456-obtain-isvapp-token.md)接口获取。 |
 
 ### **请求体**
 

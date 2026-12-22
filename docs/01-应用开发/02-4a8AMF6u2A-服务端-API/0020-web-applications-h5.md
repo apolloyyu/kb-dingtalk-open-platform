@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "认证与授权 > 身份验证（免登） > 集成方案 > 第三方企业应用 > 第三方企业网页应用免登"
 doc_id: "75Mh6g9M28"
-updated_at: "2026-09-10 14:32:59"
+updated_at: "2026-12-22 18:18:07"
 ---
 
 > Source: https://open.dingtalk.com/document/development/web-applications-h5
 > Path: 应用开发 / 服务端 API / 认证与授权 > 身份验证（免登） > 集成方案 > 第三方企业应用 > 第三方企业网页应用免登
-> Updated: 2026-09-10 14:32:59
+> Updated: 2026-12-22 18:18:07
 
 # 第三方企业网页应用免登
 
@@ -77,8 +77,6 @@ updated_at: "2026-09-10 14:32:59"
 
 ### **代码实现**
 
-建议用户信息保存在前端缓存中（dd.setStorage）或者cookie中，避免每次进入应用都调用钉钉接口进行免登。
-
 1. 引入 JS SDK，详情参考[客户端 SDK](../01-XOnnmGCTbn-开发指南/0031-webapp-read-before-development.md)。
 
    ```
@@ -100,6 +98,12 @@ updated_at: "2026-09-10 14:32:59"
      onFail: function (err) {},
    });
    ```
+
+   建议在**首次通过 JSAPI 完成免登后**，将换取到的用户会话保存在前端缓存（dd.setStorage）或 cookie 中，避免每次进入应用重复免登。
+
+   > **[!IMPORTANT]**
+   >
+   > cookie 仅用于缓存业务会话，**不能替代 JSAPI 完成首次身份获取**。
 3. 调用下方接口，获取应用访问凭证：
 
    1. 企业内部应用：通过调用[获取企业内部应用的accessToken](0032-obtain-the-access-token-of-an-internal-app.md)接口获取。

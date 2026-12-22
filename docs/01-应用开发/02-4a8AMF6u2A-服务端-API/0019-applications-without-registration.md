@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "认证与授权 > 身份验证（免登） > 集成方案 > 第三方企业应用 > 第三方企业小程序免登"
 doc_id: "nmjqYSGD9C"
-updated_at: "2026-09-10 14:33:01"
+updated_at: "2026-12-22 18:18:05"
 ---
 
 > Source: https://open.dingtalk.com/document/development/applications-without-registration
 > Path: 应用开发 / 服务端 API / 认证与授权 > 身份验证（免登） > 集成方案 > 第三方企业应用 > 第三方企业小程序免登
-> Updated: 2026-09-10 14:33:01
+> Updated: 2026-12-22 18:18:05
 
 # 第三方企业小程序免登
 
@@ -87,8 +87,6 @@ updated_at: "2026-09-10 14:33:01"
 
 ### **代码实现**
 
-建议将用户信息保存在前端缓存中（如 `dd.setStorage`）或 Cookie 中，避免每次进入应用时重复调用接口进行免登，提升性能和用户体验。
-
 1. 引入 JS SDK。详情参考[客户端 SDK](../01-XOnnmGCTbn-开发指南/0031-webapp-read-before-development.md)。
 
    ```
@@ -110,6 +108,12 @@ updated_at: "2026-09-10 14:33:01"
      complete: () => {},
    });
    ```
+
+   建议在**首次通过 JSAPI 完成免登后**，将换取到的用户会话保存在前端缓存（dd.setStorage）或 cookie 中，避免每次进入应用重复免登。
+
+   > **[!IMPORTANT]**
+   >
+   > cookie 仅用于缓存业务会话，**不能替代 JSAPI 完成首次身份获取**。
 3. 调用[获取应用的 Access Token](0036-api-gettoken.md)接口，获取应用访问凭证。
 4. 根据免登授权码`code` 和应用`accessToken`，调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口，获取用户信息，包括`userId`、`unionId`等。
 

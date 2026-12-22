@@ -7,22 +7,20 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "宜搭 > 表单 > 批量更新表单实例内的组件值"
 doc_id: "SA3Vzd0gfn"
-updated_at: "2026-06-03 10:11:49"
+updated_at: "2026-12-22 18:18:15"
 ---
 
 > Source: https://open.dingtalk.com/document/development/batch-update-of-component-values-in-form-instances
 > Path: 应用开发 / 服务端 API / 宜搭 > 表单 > 批量更新表单实例内的组件值
-> Updated: 2026-06-03 10:11:49
+> Updated: 2026-12-22 18:18:15
 
 # 批量更新表单实例内的组件值
 
-调用本接口，根据宜搭表单实例Id，批量更新宜搭表单实例的组件值。
+调用本接口，根据宜搭表单实例Id，批量更新宜搭表单实例的组件值。更多更新接口的选型对比见[接口调用说明](0322-api-updateformdata-v2.md#3f4d8bb6f7bpp)。
 
 ## 请求
 
-### 基本信息
-
-| 字段 | 值 |
+| **基本信息** | |
 | --- | --- |
 | HTTP URL | https://api.dingtalk.com/v1.0/yida/forms/instances/components |
 | HTTP Method | PUT |

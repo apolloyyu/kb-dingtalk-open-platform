@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "客户端 JSAPI"
 breadcrumb: "更新日志"
 doc_id: "tiW4sWdL7b"
-updated_at: "2026-08-14 17:07:56"
+updated_at: "2026-12-22 18:18:24"
 ---
 
 > Source: https://open.dingtalk.com/document/development/client-log
 > Path: 应用开发 / 客户端 JSAPI / 更新日志
-> Updated: 2026-08-14 17:07:56
+> Updated: 2026-12-22 18:18:24
 
 # 更新日志
 
@@ -22,7 +22,7 @@ updated_at: "2026-08-14 17:07:56"
 >
 > **2023年8月**起，客户端 JSAPI 统一升级为一段式调用。新版兼容旧版，小程序与 H5 微应用均使用同一套接口，无需适配差异，如需迁移请参见[版本对比与迁移](0004-comparison-client-apis.md)文档介绍。
 
-## **2026年01月**
+## **2026年02月**
 
 | **类目** | **说明** | **应用类型** |
 | --- | --- | --- |

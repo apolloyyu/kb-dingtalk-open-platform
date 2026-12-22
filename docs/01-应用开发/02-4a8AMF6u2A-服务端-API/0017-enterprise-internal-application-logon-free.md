@@ -7,12 +7,12 @@ group: "应用开发"
 tab: "服务端 API"
 breadcrumb: "认证与授权 > 身份验证（免登） > 集成方案 > 企业内部应用 > 企业内部网页应用免登"
 doc_id: "NtFrVltzL7"
-updated_at: "2026-11-18 16:09:36"
+updated_at: "2026-12-22 18:18:02"
 ---
 
 > Source: https://open.dingtalk.com/document/development/enterprise-internal-application-logon-free
 > Path: 应用开发 / 服务端 API / 认证与授权 > 身份验证（免登） > 集成方案 > 企业内部应用 > 企业内部网页应用免登
-> Updated: 2026-11-18 16:09:36
+> Updated: 2026-12-22 18:18:02
 
 # 企业内部网页应用免登
 
@@ -68,8 +68,6 @@ updated_at: "2026-11-18 16:09:36"
 
 ### **代码实现**
 
-建议用户信息保存在前端缓存中（dd.setStorage）或者cookie中，避免每次进入应用都调用钉钉接口进行免登。
-
 1. 引入 JS SDK，详情请参考[客户端SDK介绍](../01-XOnnmGCTbn-开发指南/0031-webapp-read-before-development.md)。
 
    ```
@@ -97,6 +95,13 @@ updated_at: "2026-11-18 16:09:36"
      onFail: function (err) {},
    });
    ```
+
+   - 移动端与 PC 端（钉钉桌面客户端）内获取用户身份的机制一致：均须通过 JSAPI `dd.requestAuthCode` 获取免登授权码，再由服务端换取用户信息。
+   - PC 端不存在基于 cookie 的自动免登，请勿依赖浏览器 cookie 判断登录态。
+   - 建议在首次通过 JSAPI 完成免登后，将换取到的用户会话保存在前端缓存（dd.setStorage）或 cookie 中，避免每次进入应用重复免登。
+   > **[!IMPORTANT]**
+   >
+   > **cookie 仅用于缓存业务会话，不能替代 JSAPI 完成首次身份获取**。
 3. 调用[获取应用的 Access Token](0036-api-gettoken.md)接口，获取应用访问凭证。
 4. 根据免登授权码 code 和 应用 AccessToken，调用[通过免登码获取用户信息](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md)接口，获取免登用户信息，包括用户userId、用户unionId等信息。
 
@@ -209,5 +214,9 @@ updated_at: "2026-11-18 16:09:36"
 
    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8179592871/p963784.png)
 4. 单击登录后，即可查看免登用户信息。
+
+   > **[!NOTE]**
+   >
+   > 换取用户信息失败如何排查，可查看[错误码](0023-obtain-the-userid-of-a-user-by-using-the-log-free.md#d736c9fb7ei93)进行排查。
 
    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/8179592871/p963785.png)

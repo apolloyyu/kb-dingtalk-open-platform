@@ -40,7 +40,7 @@ updated_at: "2026-11-27 18:14:14"
 | File文件类型 | ✅ | ❌ |
 | Video视频类型 | ✅ | ❌ |
 
-> 如果上述消息类型均无法满足你的要求，可以使用[互动卡片](0774-overview-card.md)。
+> 如果上述消息类型均无法满足你的要求，可以使用[互动卡片](https://open.dingtalk.com/document/development/overview-card)。
 
 ### **方式一：接口方式**
 
@@ -51,8 +51,8 @@ updated_at: "2026-11-27 18:14:14"
 
 #### **适用接口**
 
-- [批量发送人与机器人会话中机器人消息](0719-chatbots-send-one-on-one-chat-messages-in-batches.md)
-- [机器人发送群聊消息](0721-the-robot-sends-a-group-message.md)
+- [批量发送人与机器人会话中机器人消息](0711-chatbots-send-one-on-one-chat-messages-in-batches.md)
+- [机器人发送群聊消息](0713-the-robot-sends-a-group-message.md)
 
 #### **数据格式**
 
@@ -63,7 +63,7 @@ updated_at: "2026-11-27 18:14:14"
   - 消息模板Key：  `"msgKey" : "sampleText"`
   - 消息模板参数： `"msgParam" : "{\"content\":\"钉钉，让进步发生\"}"`
 
-详情参考[机器人发送群聊消息](0721-the-robot-sends-a-group-message.md)。
+详情参考[机器人发送群聊消息](0713-the-robot-sends-a-group-message.md)。
 
 ```
 POST /v1.0/robot/groupMessages/send HTTP/1.1
@@ -194,7 +194,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
 | msgtype | String | 是 | 消息类型，此时固定为：link。 |
 | title | String | 是 | 消息标题。 |
 | text | String | 是 | 消息内容，如果太长只会部分展示。 |
-| messageUrl | String | 是 | 点击消息跳转的URL，打开方式如下：   - 移动端，在钉钉客户端内打开 - PC端    - 默认侧边栏打开   - 希望在外部浏览器打开，参考[消息链接说明](0773-message-link-description.md)。 |
+| messageUrl | String | 是 | 点击消息跳转的URL，打开方式如下：   - 移动端，在钉钉客户端内打开 - PC端    - 默认侧边栏打开   - 希望在外部浏览器打开，参考[消息链接说明](0765-message-link-description.md)。 |
 | picUrl | String | 否 | 图片URL。 |
 
 ![link消息 ](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5566042461/p385786.png)
@@ -285,7 +285,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
   | title | 是 | String | 首屏会话透出的展示内容。 |
   | text | 是 | String | markdown格式的消息。  **[!NOTE]**  如果需要实现 @ 功能 ，在 text 内容中添加 @ 用户的 userId。例如：@manager7675 |
   | singleTitle | 是 | String | 单个按钮的标题。 |
-  | singleURL | 是 | String | 点击消息跳转的URL，打开方式如下：  - 移动端，在钉钉客户端内打开 - PC端    - 默认侧边栏打开   - 希望在外部浏览器打开，参考[消息链接说明](0773-message-link-description.md)。 |
+  | singleURL | 是 | String | 点击消息跳转的URL，打开方式如下：  - 移动端，在钉钉客户端内打开 - PC端    - 默认侧边栏打开   - 希望在外部浏览器打开，参考[消息链接说明](0765-message-link-description.md)。 |
   | btnOrientation | 否 | String | 按钮排列方式：  - **0**：按钮竖直排列 - **1**：按钮横向排列 |
 
   ![image.png ](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5099076061/p131217.png)
@@ -319,7 +319,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
   | text | 是 | String | markdown格式的消息内容。  **[!NOTE]**  如果需要实现 @ 功能 ，在 text 内容中添加 @ 用户的 userId。例如：@manager7675 |
   | btns | 是 | Array | 按钮。 |
   | title | 是 | String | 按钮标题。 |
-  | actionURL | 是 | String | 击按钮触发的URL，打开方式如下：  - 移动端，在钉钉客户端内打开 - PC端    - 默认侧边栏打开   - 希望在外部浏览器打开，参考[消息链接说明](0773-message-link-description.md)。 |
+  | actionURL | 是 | String | 击按钮触发的URL，打开方式如下：  - 移动端，在钉钉客户端内打开 - PC端    - 默认侧边栏打开   - 希望在外部浏览器打开，参考[消息链接说明](0765-message-link-description.md)。 |
   | btnOrientation | 否 | String | 按钮排列顺序。  **0**：按钮竖直排列  **1**：按钮横向排列 |
 
   ![屏幕快照 2019-12-25 下午8.27.52.png ](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5099076061/p131218.png)
@@ -354,7 +354,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
 | --- | --- | --- | --- |
 | msgtype | 是 | String | feedCard。 |
 | title | 是 | String | 单条信息文本。 |
-| messageURL | 是 | String | 点击单条信息到跳转链接，详情参考[消息链接说明](0773-message-link-description.md)。 |
+| messageURL | 是 | String | 点击单条信息到跳转链接，详情参考[消息链接说明](0765-message-link-description.md)。 |
 | picURL | 是 | String | 单条信息后面图片的URL。 |
 
 ![屏幕快照 2019-12-25 下午8.29.45.png ](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5099076061/p131219.png)当不想回复消息到群里时，回复格式如下：
@@ -473,7 +473,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
 | --- | --- | --- |
 | msgtype | String | 消息类型：   - **richText**：富文本 |
 | content | Object | 消息内容。 |
-| richText | Array of Object | 富文本列表。  **[!NOTE]**  消息列表中可以包含：   - **text：**文本消息 - **picture**：图片消息  图片文件的下载码downloadCode，可通过调用服务端API-[下载机器人接收消息的文件内容](0724-download-the-file-content-of-the-robot-receiving-message.md)接口获取临时下载链接。 |
+| richText | Array of Object | 富文本列表。  **[!NOTE]**  消息列表中可以包含：   - **text：**文本消息 - **picture**：图片消息  图片文件的下载码downloadCode，可通过调用服务端API-[下载机器人接收消息的文件内容](0716-download-the-file-content-of-the-robot-receiving-message.md)接口获取临时下载链接。 |
 
 #### **图片消息**
 
@@ -489,7 +489,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
 | **参数** | **类型** | **说明** |
 | --- | --- | --- |
 | msgtype | String | 消息类型：   - **picture**：图片消息 |
-| downloadCode | String | 图片文件的下载码，用于换取下载图片的二进制文件，可通过调用服务端API-[下载机器人接收消息的文件内容](0724-download-the-file-content-of-the-robot-receiving-message.md)接口获取临时下载链接。 |
+| downloadCode | String | 图片文件的下载码，用于换取下载图片的二进制文件，可通过调用服务端API-[下载机器人接收消息的文件内容](0716-download-the-file-content-of-the-robot-receiving-message.md)接口获取临时下载链接。 |
 
 #### **语音消息**
 
@@ -511,7 +511,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
 | **参数** | **类型** | **说明** |
 | --- | --- | --- |
 | msgtype | String | 消息类型：   - **audio**：语音消息 |
-| downloadCode | String | 语音文件的下载码，用于换取下载语音的二进制文件，可通过调用服务端API-[下载机器人接收消息的文件内容](0724-download-the-file-content-of-the-robot-receiving-message.md)口获取临时下载链接。 |
+| downloadCode | String | 语音文件的下载码，用于换取下载语音的二进制文件，可通过调用服务端API-[下载机器人接收消息的文件内容](0716-download-the-file-content-of-the-robot-receiving-message.md)口获取临时下载链接。 |
 | recognition | String | 语音识别后的文本。 |
 | duration | Long | 语音的时长，单位是毫秒。 |
 
@@ -535,7 +535,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
 | **参数** | **类型** | **说明** |
 | --- | --- | --- |
 | msgtype | String | 消息类型：   - **video**：视频消息 |
-| downloadCode | String | 视频文件的下载码，用于换取下载视频的二进制文件，可通过调用服务端API-[下载机器人接收消息的文件内容](0724-download-the-file-content-of-the-robot-receiving-message.md)接口获取临时下载链接。 |
+| downloadCode | String | 视频文件的下载码，用于换取下载视频的二进制文件，可通过调用服务端API-[下载机器人接收消息的文件内容](0716-download-the-file-content-of-the-robot-receiving-message.md)接口获取临时下载链接。 |
 | videoType | String | 视频文件类型。 |
 | duration | Long | 视频的时长，单位是毫秒。 |
 
@@ -558,7 +558,7 @@ Webhook发送消息的实现方式，请参考[机器人回复/发送消息](../
 | **参数** | **类型** | **说明** |
 | --- | --- | --- |
 | msgtype | String | 消息类型：   - **video**：文件消息 |
-| downloadCode | String | 文件的下载码，用于换取下载文件的二进制文件，可通过调用服务端API-[下载机器人接收消息的文件内容](0724-download-the-file-content-of-the-robot-receiving-message.md)接口获取临时下载链接。 |
+| downloadCode | String | 文件的下载码，用于换取下载文件的二进制文件，可通过调用服务端API-[下载机器人接收消息的文件内容](0716-download-the-file-content-of-the-robot-receiving-message.md)接口获取临时下载链接。 |
 | fileName | String | 文件名。 |
 
 ### **相关内容**
@@ -633,7 +633,7 @@ public class Test {
 
 ### **相关文档**
 
-- [企业机器人发送群聊消息](0700-the-application-robot-in-the-enterprise-sends-group-chat-messages.md)
-- [企业机器人发送单聊消息](0701-the-application-robot-in-the-enterprise-sends-a-single-chat.md)
-- [自定义机器人发送群聊消息](0702-custom-bot-to-send-group-chat-messages.md)
-- [群模板机器人发送群聊消息](0703-group-template-robot-sends-group-chat-message.md)
+- [企业机器人发送群聊消息](0696-the-application-robot-in-the-enterprise-sends-group-chat-messages.md)
+- [企业机器人发送单聊消息](0697-the-application-robot-in-the-enterprise-sends-a-single-chat.md)
+- [自定义机器人发送群聊消息](0698-custom-bot-to-send-group-chat-messages.md)
+- [群模板机器人发送群聊消息](0699-group-template-robot-sends-group-chat-message.md)

@@ -6,9 +6,9 @@
 - 1214 ← [全局错误码](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0013-server-api-error-codes-1.md)（服务端 API）
 - 1121 ← [获取企业内部应用的accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0032-obtain-the-access-token-of-an-internal-app.md)（服务端 API）
 - 783 ← [获取第三方应用授权企业的accessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0033-obtain-the-access-token-of-the-authorized-enterprise-1.md)（服务端 API）
-- 385 ← [获取企业内部应用的access_token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1454-obtain-orgapp-token.md)（服务端 API）
+- 385 ← [获取企业内部应用的access_token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1455-obtain-orgapp-token.md)（服务端 API）
 - 288 ← [查询用户详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0056-query-user-details.md)（服务端 API）
-- 247 ← [服务商获取第三方应用授权企业的access_token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1456-obtain-isvapp-token.md)（服务端 API）
+- 247 ← [服务商获取第三方应用授权企业的access_token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1457-obtain-isvapp-token.md)（服务端 API）
 - 100 ← [应用创建与配置](../docs/01-应用开发/01-XOnnmGCTbn-开发指南/0006-create-application.md)（开发指南）
 - 78 ← [获取用户token](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0031-obtain-user-token.md)（服务端 API）
 - 63 ← [什么是数据资产平台](../docs/07-数据资产/01-fIz0pQ6X4y-平台介绍/0001-dataopen-overview.md)（平台介绍）
@@ -30,8 +30,8 @@
 - 30 ← [获取部门列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1252-obtains-the-department-node-list.md)（服务端 API）
 - 28 ← [发起审批实例](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0498-create-an-approval-instance.md)（服务端 API）
 - 27 ← [添加接口调用权限](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md)（服务端 API）
+- 26 ← [创建场景群](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0743-create-a-scene-group.md)（服务端 API）
 - 26 ← [dd.canIUse](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0478-dd-caniuse.md)（客户端 JSAPI）
-- 25 ← [创建场景群](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0743-create-a-scene-group.md)（服务端 API）
 - 24 ← [调用授权](../docs/03-AI-PaaS/03-9d1vBG1t78-DEAP·企业AI平台/0017-configuration-memory-1.md)（DEAP·企业AI平台）
 - 22 ← [概述](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0477-workflow-overview.md)（服务端 API）
 - 22 ← [获取单个审批实例详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0499-obtains-the-details-of-a-single-approval-instance-pop.md)（服务端 API）
@@ -42,11 +42,11 @@
 - 19 ← [获取审批实例ID列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0502-obtain-an-approval-list-of-instance-ids.md)（服务端 API）
 - 19 ← [获取文件上传信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0671-obtain-file-upload-informations.md)（服务端 API）
 - 19 ← [查询服务号列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0809-query-service-number-list.md)（服务端 API）
-- 19 ← [创建群](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1632-create-a-scene-group-v2.md)（服务端 API）
+- 19 ← [创建群](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1633-create-a-scene-group-v2.md)（服务端 API）
 - 18 ← [创建视频会议](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0403-create-a-video-conference.md)（服务端 API）
 - 18 ← [获取空间列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0620-queries-a-space-list.md)（服务端 API）
+- 18 ← [根据 dentryUuid 获取 spaceId](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0668-api-getdentryidbyuuid.md)（服务端 API）
 - 17 ← [获取审批钉盘空间信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0503-obtains-the-information-about-approval-nail-disk.md)（服务端 API）
-- 17 ← [根据 dentryUuid 获取 spaceId](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0668-api-getdentryidbyuuid.md)（服务端 API）
 - 17 ← [添加权限](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0677-add-permissions-file.md)（服务端 API）
 - 17 ← [事件订阅总览](../docs/01-应用开发/04-LFcRvVD08N-事件订阅/0002-org-event-overview.md)（事件订阅）
 - 17 ← [配置事件推送方式](../docs/01-应用开发/04-LFcRvVD08N-事件订阅/0003-configure-stream-push.md)（事件订阅）
@@ -54,7 +54,7 @@
 - 16 ← [查询日程列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0255-query-an-event-list.md)（服务端 API）
 - 16 ← [创建知识库文档](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0632-create-team-space-document.md)（服务端 API）
 - 16 ← [提交文件](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0670-submittal-file.md)（服务端 API）
-- 16 ← [创建钉钉客联钉外账号](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1855-create-bc-account-association.md)（服务端 API）
+- 16 ← [创建钉钉客联钉外账号](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1856-create-bc-account-association.md)（服务端 API）
 - 15 ← [获取第三方企业应用的suiteAccessToken](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0035-obtains-the-suite-acess-token-of-third-party-enterprise-applications.md)（服务端 API）
 - 15 ← [获取角色列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0088-obtains-a-list-of-enterprise-roles.md)（服务端 API）
 - 15 ← [获取外部联系人列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0099-obtain-the-external-contact-list.md)（服务端 API）
@@ -63,13 +63,13 @@
 - 14 ← [概述](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0007-function-description.md)（服务端 API）
 - 14 ← [数据说明](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0461-data-structure.md)（服务端 API）
 - 14 ← [获取所有数据表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0465-api-notable-getallsheets.md)（服务端 API）
+- 14 ← [创建群会话](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0735-create-common-group-new-version-v2.md)（服务端 API）
 - 14 ← [发送工作通知](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0766-asynchronous-sending-of-enterprise-session-messages.md)（服务端 API）
 - 14 ← [步骤一：入驻成为产品方案商](../docs/01-应用开发/07-TjCzIgfQs3-平台服务/0012-become-an-application-service-provider.md)（平台服务）
 - 13 ← [获取部门详情](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0080-query-department-details0-v2.md)（服务端 API）
 - 13 ← [groupId转换为groupKey](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0194-groupid-to-groupkey.md)（服务端 API）
 - 13 ← [获取多个表单实例ID](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0328-api-searchformdataidlist-v2.md)（服务端 API）
 - 13 ← [消息发送与接收类型](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0708-robot-message-type.md)（服务端 API）
-- 13 ← [创建群会话](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0735-create-common-group-new-version-v2.md)（服务端 API）
 - 13 ← [创建课程](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1209-create-course.md)（服务端 API）
 - 13 ← [uploadAttachmentToDingTalk](../docs/01-应用开发/03-Ogu5SlPY4t-客户端-JSAPI/0333-jsapi-upload-attachment-to-ding-talk.md)（客户端 JSAPI）
 - 13 ← [添加执行动作](../docs/02-连接平台/02-XdgyZifJkr-我的连接/0012-add-execution-action-1.md)（我的连接）
@@ -99,7 +99,7 @@
 - 10 ← [获取班次摘要信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0208-enterprise-shift-query-in-batches.md)（服务端 API）
 - 10 ← [查询会议室列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0441-check-the-meeting-room-list.md)（服务端 API）
 - 10 ← [创建实例](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0514-create-a-ticket-approval-instance.md)（服务端 API）
+- 10 ← [获取 dentryUuid 信息](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0667-api-getuuidbydentryid.md)（服务端 API）
 - 10 ← [获取花名册元数据](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/0934-intelligent-personnel-roster-metadata-query.md)（服务端 API）
 - 10 ← [获取申请单列表](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1099-search-enterprise-approval-form-data.md)（服务端 API）
 - 10 ← [获取个人或企业客户的元数据](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1355-obtain-the-metadata-of-individual-enterprise-customers.md)（服务端 API）
-- 10 ← [新建知识库](../docs/01-应用开发/02-4a8AMF6u2A-服务端-API/1684-create-a-team-space.md)（服务端 API）

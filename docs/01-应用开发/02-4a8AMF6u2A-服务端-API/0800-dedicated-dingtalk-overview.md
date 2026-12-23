@@ -129,7 +129,7 @@ updated_at: "2026-09-18 09:11:26"
 
 | **API** | **API说明** | **API版本** |
 | --- | --- | --- |
-| [DING服务](1636-send-in-application-ding.md) | 通过专属DING服务中设置的互动服务窗来发送应用内DING。 | 新版 |
+| [DING服务](1637-send-in-application-ding.md) | 通过专属DING服务中设置的互动服务窗来发送应用内DING。 | 新版 |
 
 #### **文件**
 

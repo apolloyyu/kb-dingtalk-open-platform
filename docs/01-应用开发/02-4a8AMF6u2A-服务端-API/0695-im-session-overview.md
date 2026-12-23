@@ -437,14 +437,14 @@ updated_at: "2026-12-22 11:23:48"
   互动卡片在会话中是动态消息的一种类型，具有动态性、可交互性、多端统一等特点，能够更丰富的去展示信息，并且促进用户即刻沟通互动。
 - **chatId**
 
-  chatId用于唯一标识**群聊会话**，通过[创建群](1626-session-management-creates-groups.md)接口返回值获取。
+  chatId用于唯一标识**群聊会话**，通过[创建群](1627-session-management-creates-groups.md)接口返回值获取。
 
   > **[!IMPORTANT]**
   >
   > 后续版本中**chatid**将不再使用，请将**openConversationId**作为群会话唯一标识。
 - **openConversationId**
 
-  openConversationId用于唯一识别**群聊会话**，通过[创建群](1632-create-a-scene-group-v2.md)接口返回值获取。
+  openConversationId用于唯一识别**群聊会话**，通过[创建群](1633-create-a-scene-group-v2.md)接口返回值获取。
 - **templateId**
 
   群模板的唯一识别ID，[开发者后台-开放能力-场景群-群模板](https://open-dev.dingtalk.com/fe/im#/group/list)的详情页面中可获取。![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/4925092761/p543332.png)

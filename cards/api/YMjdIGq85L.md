@@ -24,7 +24,7 @@ permissions: qyapi_blackboard_manage
 - blackboard_receiver (BlackboardReceiverOpenVo, required): 公告接收人。
 - title (String, required): 公告标题。
 - content (String, required): 公告内容。
-- optional: author(String), private_level(Number), ding(Boolean), deptid_list(Number[]), userid_list(String[]), push_top(Boolean), category_id(String), coverpic_mediaid(String)
+- optional: author(String), private_level(Number), ding(Boolean), deptid_list(Number[]), userid_list(String[]), push_top(Boolean), category_id(String), coverpic_mediaid(String), downloadable(Boolean), oaNotifyDisabled(Boolean), attachments(BlackboardAttachmentDTO[]), name(String), size(Number), spaceId(String), fileType(String), fileId(String)
 
 ## Returns
 - optional: result(Boolean), success(Boolean), errcode(Number), request_id(String)
@@ -34,4 +34,4 @@ permissions: qyapi_blackboard_manage
 - 接收人userId列表，最大的列表长度为1000。
 
 source_url: https://open.dingtalk.com/document/development/create-an-enterprise-announcement
-updated_at: 2026-07-14 09:21:48
+updated_at: 2026-12-24 11:58:32

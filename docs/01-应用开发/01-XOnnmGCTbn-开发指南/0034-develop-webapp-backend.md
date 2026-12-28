@@ -29,7 +29,7 @@ updated_at: "2026-12-18 17:57:43"
 
    ![image](https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/3687857971/p1118830.png)
 3. 实现免登，企业内部应用请参考[企业内部网页应用免登](../02-4a8AMF6u2A-服务端-API/0017-enterprise-internal-application-logon-free.md)，第三方企业应用请参考[第三方企业网页应用免登](../02-4a8AMF6u2A-服务端-API/0020-web-applications-h5.md)。
-4. 申请接口调用权限。详情参考[添加接口调用权限](../02-4a8AMF6u2A-服务端-API/0004-add-api-permission.md)。
+4. 申请接口调用权限。详情参考[添加接口调用权限](../02-4a8AMF6u2A-服务端-API/0003-add-api-permission.md)。
 5. 选择合适的事件推送方式并完成接入。
 
    开发者对特定的事件进行订阅并接收相关的推送消息。通过事件订阅功能，开发者可以及时获取钉钉中发生的各种事件的通知。企业内部应用支持两种种方式接收钉钉推送的回调事件：[开发 HTTP 模式](../04-LFcRvVD08N-事件订阅/0004-develop-stream-mode-push-server.md#6d7a5d60ddwgj)和[开发 Stream 模式（推荐）](../04-LFcRvVD08N-事件订阅/0004-develop-stream-mode-push-server.md#7c157d52c89et)。

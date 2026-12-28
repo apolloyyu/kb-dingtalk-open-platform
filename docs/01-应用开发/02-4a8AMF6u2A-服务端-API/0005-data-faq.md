@@ -85,6 +85,6 @@ updated_at: "2026-12-18 17:59:18"
 
   - **Open API调用**：
 
-    - **普通权限或特殊权限**：参考[添加接口调用权限](0004-add-api-permission.md)
-    - **敏感权限**：参考[应用使用敏感权限](0003-use-sensitive-permissions.md)
+    - **普通权限或特殊权限**：参考[添加接口调用权限](0003-add-api-permission.md)
+    - **敏感权限**：参考[应用使用敏感权限](0004-use-sensitive-permissions.md)
   - **申请DWS权限**：参考[钉钉DWS权限管控指南](../05-QzuirX2lH7-钉钉-CLI/0003-dws-permission-management-guide.md)
